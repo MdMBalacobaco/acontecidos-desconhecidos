@@ -31,7 +31,15 @@ const work = async (list) => {
     const f = list[i];
     if (n >= PER_PAGE) { await page.close(); page = await openPage(); n = 0; }
     try {
-      const url = await page.evaluate((f) => { window.renderFrame(f); return document.querySelector('canvas').toDataURL('image/jpeg', 0.95); }, f);
+      const [url, lost, dark] = await page.evaluate((f) => {
+        window.renderFrame(f); const cv = document.querySelector('canvas');
+        const gl = cv.getContext('webgl2') || cv.getContext('webgl');
+        // amostra o centro do quadro: contexto perdido grava quadro preto sem dar erro
+        const t = document.createElement('canvas'); t.width = 32; t.height = 32; const g = t.getContext('2d'); g.drawImage(cv, 0, 0, 32, 32);
+        const d = g.getImageData(0, 0, 32, 32).data; let m = 0; for (let i = 0; i < d.length; i += 4) m += d[i] + d[i + 1] + d[i + 2];
+        return [cv.toDataURL('image/jpeg', 0.95), gl ? gl.isContextLost() : true, m / (d.length / 4 * 3) < 3];
+      }, f);
+      if (lost || dark) throw new Error(lost ? 'contexto WebGL perdido' : 'quadro preto');
       fs.writeFileSync(path.join(out, `f${String(f).padStart(4, '0')}.jpg`), Buffer.from(url.split(',')[1], 'base64')); n++;
     } catch (e) { // página travou (memória): reabre e refaz o mesmo quadro uma vez
       console.log(`aviso: quadro ${f} falhou (${e.message.split('\n')[0]}); reabrindo a página`);

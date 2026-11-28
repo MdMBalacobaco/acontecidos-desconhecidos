@@ -24,6 +24,13 @@ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,durat
 ffmpeg -hide_banner -nostats -i "out/$SLUG.mp4" -vf "freezedetect=n=0.002:d=0.4,blackdetect=d=0.05:pix_th=0.06" -af ebur128=peak=true -f null - 2>&1 \
   | grep -E "freeze_start|freeze_duration|black_start|^\s+(I|LRA|Peak):" || true
 python3 - "$FR" <<'PY'
+import glob, numpy as np
+from PIL import Image
+pretos = [f for f in sorted(glob.glob(__import__('sys').argv[1] + '/f*.jpg')) if np.asarray(Image.open(f).reduce(8)).mean() < 8]
+if pretos: print('ERRO QA: quadros pretos:', ', '.join(p[-9:-4] for p in pretos[:20]), f'({len(pretos)} no total)'); raise SystemExit(3)
+print('QA quadro a quadro: nenhum quadro preto')
+PY
+python3 - "$FR" <<'PY'
 import sys, glob
 from PIL import Image
 fs = sorted(glob.glob(sys.argv[1] + '/f*.jpg'))[::30]; cols = 8; w = 160; h = int(w * 16 / 9)
