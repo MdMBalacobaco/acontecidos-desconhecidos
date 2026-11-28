@@ -73,7 +73,7 @@ export const drawCanvas = (key, w, h, draw) => { // shared, cached canvas textur
     g.save(); g.scale(w / 600, h / 1000); draw(g); g.restore();
     const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.generateMipmaps = true;
     e = { t, used: 0 }; texCache.set(key, e);
-    if (texCache.size > 420) { const old = [...texCache.entries()].sort((a, b) => a[1].used - b[1].used).slice(0, 80); for (const [k, v] of old) { v.t.dispose(); texCache.delete(k); } }
+    if (texCache.size > 180) { const old = [...texCache.entries()].sort((a, b) => a[1].used - b[1].used).slice(0, 60); for (const [k, v] of old) { v.t.dispose(); texCache.delete(k); } }
   }
   e.used = ++texTick; return e.t;
 };

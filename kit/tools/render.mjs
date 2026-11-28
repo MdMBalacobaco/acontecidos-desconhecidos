@@ -16,15 +16,28 @@ await new Promise((r) => srv.listen(0, '127.0.0.1', r)); const port = srv.addres
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--use-gl=angle'] });
 let done = 0; const t0 = Date.now(); const N = todo.length;
 const W = Math.round(1080 * scale), H = Math.round(1920 * scale);
-const work = async (list) => {
+const PER_PAGE = +opt('--per-page', 120); // reabre a página de tempos em tempos: a memória do WebGL por CPU não cresce sem limite
+const openPage = async () => {
   const page = await browser.newPage({ viewport: { width: W, height: H } });
   page.on('pageerror', (e) => { console.log('ERRO na página:', e.message); process.exitCode = 1; });
   page.on('console', (m) => { if (m.type() === 'error') console.log('console:', m.text()); });
   await page.goto(`http://127.0.0.1:${port}/web/index.html?scale=${scale}`);
   await page.waitForFunction('window.ready === true', null, { timeout: 180000 });
-  for (const f of list) {
-    const url = await page.evaluate((f) => { window.renderFrame(f); return document.querySelector('canvas').toDataURL('image/jpeg', 0.95); }, f);
-    fs.writeFileSync(path.join(out, `f${String(f).padStart(4, '0')}.jpg`), Buffer.from(url.split(',')[1], 'base64'));
+  return page;
+};
+const work = async (list) => {
+  let page = await openPage(), n = 0;
+  for (let i = 0; i < list.length; i++) {
+    const f = list[i];
+    if (n >= PER_PAGE) { await page.close(); page = await openPage(); n = 0; }
+    try {
+      const url = await page.evaluate((f) => { window.renderFrame(f); return document.querySelector('canvas').toDataURL('image/jpeg', 0.95); }, f);
+      fs.writeFileSync(path.join(out, `f${String(f).padStart(4, '0')}.jpg`), Buffer.from(url.split(',')[1], 'base64')); n++;
+    } catch (e) { // página travou (memória): reabre e refaz o mesmo quadro uma vez
+      console.log(`aviso: quadro ${f} falhou (${e.message.split('\n')[0]}); reabrindo a página`);
+      try { await page.close(); } catch {}
+      page = await openPage(); n = 0; i--; if (list._retry === f) throw e; list._retry = f; continue;
+    }
     done++; if (done % 10 === 0 || done === N) { const el = (Date.now() - t0) / 1000; console.log(`quadro ${done}/${N}  ${(el / done).toFixed(1)} s/quadro  faltam ~${Math.round((N - done) * el / done / 60)} min`); }
   }
   await page.close();
