@@ -7,7 +7,7 @@ description: Faz um curta vertical de desenho (personagens 2D "cabeça de feijã
 
 Visual: personagens 2D desenhados em canvas (cartões com contorno ameixa) num mundo 3D de primitivas com texturas pintadas,
 tinta preta nas bordas, profundidade de campo e câmeras deslizando. Saída 1080x1920, 30 fps, do tamanho exato da narração.
-Música e efeitos sintetizados ficam a 50 % do nível da voz. Provado em **EP01 "A Cidade Que Não Conseguia Parar de Dançar"** (31 s, 11 tomadas).
+Música e efeitos sintetizados ficam a 50 % do nível da voz. Provado em **EP01 "A Cidade Que Não Conseguia Parar de Dançar"** (31 s, 11 tomadas; v3 de 40–60 s em produção).
 
 ## O que vem das outras 3 fábricas (não configure de novo)
 | Item | Origem | Aqui |
@@ -42,15 +42,25 @@ o `narrar.py` detecta com o ASR local e corta sozinho (aviso "o modelo leu X s d
 
 ## Etapa 1 — Entrada
 Pergunte (AskUserQuestion): "Por onde começamos?" → 10 ideias + roteiro (padrão) · já tenho roteiro · já tenho narração.
-Idioma padrão pt-BR (~3 palavras/s faladas: 20 s ≈ 60, 30 s ≈ 90, 60 s ≈ 180 palavras). Duração padrão 25–35 s.
+Idioma padrão pt-BR (~2,9 palavras/s com a voz Orus: 40 s ≈ 115, 50 s ≈ 145, 60 s ≈ 175 palavras). **Duração padrão 40–60 s,
+alvo 45–50 s**: o tempo extra só entra se trouxer informação nova (o porquê, o desfecho), nunca para esticar.
 
 ## Etapa 2 — 10 ideias (numeradas, uma resposta)
 Título (5–8 palavras) · gancho (paradoxo dito como fato) · reviravolta (1 linha) · por que anima bem (2–3 momentos) ·
 verdade ou lenda. Verifique tudo que for "verdade" com WebSearch; lenda é narrada como "diz a lenda". Misture épocas e temas.
 
 ## Etapa 3 — Roteiro
-Gancho → cenário (quando, onde, detalhe concreto) → escalada em 2–4 batidas com 1 exagero → virada ("E o tratamento?") →
-reviravolta seca nas últimas palavras. Números por extenso. Entregue em bloco copiável + plano visual + pedido de aprovação.
+1. **Gancho (0–2 s):** o fato absurdo dito como fato, SEM data ou nome na primeira frase (data falada custa ~1,5 s).
+   Nada de "Imagine…" ou "Isso parece inventado, mas…": é enrolação antes do fato.
+2. **Contexto mínimo:** onde e quando, numa frase.
+3. **Escalada:** 2–4 batidas, cada uma maior, com 1 exagero visual (piada nos objetos).
+4. **Por quê:** a explicação real; se for disputada, "uma das hipóteses é…", "relatos da época falam em…".
+5. **Reviravolta:** curta e irônica; depois dela só cabe um desfecho de 1–2 frases (de preferência com uma 2ª ironia).
+6. **CTA:** UMA pergunta ligada à história, ≤ 2 s, depois da reviravolta, por cima da imagem final (sem tela final, sem
+   "curte e segue"). Ex.: "E você: entrava na dança ou fugia da praça?"
+Precisão: números e mortes disputados nunca viram fato; exagero cômico só quando for obviamente piada.
+Narração de quem conta um caso, não de enciclopédia: frases curtas, pausa ("…") antes das revelações.
+Números por extenso. Entregue em bloco copiável + plano visual + pedido de aprovação.
 Grave em `projetos/<slug>/script.txt`.
 
 ## Etapa 4 — Produção (sem parar depois do "aprovado")
@@ -67,7 +77,7 @@ python3 audio.py && python3 ../../tools/mix.py voice/voice.wav work/music.wav wo
 node ../../kit/tools/pop_check.mjs                               # ninguém pode sumir/surgir dentro de uma tomada
 bash ../../tools/finish.sh "Título"                               # legendas + −14 LUFS, H.264 CRF 17, QA + out/qa_sheet.jpg
 ```
-- Plano de tomadas: 1 tomada por frase; variar tamanhos (MCU gancho → aberto → plano médio → inserto → reação → movimento final).
+- Plano de tomadas: 1 tomada por frase, mudança de estímulo a cada 2–3 s; closes de reação (susto, cansaço) entre os planos abertos; variar tamanhos (MCU gancho → aberto → plano médio → inserto → reação → movimento final).
   Flash branco de 6 quadros em salto de tempo. Reviravolta: música para, golpe grave, avanço com rotação.
 - Mundo (`world.js`): primitivas + `paint.js` (enxaimel, telhas, paralelepípedos, arenito, tábuas, listras), `tbox` com
   densidade constante, névoa = cor do horizonte, partes montáveis com mola (`worldAt`).
