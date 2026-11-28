@@ -3,7 +3,7 @@ name: cartoon-audio-short
 description: Faz um curta vertical de desenho (personagens 2D "cabeça de feijão" num mundo 3D colorido com contorno de tinta). Oferece 10 ideias verificadas, escreve o roteiro em pt-BR, gera a narração com o Gemini TTS (mesma chave/cota das outras 3 fábricas) e entrega o MP4 com trilha e efeitos a 50 % do nível da voz. Use para qualquer pedido de curta de desenho, história animada ou "vídeo no estilo do soldado/da dança".
 ---
 
-# Curta de desenho: ideia → roteiro → narração → MP4 (fábrica `desenho-curto`)
+# Curta de desenho: ideia → roteiro → narração → MP4 (fábrica `desenho-curto`, canal Acontecidos Desconhecidos)
 
 Visual: personagens 2D desenhados em canvas (cartões com contorno ameixa) num mundo 3D de primitivas com texturas pintadas,
 tinta preta nas bordas, profundidade de campo e câmeras deslizando. Saída 1080x1920, 30 fps, do tamanho exato da narração.
@@ -31,6 +31,8 @@ o `narrar.py` detecta com o ASR local e corta sozinho (aviso "o modelo leu X s d
   (como o traço dos personagens) e **amarelo com contorno preto nas palavras-chave**. Blocos de até 3 palavras/14 letras,
   cada palavra aparece quando é dita, com um "pop". Por episódio, `legendas.json`: `destaques` (1 por frase, no máximo),
   `trocas` (ex.: "mil quinhentos e dezoito" → "1518"), `juntar` (expressões que não podem ser partidas).
+- **Assinatura do canal "Acontecidos Desconhecidos"** nos ~2 s finais, no alto (y≈330): ACONTECIDOS em branco,
+  DESCONHECIDOS em amarelo, mesmo contorno das legendas (`assinatura` no legendas.json). Narração com `cauda` ≈1,2 s.
 - Texto na cena só se ler certo (não espelhado).
 - **Ninguém some nem surge no meio de uma tomada.** Quem atrapalha a lente em algum momento fica fora da tomada inteira
   (`HIDE` por tomada no story.js). Gente nova entra correndo de fora do quadro, sobe num pulo ou nasce de um efeito.

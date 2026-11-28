@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "estilo": "Em português do Brasil, fale RÁPIDO, no ritmo de um narrador de YouTube Shorts (cerca de três palavras por segundo, sem arrastar as vogais). Voz de narrador de documentário, grave e calorosa, contando um fato absurdo com seriedade total e um sorriso escondido; tom único do começo ao fim; pausas curtas só no fim das frases; faça uma pausa curta de suspense nas reticências e antes das revelações; a última frase é uma pergunta divertida para o espectador",
+ "tempo": 1.1,
+ "cauda": 1.2
+}

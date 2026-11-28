@@ -134,7 +134,9 @@ if abs(TEMPO - 1) > .005:
                     f'rubberband=tempo={TEMPO:.4f}:pitch=1:formant=preserved:pitchq=quality', '-ar', str(SR), os.path.join(vdir, 'voice.wav')], check=True)
     a, _ = sf.read(os.path.join(vdir, 'voice.wav'), dtype='float32')
 else: sf.write(os.path.join(vdir, 'voice.wav'), a, SR)
-print(f'voz: {len(a) / SR:.2f} s · {VOICE} / {model} · tempo ×{TEMPO}')
+CAUDA = float(cfg.get('cauda', 0))  # silêncio no fim (assinatura/CTA visual); não altera a fala
+if CAUDA > 0: a = np.concatenate([a, np.zeros(int(CAUDA * SR), np.float32)]); sf.write(os.path.join(vdir, 'voice.wav'), a, SR)
+print(f'voz: {len(a) / SR:.2f} s · {VOICE} / {model} · tempo ×{TEMPO} · cauda {CAUDA:.1f} s')
 tf = cf[:-4] + '_conferencia.txt'
 if os.path.exists(tf): heard = open(tf).read()
 elif '--sem_conferencia' in FLAGS: heard = None

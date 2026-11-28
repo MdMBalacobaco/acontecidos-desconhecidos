@@ -1,0 +1,31 @@
+    5-   77    0.16-  2.56s  Uma cidade inteira começou a dançar…
+   77-  139    2.56-  4.64s  e ninguém conseguia parar.
+  139-  170    4.64-  5.68s  Estrasburgo,
+  170-  223    5.68-  7.44s  julho de mil quinhentos e dezoito.
+  228-  271    7.60-  9.04s  Tudo começou com uma mulher.
+  271-  350    9.04- 11.68s  Ela saiu de casa e dançou sozinha na rua.
+  350-  386   11.68- 12.88s  Por dias.
+  386-  425   12.88- 14.16s  Uma semana depois,
+  425-  458   14.16- 15.28s  eram dezenas.
+  458-  526   15.28- 17.52s  Relatos da época falam em centenas.
+  526-  571   17.52- 19.04s  Gente dançando de avental,
+  571-  593   19.04- 19.76s  de touca,
+  593-  641   19.76- 21.36s  ainda com a vassoura na mão.
+  641-  658   21.36- 21.92s  Alguns,
+  658-  704   21.92- 23.46s  até cair de cansaço.
+  709-  764   23.62- 25.46s  Até hoje ninguém sabe a causa.
+  764-  807   25.46- 26.90s  Uma das hipóteses:
+  807-  843   26.90- 28.10s  fome e medo,
+  843-  860   28.10- 28.66s  juntos,
+  860-  903   28.66- 30.10s  numa cidade inteira.
+  903-  973   30.10- 32.42s  Mas os médicos da época tinham certeza:
+  973- 1018   32.42- 33.94s  sangue quente demais.
+ 1018- 1054   33.94- 35.14s  E o tratamento?
+ 1054- 1088   35.14- 36.26s  Mais dança.
+ 1088- 1201   36.26- 40.02s  A cidade montou um palco e contratou músicos para tocar sem parar.
+ 1201- 1227   40.02- 40.90s  Resultado:
+ 1227- 1294   40.90- 43.14s  a epidemia ganhou banda ao vivo.
+ 1294- 1354   43.14- 45.12s  Só em setembro a dança parou.
+ 1354- 1457   45.12- 48.56s  A cidade proibiu a música e levou os dançarinos a um santuário.
+ 1457- 1481   48.56- 49.36s  E você:
+ 1481- 1574   49.36- 52.48s  entrava na dança ou fugia da praça?

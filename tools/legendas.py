@@ -85,6 +85,14 @@ Style: Cap,{FONT},{SIZE},{WHITE},{WHITE},{BLACK},&H64000000&,0,0,0,0,100,100,2,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
+# assinatura do canal no fim (ex.: "ACONTECIDOS" branco + "DESCONHECIDOS" amarelo), acima da área das legendas
+sig = cfg.get('assinatura')
+if sig:
+    t1 = W[-1]['end'] + sig.get('cauda', 1.2); t0 = max(0, t1 - sig.get('duracao', 2.2)); sz = sig.get('tamanho', 72); y = sig.get('y', 330)
+    cores = {'branco': WHITE, 'amarelo': YEL}
+    for i, (txt, cor) in enumerate(sig['linhas']):
+        ev.append(f'Dialogue: 1,{ts(t0 + 0.12 * i)},{ts(t1 + 0.5)},Cap,,0,0,0,,{{\\an5\\pos(540,{y + i * int(sz * 1.05)})\\fs{sz}\\1c{cores.get(cor, WHITE)}'
+                  f'\\fscx130\\fscy130\\t(0,160,\\fscx100\\fscy100)\\fad(120,0)}}{txt}')
 open(out_p, 'w').write(head + '\n'.join(ev) + '\n')
 print(f'{out_p}: {len(chunks)} blocos, {len(ev)} eventos, {sum(1 for t in toks if t.get("key"))} palavras em destaque')
 for ch in chunks: print(f"  {ch[0]['s']:6.2f}s  " + ' '.join(('*' + w['vis'] + '*') if w.get('key') else w['vis'] for w in ch))

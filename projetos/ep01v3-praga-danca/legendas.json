@@ -1,0 +1,63 @@
+{
+ "trocas": {
+  "mil quinhentos e dezoito": "1518"
+ },
+ "destaques": [
+  "dançar",
+  "parar",
+  "1518",
+  "sozinha",
+  "dias",
+  "dezenas",
+  "centenas",
+  "avental",
+  "touca",
+  "vassoura",
+  "cansaço",
+  "causa",
+  "fome",
+  "medo",
+  "médicos",
+  "sangue quente",
+  "mais dança",
+  "palco",
+  "músicos",
+  "banda ao vivo",
+  "setembro",
+  "proibiu a música",
+  "santuário",
+  "entrava na dança",
+  "fugia da praça"
+ ],
+ "juntar": [
+  "na rua",
+  "na mão",
+  "de casa",
+  "sem parar",
+  "da época",
+  "uma mulher",
+  "até cair",
+  "de cansaço",
+  "a um santuário"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 98,
+ "altura": 1420,
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 74,
+  "y": 330,
+  "duracao": 2.0,
+  "cauda": 0.35
+ },
+ "max_letras": 16
+}

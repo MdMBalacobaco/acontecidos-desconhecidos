@@ -1,0 +1,393 @@
+{
+ "phrases": [
+  {
+   "text": "Uma cidade inteira começou a dançar…",
+   "start": 0.16,
+   "end": 2.56,
+   "f0": 5,
+   "f1": 77,
+   "stop": "."
+  },
+  {
+   "text": "e ninguém conseguia parar.",
+   "start": 2.56,
+   "end": 4.64,
+   "f0": 77,
+   "f1": 139,
+   "stop": "."
+  },
+  {
+   "text": "Estrasburgo,",
+   "start": 4.64,
+   "end": 5.68,
+   "f0": 139,
+   "f1": 170,
+   "stop": ","
+  },
+  {
+   "text": "julho de mil quinhentos e dezoito.",
+   "start": 5.68,
+   "end": 7.44,
+   "f0": 170,
+   "f1": 223,
+   "stop": "."
+  },
+  {
+   "text": "Tudo começou com uma mulher.",
+   "start": 7.6,
+   "end": 9.04,
+   "f0": 228,
+   "f1": 271,
+   "stop": "."
+  },
+  {
+   "text": "Ela saiu de casa e dançou sozinha na rua.",
+   "start": 9.04,
+   "end": 11.68,
+   "f0": 271,
+   "f1": 350,
+   "stop": "."
+  },
+  {
+   "text": "Por dias.",
+   "start": 11.68,
+   "end": 12.88,
+   "f0": 350,
+   "f1": 386,
+   "stop": "."
+  },
+  {
+   "text": "Uma semana depois,",
+   "start": 12.88,
+   "end": 14.16,
+   "f0": 386,
+   "f1": 425,
+   "stop": ","
+  },
+  {
+   "text": "eram dezenas.",
+   "start": 14.16,
+   "end": 15.28,
+   "f0": 425,
+   "f1": 458,
+   "stop": "."
+  },
+  {
+   "text": "Relatos da época falam em centenas.",
+   "start": 15.28,
+   "end": 17.52,
+   "f0": 458,
+   "f1": 526,
+   "stop": "."
+  },
+  {
+   "text": "Gente dançando de avental,",
+   "start": 17.52,
+   "end": 19.04,
+   "f0": 526,
+   "f1": 571,
+   "stop": ","
+  },
+  {
+   "text": "de touca,",
+   "start": 19.04,
+   "end": 19.76,
+   "f0": 571,
+   "f1": 593,
+   "stop": ","
+  },
+  {
+   "text": "ainda com a vassoura na mão.",
+   "start": 19.76,
+   "end": 21.36,
+   "f0": 593,
+   "f1": 641,
+   "stop": "."
+  },
+  {
+   "text": "Alguns,",
+   "start": 21.36,
+   "end": 21.92,
+   "f0": 641,
+   "f1": 658,
+   "stop": ","
+  },
+  {
+   "text": "até cair de cansaço.",
+   "start": 21.92,
+   "end": 23.46,
+   "f0": 658,
+   "f1": 704,
+   "stop": "."
+  },
+  {
+   "text": "Até hoje ninguém sabe a causa.",
+   "start": 23.62,
+   "end": 25.46,
+   "f0": 709,
+   "f1": 764,
+   "stop": "."
+  },
+  {
+   "text": "Uma das hipóteses:",
+   "start": 25.46,
+   "end": 26.9,
+   "f0": 764,
+   "f1": 807,
+   "stop": ","
+  },
+  {
+   "text": "fome e medo,",
+   "start": 26.9,
+   "end": 28.1,
+   "f0": 807,
+   "f1": 843,
+   "stop": ","
+  },
+  {
+   "text": "juntos,",
+   "start": 28.1,
+   "end": 28.66,
+   "f0": 843,
+   "f1": 860,
+   "stop": ","
+  },
+  {
+   "text": "numa cidade inteira.",
+   "start": 28.66,
+   "end": 30.1,
+   "f0": 860,
+   "f1": 903,
+   "stop": "."
+  },
+  {
+   "text": "Mas os médicos da época tinham certeza:",
+   "start": 30.1,
+   "end": 32.42,
+   "f0": 903,
+   "f1": 973,
+   "stop": ","
+  },
+  {
+   "text": "sangue quente demais.",
+   "start": 32.42,
+   "end": 33.94,
+   "f0": 973,
+   "f1": 1018,
+   "stop": "."
+  },
+  {
+   "text": "E o tratamento?",
+   "start": 33.94,
+   "end": 35.14,
+   "f0": 1018,
+   "f1": 1054,
+   "stop": "."
+  },
+  {
+   "text": "Mais dança.",
+   "start": 35.14,
+   "end": 36.26,
+   "f0": 1054,
+   "f1": 1088,
+   "stop": "."
+  },
+  {
+   "text": "A cidade montou um palco e contratou músicos para tocar sem parar.",
+   "start": 36.26,
+   "end": 40.02,
+   "f0": 1088,
+   "f1": 1201,
+   "stop": "."
+  },
+  {
+   "text": "Resultado:",
+   "start": 40.02,
+   "end": 40.9,
+   "f0": 1201,
+   "f1": 1227,
+   "stop": ","
+  },
+  {
+   "text": "a epidemia ganhou banda ao vivo.",
+   "start": 40.9,
+   "end": 43.14,
+   "f0": 1227,
+   "f1": 1294,
+   "stop": "."
+  },
+  {
+   "text": "Só em setembro a dança parou.",
+   "start": 43.14,
+   "end": 45.12,
+   "f0": 1294,
+   "f1": 1354,
+   "stop": "."
+  },
+  {
+   "text": "A cidade proibiu a música e levou os dançarinos a um santuário.",
+   "start": 45.12,
+   "end": 48.56,
+   "f0": 1354,
+   "f1": 1457,
+   "stop": "."
+  },
+  {
+   "text": "E você:",
+   "start": 48.56,
+   "end": 49.36,
+   "f0": 1457,
+   "f1": 1481,
+   "stop": ","
+  },
+  {
+   "text": "entrava na dança ou fugia da praça?",
+   "start": 49.36,
+   "end": 52.48,
+   "f0": 1481,
+   "f1": 1574,
+   "stop": "."
+  }
+ ],
+ "duration": 52.855,
+ "frames": 1586,
+ "method": "asr",
+ "silences": [
+  [
+   2.18,
+   2.69
+  ],
+  [
+   4.0,
+   4.8
+  ],
+  [
+   5.39,
+   5.73
+  ],
+  [
+   7.24,
+   7.79
+  ],
+  [
+   8.69,
+   9.18
+  ],
+  [
+   11.2,
+   11.74
+  ],
+  [
+   12.47,
+   13.05
+  ],
+  [
+   13.96,
+   14.3
+  ],
+  [
+   15.11,
+   15.51
+  ],
+  [
+   17.3,
+   17.7
+  ],
+  [
+   19.13,
+   19.3
+  ],
+  [
+   19.69,
+   19.92
+  ],
+  [
+   20.96,
+   21.42
+  ],
+  [
+   21.85,
+   22.02
+  ],
+  [
+   23.08,
+   23.82
+  ],
+  [
+   25.1,
+   25.71
+  ],
+  [
+   26.51,
+   26.88
+  ],
+  [
+   27.79,
+   28.03
+  ],
+  [
+   29.59,
+   30.38
+  ],
+  [
+   32.0,
+   32.41
+  ],
+  [
+   32.82,
+   32.94
+  ],
+  [
+   33.61,
+   34.11
+  ],
+  [
+   34.68,
+   35.23
+  ],
+  [
+   35.77,
+   36.45
+  ],
+  [
+   37.46,
+   37.67
+  ],
+  [
+   39.57,
+   40.11
+  ],
+  [
+   40.54,
+   41.04
+  ],
+  [
+   42.65,
+   43.32
+  ],
+  [
+   43.72,
+   43.86
+  ],
+  [
+   44.62,
+   45.17
+  ],
+  [
+   46.38,
+   46.59
+  ],
+  [
+   48.09,
+   48.73
+  ],
+  [
+   49.07,
+   49.48
+  ],
+  [
+   50.38,
+   50.5
+  ]
+ ]
+}
