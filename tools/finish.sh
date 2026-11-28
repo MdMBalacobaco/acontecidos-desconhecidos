@@ -13,7 +13,7 @@ ffmpeg -y -hide_banner -loglevel error -i "$MIX" -af "volume=${G}dB,alimiter=lim
 N=$(ls "$FR"/f*.jpg | wc -l)
 HERE="$(cd "$(dirname "$0")" && pwd)"; VF="null"
 if [ -z "${SEM_LEGENDA:-}" ]; then
-  python3 "$HERE/legendas.py" work/words.json "$( [ -f legendas.json ] && echo legendas.json || echo - )" work/legendas.ass | head -1
+  python3 "$HERE/legendas.py" work/words.json "$( [ -f legendas.json ] && echo legendas.json || echo - )" work/legendas.ass > work/legendas.log && head -1 work/legendas.log
   VF="ass=work/legendas.ass:fontsdir=$HERE/../kit/fonts"
 fi
 ffmpeg -y -hide_banner -loglevel error -framerate 30 -i "$FR/f%04d.jpg" -i work/master.wav -map 0:v:0 -map 1:a:0 -vf "$VF" \
