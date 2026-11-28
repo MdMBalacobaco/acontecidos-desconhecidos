@@ -3,7 +3,7 @@
 # Uso (na pasta do projeto): bash ../../tools/finish.sh "Título" [frames] [work/mix.wav]
 set -euo pipefail
 TITLE="${1:-video}"; FR="${2:-frames}"; MIX="${3:-work/mix.wav}"; mkdir -p out
-SLUG=$(echo "$TITLE" | iconv -f utf8 -t ascii//TRANSLIT | tr 'A-Z' 'a-z' | sed 's/[^a-z0-9]\+/-/g; s/^-//; s/-$//')
+SLUG=$(python3 -c "import sys,unicodedata,re; t=unicodedata.normalize('NFKD',sys.argv[1]).encode('ascii','ignore').decode().lower(); print(re.sub(r'[^a-z0-9]+','-',t).strip('-'))" "$TITLE")
 I=$(ffmpeg -hide_banner -nostats -i "$MIX" -af ebur128 -f null - 2>&1 | grep -E "^\s+I:" | tail -1 | awk '{print $2}')
 G=$(python3 -c "print(round(-14.0 - ($I), 2))")
 echo "loudness da mix: $I LUFS → ganho linear $G dB + limitador −1 dBFS"
