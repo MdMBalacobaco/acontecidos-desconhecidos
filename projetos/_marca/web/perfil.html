@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}</style></head><body><canvas id=c width=1080 height=1080></canvas>
+<script type=module>
+// Foto de perfil "Acontecidos Desconhecidos": mascote curioso com lupa (olho gigante), "?" amarelo, fundo noturno com raios.
+import * as K from './toon.js';
+import { MASCOT } from './mascote.js';
+const c = document.getElementById('c'), g = c.getContext('2d'), S = 1080, C = S / 2;
+// fundo: degradê índigo + raios suaves
+const bg = g.createRadialGradient(C, C * 0.85, 40, C, C, S * 0.72); bg.addColorStop(0, '#4a4fb0'); bg.addColorStop(0.55, '#2a2f7a'); bg.addColorStop(1, '#141640');
+g.fillStyle = bg; g.fillRect(0, 0, S, S);
+g.save(); g.translate(C, C * 0.86); for (let i = 0; i < 18; i++) { g.rotate(Math.PI * 2 / 18); g.fillStyle = i % 2 ? 'rgba(255,255,255,0.05)' : 'rgba(255,216,74,0.07)';
+  g.beginPath(); g.moveTo(0, 0); g.lineTo(-60, -900); g.lineTo(60, -900); g.closePath(); g.fill(); } g.restore();
+for (let i = 0; i < 26; i++) { const a = i * 2.39996, r = 330 + (i * 37) % 160, x = C + r * Math.cos(a), y = C + r * Math.sin(a), s = 4 + (i % 3) * 3; g.fillStyle = i % 4 ? '#ffffff' : '#ffd84a'; g.globalAlpha = 0.6; g.beginPath(); g.arc(x, y, s, 0, 7); g.fill(); }
+g.globalAlpha = 1;
+// "?" gigante amarelo atrás, à esquerda
+g.save(); g.font = 'bold 560px Georgia, serif'; g.textAlign = 'center'; g.lineJoin = 'round'; g.translate(285, 575); g.rotate(-0.2);
+g.lineWidth = 46; g.strokeStyle = '#120e18'; g.strokeText('?', 0, 0); g.fillStyle = '#ffd84a'; g.fillText('?', 0, 0); g.restore();
+// mascote: busto grande
+const sc = 2.2, ox = 575 - 300 * sc, oy = 470 - 309 * sc;  // cabeça (design 300,309) no centro óptico do círculo
+g.save(); g.translate(ox, oy); g.scale(sc, sc);
+const p = new K.Pen(g);
+const r = K.person(p, MASCOT, { expr: 'smile_closed', seed: 12, facing: 0, arms: [{ a: 8, e: 6 }, { a: 8, e: 6 }], headTilt: -4, light: -2.1 });
+// lupa sobre o olho direito: olho aumentado dentro da lente, cabo descendo para fora do quadro
+const u = r.W / 100, ex = 300 + 13 * u, ey = r.hc, R = 22 * u;
+const rot = (x, y) => { const a = -4 * Math.PI / 180, dx = x - 300, dy = y - r.chin; return [300 + dx * Math.cos(a) - dy * Math.sin(a), r.chin + dx * Math.sin(a) + dy * Math.cos(a)]; };
+const [lx, ly] = rot(ex + 12 * u, ey - 6 * u);
+p.band([[lx + 0.72 * R, ly + 0.72 * R], [lx + 2.4 * R, ly + 3.2 * R]], '#7a4b2a', 9 * u, 2.4 * u, 'round');
+p.ell(lx, ly, R, R, 'rgba(225,245,255,0.92)', 0);
+p.ell(lx, ly, 17 * u, 19 * u, '#ffffff', 3.2 * u); p.dot(lx + 3 * u, ly + 3 * u, 8.5 * u); p.dot(lx + 6 * u, ly - 1 * u, 2.6 * u, '#ffffff');
+p.ell(lx, ly, R, R, null, 8 * u); p.ell(lx, ly, R + 5 * u, R + 5 * u, '#c9a14a', 0, 0, 0); 
+g.lineWidth = 7 * u; g.strokeStyle = '#d9a441'; g.beginPath(); g.arc(lx, ly, R + 3.5 * u, 0, 7); g.stroke(); g.lineWidth = 2.4 * u; g.strokeStyle = '#120e18'; g.beginPath(); g.arc(lx, ly, R + 7.5 * u, 0, 7); g.stroke();
+p.arc(lx - 9 * u, ly - 9 * u, 15 * u, 15 * u, 200, 250, 3 * u, '#ffffff');
+g.restore();
+window.done = true;
+</script></body></html>

@@ -6,7 +6,7 @@ export { THREE };
 
 const Q = new URLSearchParams(location.search);
 export const SCALE = +(Q.get('scale') || 1);
-export const W = Math.round(1080 * SCALE), H = Math.round(1920 * SCALE);
+export const W = Math.round((+Q.get('w') || 1080) * SCALE), H = Math.round((+Q.get('h') || 1920) * SCALE); // ?w=2560&h=1440 para banner
 export const FPS = 30;
 
 export const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, premultipliedAlpha: false, powerPreference: 'high-performance' });

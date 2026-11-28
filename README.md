@@ -32,6 +32,10 @@ projetos/<ep>/  script.txt · narracao.json · legendas.json · voice/ · work/ 
 bash tools/instalar.sh     # pacotes Python + modelo Parakeet (GitHub) ; Playwright/Chromium já vêm na nuvem
 ```
 
+## Marca (projetos/_marca)
+- **Foto de perfil:** `out/perfil_acontecidos_desconhecidos_1080.png` (e `_800`) — mascote explorador com lupa, "?" amarelo, fundo índigo; desenhado em `web/perfil.html` com o mesmo `person()` dos vídeos.
+- **Banner YouTube 2560×1440:** `out/banner_acontecidos_desconhecidos.png/.jpg` — fundo 3D (`node ../../kit/tools/still.mjs out/banner_fundo.png 2560 1440`) + texto (`python3 marca.py`), tudo na faixa segura 1546×423.
+
 ## Episódios
 | # | Título | Duração | Status |
 |---|---|---|---|
