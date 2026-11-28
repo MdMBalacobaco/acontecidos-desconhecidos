@@ -24,6 +24,14 @@ export const build = async () => {
   F.S2 = F.parar1 - 2; F.S3 = F.foi - 2; F.S4 = at('uma', 1) - 3; F.S6 = F.gente - 2; F.S7 = F.os - 2; F.S8 = F.sangue - 2; F.S9 = F.e3 - 2; F.S10 = at('a', 2) - 2; F.S11 = F.resultado - 2;
   buildWorld();
   makeCrowd();
+  // quem atrapalha a lente em QUALQUER momento da tomada fica fora da tomada INTEIRA (nada some/surge no meio dela)
+  for (const sh of SHOTS()) {
+    const hid = new Set(); HIDE.set(sh.id, hid);
+    for (let f = sh.a; f < Math.min(sh.b, FRAMES); f += 2) {
+      CAMP = camFor(f, sh).pos; SUBJ = subjFor(f, sh);
+      for (const c of CROWD) if (blocks(c.x, c.z)) hid.add(c.id);
+    }
+  }
   window.F = F;
 };
 
@@ -69,6 +77,7 @@ const SHOTS = () => [
   { id: 'S10', a: F.S10, b: F.S11, light: 'toGolden' }, { id: 'S11', a: F.S11, b: 99999, light: 'night' },
 ];
 const shotAt = (f) => SHOTS().find((s) => f >= s.a && f < s.b);
+export const shotId = (f) => shotAt(f).id;
 
 const lightFor = (f, s) => {
   if (s.light === 'cycle') { // "Por dias": dia → noite → dia → noite → dia em ~1 s
@@ -135,6 +144,7 @@ export const frame = (f) => {
   endCards();
 };
 let SUBJ = null, CAMP = [0, 0, 0];
+const HIDE = new Map();
 /** figurante entre a lente e o assunto (ou colado na lente) some do quadro */
 const blocks = (x, z) => {
   const dc = Math.hypot(x - CAMP[0], z - CAMP[2]);
@@ -169,19 +179,23 @@ const cast = (f, s, cyc) => {
   };
   CROWD.forEach((c, i) => {
     if (i >= nShow) return;
-    const fs = spawnF(i, c); if (f < fs) return;
-    const pop = id === 'S5' ? backOut(seg(f, fs, fs + 7)) : 1;
+    const fs = spawnF(i, c); if (f < fs - 12) return;
+    // S5: chegam correndo de fora do quadro (8 m para fora, a partir da heroína), nada surge do nada
+    let cx = c.x, cz = c.z, run = 0;
+    if (id === 'S5') { const e = easeOut(seg(f, fs - 12, fs + 4)), dx = c.x - HERO_B[0], dz = c.z - HERO_B[1], L = Math.hypot(dx, dz) || 1;
+      cx = c.x + dx / L * 8 * (1 - e); cz = c.z + dz / L * 8 * (1 - e); run = 1 - e; }
+    const pop = 1;
     // cenas próximas: quem está colado na câmera não aparece
-    if (blocks(c.x, c.z)) return;
+    if (HIDE.get(id).has(c.id)) return;
     if ((id === 'S10') && c.z > -3 && c.x < -1.5) return;
     if (id === 'S11' && c.z > -4.6 && c.x < -1.5 && c.x > -6.5) return;
     const night = id === 'S11';
     const excite = id === 'S11' ? 1 : id === 'S10' ? 0.75 : 1;
     const { d, opts } = dancer(f, c.seed, excite, c.style, { qt: 15 });
-    let y = d.hop * (night && f >= F.vivo - 1 ? 1 : 1);
+    let y = d.hop + run * 0.14 * Math.abs(Math.sin(f * 0.9 + c.seed));
     if (id === 'S11' && f >= F.vivo - 2) y += 0.55 * Math.sin(Math.PI * seg(f, F.vivo - 2, F.vivo + 10)) * (0.7 + 0.3 * rnd(c.seed, 9));
     const expr = id === 'S11' ? (f >= F.vivo - 2 ? 'eureka' : 'dance') : c.expr;
-    personCard(c.id, c.o, c.x, c.z, { ...opts, expr, sweat: expr === 'tired' ? 1 : 0, t: q(t, 6), facing: c.x < 0 ? 1 : -1 }, { res: 'lo', y, s: pop });
+    personCard(c.id, c.o, cx, cz, { ...opts, expr, sweat: expr === 'tired' ? 1 : 0, t: q(t, 6), facing: c.x < 0 ? 1 : -1 }, { res: 'lo', y, s: pop });
   });
   // ---- heroína ----
   if (id === 'S1' || id === 'S2') {
@@ -254,28 +268,32 @@ const cast = (f, s, cyc) => {
   }
   // ---- palco: carpinteiros e músicos ----
   if (id === 'S10' || id === 'S11') {
-    if (id === 'S10' && f < F.musicos + 10) [[-8.6, -7.3, 0], [-4.7, -7.1, 1]].forEach(([x, z, i]) => {
-      const ph = ((f + i * 5) % 12) / 12, strike = ph < 0.25 ? ph / 0.25 : 1 - (ph - 0.25) / 0.75;
-      personCard('carp' + i, K.CARPENTER(i), x, z, { expr: 'stern', arms: [{ a: 10, e: 8 }, { a: 150 - 95 * strike, e: 20 }], prop: { kind: 'hammer', side: 1, ang: -40 + 120 * strike }, tilt: 4 * strike, seed: 80 + i, blink: blinkAt(f, 80 + i) }, { res: 'mid' });
+    if (id === 'S10') [[-8.6, -7.3, 0], [-4.7, -7.1, 1]].forEach(([x, z, i]) => { // martelam até o palco ficar pronto, depois dançam
+      if (f < F.musicos - 8) {
+        const ph = ((f + i * 5) % 12) / 12, strike = ph < 0.25 ? ph / 0.25 : 1 - (ph - 0.25) / 0.75;
+        personCard('carp' + i, K.CARPENTER(i), x, z, { expr: 'stern', arms: [{ a: 10, e: 8 }, { a: 150 - 95 * strike, e: 20 }], prop: { kind: 'hammer', side: 1, ang: -40 + 120 * strike }, tilt: 4 * strike, seed: 80 + i, blink: blinkAt(f, 80 + i) }, { res: 'mid' });
+      } else { const { d, opts } = dancer(f, 80 + i, smooth(seg(f, F.musicos - 8, F.musicos + 2)), i); personCard('carp' + i, K.CARPENTER(i), x, z, { ...opts, expr: 'grin' }, { res: 'mid', y: d.hop }); }
     });
     const mus = [['lute', -7.65], ['drum', -6.5], ['flute', -5.35]];
     mus.forEach(([instr, x], i) => {
       const f0 = F.musicos - 6 + i * 3;
-      if (id === 'S10' && f < f0) return;
+      // esperam ao lado do palco desde o começo da tomada e sobem num pulo em "músicos"
       const j = id === 'S10' ? seg(f, f0, f0 + 10) : 1;
       const y = lerp(0, 1.12, smooth(j)) + 0.9 * Math.sin(Math.PI * j);
-      const zz = lerp(-7.2, -10.2, smooth(j));
-      const stop = id === 'S11' && f < F.banda - 6 && f >= F.resultado; // a música para em "Resultado"
-      const play = stop ? 0 : 1, tt = stop ? q(T(F.resultado), 30) : t;
+      const zz = lerp(-6.4, -10.2, smooth(j)), xx = lerp(x + 3.4 + 0.15 * i, x, smooth(j));
+      const waiting = id === 'S10' && f < f0;
+      const stop = waiting || (id === 'S11' && f < F.banda - 6); // a música para em "Resultado"
+      const play = stop ? 0 : 1, tt = stop ? (waiting ? 0.37 * i : q(T(F.resultado), 30)) : t;
       const bob = play * 0.03 * Math.abs(Math.sin(tt * 6.283 * 1.2 + i));
       const final = id === 'S11' && f >= F.vivo - 2 ? 0.4 * Math.sin(Math.PI * seg(f, F.vivo - 2, F.vivo + 9)) : 0;
-      personCard('mus' + i, K.MUSICIAN(i), x, zz, { instr, t: tt * play, expr: final > 0 ? 'eureka' : stop ? 'nervous' : ['grin', 'stern', 'whistle'][i], seed: 90 + i, blink: blinkAt(f, 90 + i), tilt: play * 4 * Math.sin(tt * 7 + i), legs: { l: play * Math.max(0, Math.sin(tt * 7.5 + i)) * 0.35 } },
+      personCard('mus' + i, K.MUSICIAN(i), xx, zz, { instr, t: tt * play, expr: final > 0 ? 'eureka' : waiting ? 'smile' : stop ? 'nervous' : ['grin', 'stern', 'whistle'][i], seed: 90 + i, blink: blinkAt(f, 90 + i), tilt: play * 4 * Math.sin(tt * 7 + i), legs: { l: play * Math.max(0, Math.sin(tt * 7.5 + i)) * 0.35 } },
         { res: 'hi', y: y + bob + final });
     });
     // notas musicais subindo do palco
-    if (!(id === 'S11' && f >= F.resultado && f < F.banda - 6)) for (let n = 0; n < 7; n++) {
-      const ph = ((t * 0.55 + n / 7) % 1), x = -8.6 + n * 0.75 + 0.4 * Math.sin(ph * 6 + n), y = 2.6 + ph * 3.2;
-      if (id === 'S10' && f < F.musicos + 4) continue;
+    const n0 = id === 'S10' ? F.musicos + 4 : F.banda - 6; // as notas nascem uma a uma quando a música (re)começa
+    for (let n = 0; n < 7; n++) {
+      const age = T(f - n0), ph = (age * 0.55 - n / 7 + 10) % 1, x = -8.6 + n * 0.75 + 0.4 * Math.sin(ph * 6 + n), y = 2.6 + ph * 3.2;
+      if (age < n * 0.18) continue;
       placeCard({ id: 'note' + n, x, z: -9.9, y, s: 0.22, w: 260, h: 433, key: `note${n % 2}|${n % 3}`, blob: false,
         draw: (g) => { g.translate(130, 300); g.scale(1.6, 1); K.fxNote(new K.Pen(g), n % 2, ['#1f2a44', '#c9373a', '#2f6a9a'][n % 3]); } });
     }

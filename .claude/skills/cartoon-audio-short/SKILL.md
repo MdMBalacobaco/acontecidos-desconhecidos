@@ -26,7 +26,15 @@ o `narrar.py` detecta com o ASR local e corta sozinho (aviso "o modelo leu X s d
 
 ## Regras
 - Histórias, personagens e tomadas sempre originais. Nada de pessoas vivas reais nem mascotes/logos.
-- Sem legendas, a menos que peçam. Texto na cena só se ler certo (não espelhado).
+- **Legendas SEMPRE**, sincronizadas palavra por palavra com a narração (`tools/legendas.py`, queimadas pelo `finish.sh`):
+  fonte Luckiest Guy (reaproveitada do `escolha-errada`, `kit/fonts/`), MAIÚSCULAS, branco com contorno preto grosso
+  (como o traço dos personagens) e **amarelo com contorno preto nas palavras-chave**. Blocos de até 3 palavras/14 letras,
+  cada palavra aparece quando é dita, com um "pop". Por episódio, `legendas.json`: `destaques` (1 por frase, no máximo),
+  `trocas` (ex.: "mil quinhentos e dezoito" → "1518"), `juntar` (expressões que não podem ser partidas).
+- Texto na cena só se ler certo (não espelhado).
+- **Ninguém some nem surge no meio de uma tomada.** Quem atrapalha a lente em algum momento fica fora da tomada inteira
+  (`HIDE` por tomada no story.js). Gente nova entra correndo de fora do quadro, sobe num pulo ou nasce de um efeito.
+  Rode `node ../../kit/tools/pop_check.mjs` antes do render: lista todo cartão que aparece/desaparece dentro de uma tomada.
 - A voz não é editada depois de gerada. A imagem é que se ajusta a ela: reações 0–3 quadros antes da palavra.
 - Música a 50 % do RMS com porta da voz (−6 dB); efeitos ≤ 50 %, picos ≤ 0,7 × pico da voz. Sempre `tools/mix.py`.
   Nada de ducking/compressão; só um ganho linear + limitador na mix final (`finish.sh`).
@@ -56,7 +64,8 @@ python3 ../../tools/timing.py voice/voice.wav script.txt --out work   # tempo po
 node ../../kit/tools/render.mjs stills/a "5,40,..." --scale 0.5 && python3 ../../kit/tools/sheet.py stills/a out/folha_quadros.jpg 7
 node ../../kit/tools/render.mjs frames "0-<N-1>" --workers 3     # ~3,6 s/quadro com 3 processos; RESUME=1 retoma
 python3 audio.py && python3 ../../tools/mix.py voice/voice.wav work/music.wav work/sfx.wav
-bash ../../tools/finish.sh "Título"                               # −14 LUFS, H.264 CRF 17, QA + out/qa_sheet.jpg
+node ../../kit/tools/pop_check.mjs                               # ninguém pode sumir/surgir dentro de uma tomada
+bash ../../tools/finish.sh "Título"                               # legendas + −14 LUFS, H.264 CRF 17, QA + out/qa_sheet.jpg
 ```
 - Plano de tomadas: 1 tomada por frase; variar tamanhos (MCU gancho → aberto → plano médio → inserto → reação → movimento final).
   Flash branco de 6 quadros em salto de tempo. Reviravolta: música para, golpe grave, avanço com rotação.
@@ -73,5 +82,5 @@ bash ../../tools/finish.sh "Título"                               # −14 LUFS,
 ## Kit
 `kit/web`: engine.js (toon, tinta, DOF 48 amostras, cartões com cache de textura), motion.js, paint.js, cast.js,
 toonbase.js (toon.ts sem tipos), main.js, index.html · `kit/vendor`: three.js r160 (MIT) + toon.ts original (MIT) ·
-`kit/tools`: render.mjs (Playwright + SwiftShader), sheet.py, setup.sh · `tools/`: narrar.py, asr_palavras.py, timing.py,
-synth.py, mix.py, finish.sh, instalar.sh.
+`kit/tools`: render.mjs (Playwright + SwiftShader), sheet.py, setup.sh, pop_check.mjs · `kit/fonts`: Luckiest Guy, Lilita One (OFL) ·
+`tools/`: narrar.py, asr_palavras.py, timing.py, legendas.py, synth.py, mix.py, finish.sh, instalar.sh.
