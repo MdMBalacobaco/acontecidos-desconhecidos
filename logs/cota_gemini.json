@@ -1,0 +1,6 @@
+{
+ "2026-11-27": {
+  "tts:gemini-3.8-flash-tts": 2,
+  "transcricao:gemini-3.5-transcribe": 1
+ }
+}

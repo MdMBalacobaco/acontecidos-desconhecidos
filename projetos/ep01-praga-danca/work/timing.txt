@@ -1,0 +1,20 @@
+    0-   46    0.00-  1.52s  Em mil quinhentos e dezoito,
+   46-  108    1.52-  3.60s  uma cidade inteira começou a dançar.
+  108-  158    3.60-  5.28s  E não conseguia parar.
+  158-  192    5.28-  6.40s  Foi em Estrasburgo,
+  192-  230    6.40-  7.68s  num julho de calor.
+  230-  317    7.68- 10.56s  Uma mulher saiu de casa e dançou sozinha na rua.
+  317-  348   10.56- 11.60s  Por dias.
+  348-  386   11.60- 12.88s  Logo eram dezenas.
+  386-  398   12.88- 13.28s  Depois,
+  398-  422   13.28- 14.08s  centenas.
+  422-  466   14.08- 15.52s  Gente dançando de avental,
+  466-  482   15.52- 16.08s  de touca,
+  482-  530   16.08- 17.68s  ainda com a vassoura na mão.
+  530-  617   17.68- 20.56s  Os médicos examinaram todo mundo e deram o veredito:
+  617-  660   20.56- 22.00s  sangue quente demais.
+  660-  691   22.00- 23.02s  E o tratamento?
+  695-  729   23.18- 24.30s  Mais dança.
+  729-  847   24.30- 28.22s  A cidade montou um palco na praça e contratou músicos para tocar sem parar.
+  847-  868   28.22- 28.94s  Resultado:
+  868-  929   28.94- 30.98s  a epidemia ganhou banda ao vivo.

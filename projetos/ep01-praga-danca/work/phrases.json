@@ -1,0 +1,225 @@
+{
+ "phrases": [
+  {
+   "text": "Em mil quinhentos e dezoito,",
+   "start": 0.0,
+   "end": 1.52,
+   "f0": 0,
+   "f1": 46,
+   "stop": ","
+  },
+  {
+   "text": "uma cidade inteira começou a dançar.",
+   "start": 1.52,
+   "end": 3.6,
+   "f0": 46,
+   "f1": 108,
+   "stop": "."
+  },
+  {
+   "text": "E não conseguia parar.",
+   "start": 3.6,
+   "end": 5.28,
+   "f0": 108,
+   "f1": 158,
+   "stop": "."
+  },
+  {
+   "text": "Foi em Estrasburgo,",
+   "start": 5.28,
+   "end": 6.4,
+   "f0": 158,
+   "f1": 192,
+   "stop": ","
+  },
+  {
+   "text": "num julho de calor.",
+   "start": 6.4,
+   "end": 7.68,
+   "f0": 192,
+   "f1": 230,
+   "stop": "."
+  },
+  {
+   "text": "Uma mulher saiu de casa e dançou sozinha na rua.",
+   "start": 7.68,
+   "end": 10.56,
+   "f0": 230,
+   "f1": 317,
+   "stop": "."
+  },
+  {
+   "text": "Por dias.",
+   "start": 10.56,
+   "end": 11.6,
+   "f0": 317,
+   "f1": 348,
+   "stop": "."
+  },
+  {
+   "text": "Logo eram dezenas.",
+   "start": 11.6,
+   "end": 12.88,
+   "f0": 348,
+   "f1": 386,
+   "stop": "."
+  },
+  {
+   "text": "Depois,",
+   "start": 12.88,
+   "end": 13.28,
+   "f0": 386,
+   "f1": 398,
+   "stop": ","
+  },
+  {
+   "text": "centenas.",
+   "start": 13.28,
+   "end": 14.08,
+   "f0": 398,
+   "f1": 422,
+   "stop": "."
+  },
+  {
+   "text": "Gente dançando de avental,",
+   "start": 14.08,
+   "end": 15.52,
+   "f0": 422,
+   "f1": 466,
+   "stop": ","
+  },
+  {
+   "text": "de touca,",
+   "start": 15.52,
+   "end": 16.08,
+   "f0": 466,
+   "f1": 482,
+   "stop": ","
+  },
+  {
+   "text": "ainda com a vassoura na mão.",
+   "start": 16.08,
+   "end": 17.68,
+   "f0": 482,
+   "f1": 530,
+   "stop": "."
+  },
+  {
+   "text": "Os médicos examinaram todo mundo e deram o veredito:",
+   "start": 17.68,
+   "end": 20.56,
+   "f0": 530,
+   "f1": 617,
+   "stop": ","
+  },
+  {
+   "text": "sangue quente demais.",
+   "start": 20.56,
+   "end": 22.0,
+   "f0": 617,
+   "f1": 660,
+   "stop": "."
+  },
+  {
+   "text": "E o tratamento?",
+   "start": 22.0,
+   "end": 23.02,
+   "f0": 660,
+   "f1": 691,
+   "stop": "."
+  },
+  {
+   "text": "Mais dança.",
+   "start": 23.18,
+   "end": 24.3,
+   "f0": 695,
+   "f1": 729,
+   "stop": "."
+  },
+  {
+   "text": "A cidade montou um palco na praça e contratou músicos para tocar sem parar.",
+   "start": 24.3,
+   "end": 28.22,
+   "f0": 729,
+   "f1": 847,
+   "stop": "."
+  },
+  {
+   "text": "Resultado:",
+   "start": 28.22,
+   "end": 28.94,
+   "f0": 847,
+   "f1": 868,
+   "stop": ","
+  },
+  {
+   "text": "a epidemia ganhou banda ao vivo.",
+   "start": 28.94,
+   "end": 30.98,
+   "f0": 868,
+   "f1": 929,
+   "stop": "."
+  }
+ ],
+ "duration": 30.98,
+ "frames": 929,
+ "method": "asr",
+ "silences": [
+  [
+   3.28,
+   3.64
+  ],
+  [
+   4.79,
+   5.48
+  ],
+  [
+   7.31,
+   7.75
+  ],
+  [
+   10.22,
+   10.54
+  ],
+  [
+   11.28,
+   11.86
+  ],
+  [
+   13.85,
+   14.22
+  ],
+  [
+   15.55,
+   15.68
+  ],
+  [
+   17.25,
+   17.82
+  ],
+  [
+   20.21,
+   20.57
+  ],
+  [
+   21.6,
+   22.28
+  ],
+  [
+   22.88,
+   23.26
+  ],
+  [
+   23.91,
+   24.49
+  ],
+  [
+   27.77,
+   28.27
+  ],
+  [
+   28.75,
+   29.06
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+node_modules/
+tools/models/
+__pycache__/
+projetos/*/frames/
+projetos/*/stills/
+projetos/*/out/*.mp4
+projetos/*/out/render.log
+projetos/*/work/*.wav
+projetos/*/voice/voice_bruta.wav
+.env
+config.local.json

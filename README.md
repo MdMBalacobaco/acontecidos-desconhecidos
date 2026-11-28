@@ -1,0 +1,39 @@
+# DESENHO CURTO — 4ª fábrica de Shorts (desenho 2D em mundo 3D)
+
+Curtas verticais (1080×1920, 30 fps, H.264 + AAC, −14 LUFS) com personagens "cabeça de feijão" desenhados em canvas,
+num mundo 3D colorido com contorno de tinta, profundidade de campo e câmeras deslizando. Narração Gemini TTS, trilha e
+efeitos originais sintetizados a 50 % do nível da voz. Tudo renderizado por código (three.js r160 + Chromium headless).
+
+O passo a passo completo está na skill: [`.claude/skills/cartoon-audio-short/SKILL.md`](.claude/skills/cartoon-audio-short/SKILL.md).
+
+## Reaproveitado das outras fábricas
+- **Narração:** `tools/narrar.py` = `fisica-sj/tools/tts_gemini.py` enxuto (1 requisição por vídeo, cache, teto diário,
+  sem insistir após 429). Mesma chave `GEMINI_API_KEY` do ambiente. Modelo próprio (`gemini-3.8-flash-tts`, voz Orus)
+  para não consumir a cota dos outros 3 canais.
+- **Conferência e tempos por palavra:** sherpa-onnx (o mesmo do `escolha-errada`) com o modelo Parakeet v3 — sem cota.
+- **Sintetizador:** `tools/synth.py` copiado do `fisica-sj`.
+- **QA:** congelamento, quadros pretos, loudness e folha de contato (`tools/finish.sh`), como no `fisica-sj/qc.py`.
+
+## Estrutura
+```
+kit/web/        motor (engine.js, motion.js, paint.js, cast.js, toonbase.js, main.js, index.html)
+kit/vendor/     three.js r160 (MIT) + toon.ts de mromidev/claude-animated-shorts (MIT)
+kit/tools/      render.mjs, sheet.py, setup.sh
+tools/          narrar.py, asr_palavras.py, timing.py, synth.py, mix.py, finish.sh, instalar.sh
+projetos/<ep>/  script.txt · narracao.json · voice/ · work/ (tempos, cues) · web/ (world.js, story.js) · audio.py · out/
+```
+
+## Restaurar num contêiner novo
+```bash
+bash tools/instalar.sh     # pacotes Python + modelo Parakeet (GitHub) ; Playwright/Chromium já vêm na nuvem
+```
+
+## Episódios
+| # | Título | Duração | Status |
+|---|---|---|---|
+| 01 | A Cidade Que Não Conseguia Parar de Dançar (Estrasburgo, 1518) | 31 s | renderizado |
+
+## Licenças
+three.js (MIT) · toon.ts / técnica de mromidev/claude-animated-shorts (MIT, `kit/LICENSE_mromidev.txt`) ·
+Parakeet TDT 0.6b v3 (CC-BY-4.0, NVIDIA) via sherpa-onnx (Apache-2.0) · voz Google Gemini TTS (termos da conta) ·
+música e efeitos originais gerados por código.

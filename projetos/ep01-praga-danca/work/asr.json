@@ -1,0 +1,432 @@
+[
+{
+"w": "Em",
+"start": 0.0,
+"end": 0.32
+},
+{
+"w": "1518,",
+"start": 0.32,
+"end": 1.52
+},
+{
+"w": "uma",
+"start": 1.52,
+"end": 1.76
+},
+{
+"w": "cidade",
+"start": 1.76,
+"end": 2.08
+},
+{
+"w": "inteira",
+"start": 2.08,
+"end": 2.48
+},
+{
+"w": "começou",
+"start": 2.48,
+"end": 2.88
+},
+{
+"w": "a",
+"start": 2.88,
+"end": 2.96
+},
+{
+"w": "dançar",
+"start": 2.96,
+"end": 3.6
+},
+{
+"w": "e",
+"start": 3.6,
+"end": 3.84
+},
+{
+"w": "não",
+"start": 3.84,
+"end": 4.0
+},
+{
+"w": "conseguia",
+"start": 4.0,
+"end": 4.64
+},
+{
+"w": "parar.",
+"start": 4.64,
+"end": 5.28
+},
+{
+"w": "Foi",
+"start": 5.28,
+"end": 5.52
+},
+{
+"w": "em",
+"start": 5.52,
+"end": 5.68
+},
+{
+"w": "Estrasburgo,",
+"start": 5.68,
+"end": 6.4
+},
+{
+"w": "num",
+"start": 6.4,
+"end": 6.64
+},
+{
+"w": "julho",
+"start": 6.64,
+"end": 7.04
+},
+{
+"w": "de",
+"start": 7.04,
+"end": 7.12
+},
+{
+"w": "calor.",
+"start": 7.12,
+"end": 7.68
+},
+{
+"w": "Uma",
+"start": 7.68,
+"end": 7.84
+},
+{
+"w": "mulher",
+"start": 7.84,
+"end": 8.16
+},
+{
+"w": "saiu",
+"start": 8.16,
+"end": 8.48
+},
+{
+"w": "de",
+"start": 8.48,
+"end": 8.64
+},
+{
+"w": "casa",
+"start": 8.64,
+"end": 8.88
+},
+{
+"w": "e",
+"start": 8.88,
+"end": 8.96
+},
+{
+"w": "dançou",
+"start": 8.96,
+"end": 9.44
+},
+{
+"w": "sozinha",
+"start": 9.44,
+"end": 9.92
+},
+{
+"w": "na",
+"start": 9.92,
+"end": 10.08
+},
+{
+"w": "rua.",
+"start": 10.08,
+"end": 10.56
+},
+{
+"w": "Por",
+"start": 10.56,
+"end": 10.88
+},
+{
+"w": "dias.",
+"start": 10.88,
+"end": 11.6
+},
+{
+"w": "Logo",
+"start": 11.6,
+"end": 12.0
+},
+{
+"w": "eram",
+"start": 12.0,
+"end": 12.24
+},
+{
+"w": "dezenas,",
+"start": 12.24,
+"end": 12.88
+},
+{
+"w": "depois",
+"start": 12.88,
+"end": 13.28
+},
+{
+"w": "centenas.",
+"start": 13.28,
+"end": 14.08
+},
+{
+"w": "Gente",
+"start": 14.08,
+"end": 14.32
+},
+{
+"w": "dançando",
+"start": 14.32,
+"end": 14.72
+},
+{
+"w": "Javental,",
+"start": 14.72,
+"end": 15.52
+},
+{
+"w": "de",
+"start": 15.52,
+"end": 15.68
+},
+{
+"w": "touca,",
+"start": 15.68,
+"end": 16.08
+},
+{
+"w": "ainda",
+"start": 16.08,
+"end": 16.32
+},
+{
+"w": "com",
+"start": 16.32,
+"end": 16.4
+},
+{
+"w": "a",
+"start": 16.4,
+"end": 16.56
+},
+{
+"w": "vassoura",
+"start": 16.56,
+"end": 17.12
+},
+{
+"w": "na",
+"start": 17.12,
+"end": 17.28
+},
+{
+"w": "mão.",
+"start": 17.28,
+"end": 17.68
+},
+{
+"w": "Os",
+"start": 17.68,
+"end": 17.84
+},
+{
+"w": "médicos",
+"start": 17.84,
+"end": 18.32
+},
+{
+"w": "examinaram",
+"start": 18.32,
+"end": 18.96
+},
+{
+"w": "todo",
+"start": 18.96,
+"end": 19.04
+},
+{
+"w": "o",
+"start": 19.04,
+"end": 19.12
+},
+{
+"w": "mundo",
+"start": 19.12,
+"end": 19.36
+},
+{
+"w": "e",
+"start": 19.36,
+"end": 19.44
+},
+{
+"w": "deram",
+"start": 19.44,
+"end": 19.76
+},
+{
+"w": "um",
+"start": 19.76,
+"end": 19.84
+},
+{
+"w": "veredito.",
+"start": 19.84,
+"end": 20.56
+},
+{
+"w": "Sangue",
+"start": 20.56,
+"end": 20.96
+},
+{
+"w": "quente",
+"start": 20.96,
+"end": 21.36
+},
+{
+"w": "demais.",
+"start": 21.36,
+"end": 22.0
+},
+{
+"w": "E",
+"start": 22.0,
+"end": 22.24
+},
+{
+"w": "o",
+"start": 22.24,
+"end": 22.4
+},
+{
+"w": "tratamento?",
+"start": 22.4,
+"end": 23.02
+},
+{
+"w": "Mais",
+"start": 23.18,
+"end": 23.66
+},
+{
+"w": "dança.",
+"start": 23.66,
+"end": 24.3
+},
+{
+"w": "A",
+"start": 24.3,
+"end": 24.46
+},
+{
+"w": "cidade",
+"start": 24.46,
+"end": 24.86
+},
+{
+"w": "montou",
+"start": 24.86,
+"end": 25.26
+},
+{
+"w": "um",
+"start": 25.26,
+"end": 25.42
+},
+{
+"w": "palco",
+"start": 25.42,
+"end": 25.74
+},
+{
+"w": "na",
+"start": 25.74,
+"end": 25.82
+},
+{
+"w": "praça",
+"start": 25.82,
+"end": 26.06
+},
+{
+"w": "e",
+"start": 26.06,
+"end": 26.22
+},
+{
+"w": "contratou",
+"start": 26.22,
+"end": 26.7
+},
+{
+"w": "músicos",
+"start": 26.7,
+"end": 27.02
+},
+{
+"w": "para",
+"start": 27.02,
+"end": 27.18
+},
+{
+"w": "tocar",
+"start": 27.18,
+"end": 27.5
+},
+{
+"w": "sem",
+"start": 27.5,
+"end": 27.66
+},
+{
+"w": "parar.",
+"start": 27.66,
+"end": 28.22
+},
+{
+"w": "Resultado?",
+"start": 28.22,
+"end": 28.94
+},
+{
+"w": "A",
+"start": 28.94,
+"end": 29.1
+},
+{
+"w": "epidemia",
+"start": 29.1,
+"end": 29.66
+},
+{
+"w": "ganhou",
+"start": 29.66,
+"end": 30.14
+},
+{
+"w": "banda",
+"start": 30.14,
+"end": 30.46
+},
+{
+"w": "ao",
+"start": 30.46,
+"end": 30.62
+},
+{
+"w": "vivo.",
+"start": 30.62,
+"end": 30.98
+}
+]
