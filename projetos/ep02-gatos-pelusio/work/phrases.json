@@ -1,0 +1,341 @@
+{
+ "phrases": [
+  {
+   "text": "Diz a lenda que um império venceu uma guerra…",
+   "start": 0.16,
+   "end": 2.64,
+   "f0": 5,
+   "f1": 79,
+   "stop": "."
+  },
+  {
+   "text": "usando gatos.",
+   "start": 2.64,
+   "end": 4.24,
+   "f0": 79,
+   "f1": 127,
+   "stop": "."
+  },
+  {
+   "text": "Egito,",
+   "start": 4.24,
+   "end": 4.678,
+   "f0": 127,
+   "f1": 140,
+   "stop": ","
+  },
+  {
+   "text": "quinhentos e vinte e cinco antes de Cristo.",
+   "start": 4.678,
+   "end": 6.72,
+   "f0": 140,
+   "f1": 202,
+   "stop": "."
+  },
+  {
+   "text": "O exército persa chega a Pelúsio,",
+   "start": 6.72,
+   "end": 8.56,
+   "f0": 202,
+   "f1": 257,
+   "stop": ","
+  },
+  {
+   "text": "a porta de entrada do país.",
+   "start": 8.56,
+   "end": 9.84,
+   "f0": 257,
+   "f1": 295,
+   "stop": "."
+  },
+  {
+   "text": "Só que os egípcios amavam gatos.",
+   "start": 9.84,
+   "end": 12.0,
+   "f0": 295,
+   "f1": 360,
+   "stop": "."
+  },
+  {
+   "text": "Muito.",
+   "start": 12.0,
+   "end": 12.56,
+   "f0": 360,
+   "f1": 377,
+   "stop": "."
+  },
+  {
+   "text": "Gato morto virava múmia.",
+   "start": 12.56,
+   "end": 14.16,
+   "f0": 377,
+   "f1": 425,
+   "stop": "."
+  },
+  {
+   "text": "E quando o gato da casa morria,",
+   "start": 14.16,
+   "end": 15.68,
+   "f0": 425,
+   "f1": 470,
+   "stop": ","
+  },
+  {
+   "text": "a família raspava as sobrancelhas de luto.",
+   "start": 15.68,
+   "end": 17.92,
+   "f0": 470,
+   "f1": 538,
+   "stop": "."
+  },
+  {
+   "text": "O rei persa viu aí o ponto fraco.",
+   "start": 17.92,
+   "end": 20.0,
+   "f0": 538,
+   "f1": 600,
+   "stop": "."
+  },
+  {
+   "text": "Mandou pintar a deusa-gata nos escudos…",
+   "start": 20.0,
+   "end": 21.84,
+   "f0": 600,
+   "f1": 655,
+   "stop": "."
+  },
+  {
+   "text": "e pôs gatos de verdade na frente das tropas.",
+   "start": 21.84,
+   "end": 24.52,
+   "f0": 655,
+   "f1": 736,
+   "stop": "."
+  },
+  {
+   "text": "Os arqueiros egípcios travaram.",
+   "start": 24.52,
+   "end": 26.44,
+   "f0": 736,
+   "f1": 793,
+   "stop": "."
+  },
+  {
+   "text": "Ninguém teve coragem de atirar.",
+   "start": 26.44,
+   "end": 28.36,
+   "f0": 793,
+   "f1": 851,
+   "stop": "."
+  },
+  {
+   "text": "Resultado:",
+   "start": 28.36,
+   "end": 29.24,
+   "f0": 851,
+   "f1": 877,
+   "stop": ","
+  },
+  {
+   "text": "Pelúsio caiu,",
+   "start": 29.24,
+   "end": 30.36,
+   "f0": 877,
+   "f1": 911,
+   "stop": ","
+  },
+  {
+   "text": "e o Egito virou parte da Pérsia.",
+   "start": 30.36,
+   "end": 32.36,
+   "f0": 911,
+   "f1": 971,
+   "stop": "."
+  },
+  {
+   "text": "Só tem um detalhe:",
+   "start": 32.36,
+   "end": 33.4,
+   "f0": 971,
+   "f1": 1002,
+   "stop": ","
+  },
+  {
+   "text": "quem contou essa história escreveu setecentos anos depois.",
+   "start": 33.4,
+   "end": 35.96,
+   "f0": 1002,
+   "f1": 1079,
+   "stop": "."
+  },
+  {
+   "text": "E os persas,",
+   "start": 35.96,
+   "end": 36.68,
+   "f0": 1079,
+   "f1": 1100,
+   "stop": ","
+  },
+  {
+   "text": "provavelmente,",
+   "start": 36.68,
+   "end": 37.08,
+   "f0": 1100,
+   "f1": 1112,
+   "stop": ","
+  },
+  {
+   "text": "venceriam de qualquer jeito.",
+   "start": 37.08,
+   "end": 38.52,
+   "f0": 1112,
+   "f1": 1156,
+   "stop": "."
+  },
+  {
+   "text": "Ou seja:",
+   "start": 38.52,
+   "end": 39.16,
+   "f0": 1156,
+   "f1": 1175,
+   "stop": ","
+  },
+  {
+   "text": "os gatos levaram a fama…",
+   "start": 39.16,
+   "end": 40.68,
+   "f0": 1175,
+   "f1": 1220,
+   "stop": "."
+  },
+  {
+   "text": "sem mexer uma pata.",
+   "start": 40.68,
+   "end": 42.04,
+   "f0": 1220,
+   "f1": 1261,
+   "stop": "."
+  },
+  {
+   "text": "Comente \"gato\" se você também perderia essa guerra.",
+   "start": 42.04,
+   "end": 45.8,
+   "f0": 1261,
+   "f1": 1374,
+   "stop": "."
+  }
+ ],
+ "duration": 46.082,
+ "frames": 1382,
+ "method": "asr",
+ "silences": [
+  [
+   2.3,
+   2.69
+  ],
+  [
+   3.64,
+   4.45
+  ],
+  [
+   4.81,
+   5.12
+  ],
+  [
+   6.48,
+   6.89
+  ],
+  [
+   8.27,
+   8.51
+  ],
+  [
+   9.59,
+   10.08
+  ],
+  [
+   11.61,
+   11.98
+  ],
+  [
+   12.41,
+   12.77
+  ],
+  [
+   13.97,
+   14.17
+  ],
+  [
+   15.43,
+   15.67
+  ],
+  [
+   17.58,
+   18.21
+  ],
+  [
+   19.64,
+   20.12
+  ],
+  [
+   21.87,
+   22.1
+  ],
+  [
+   24.19,
+   24.75
+  ],
+  [
+   26.03,
+   26.52
+  ],
+  [
+   27.79,
+   28.56
+  ],
+  [
+   29.07,
+   29.42
+  ],
+  [
+   30.19,
+   30.46
+  ],
+  [
+   31.95,
+   32.64
+  ],
+  [
+   33.21,
+   33.59
+  ],
+  [
+   35.84,
+   36.14
+  ],
+  [
+   38.04,
+   38.55
+  ],
+  [
+   38.91,
+   39.17
+  ],
+  [
+   39.18,
+   39.3
+  ],
+  [
+   40.41,
+   40.85
+  ],
+  [
+   41.72,
+   42.25
+  ],
+  [
+   43.07,
+   43.37
+  ]
+ ]
+}

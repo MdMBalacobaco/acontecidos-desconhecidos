@@ -26,9 +26,13 @@ for src, dst in cfg.get('trocas', {}).items():
         i += 1
 # 2) destaques (frases de 1+ palavras)
 for pi, ph in enumerate(cfg.get('destaques', [])):
-    seq = [nz(x) for x in ph.split()]
+    occ = None
+    if '#' in ph: ph, occ = ph.split('#'); occ = int(occ)   # "gato#2" = só a 3ª ocorrência
+    seq = [nz(x) for x in ph.split()]; seen = -1
     for i in range(len(toks) - len(seq) + 1):
         if [t['n'] for t in toks[i:i + len(seq)]] == seq:
+            seen += 1
+            if occ is not None and seen != occ: continue
             for t in toks[i:i + len(seq)]: t['key'] = True; t['ph'] = (pi, i) if len(seq) > 1 else None
 # expressões que não devem ser partidas, mas sem destaque (ex.: "todo mundo")
 for pj, ph in enumerate(cfg.get('juntar', [])):
@@ -37,11 +41,11 @@ for pj, ph in enumerate(cfg.get('juntar', [])):
         if [t['n'] for t in toks[i:i + len(seq)]] == seq:
             for t in toks[i:i + len(seq)]: t['ph'] = ('j', pj, i)
 # 3) blocos
-LIG = {'a', 'o', 'e', 'de', 'do', 'da', 'em', 'num', 'na', 'no', 'um', 'uma', 'com', 'para', 'por', 'sem', 'os', 'as', 'ao'}
+LIG = {'a', 'o', 'e', 'de', 'do', 'da', 'em', 'num', 'na', 'no', 'um', 'uma', 'com', 'para', 'por', 'sem', 'os', 'as', 'ao', 'se', 'que'}
 MAXL = cfg.get('max_letras', 15)
 chunks, cur = [], []
 for t in toks:
-    vis = re.sub(r'[,.;:…]+$', '', t['w']).upper()  # some vírgula/ponto; ? e ! ficam
+    vis = (re.sub(r'[,;:…]+$', '', t['w']) if re.search(r'\w\.\w', t['w']) else re.sub(r'[,.;:…]+$', '', t['w'])).upper()  # mantém o ponto de abreviações (a.C.)  # some vírgula/ponto; ? e ! ficam
     w = {**t, 'vis': vis}
     if cur and (len(cur) >= 3 or len(' '.join(c['vis'] for c in cur + [w])) > MAXL):
         carry = []

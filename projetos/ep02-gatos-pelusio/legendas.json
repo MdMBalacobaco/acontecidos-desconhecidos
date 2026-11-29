@@ -1,0 +1,61 @@
+{
+ "trocas": {
+  "quinhentos e vinte e cinco antes de Cristo": "525 a.C",
+  "setecentos": "700"
+ },
+ "destaques": [
+  "lenda",
+  "usando gatos",
+  "Pelúsio#0",
+  "amavam gatos",
+  "múmia",
+  "sobrancelhas",
+  "ponto fraco",
+  "deusa-gata",
+  "gatos de verdade",
+  "travaram",
+  "atirar",
+  "Pérsia",
+  "700 anos depois",
+  "qualquer jeito",
+  "fama",
+  "sem mexer uma pata",
+  "gato#2",
+  "perderia essa guerra"
+ ],
+ "juntar": [
+  "do país",
+  "de luto",
+  "ponto fraco",
+  "de verdade",
+  "das tropas",
+  "da Pérsia",
+  "anos depois",
+  "uma pata",
+  "essa guerra",
+  "a fama",
+  "usando gatos",
+  "de qualquer jeito",
+  "só que"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1420,
+ "max_letras": 17,
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 74,
+  "y": 330,
+  "duracao": 2.0,
+  "cauda": 0.35
+ }
+}

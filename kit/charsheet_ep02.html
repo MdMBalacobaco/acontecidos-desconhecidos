@@ -1,0 +1,19 @@
+<!doctype html><html><body style="margin:0;background:#e8d6a8"><canvas id=c width=2400 height=1000></canvas>
+<script type=module>
+import * as K from '/kit/web/toon.js';
+const g=document.getElementById('c').getContext('2d');
+const P=[[K.EGYPTIAN(0),{expr:'smile',prop:{kind:'fan',side:1,ang:-20},arms:[{a:8,e:6},{a:40,e:60,front:true}]}],
+ [K.EGY_WOMAN(1),{expr:'smile_closed',arms:[{a:40,e:70,front:true},{a:40,e:70,front:true}]}],
+ [K.EGY_KID(2),{expr:'laugh'}],
+ [K.EGYPTIAN(1),{expr:'tired',noBrows:true,tear:0.4,prop:{kind:'razor',side:1,ang:-60},arms:[{a:8,e:6},{a:60,e:110,front:true}]}],
+ [K.ARCHER(0),{expr:'shock',sweat:1,prop:{kind:'bow',side:-1,ang:0,heat:0.8},arms:[{a:80,e:0,front:true},{a:40,e:80,front:true}],t:.3}],
+ [K.PERSIAN(0),{expr:'stern',prop:{kind:'shield',side:-1,heat:1},arms:[{a:30,e:60,front:true},{a:8,e:6}]}],
+ [K.PERSIAN(1),{expr:'grin',prop:{kind:'spear',side:1,ang:5},arms:[{a:8,e:6},{a:20,e:20}]}],
+ [K.CAMBYSES,{expr:'eureka',arms:[{a:8,e:6},{a:150,e:10}]}],
+ [K.SCRIBE,{expr:'squint',prop:{kind:'scroll',side:-1,heat:.6},arms:[{a:30,e:90,front:true},{a:8,e:6}]}],
+ [K.PERSIAN(2),{expr:'smile',prop:{kind:'shield',side:-1,heat:.5},arms:[{a:30,e:60,front:true},{a:8,e:6}]}]];
+P.forEach(([o,op],i)=>{g.save();g.translate((i%8)*300,Math.floor(i/8)*500);g.scale(.5,.5);K.person(new K.Pen(g),o,{seed:i+3,...op});g.restore();});
+const C=[[K.CAT_FURS[0],{pose:'sit'}],[K.CAT_FURS[1],{pose:'lick',eyes:'happy'}],[K.CAT_FURS[2],{pose:'yawn'}],[K.CAT_FURS[3],{pose:'meow',look:.5}],[K.CAT_FURS[4],{pose:'sit',mummy:true}],[K.CAT_FURS[0],{pose:'loaf',eyes:'lid',crown:true}]];
+C.forEach(([o,op],i)=>{g.save();g.translate(600+i*300,500);g.scale(.5,.5);K.cat(new K.Pen(g),o,op);g.restore();});
+window.done=true;
+</script></body></html>
