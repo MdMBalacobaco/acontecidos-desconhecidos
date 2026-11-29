@@ -41,7 +41,7 @@ bash tools/instalar.sh     # pacotes Python + modelo Parakeet (GitHub) ; Playwri
 |---|---|---|---|
 | 01 | A Cidade Que Não Conseguia Parar de Dançar (Estrasburgo, 1518) — v2 | 31 s | entregue |
 | 01 v3 | A mesma história com o porquê, o desfecho e a pergunta final (`projetos/ep01v3-praga-danca`) | 53 s | entregue |
-| 02 | O Exército Que Venceu Com Gatos (Pelúsio, 525 a.C. — lenda) | 46 s | em produção |
+| 02 | O Exército Que Venceu Com Gatos (Pelúsio, 525 a.C. — lenda) | 46 s | entregue |
 
 ## Licenças
 three.js (MIT) · toon.ts / técnica de mromidev/claude-animated-shorts (MIT, `kit/LICENSE_mromidev.txt`) ·
