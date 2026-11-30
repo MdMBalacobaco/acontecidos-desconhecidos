@@ -6,12 +6,18 @@ const srv = http.createServer((q, r) => { const p = path.join(root, decodeURICom
 await new Promise((r) => srv.listen(0, '127.0.0.1', r));
 const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] }); const pg = await b.newPage({ viewport: { width: 270, height: 480 } });
 await pg.goto(`http://127.0.0.1:${srv.address().port}/web/index.html?scale=0.25`); await pg.waitForFunction('window.ready === true');
-const N = await pg.evaluate('window.FRAMES'); let prev = null, prevShot = null; const ev = {};
+const N = await pg.evaluate('window.FRAMES'); let prev = null, prevShot = null; const ev = {}, still = {}, frozen = {};
+const LIM = +(process.env.CONGELADO_QUADROS || 60); // > 2 s parado = problema (exceto cenário/efeitos listados em IGNORAR)
+const IGN = new RegExp(process.env.IGNORAR || '^$');
 for (let f = 0; f < N; f++) {
-  const [ids, shot] = await pg.evaluate((f) => [window.probe(f), window.shotOf(f)], f); const cur = new Set(ids);
+  const [st, shot] = await pg.evaluate((f) => [window.probeState(f), window.shotOf(f)], f); const ids = st.map((x) => x[0]); const cur = new Set(ids);
+  if (shot !== prevShot) for (const k in still) delete still[k];
+  for (const [id, sig] of st) { const s0 = still[id]; if (s0 && s0.sig === sig) { s0.n++; if (s0.n === LIM && !IGN.test(id)) (frozen[shot] ||= []).push(`${id} parado desde o quadro ${f - LIM}`); } else still[id] = { sig, n: 1 }; }
   if (prev && shot === prevShot) { const gone = [...prev].filter((x) => !cur.has(x)), born = ids.filter((x) => !prev.has(x));
     if (gone.length || born.length) (ev[shot] ||= []).push(`${f}: -${gone.length} [${gone.slice(0, 6)}] +${born.length} [${born.slice(0, 6)}]`); }
   prev = cur; prevShot = shot;
 }
 for (const [s, l] of Object.entries(ev)) console.log(`${s}: ${l.length} quadros com mudança\n  ` + l.slice(0, 12).join('\n  '));
+const fz = Object.entries(frozen); console.log(fz.length ? 'CONGELADOS (> ' + (LIM / 30).toFixed(1) + ' s sem mexer):' : 'congelados: nenhum cartão parado por mais de ' + (LIM / 30).toFixed(1) + ' s');
+for (const [s, l] of fz) console.log(`  ${s}: ` + l.slice(0, 10).join(' · '));
 await b.close(); srv.close();

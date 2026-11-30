@@ -15,6 +15,12 @@ Object.assign(FACE, {
   squint: { eye: ["slit", "slit"], brow: [4, -1], mouth: "frown" },
   snore: { eye: ["dash", "dash"], brow: [0, 0], mouth: "o" },
   stubborn: { eye: ["lid", "lid"], brow: [5, -3], mouth: "frown" },
+  disgust: { eye: ["squeeze", "lid"], brow: [4, -2], mouth: "teeth" },
+  amazed: { eye: ["shock", "shock"], brow: [-8, -7], mouth: "O" },
+  sheepish: { eye: ["happy", "happy"], brow: [-3, 3], mouth: "wave" },
+  suspicious: { eye: ["slit", "lid"], brow: [5, -4], mouth: "dash" },
+  deadpan: { eye: ["lid", "lid"], brow: [1, 1], mouth: "dash" },
+  hopeful: { eye: ["dot", "dot"], brow: [-5, 2], mouth: "smile" },
 });
 
 // ---- figurinos de 1518 ----
@@ -254,6 +260,11 @@ export const person = (p, o, opts = {}) => {
   });
   p.inkRing(tp, ow, thick);
   if (o.collar) p.poly(ellPts(tcx, chin + 0.03 * HH, 0.62 * T.a, 0.07 * HH, 0, 180), o.collar, 2.4 * u);
+  if (o.vest) { const vp = [[tcx - 0.62 * T.a, chin + 0.1 * HH], [tcx + 0.62 * T.a, chin + 0.1 * HH], [tcx + 0.95 * T.a, torsoBot - 0.05 * HH], [tcx - 0.95 * T.a, torsoBot - 0.05 * HH]];
+    p.clip(tp, () => { p.gradFill(vp, o.vest, mul(o.vest, SH_CLOTH), light); p.poly(vp, null, 2 * u); for (let i = 0; i < 3; i++) p.dot(tcx + 0.18 * T.a, chin + 0.3 * HH + i * 0.18 * HH, 2.4 * u, "#e8d9b0"); }); }
+  if (o.labcoat) p.clip(tp, () => { for (const sx of [-1, 1]) p.poly([[tcx + sx * 0.12 * T.a, chin + 0.05 * HH], [tcx + sx * 0.55 * T.a, chin + 0.08 * HH], [tcx + sx * 0.2 * T.a, chin + 0.55 * HH]], shade(o.jacket, 0.92), 2 * u);
+    p.stroke([[tcx, chin + 0.5 * HH], [tcx, torsoBot + 0.2 * HH]], 1.6 * u, shade(o.jacket, 0.7)); p.poly(rrect(tcx + 0.35 * T.a, chin + 0.42 * HH, tcx + 0.75 * T.a, chin + 0.62 * HH, 2 * u), shade(o.jacket, 0.95), 1.6 * u); });
+  if (o.tie) { const ty = chin + 0.04 * HH; p.poly([[tcx - 5 * u, ty], [tcx + 5 * u, ty], [tcx + 3 * u, ty + 7 * u], [tcx + 8 * u, ty + 0.62 * HH], [tcx, ty + 0.7 * HH], [tcx - 8 * u, ty + 0.62 * HH], [tcx - 3 * u, ty + 7 * u]], o.tie, 2 * u); }
   if (o.kilt) { // saiote egípcio (schenti) de linho branco, com pregas
     const y0 = torsoBot - 0.16 * HH, y1 = torsoBot + 0.36 * HH, kp = [[tcx - 0.98 * T.a, y0], [tcx + 0.98 * T.a, y0], [tcx + 1.18 * T.a, y1], [tcx - 1.18 * T.a, y1]];
     p.gradFill(kp, o.kilt, mul(o.kilt, SH_CLOTH), light); p.poly(kp, null, ow * 0.8);
@@ -290,9 +301,15 @@ export const person = (p, o, opts = {}) => {
   }
   hat1518(p, o, hp, H, 300, hc, light, seed, facing);
   const brim = o.hat === "straw" || o.hat === "beret" || o.hat === "feather" || o.hat === "baker" || o.hat === "tiara" || o.hat === "crownP";
+  if (opts.goo) { const k = opts.goo; // ovo estourado: clara + gema escorrendo pelo rosto
+    p.clip(hp, () => { const gp = []; for (let i = 0; i <= 24; i++) { const a2 = Math.PI * i / 24; gp.push([300 + 1.15 * H.a * Math.cos(a2 + Math.PI), hc - 0.2 * H.b + (0.25 + 0.55 * k + 0.2 * Math.sin(i * 1.7) * k) * H.b * (i % 2 ? 1.25 : 1)]); }
+      p.poly([[300 - 1.2 * H.a, hc - 1.2 * H.b], [300 + 1.2 * H.a, hc - 1.2 * H.b], ...gp.reverse()], "rgba(255,248,220,0.82)", 0);
+      p.ell(300 + 0.25 * H.a, hc - 0.35 * H.b + 0.2 * k * H.b, 0.32 * H.a, 0.28 * H.b, "#ffc42a", 3 * u); p.ell(300 + 0.18 * H.a, hc - 0.42 * H.b + 0.2 * k * H.b, 0.08 * H.a, 0.06 * H.b, "#fff3b0", 0); });
+    for (let i = 0; i < 3; i++) p.ell(300 + (i - 1) * 0.6 * H.a, hc + (0.6 + 0.3 * k + 0.1 * i) * H.b, 4 * u, 6 * u, "#fff3d0", 1.6 * u); }
   globalThis.__noBrows = !!opts.noBrows;
   faceFront(p, 300, hc, W, expr, facing, look, lid, brim, skin, o.moustache, o.build === "stout");
   globalThis.__noBrows = false;
+  if (o.glasses) for (const sx of [-1, 1]) { p.ell(300 + 7 * u * facing + sx * 13 * u, hc, 11 * u, 9 * u, null, 2.6 * u); if (sx > 0) p.stroke([[300 + 7 * u * facing - 2 * u, hc - 2 * u], [300 + 7 * u * facing + 2 * u, hc - 2 * u]], 2.2 * u); }
   if (opts.tear) p.ell(300 + 22 * u, hc + 12 * u + (opts.tear % 1) * 14 * u, 3 * u, 4.4 * u, "#9fd4ff", 1.8 * u);
   if (sweat > 0) for (let i = 0; i < 3; i++) {
     const ph = (t * 1.6 + i / 3) % 1, x = 300 + (i - 1) * 0.9 * H.a + (i - 1) * 10 * u, y = hc - 0.6 * H.b + ph * 0.9 * H.b;
@@ -457,4 +474,46 @@ export const cat = (p, o, opts = {}) => {
   if (crown) { const cy2 = hc[1] - hb - 10, pts = [[hc[0] - 80, cy2 + 30], [hc[0] - 90, cy2 - 50], [hc[0] - 45, cy2 - 10], [hc[0], cy2 - 70], [hc[0] + 45, cy2 - 10], [hc[0] + 90, cy2 - 50], [hc[0] + 80, cy2 + 30]];
     p.poly(pts, "#e8b53a", 9); for (const k of [-1, 0, 1]) p.dot(hc[0] + k * 45, cy2 + 8, 9, k ? "#2f6a9a" : "#c9373a"); }
   if (laurel) for (const sx of [-1, 1]) for (let i = 0; i < 5; i++) { const a = rad(200 + sx * 0 + i * 16), x = hc[0] + sx * (120 + i * 6), y = hc[1] - hb + 10 + i * 22; p.ell(x, y, 18, 10, "#5f9a42", 4, 0, 360, sx * (30 + i * 12)); }
+};
+
+// ===================== EP03: laboratório, 1945 =====================
+export const PERCY = { jacket: "#f4efe2", vest: "#6a5a4a", tie: "#7a2430", pants: "#4a4440", boots: "#2b211b", skin: SKINS[0], hat: "hair", hair: "#8a7a6a", collar: "#ffffff" };
+export const LABMATE = (v = 0) => ({ jacket: "#f6f6f2", labcoat: true, tie: ["#2f4a6a", "#3d5f3a", "#7a5a2a"][v % 3], pants: ["#3a3a44", "#4a4038", "#2b2f3a"][v % 3], boots: "#2b211b",
+  skin: SKINS[(v + 1) % 4], hat: "hair", hair: ["#2b211b", "#a86a35", "#5a3b2a"][v % 3], glasses: v % 2 === 0 });
+export const BOSS = { jacket: "#2b2f3a", vest: "#1f222a", tie: "#c9373a", pants: "#2b2f3a", boots: "#1b1512", skin: SKINS[1], hat: "hair", hair: "#d9d6cf", moustache: "#d9d6cf", build: "stout", collar: "#ffffff" };
+export const KID_PERCY = { jacket: "#8a6a4a", pants: "#4a4f5e", boots: "#3a2a20", skin: SKINS[0], hat: "cap", cap: "#5a6a7a", build: "kid", belt: "#3a2a20" };
+Object.assign(PROP, {
+  bills(p, h, u, ang = 0, t = 0) { // duas notas de dólar abanando na mão
+    for (let i = 0; i < 2; i++) { const a = rad(ang - 18 + i * 22 + 6 * Math.sin(t * 9 + i)), R2 = (pts) => rotPts(pts, a, h[0], h[1]);
+      const b = R2(rrect(h[0] - 10 * u, h[1] - 52 * u, h[0] + 16 * u, h[1] - 2 * u, 3 * u)); p.poly(b, "#a8c98a", 2.4 * u);
+      p.clip(b, () => { const [cx, cy] = R2([[h[0] + 3 * u, h[1] - 27 * u]])[0]; p.ell(cx, cy, 7 * u, 9 * u, "#7aa060", 1.4 * u); p.stroke(R2([[h[0] - 6 * u, h[1] - 46 * u], [h[0] + 12 * u, h[1] - 46 * u]]), 1.2 * u, "#5a8048"); }); }
+    p.dot(h[0], h[1], 5.5 * u); },
+  bag(p, h, u, ang = 0) { const c = [h[0], h[1] - 20 * u]; p.poly([[c[0] - 22 * u, c[1] - 30 * u], [c[0] + 22 * u, c[1] - 30 * u], [c[0] + 26 * u, c[1] + 24 * u], [c[0] - 26 * u, c[1] + 24 * u]], "#d9b47a", 2.6 * u);
+    p.stroke([[c[0] - 20 * u, c[1] - 30 * u], [c[0] - 14 * u, c[1] - 24 * u], [c[0] - 6 * u, c[1] - 31 * u], [c[0] + 4 * u, c[1] - 24 * u], [c[0] + 14 * u, c[1] - 31 * u]], 2 * u, "#8a6a3a");
+    for (let i = 0; i < 5; i++) p.dot(c[0] - 12 * u + i * 6 * u, c[1] - 34 * u - (i % 2) * 3 * u, 3 * u, "#f0c040"); p.dot(h[0], h[1], 5.5 * u); },
+  egg(p, h, u) { p.ell(h[0], h[1] - 16 * u, 11 * u, 14 * u, "#fbf6ea", 2.4 * u); p.dot(h[0], h[1], 5.5 * u); },
+  book(p, h, u, ang = 0, t = 0) { const c = [h[0] - 4 * u, h[1] - 18 * u]; for (const sx of [-1, 1]) p.poly([[c[0], c[1] - 20 * u], [c[0] + sx * 34 * u, c[1] - 24 * u - 3 * u * Math.sin(t * 3)], [c[0] + sx * 34 * u, c[1] + 16 * u], [c[0], c[1] + 20 * u]], "#f4efe2", 2.2 * u);
+    for (const sx of [-1, 1]) for (let i = 0; i < 4; i++) p.stroke([[c[0] + sx * 6 * u, c[1] - 12 * u + i * 8 * u], [c[0] + sx * 28 * u, c[1] - 14 * u + i * 8 * u]], 1.2 * u, "#6a6a7a");
+    p.ell(c[0] + 18 * u, c[1] - 2 * u, 6 * u, 6 * u, null, 1.4 * u); p.dot(h[0], h[1], 5.5 * u); },
+  stamp(p, h, u, ang = 0) { p.poly(rrect(h[0] - 14 * u, h[1] - 8 * u, h[0] + 14 * u, h[1] + 4 * u, 2 * u), "#7a2430", 2 * u); p.band([[h[0], h[1] - 8 * u], [h[0], h[1] - 34 * u]], "#5a3a26", 7 * u, 1.6 * u, "round");
+    p.ell(h[0], h[1] - 38 * u, 9 * u, 7 * u, "#5a3a26", 2 * u); },
+  screwdriver(p, h, u, ang = 0) { const a = rad(ang), R2 = (pts) => rotPts(pts, a, h[0], h[1]); p.band(R2([[h[0], h[1] + 10 * u], [h[0], h[1] - 14 * u]]), "#c9373a", 6 * u, 1.4 * u, "round");
+    p.band(R2([[h[0], h[1] - 14 * u], [h[0], h[1] - 44 * u]]), "#c9ccd2", 2.2 * u, 1 * u); p.dot(h[0], h[1], 5.5 * u); },
+});
+/** inserto: bolso da camisa com o doce derretendo (k 0..1), escorrendo */
+export const pocketInsert = (p, k, t) => {
+  p.poly([[0, 0], [600, 0], [600, 1000], [0, 1000]], "#f4efe2", 0);
+  p.poly(rrect(150, 380, 450, 760, 18), "#efe8d8", 10); p.stroke([[150, 470], [450, 470]], 8, "#d9d0bc");
+  const melt = Math.min(1, k * 1.2), top = 300 + melt * 120;
+  p.clip(rrect(150, 200, 450, 760, 18), () => { p.poly([[200, top], [400, top - 10], [400, 700], [200, 700]], "#6a3a22", 9); p.poly([[210, top + 8], [390, top], [380, top + 60], [220, top + 66]], "#c9373a", 0); });
+  for (let i = 0; i < 3; i++) { const L = melt * (120 + i * 60) + 10 * Math.sin(t * 4 + i); if (L > 6) { const x = 220 + i * 70; p.line([[x, 740], [x + 4, 760 + L]], "#5a2e1a", 26); p.ell(x + 4, 768 + L, 18, 20, "#5a2e1a", 8); } }
+  p.stroke([[150, 380], [450, 380]], 10);
+};
+/** pipoca voando (cartão de efeito 300x500), estoura de grão a flor */
+export const popcorn = (p, k, seed = 1) => {
+  if (k < 0.35) { p.ell(150, 300, 26, 20, "#f0c040", 8); return; }
+  const blobs = [[0, 0, 44], [40, 14, 34], [-38, 18, 32], [10, -36, 32], [-14, 38, 28], [30, -20, 26]];
+  for (const [dx, dy, r] of blobs) p.ell(150 + dx + 4 * Math.sin(seed + dx), 300 + dy, r, r * 0.92, "#fffaf0", 8);
+  for (const [dx, dy, r] of blobs) p.ell(150 + dx + 4 * Math.sin(seed + dx), 300 + dy, r - 4, (r - 4) * 0.92, "#fffaf0", 0);
+  p.ell(150 + 12, 300 + 26, 14, 9, "#f0c040", 0);
 };

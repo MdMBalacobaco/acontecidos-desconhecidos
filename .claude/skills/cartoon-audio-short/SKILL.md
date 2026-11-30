@@ -42,6 +42,21 @@ o `narrar.py` detecta com o ASR local e corta sozinho (aviso "o modelo leu X s d
   Nada de ducking/compressão; só um ganho linear + limitador na mix final (`finish.sh`).
 - Lista de tarefas visível; mandar folha de quadros-chave antes do render longo.
 
+## Padrão de produção (instruções do canal, valem para todo vídeo a partir do EP03)
+- **Roteiro:** frases curtas de leitura oral rápida, sem preâmbulo histórico. Cada bloco de 3–5 s avança causa → consequência até uma virada clara.
+- **Gancho (≈4 s):** conflito, ironia ou paradoxo explícito que entrega a premissa sem rodeio (o canal pode escolher o texto; respeite).
+- **Narração:** ritmo firme e natural, sem pausas longas entre frases (estilo em `narracao.json`; `tempo` 1,1–1,15 se a voz sair lenta).
+  Variação de tom só em tensão, ironia e revelação.
+- **Animação:** movimento contínuo de personagens, objetos e expressões; nada parado por mais de 2 s; troca de expressão a cada fala
+  (use `alive()` no story.js do EP03: respiração, peso, cabeça, piscadas). `pop_check.mjs` agora reprova cartão parado > 2 s.
+- **Câmera e edição:** corte a cada ~2–4 s preso à mudança de ideia; aproximar para reação/detalhe; trocar de ângulo em fala nova.
+  Proibido zoom lento contínuo sobre quadro parado para esticar duração; nada de plano de transição sem função.
+- **Efeitos:** pontuais e discretos, só em ações e viradas (impacto, transição, reação). Mix: efeitos −9 dB, picos ≤ 0,5 × pico da voz.
+- **Trilha:** instrumental leve e constante, sem paradas dramáticas, a **−12 dB** da voz (`tools/mix.py` já usa esses padrões).
+- **Legendas:** 2 a 4 palavras por bloco (`max_palavras`), sem palavra solta quando couber, fora da área central de rostos/ação (altura ≈1500).
+- **CTA:** colado ao fechamento, pergunta específica ligada ao dilema do vídeo.
+- **Encerramento:** cortar logo após a ideia/CTA (`cauda` ≈0,2 s); a assinatura entra por cima da pergunta, sem tela vazia no fim.
+
 ## Etapa 1 — Entrada
 Pergunte (AskUserQuestion): "Por onde começamos?" → 10 ideias + roteiro (padrão) · já tenho roteiro · já tenho narração.
 Idioma padrão pt-BR (~2,9 palavras/s com a voz Orus: 40 s ≈ 115, 50 s ≈ 145, 60 s ≈ 175 palavras). **Duração padrão 40–60 s,

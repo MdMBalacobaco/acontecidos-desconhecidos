@@ -1,0 +1,277 @@
+{
+ "phrases": [
+  {
+   "text": "Imagine inventar algo usado por bilhões de pessoas…",
+   "start": 0.08,
+   "end": 3.04,
+   "f0": 2,
+   "f1": 91,
+   "stop": "."
+  },
+  {
+   "text": "e receber apenas dois dólares por isso!",
+   "start": 3.04,
+   "end": 5.76,
+   "f0": 91,
+   "f1": 173,
+   "stop": "."
+  },
+  {
+   "text": "Estados Unidos,",
+   "start": 5.76,
+   "end": 6.64,
+   "f0": 173,
+   "f1": 199,
+   "stop": ","
+  },
+  {
+   "text": "mil novecentos e quarenta e cinco.",
+   "start": 6.64,
+   "end": 7.84,
+   "f0": 199,
+   "f1": 235,
+   "stop": "."
+  },
+  {
+   "text": "Percy Spencer testava radares de guerra.",
+   "start": 8.0,
+   "end": 10.56,
+   "f0": 240,
+   "f1": 317,
+   "stop": "."
+  },
+  {
+   "text": "Conta a história que um doce derreteu no bolso dele,",
+   "start": 10.56,
+   "end": 12.8,
+   "f0": 317,
+   "f1": 384,
+   "stop": ","
+  },
+  {
+   "text": "perto do aparelho.",
+   "start": 12.8,
+   "end": 13.84,
+   "f0": 384,
+   "f1": 415,
+   "stop": "."
+  },
+  {
+   "text": "Percy ficou curioso.",
+   "start": 13.84,
+   "end": 15.12,
+   "f0": 415,
+   "f1": 454,
+   "stop": "."
+  },
+  {
+   "text": "Trouxe milho de pipoca.",
+   "start": 15.12,
+   "end": 16.48,
+   "f0": 454,
+   "f1": 494,
+   "stop": "."
+  },
+  {
+   "text": "Estourou na hora.",
+   "start": 16.48,
+   "end": 17.52,
+   "f0": 494,
+   "f1": 526,
+   "stop": "."
+  },
+  {
+   "text": "Depois,",
+   "start": 17.52,
+   "end": 17.84,
+   "f0": 526,
+   "f1": 535,
+   "stop": ","
+  },
+  {
+   "text": "testou um ovo.",
+   "start": 17.84,
+   "end": 18.72,
+   "f0": 535,
+   "f1": 562,
+   "stop": "."
+  },
+  {
+   "text": "O ovo explodiu na cara de um colega.",
+   "start": 18.72,
+   "end": 20.72,
+   "f0": 562,
+   "f1": 622,
+   "stop": "."
+  },
+  {
+   "text": "Pronto:",
+   "start": 20.72,
+   "end": 21.28,
+   "f0": 622,
+   "f1": 638,
+   "stop": ","
+  },
+  {
+   "text": "nascia o forno de micro-ondas.",
+   "start": 21.28,
+   "end": 23.28,
+   "f0": 638,
+   "f1": 698,
+   "stop": "."
+  },
+  {
+   "text": "O primeiro tinha quase dois metros e pesava trezentos e quarenta quilos.",
+   "start": 23.36,
+   "end": 26.8,
+   "f0": 701,
+   "f1": 804,
+   "stop": "."
+  },
+  {
+   "text": "Detalhe:",
+   "start": 26.8,
+   "end": 27.44,
+   "f0": 804,
+   "f1": 823,
+   "stop": ","
+  },
+  {
+   "text": "Percy largou a escola ainda criança e aprendeu tudo sozinho.",
+   "start": 27.44,
+   "end": 30.64,
+   "f0": 823,
+   "f1": 919,
+   "stop": "."
+  },
+  {
+   "text": "E o Percy?",
+   "start": 30.64,
+   "end": 31.6,
+   "f0": 919,
+   "f1": 948,
+   "stop": "."
+  },
+  {
+   "text": "A empresa ficou com a patente.",
+   "start": 31.6,
+   "end": 33.2,
+   "f0": 948,
+   "f1": 996,
+   "stop": "."
+  },
+  {
+   "text": "Ele recebeu o bônus padrão por invenção:",
+   "start": 33.2,
+   "end": 35.28,
+   "f0": 996,
+   "f1": 1058,
+   "stop": ","
+  },
+  {
+   "text": "dois dólares.",
+   "start": 35.28,
+   "end": 36.4,
+   "f0": 1058,
+   "f1": 1092,
+   "stop": "."
+  },
+  {
+   "text": "Você entregaria uma invenção dessas por dois dólares?",
+   "start": 36.4,
+   "end": 39.459,
+   "f0": 1092,
+   "f1": 1184,
+   "stop": "."
+  }
+ ],
+ "duration": 39.459,
+ "frames": 1184,
+ "method": "asr",
+ "silences": [
+  [
+   2.88,
+   3.32
+  ],
+  [
+   5.19,
+   5.85
+  ],
+  [
+   7.82,
+   8.27
+  ],
+  [
+   10.08,
+   10.76
+  ],
+  [
+   12.57,
+   12.9
+  ],
+  [
+   13.49,
+   14.1
+  ],
+  [
+   14.84,
+   15.25
+  ],
+  [
+   16.2,
+   16.55
+  ],
+  [
+   17.29,
+   17.7
+  ],
+  [
+   18.45,
+   18.86
+  ],
+  [
+   20.27,
+   20.92
+  ],
+  [
+   21.15,
+   21.41
+  ],
+  [
+   22.81,
+   23.41
+  ],
+  [
+   26.52,
+   26.99
+  ],
+  [
+   27.29,
+   27.68
+  ],
+  [
+   29.12,
+   29.31
+  ],
+  [
+   30.19,
+   30.94
+  ],
+  [
+   31.33,
+   31.78
+  ],
+  [
+   32.94,
+   33.37
+  ],
+  [
+   34.79,
+   35.26
+  ],
+  [
+   35.95,
+   36.6
+  ]
+ ]
+}

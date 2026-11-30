@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Voz grave e calorosa de quem conta um caso incrível para um amigo. Tom estável; mude o tom só onde a história pede: espanto no gancho, ironia em 'dois dólares', surpresa quando o ovo explode, pergunta direta no final",
+ "tempo": 1.15,
+ "cauda": 0.25
+}

@@ -1,0 +1,65 @@
+{
+ "trocas": {
+  "mil novecentos e quarenta e cinco": "1945",
+  "trezentos e quarenta": "340",
+  "dois": "2"
+ },
+ "destaques": [
+  "bilhões",
+  "2 dólares",
+  "radares de guerra",
+  "doce",
+  "derreteu",
+  "curioso",
+  "pipoca",
+  "estourou",
+  "explodiu",
+  "na cara",
+  "micro-ondas",
+  "2 metros",
+  "340 quilos",
+  "largou a escola",
+  "sozinho",
+  "patente",
+  "bônus padrão",
+  "entregaria"
+ ],
+ "juntar": [
+  "Percy Spencer",
+  "Estados Unidos",
+  "no bolso dele",
+  "do aparelho",
+  "de pipoca",
+  "na hora",
+  "um ovo",
+  "de um colega",
+  "forno de micro-ondas",
+  "a patente",
+  "por invenção",
+  "uma invenção dessas",
+  "2 dólares",
+  "2 metros",
+  "340 quilos"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ }
+}

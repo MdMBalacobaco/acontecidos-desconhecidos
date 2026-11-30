@@ -1,0 +1,18 @@
+<!doctype html><html><body style="margin:0;background:#cfd8dc"><canvas id=c width=2400 height=1000></canvas>
+<script type=module>
+import * as K from '/kit/web/toon.js';
+const g=document.getElementById('c').getContext('2d');
+const P=[[K.PERCY,{expr:'hopeful',prop:{kind:'bills',side:1,heat:.3},arms:[{a:8,e:6},{a:40,e:90,front:true}]}],
+ [K.PERCY,{expr:'suspicious',arms:[{a:8,e:6},{a:28,e:128,front:true}]}],
+ [K.PERCY,{expr:'amazed',prop:{kind:'bag',side:1},arms:[{a:8,e:6},{a:40,e:80,front:true}]}],
+ [K.LABMATE(0),{expr:'disgust',goo:.7,arms:[{a:60,e:40},{a:60,e:40}]}],
+ [K.LABMATE(1),{expr:'amazed',arms:[{a:150,e:10},{a:150,e:10}]}],
+ [K.BOSS,{expr:'proud',prop:{kind:'stamp',side:1},arms:[{a:8,e:6},{a:40,e:90,front:true}]}],
+ [K.KID_PERCY,{expr:'think',prop:{kind:'book',side:1,heat:.2},arms:[{a:40,e:80,front:true},{a:40,e:80,front:true}]}],
+ [K.PERCY,{expr:'deadpan',prop:{kind:'screwdriver',side:1,ang:-30},arms:[{a:8,e:6},{a:50,e:70,front:true}]}],
+ [K.LABMATE(2),{expr:'sheepish',prop:{kind:'egg',side:1},arms:[{a:8,e:6},{a:40,e:80,front:true}]}]];
+P.forEach(([o,op],i)=>{g.save();g.translate((i%8)*300,Math.floor(i/8)*500);g.scale(.5,.5);K.person(new K.Pen(g),o,{seed:i+3,...op});g.restore();});
+g.save();g.translate(300,500);g.scale(.5,.5);K.pocketInsert(new K.Pen(g),.7,1);g.restore();
+for(let i=0;i<4;i++){g.save();g.translate(600+i*160,520);K.popcorn(new K.Pen(g),i/3,i);g.restore();}
+window.done=true;
+</script></body></html>

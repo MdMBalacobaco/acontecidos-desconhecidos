@@ -47,7 +47,7 @@ chunks, cur = [], []
 for t in toks:
     vis = (re.sub(r'[,;:…]+$', '', t['w']) if re.search(r'\w\.\w', t['w']) else re.sub(r'[,.;:…]+$', '', t['w'])).upper()  # mantém o ponto de abreviações (a.C.)  # some vírgula/ponto; ? e ! ficam
     w = {**t, 'vis': vis}
-    if cur and (len(cur) >= 3 or len(' '.join(c['vis'] for c in cur + [w])) > MAXL):
+    if cur and (len(cur) >= cfg.get('max_palavras', 4) or len(' '.join(c['vis'] for c in cur + [w])) > MAXL):
         carry = []
         # não termina bloco em palavra de ligação nem parte uma expressão-chave ao meio
         while len(cur) > 1 and (cur[-1]['n'] in LIG or (cur[-1].get('ph') and cur[-1].get('ph') == w.get('ph'))):
@@ -56,6 +56,16 @@ for t in toks:
     cur.append(w)
     if re.search(r'[,.;:!?…]$', t['w']): chunks.append(cur); cur = []
 if cur: chunks.append(cur)
+# blocos de uma palavra só: junta com o vizinho quando couber (2 a 4 palavras por vez), sem atravessar fim de frase
+MAXW = cfg.get('max_palavras', 4); i = 0
+fim = lambda c: re.search(r'[.!?…]$', c[-1]['w']) is not None
+L = lambda c: len(' '.join(w['vis'] for w in c))
+while i < len(chunks):
+    ch = chunks[i]
+    if len(ch) == 1 and len(chunks) > 1:
+        if i > 0 and not fim(chunks[i - 1]) and len(chunks[i - 1]) < MAXW and L(chunks[i - 1] + ch) <= MAXL + 2: chunks[i - 1:i + 1] = [chunks[i - 1] + ch]; continue
+        if i + 1 < len(chunks) and not fim(ch) and len(chunks[i + 1]) < MAXW and L(ch + chunks[i + 1]) <= MAXL + 2: chunks[i:i + 2] = [ch + chunks[i + 1]]; continue
+    i += 1
 
 def ts(x):
     x = max(0, x); h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60
