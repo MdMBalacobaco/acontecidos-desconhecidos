@@ -2,7 +2,7 @@ name: Publicar (Acontecidos Desconhecidos)
 
 on:
   schedule:
-    - cron: '7 22 * * *'   # todo dia às 17:07 de Brasília (22:07 UTC). O GitHub pode atrasar alguns minutos.
+    - cron: '7 20 * * *'   # todo dia às 17:07 de Brasília (20:07 UTC). O GitHub pode atrasar alguns minutos.
   workflow_dispatch:
     inputs:
       simular:
@@ -11,7 +11,7 @@ on:
         default: true
   push:  # mexer no publicador dispara só uma verificação (não publica); o resultado fica em PUBLICADOR/relatorio_actions.md
     branches: [main]
-    paths: ['.github/workflows/publicar.yml', '.github/scripts/**', 'PUBLICADOR/canais.json', 'PUBLICADOR/publicar.py']
+    paths: ['.github/verificar', '.github/workflows/publicar.yml', '.github/scripts/**', 'PUBLICADOR/canais.json', 'PUBLICADOR/publicar.py']
 
 permissions:
   contents: write

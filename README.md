@@ -45,7 +45,7 @@ bash tools/instalar.sh     # pacotes Python + modelo Parakeet (GitHub) ; Playwri
 | 03 | O micro-ondas e os dois dólares (Percy Spencer, 1945) | 39 s | entregue |
 
 ## Publicação automática
-GitHub Actions publica no YouTube todo dia às 19:07 (Brasília), um episódio por dia, a partir da fila `PUBLICADOR/fila/`
+GitHub Actions publica no YouTube todo dia às 17:07 (Brasília), um episódio por dia, a partir da fila `PUBLICADOR/fila/`
 (EP01 v3 → EP02 → EP03). Passo a passo e modos em [`PUBLICADOR/LEIA-ME.md`](PUBLICADOR/LEIA-ME.md).
 
 ## Licenças
