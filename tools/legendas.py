@@ -107,6 +107,20 @@ if sig:
     for i, (txt, cor) in enumerate(sig['linhas']):
         ev.append(f'Dialogue: 1,{ts(t0 + 0.12 * i)},{ts(t1 + 0.5)},Cap,,0,0,0,,{{\\an5\\pos(540,{y + i * int(sz * 1.05)})\\fs{sz}\\1c{cores.get(cor, WHITE)}'
                   f'\\fscx130\\fscy130\\t(0,160,\\fscx100\\fscy100)\\fad(120,0)}}{txt}')
+# selos/manchete: textos curtos por cima da cena (ex.: manchete do gancho, "PLANO A", "NÃO", anos), presos a palavras ou a tempos
+CORES = {'branco': WHITE, 'amarelo': YEL, 'vermelho': '&H003A37C9&'}
+def tempo_palavra(ph):
+    occ = 0
+    if '#' in ph: ph, occ = ph.split('#'); occ = int(occ)
+    hits = [w for w in W if nz(w['w']) == nz(ph)]
+    if not hits: raise SystemExit(f'selo: palavra não achada: {ph}')
+    return hits[min(occ, len(hits) - 1)]['start']
+for sl in cfg.get('selos', []):
+    a = sl['t0'] if 't0' in sl else tempo_palavra(sl['palavra']) - sl.get('antes', 0.05)
+    b = tempo_palavra(sl['ate']) - sl.get('ate_antes', 0.1) if 'ate' in sl else a + sl.get('dur', 1.5)
+    sz = sl.get('tam', 80); rot = sl.get('rot', 0)
+    ev.append(f'Dialogue: 2,{ts(a)},{ts(b)},Cap,,0,0,0,,{{\\an5\\pos({sl.get("x", 540)},{sl.get("y", 300)})\\fs{sz}\\frz{rot}\\1c{CORES.get(sl.get("cor"), WHITE)}'
+              f'\\fscx135\\fscy135\\t(0,140,\\fscx100\\fscy100)}}{sl["texto"]}')
 open(out_p, 'w').write(head + '\n'.join(ev) + '\n')
 print(f'{out_p}: {len(chunks)} blocos, {len(ev)} eventos, {sum(1 for t in toks if t.get("key"))} palavras em destaque')
 for ch in chunks: print(f"  {ch[0]['s']:6.2f}s  " + ' '.join(('*' + w['vis'] + '*') if w.get('key') else w['vis'] for w in ch))

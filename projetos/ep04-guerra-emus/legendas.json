@@ -1,0 +1,173 @@
+{
+ "trocas": {
+  "vinte mil": "20 mil",
+  "dois metros": "2 metros",
+  "mil emus": "1.000 emus",
+  "cinquenta por hora": "50 km/h",
+  "dez mil balas": "10 mil balas",
+  "dez tiros": "10 tiros"
+ },
+ "destaques": [
+  "vergonha",
+  "passarinhos#0",
+  "passarinhos#1",
+  "2metros",
+  "reforço",
+  "major#0",
+  "1.000emus",
+  "travou",
+  "hora H",
+  "Plano B",
+  "50km/h",
+  "nenhum resultado",
+  "rabo entre as pernas",
+  "Voltaram",
+  "10tiros",
+  "passarinho#0",
+  "elogiou",
+  "tanque de guerra",
+  "três vezes",
+  "passarinho#1",
+  "passarinho grande"
+ ],
+ "juntar": [
+  "um major",
+  "dois soldados",
+  "duas metralhadoras",
+  "zigue-zague",
+  "hora H",
+  "na hora",
+  "Plano B",
+  "num caminhão",
+  "de passarinho",
+  "um passarinho grande",
+  "pro amigo",
+  "tanque de guerra",
+  "rabo entre as pernas"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "selos": [
+  {
+   "texto": "EXÉRCITO",
+   "cor": "branco",
+   "t0": 0.0,
+   "dur": 2.7,
+   "y": 250,
+   "tam": 92
+  },
+  {
+   "texto": "X 20 MIL EMUS",
+   "cor": "amarelo",
+   "t0": 0.12,
+   "dur": 2.58,
+   "y": 350,
+   "tam": 92
+  },
+  {
+   "texto": "AUSTRÁLIA, 1932",
+   "cor": "branco",
+   "palavra": "invadiram",
+   "antes": 0.1,
+   "dur": 1.5,
+   "y": 300,
+   "tam": 64
+  },
+  {
+   "texto": "PLANO A",
+   "cor": "branco",
+   "palavra": "primeira",
+   "antes": 0.05,
+   "ate": "plano",
+   "y": 300,
+   "tam": 90,
+   "rot": -6
+  },
+  {
+   "texto": "X",
+   "cor": "vermelho",
+   "palavra": "h",
+   "antes": 0.05,
+   "ate": "plano",
+   "y": 300,
+   "tam": 170,
+   "rot": -6
+  },
+  {
+   "texto": "PLANO B",
+   "cor": "branco",
+   "palavra": "plano",
+   "antes": 0.05,
+   "ate": "uma",
+   "y": 300,
+   "tam": 90,
+   "rot": -6
+  },
+  {
+   "texto": "X",
+   "cor": "vermelho",
+   "palavra": "resultado",
+   "antes": 0.05,
+   "ate": "uma",
+   "y": 300,
+   "tam": 170,
+   "rot": -6
+  },
+  {
+   "texto": "1934",
+   "cor": "amarelo",
+   "palavra": "chamaram",
+   "antes": 0.05,
+   "dur": 0.7,
+   "y": 330,
+   "tam": 80
+  },
+  {
+   "texto": "1943",
+   "cor": "amarelo",
+   "palavra": "mais#0",
+   "antes": 0.05,
+   "dur": 0.4,
+   "y": 330,
+   "tam": 80
+  },
+  {
+   "texto": "1948",
+   "cor": "amarelo",
+   "palavra": "vezes",
+   "antes": 0.05,
+   "dur": 0.45,
+   "y": 330,
+   "tam": 80
+  },
+  {
+   "texto": "NÃO",
+   "cor": "vermelho",
+   "palavra": "nunca",
+   "antes": 0.05,
+   "ate": "mande",
+   "y": 330,
+   "tam": 150,
+   "rot": -8
+  }
+ ],
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ }
+}
