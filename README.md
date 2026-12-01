@@ -44,6 +44,10 @@ bash tools/instalar.sh     # pacotes Python + modelo Parakeet (GitHub) ; Playwri
 | 02 | O Exército Que Venceu Com Gatos (Pelúsio, 525 a.C. — lenda) | 46 s | entregue |
 | 03 | O micro-ondas e os dois dólares (Percy Spencer, 1945) | 39 s | entregue |
 
+## Publicação automática
+GitHub Actions publica no YouTube todo dia às 19:07 (Brasília), um episódio por dia, a partir da fila `PUBLICADOR/fila/`
+(EP01 v3 → EP02 → EP03). Passo a passo e modos em [`PUBLICADOR/LEIA-ME.md`](PUBLICADOR/LEIA-ME.md).
+
 ## Licenças
 three.js (MIT) · toon.ts / técnica de mromidev/claude-animated-shorts (MIT, `kit/LICENSE_mromidev.txt`) ·
 fontes Luckiest Guy e Lilita One (SIL OFL) ·

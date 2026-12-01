@@ -17,7 +17,7 @@ Música e efeitos sintetizados ficam a 50 % do nível da voz. Provado em **EP01 
 | sherpa-onnx (Whisper/Kokoro) para conferir voz | `escolha-errada/tools/asr.py`, `setup.sh` | `tools/asr_palavras.py` (Parakeet v3, tempo por palavra, sem cota) |
 | Sintetizador de instrumentos e efeitos | `fisica-sj/tools/synth.py` | `tools/synth.py` |
 | QA (congelamento, preto, loudness, folha) | `fisica-sj/tools/qc.py`, `sobrevi-valdo/tools/qa_video.py` | `tools/finish.sh` |
-| Publicador YouTube/Instagram | `fisica-sj/tools/publicar.py`, `sobrevi-valdo/PUBLICADOR` | reaproveitar quando o canal for criado |
+| Publicador YouTube/Instagram (GitHub Actions) | `sobrevi-valdo/PUBLICADOR` | `PUBLICADOR/` (fila: `enfileirar.py projetos/<ep> metadados/<ep>_descricoes_plataformas.md --data AAAA-MM-DD`) |
 
 **Cota Gemini (4 canais):** este canal usa o modelo `gemini-3.8-flash-tts`, que tem cota própria e não disputa com os
 outros 3 (eles usam `gemini-2.5-flash-preview-tts`). Teto do canal: 1 voz/dia (`DESENHO_COTA_VOZ_DIA`). Sempre rode

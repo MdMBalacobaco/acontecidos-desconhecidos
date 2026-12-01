@@ -1,0 +1,96 @@
+name: Publicar (Acontecidos Desconhecidos)
+
+on:
+  schedule:
+    - cron: '7 22 * * *'   # todo dia às 19:07 de Brasília (22:07 UTC). O GitHub pode atrasar alguns minutos.
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: 'Só simular (mostra o que seria publicado, sem publicar)'
+        type: boolean
+        default: true
+  push:  # mexer no publicador dispara só uma verificação (não publica); o resultado fica em PUBLICADOR/relatorio_actions.md
+    branches: [main]
+    paths: ['.github/workflows/publicar.yml', '.github/scripts/**', 'PUBLICADOR/canais.json', 'PUBLICADOR/publicar.py']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicador
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SIMULAR_EVENTO: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.simular) }}
+      TEM_PAT: ${{ secrets.GH_PAT_SEGREDOS != '' }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Configurar git e modo
+        run: |
+          # no horário agendado só publica de verdade com "automatico": true em PUBLICADOR/canais.json
+          auto=$(python3 -c 'import json; print(json.load(open("PUBLICADOR/canais.json")).get("automatico", True))')
+          simular=$SIMULAR_EVENTO
+          [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$auto" != True ] && simular=true
+          echo "SIMULAR=$simular" >> "$GITHUB_ENV"; echo "modo: $([ "$simular" = true ] && echo verificação || echo publicação) · automático: $auto"
+          git config user.name "publicador-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Publicar o vídeo do dia
+        env:
+          SEGREDOS: ${{ toJSON(secrets) }}
+          GH_TOKEN: ${{ github.token }}
+          PUB_URL_TEMPORARIA_CMD: ${{ github.workspace }}/PUBLICADOR/url_temporaria.sh
+        run: |
+          mkdir -p "$RUNNER_TEMP/videos"
+          args=(--videos "$RUNNER_TEMP/videos" --publicados "$RUNNER_TEMP/prontos.txt")
+          [ "$SIMULAR" = "true" ] && args+=(--simular)
+          # às segundas, renova o token do Instagram (vale 60 dias), se houver o PAT para regravar o segredo
+          if [ "$(TZ=America/Sao_Paulo date +%u)" = 1 ] && [ "$TEM_PAT" = "true" ]; then
+            args+=(--renovar-instagram "$RUNNER_TEMP/tokens.json")
+          fi
+          set -o pipefail
+          python3 PUBLICADOR/publicar.py "${args[@]}" 2>&1 | tee "$RUNNER_TEMP/log.txt"
+
+      - name: Relatório (sem segredos) para conferir sem abrir o Actions
+        if: always()
+        env:
+          SEGREDOS: ${{ toJSON(secrets) }}
+        run: python3 .github/scripts/segredos_yt.py relatorio "$RUNNER_TEMP/log.txt" PUBLICADOR/relatorio_actions.md "Publicador Acontecidos Desconhecidos"
+
+      - name: Salvar o estado da fila e o relatório
+        if: always()
+        run: |
+          git add PUBLICADOR/relatorio_actions.md
+          [ "$SIMULAR" = "true" ] || git add PUBLICADOR/fila
+          git diff --cached --quiet && { echo "fila sem mudanças"; exit 0; }
+          git commit -q -m "publicador: $([ "$SIMULAR" = "true" ] && echo verificação || echo estado da fila) ($(TZ=America/Sao_Paulo date +%F))"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Apagar os ramos dos vídeos já publicados
+        if: always() && env.SIMULAR != 'true'
+        run: |
+          [ -s "$RUNNER_TEMP/prontos.txt" ] || exit 0
+          while read -r ramo; do
+            case "$ramo" in video/*) git push -q origin --delete "$ramo" && echo "apagado: $ramo" || echo "já não existia: $ramo";; esac
+          done < "$RUNNER_TEMP/prontos.txt"
+
+      - name: Gravar os tokens renovados do Instagram
+        if: always() && env.SIMULAR != 'true' && env.TEM_PAT == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT_SEGREDOS }}
+        run: |
+          f="$RUNNER_TEMP/tokens.json"
+          [ -s "$f" ] || exit 0
+          for nome in $(python3 -c 'import json,sys; print(" ".join(json.load(open(sys.argv[1]))))' "$f"); do
+            python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]], end="")' "$f" "$nome" \
+              | gh secret set "$nome" -R "$GITHUB_REPOSITORY" && echo "segredo atualizado: $nome"
+          done

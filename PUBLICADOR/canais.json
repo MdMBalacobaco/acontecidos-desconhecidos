@@ -1,0 +1,24 @@
+{
+ "_comentario": "Um bloco por canal. Os nomes em segredo_* são os nomes dos segredos no GitHub (Settings > Secrets and variables > Actions); se não existirem, o publicador procura pelo nome (CLIENT_ID / CLIENT_SECRET / REFRESH), preferindo os que têm uma das \"dicas\". \"automatico\": false = o horário agendado só verifica (não publica). Categoria 27 = Educação. Para desligar uma plataforma, use \"ativo\": false.",
+ "automatico": false,
+ "canais": {
+  "acontecidos": {
+   "nome": "Acontecidos Desconhecidos",
+   "youtube": {
+    "ativo": true,
+    "segredo_refresh_token": "AD_YT_REFRESH_TOKEN",
+    "dicas": ["AD", "ACONTECIDOS", "DESCONHECIDOS", "ACONTECIDOSDESCONHECIDOS"],
+    "categoria": "27",
+    "privacidade": "public",
+    "feito_para_criancas": false,
+    "idioma": "pt-BR"
+   },
+   "instagram": {
+    "ativo": false,
+    "segredo_token": "AD_IG_TOKEN",
+    "versao_api": "v24.0",
+    "compartilhar_no_feed": true
+   }
+  }
+ }
+}
