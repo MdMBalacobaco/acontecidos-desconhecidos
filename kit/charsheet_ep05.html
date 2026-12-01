@@ -1,0 +1,25 @@
+<!doctype html><html><body style="margin:0;background:#9ec5e8"><canvas id=c width=2400 height=1000></canvas>
+<script type=module>
+import * as K from '/kit/web/toon.js';
+const c=document.getElementById('c'), g=c.getContext('2d');
+const L=[
+ [K.MP(0),{expr:'gag',green:0.6,hanky:{side:1,k:1},arms:[{a:8,e:6},{a:8,e:6}]}],
+ [K.MP(1),{expr:'disgust',green:0.3,hanky:{side:-1,k:1}}],
+ [K.MP(2),{expr:'malicia',pin:1}],
+ [K.MP(3),{expr:'sniff',arms:[{a:8,e:6},{a:8,e:6}]}],
+ [K.MP(4),{expr:'dazed',green:0.8,tilt:12}],
+ [K.ENGINEER,{expr:'proud',prop:{kind:'plan',side:1},arms:[{a:8,e:6},{a:40,e:90,front:true}]}],
+ [K.NAVVY(0),{expr:'stern',prop:{kind:'shovel',side:1,ang:-20},arms:[{a:8,e:6},{a:40,e:60,front:true}]}],
+ [K.NAVVY(1),{expr:'gag',hanky:{side:-1,k:0.6},prop:{kind:'brick',side:1},arms:[{a:8,e:6},{a:50,e:80,front:true}]}],
+ [K.WATERMAN,{expr:'smile',prop:{kind:'bucket',side:1},arms:[{a:8,e:6},{a:12,e:4}]}],
+ [K.LADY(0),{expr:'smile_closed',prop:{kind:'mug',side:1},arms:[{a:8,e:6},{a:30,e:120,front:true}]}],
+ [K.MP(5),{expr:'stern',prop:{kind:'lawpaper',side:1},arms:[{a:8,e:6},{a:150,e:10}]}],
+ [K.LADY(1),{expr:'gag',hanky:{side:1,k:1},green:0.5}],
+];
+L.forEach(([o,opts],i)=>{ g.save(); g.translate((i%8)*300,Math.floor(i/8)*500); g.scale(0.5,0.5); K.person(new K.Pen(g),o,{seed:i+1,t:0.3,...opts}); g.restore(); });
+const ex=[(p)=>K.duck(p,{eyes:'open'}),(p)=>K.duck(p,{eyes:'malicia',beak:'smirk',pin:1,feet:true}),(p)=>K.duck(p,{eyes:'wink',beak:'smirk',pin:1,feet:true,wing:1}),(p)=>K.duck(p,{eyes:'gag',green:.7})];
+ex.forEach((d,i)=>{ g.save(); g.translate(1200+(i%4)*300,500); g.scale(0.5,0.5); d(new K.Pen(g)); g.restore(); });
+g.save(); g.translate(2400-300,0); K.microbe(new K.Pen(g),{mood:'evil',wave:1,t:.2}); g.restore();
+g.save(); g.translate(2400-600,0); K.stink(new K.Pen(g),{face:'evil',t:.2}); g.restore();
+window.done=true;
+</script></body></html>
