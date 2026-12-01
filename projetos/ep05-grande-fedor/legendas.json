@@ -1,0 +1,28 @@
+{
+ "trocas": {
+  "três milhões": "3 milhões",
+  "mil oitocentos e cinquenta e oito": "1858",
+  "dezoito dias": "18 dias",
+  "dois mil quilômetros": "2.000 km"
+ },
+ "destaques": ["merda", "barro", "bebia", "sopa de esgoto", "insuportável", "Parlamento", "Não adiantou", "lenço", "na pele", "no nariz#2", "18dias", "2.000km", "cheiro#2", "fedor", "errados", "água suja", "cocô#0", "sem querer", "banheiro"],
+ "juntar": ["a bosta", "do rio", "o barro", "sopa de esgoto", "Não adiantou", "na pele", "no nariz", "água suja", "sem querer", "pro amigo", "do mesmo jeito", "dos políticos", "o cocô"],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "selos": [
+  {"texto": "O RIO", "cor": "branco", "t0": 0.0, "dur": 2.6, "y": 250, "tam": 92},
+  {"texto": "VIROU PRIVADA", "cor": "amarelo", "t0": 0.12, "dur": 2.48, "y": 350, "tam": 92},
+  {"texto": "LONDRES, 1858", "cor": "branco", "palavra": "quase", "antes": 0.1, "dur": 1.6, "y": 300, "tam": 64},
+  {"texto": "CORTINAS", "cor": "branco", "palavra": "encharcaram", "antes": 0.05, "ate": "deputado", "y": 300, "tam": 90, "rot": -6},
+  {"texto": "X", "cor": "vermelho", "palavra": "adiantou", "antes": 0.05, "ate": "deputado", "y": 305, "tam": 330, "rot": -6},
+  {"texto": "LEI APROVADA", "cor": "branco", "palavra": "aí", "antes": 0.05, "ate": "construíram", "y": 280, "tam": 86, "rot": -6},
+  {"texto": "EM 18 DIAS", "cor": "amarelo", "palavra": "dezoito", "antes": 0.05, "ate": "construíram", "y": 380, "tam": 86, "rot": -6},
+  {"texto": "QUASE 2.000 KM", "cor": "amarelo", "palavra": "construíram", "antes": 0.05, "ate": "detalhe", "y": 320, "tam": 80},
+  {"texto": "TEORIA DO FEDOR", "cor": "branco", "palavra": "achavam", "antes": 0.05, "ate": "cólera", "y": 300, "tam": 76, "rot": -6},
+  {"texto": "X", "cor": "vermelho", "palavra": "errados", "antes": 0.05, "ate": "cólera", "y": 305, "tam": 330, "rot": -6}
+ ],
+ "assinatura": {"linhas": [["ACONTECIDOS", "branco"], ["DESCONHECIDOS", "amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2}
+}
