@@ -9,3 +9,4 @@ projetos/*/work/*.wav
 projetos/*/voice/voice_bruta.wav
 .env
 config.local.json
+projetos/*/work/render.log
