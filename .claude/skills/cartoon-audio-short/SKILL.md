@@ -57,6 +57,23 @@ o `narrar.py` detecta com o ASR local e corta sozinho (aviso "o modelo leu X s d
 - **CTA:** colado ao fechamento, pergunta específica ligada ao dilema do vídeo.
 - **Encerramento:** cortar logo após a ideia/CTA (`cauda` ≈0,2 s); a assinatura entra por cima da pergunta, sem tela vazia no fim.
 
+## Retenção (a partir do EP04 — o público saía nos 3 primeiros segundos)
+Diagnóstico dos EP01–03: o quadro 0 era um personagem calmo em plano médio (sem conflito visível, ninguém entende sem som);
+o gancho entregava o desfecho inteiro ("…e receber dois dólares", "…usando gatos") sem deixar pergunta aberta; e entre
+3 e 6 s vinha uma linha de data/lugar sobre um plano aberto vazio (muralha, fachada) — o ponto exato de abandono.
+O miolo era uma lista de fatos ("Detalhe: …") em vez de alguém tentando algo e falhando.
+- **Quadro 0 = ação no meio do conflito** (já se mexendo, com o elemento absurdo na tela) + **manchete** no alto por ~2,5 s
+  (`manchete` no legendas.json): o conflito legível sem som, 2–4 palavras.
+- **Gancho = conflito + pergunta em aberto.** Diga o absurdo, esconda o COMO. Nunca abrir com "Imagine", "Diz a lenda que"
+  ou data. Ideal ≤ 2,5 s, 1ª palavra já forte e visual.
+- **Data e lugar não são falados no começo:** viram selo na tela ("AUSTRÁLIA, 1932") sobre uma tomada com ação.
+- **Protagonista com objetivo + tentativas que escalam e falham** (regra de três: plano A, plano B, volta reforçada).
+  Cada bloco termina numa virada; corte tudo que não empurra a história (curiosidade solta vai para a descrição).
+- **Re-gancho na metade** (≈40–50 %): uma frase curta que reabre a pergunta ("Voltaram.", "Plano B:").
+- **Placar visual** quando houver tentativas (carimbo "PLANO A ✗"), um elemento por vez.
+- **Final em laço:** a última imagem rima com o quadro 0, para o replay parecer continuação.
+- Planos abertos vazios só por ≤ 1 s e sempre com algo entrando em quadro.
+
 ## Etapa 1 — Entrada
 Pergunte (AskUserQuestion): "Por onde começamos?" → 10 ideias + roteiro (padrão) · já tenho roteiro · já tenho narração.
 Idioma padrão pt-BR (~2,9 palavras/s com a voz Orus: 40 s ≈ 115, 50 s ≈ 145, 60 s ≈ 175 palavras). **Duração padrão 40–60 s,
