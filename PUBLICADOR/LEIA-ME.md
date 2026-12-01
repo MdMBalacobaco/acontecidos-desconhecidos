@@ -1,7 +1,7 @@
 # Publicador automático — Acontecidos Desconhecidos
 
 Mesmo publicador do `sobrevi-valdo` (só biblioteca padrão do Python), rodando no **GitHub Actions**
-(`.github/workflows/publicar.yml`), todo dia às **18:30 de Brasília**. Publica no máximo 1 vídeo por dia em cada plataforma:
+(`.github/workflows/publicar.yml`), todo dia às **16:00 de Brasília** (reservas às 16:25 e 16:50, caso o GitHub pule o horário). Publica no máximo 1 vídeo por dia em cada plataforma:
 o item mais antigo de `fila/` com data ≤ hoje ainda pendente nela. O resultado (ids, links, erros) é gravado no próprio item.
 
 ## Segredos (Settings → Secrets and variables → Actions; nunca no repositório nem no chat)

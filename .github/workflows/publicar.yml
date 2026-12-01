@@ -2,7 +2,9 @@ name: Publicar (Acontecidos Desconhecidos)
 
 on:
   schedule:
-    - cron: '30 21 * * *'   # todo dia às 18:30 de Brasília (21:30 UTC), meia hora antes do pico das 19 h (padrão dos 4 canais). O GitHub pode atrasar alguns minutos.
+    - cron: '0 19 * * *'    # todo dia às 16:00 de Brasília (19:00 UTC), padrão dos 4 canais. O GitHub pode atrasar (ou até pular) um horário agendado,
+    - cron: '25 19 * * *'   # por isso há 2 horários de reserva (16:25 e 16:50): eles só publicam se o post do dia ainda não saiu.
+    - cron: '50 19 * * *'
   workflow_dispatch:
     inputs:
       simular:
@@ -29,6 +31,8 @@ jobs:
       TEM_PAT: ${{ secrets.GH_PAT_SEGREDOS != '' }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}   # o mais recente do ramo, não o commit do disparo: uma execução que esperou na fila vê o que a anterior já publicou
 
       - name: Configurar git e modo
         run: |
