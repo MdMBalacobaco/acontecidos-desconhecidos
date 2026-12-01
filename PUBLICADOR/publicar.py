@@ -97,9 +97,9 @@ def data_brasilia(iso):
     return (dt.datetime.fromisoformat(iso).astimezone(dt.timezone.utc) - dt.timedelta(hours=3)).date()
 
 
-def ja_publicou_hoje(itens, canal, plat, hoje):
-    return any(i['canal'] == canal and estado(i, plat).get('status') == 'ok' and estado(i, plat).get('em')
-               and data_brasilia(estado(i, plat)['em']) == hoje for i in itens)
+def publicados_hoje(itens, canal, plat, hoje):
+    return sum(1 for i in itens if i['canal'] == canal and estado(i, plat).get('status') == 'ok' and estado(i, plat).get('em')
+               and data_brasilia(estado(i, plat)['em']) == hoje)
 
 
 def escolher(itens, canal, plat, hoje):
@@ -358,41 +358,47 @@ def main():
                     except ErroAPI as e: msg += f' · ERRO nas credenciais: {e}'; nonlocal_falhas = 1
                 elif a.simular: msg += f' · faltam credenciais ({", ".join(credenciais_ok(plat, cfg, seg))})'
                 resumo.append(f'{canal}/{plat}: {msg}'); return nonlocal_falhas
-            if ja_publicou_hoje(itens, canal, plat, hoje):
-                falhas += sem_item('já publicou hoje (limite de 1 por dia)'); continue
-            it = escolher(itens, canal, plat, hoje)
-            if not it:
-                falhas += sem_item('nada para hoje'); continue
-            nome = os.path.basename(it['_arquivo'])
-            if not a.simular: obter_video(it, a.videos)
-            erros = validar(it, a.videos) if not a.simular else [e for e in validar(it, a.videos) if 'vídeo não encontrado' not in e]
-            if erros:
-                falhas += 1; resumo.append(f'{canal}/{plat}: ERRO em {nome}: ' + '; '.join(erros)); continue
-            faltam = credenciais_ok(plat, cfg, seg)
-            if faltam:
-                resumo.append(f'{canal}/{plat}: {nome} aguardando credenciais ({", ".join(faltam)})'); continue
-            if a.simular:  # simulação confere as credenciais com consultas que não publicam nada
+            limite = int((cfg.get('por_dia') or {}).get(str(hoje), cfg.get('max_por_dia', 1)))  # ex.: recuperar atraso
+            feitos = publicados_hoje(itens, canal, plat, hoje)
+            if feitos >= limite:
+                falhas += sem_item(f'já publicou hoje (limite de {limite} por dia)'); continue
+            for vez in range(limite - feitos):
+                if vez: time.sleep(60)  # um respiro entre dois posts no mesmo dia
+                it = escolher(itens, canal, plat, hoje)
+                if not it:
+                    if vez == 0: falhas += sem_item('nada para hoje')
+                    break
+                nome = os.path.basename(it['_arquivo'])
+                if not a.simular: obter_video(it, a.videos)
+                erros = validar(it, a.videos) if not a.simular else [e for e in validar(it, a.videos) if 'vídeo não encontrado' not in e]
+                if erros:
+                    falhas += 1; resumo.append(f'{canal}/{plat}: ERRO em {nome}: ' + '; '.join(erros)); break
+                faltam = credenciais_ok(plat, cfg, seg)
+                if faltam:
+                    resumo.append(f'{canal}/{plat}: {nome} aguardando credenciais ({", ".join(faltam)})'); break
+                if a.simular:  # simulação confere as credenciais com consultas que não publicam nada
+                    try:
+                        ok = verificar(plat, cfg, seg)
+                        resumo.append(f'{canal}/{plat}: credenciais OK ({ok}) · publicaria {nome} ({it["video"]})')
+                    except ErroAPI as e:
+                        falhas += 1; resumo.append(f'{canal}/{plat}: ERRO nas credenciais: {e} · {nome} não sairia')
+                    break
+                log(f'{canal}/{plat}: publicando {nome}…')
+                st = estado(it, plat)
                 try:
-                    ok = verificar(plat, cfg, seg)
-                    resumo.append(f'{canal}/{plat}: credenciais OK ({ok}) · publicaria {nome} ({it["video"]})')
-                except ErroAPI as e:
-                    falhas += 1; resumo.append(f'{canal}/{plat}: ERRO nas credenciais: {e} · {nome} não sairia')
-                continue
-            log(f'{canal}/{plat}: publicando {nome}…')
-            st = estado(it, plat)
-            try:
-                url_pub = None
-                if plat == 'instagram' and os.environ.get('PUB_URL_TEMPORARIA_CMD'):
-                    url_pub = lambda: subprocess.run([os.environ['PUB_URL_TEMPORARIA_CMD'], it.get('ramo', ''), it['video']], capture_output=True, text=True, check=True).stdout.strip()
-                r = fn(it, cfg, seg, a.videos, url_pub) if plat == 'instagram' else fn(it, cfg, seg, a.videos)
-                st.clear(); st.update(r); st['em'] = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
-                resumo.append(f"{canal}/{plat}: OK {nome} -> {r['link']}" + (f" · AVISO: {r['aviso']}" if r.get('aviso') else ''))
-            except Exception as e:  # registra e segue para o próximo; o item é tentado de novo na próxima execução
-                falhas += 1
-                st['status'] = 'erro'; st['tentativas'] = st.get('tentativas', 0) + 1
-                st['ultimo_erro'] = str(e)[:600]; st['em'] = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
-                resumo.append(f'{canal}/{plat}: ERRO em {nome}: {e}')
-            salvar_item(it)  # grava a cada plataforma: se o job cair depois, não republica
+                    url_pub = None
+                    if plat == 'instagram' and os.environ.get('PUB_URL_TEMPORARIA_CMD'):
+                        url_pub = lambda: subprocess.run([os.environ['PUB_URL_TEMPORARIA_CMD'], it.get('ramo', ''), it['video']], capture_output=True, text=True, check=True).stdout.strip()
+                    r = fn(it, cfg, seg, a.videos, url_pub) if plat == 'instagram' else fn(it, cfg, seg, a.videos)
+                    st.clear(); st.update(r); st['em'] = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+                    resumo.append(f"{canal}/{plat}: OK {nome} -> {r['link']}" + (f" · AVISO: {r['aviso']}" if r.get('aviso') else ''))
+                except Exception as e:  # registra e segue para o próximo; o item é tentado de novo na próxima execução
+                    falhas += 1
+                    st['status'] = 'erro'; st['tentativas'] = st.get('tentativas', 0) + 1
+                    st['ultimo_erro'] = str(e)[:600]; st['em'] = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+                    resumo.append(f'{canal}/{plat}: ERRO em {nome}: {e}')
+                salvar_item(it)  # grava a cada plataforma: se o job cair depois, não republica
+                if st.get('status') != 'ok': break  # deu erro: tenta de novo só na próxima execução
 
     if a.publicados:  # ramos de vídeos que já saíram em todas as plataformas ativas do canal: podem ser apagados
         prontos = []
