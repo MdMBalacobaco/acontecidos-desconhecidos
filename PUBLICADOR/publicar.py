@@ -222,13 +222,32 @@ def yt_publicar(it, cfg, seg, pasta_videos):
 
 # ---------------------------------------------------------------- Instagram
 
+def ig_fb(cfg, seg):
+    """Token de Página do Facebook (EAA…) usa graph.facebook.com; o do login do Instagram (IGAA…), graph.instagram.com."""
+    cfg['_fb'] = (seg.get(cfg['segredo_token']) or '').strip().startswith('EAA')
+    return cfg['_fb']
+
+
 def ig_url(cfg, caminho):
-    return f"{URL['ig_graph']}/{cfg.get('versao_api', 'v24.0')}/{caminho}"
+    host = 'https://graph.facebook.com' if cfg.get('_fb') else URL['ig_graph']
+    return f"{host}/{cfg.get('versao_api', 'v24.0')}/{caminho}"
+
+
+def ig_eu(cfg, token, tentativas=None):
+    """Conta do Instagram do token: {'user_id', 'username', 'account_type'}."""
+    kw = {'tentativas': tentativas} if tentativas else {}
+    if cfg.get('_fb'):  # token de Página: a conta é o Instagram profissional ligado à Página
+        _, _, pg = http('GET', ig_url(cfg, 'me') + '?' + urllib.parse.urlencode({'fields': 'name,instagram_business_account{id,username}', 'access_token': token}), **kw)
+        iga = pg.get('instagram_business_account')
+        if not iga: raise ErroAPI(f"o token não é de uma Página com Instagram profissional ligado (me = {pg.get('name')}); use o access_token da Página que sai do me/accounts")
+        return {'user_id': iga['id'], 'username': iga.get('username'), 'account_type': 'BUSINESS'}
+    _, _, eu = http('GET', ig_url(cfg, 'me') + '?' + urllib.parse.urlencode({'fields': 'user_id,username,account_type', 'access_token': token}), **kw)
+    return eu
 
 
 def ig_publicar(it, cfg, seg, pasta_videos, url_publica=None):
     token = seg.get(cfg['segredo_token'])
-    _, _, eu = http('GET', ig_url(cfg, 'me') + '?' + urllib.parse.urlencode({'fields': 'user_id,username', 'access_token': token}))
+    eu = ig_eu(cfg, token)
     uid = str(eu.get('user_id') or eu.get('id'))
     caminho = os.path.join(pasta_videos, it['video']); tam = os.path.getsize(caminho)
     base = {'media_type': 'REELS', 'caption': legenda_instagram(it), 'access_token': token,
@@ -285,7 +304,7 @@ def verificar(plat, cfg, seg):
         except ErroAPI:
             canal = None
         return f'refresh token válido' + (f', canal "{canal}"' if canal else '') + f' · segredos: {usados}'
-    _, _, eu = http('GET', ig_url(cfg, 'me') + '?' + urllib.parse.urlencode({'fields': 'user_id,username,account_type', 'access_token': seg.get(cfg['segredo_token'])}), tentativas=2)
+    eu = ig_eu(cfg, seg.get(cfg['segredo_token']), tentativas=2)
     tipo = eu.get('account_type') or '?'
     if tipo not in ('BUSINESS', 'MEDIA_CREATOR', '?'): raise ErroAPI(f'@{eu.get("username")} é conta {tipo}: precisa ser Profissional (Criador ou Empresa)')
     return f'@{eu.get("username")}, conta {tipo}'
@@ -313,6 +332,15 @@ def main():
 
     seg = json.loads(os.environ.get('SEGREDOS') or '{}')
     with open(a.canais, encoding='utf-8') as f: canais = json.load(f)['canais']
+    for canal, cc in canais.items():  # token do Instagram com outro nome (ex.: SOBREVIVALDO_IG_ACCESS_TOKEN): acha pelo nome
+        ig = cc.get('instagram') or {}
+        if ig.get('segredo_token') and not seg.get(ig['segredo_token']):
+            cand = sorted(n for n in seg if seg.get(n) and 'IG' in n.upper().split('_') and 'TOKEN' in n.upper())
+            pref = [n for n in cand if canal.upper() in n.upper()] or (cand if len(cand) == 1 else [])
+            if pref:
+                log(f"{canal}/instagram: segredo {ig['segredo_token']} não existe; usando {pref[0]}")
+                ig['segredo_token'] = pref[0]
+        if ig.get('segredo_token'): ig_fb(ig, seg)
     hoje = dt.date.fromisoformat(a.hoje) if a.hoje else hoje_brasilia()
     itens = carregar_fila(a.fila)
     log(f'Publicador · hoje {hoje} (Brasília) · {len(itens)} item(ns) na fila' + (' · SIMULAÇÃO' if a.simular else ''))
@@ -379,6 +407,7 @@ def main():
         for canal, cc in canais.items():
             cfg = cc.get('instagram')
             if cfg and cfg.get('ativo', True) and seg.get(cfg['segredo_token']):
+                if cfg.get('_fb'): continue  # token de Página (de token de usuário estendido) não expira: nada a renovar
                 try:
                     tok, exp = ig_renovar(cfg, seg); novos[cfg['segredo_token']] = tok
                     resumo.append(f'{canal}/instagram: token renovado (vale ~{exp // 86400} dias)')

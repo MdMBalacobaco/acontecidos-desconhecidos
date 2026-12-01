@@ -2,7 +2,7 @@ name: Publicar (Acontecidos Desconhecidos)
 
 on:
   schedule:
-    - cron: '7 20 * * *'   # todo dia às 17:07 de Brasília (20:07 UTC). O GitHub pode atrasar alguns minutos.
+    - cron: '47 23 * * *'   # todo dia às 20:47 de Brasília (23:47 UTC): no ar antes do pico das 21–22 h. O GitHub pode atrasar alguns minutos.
   workflow_dispatch:
     inputs:
       simular:
