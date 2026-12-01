@@ -1,0 +1,401 @@
+{
+ "phrases": [
+  {
+   "text": "Um exército inteiro passou vergonha porque não deu conta de vinte mil \"passarinhos\".",
+   "start": 0.16,
+   "end": 4.8,
+   "f0": 5,
+   "f1": 144,
+   "stop": "."
+  },
+  {
+   "text": "Passarinhos de quase dois metros,",
+   "start": 4.8,
+   "end": 6.24,
+   "f0": 144,
+   "f1": 187,
+   "stop": ","
+  },
+  {
+   "text": "que invadiram o trigo da Austrália.",
+   "start": 6.24,
+   "end": 7.84,
+   "f0": 187,
+   "f1": 235,
+   "stop": "."
+  },
+  {
+   "text": "Os fazendeiros pediram reforço.",
+   "start": 7.84,
+   "end": 9.52,
+   "f0": 235,
+   "f1": 286,
+   "stop": "."
+  },
+  {
+   "text": "E o exército mandou…",
+   "start": 9.52,
+   "end": 10.56,
+   "f0": 286,
+   "f1": 317,
+   "stop": "."
+  },
+  {
+   "text": "um major,",
+   "start": 10.56,
+   "end": 11.52,
+   "f0": 317,
+   "f1": 346,
+   "stop": ","
+  },
+  {
+   "text": "dois soldados e duas metralhadoras.",
+   "start": 11.52,
+   "end": 14.08,
+   "f0": 346,
+   "f1": 422,
+   "stop": "."
+  },
+  {
+   "text": "Primeira emboscada:",
+   "start": 14.08,
+   "end": 15.04,
+   "f0": 422,
+   "f1": 451,
+   "stop": ","
+  },
+  {
+   "text": "mil emus na mira.",
+   "start": 15.04,
+   "end": 16.48,
+   "f0": 451,
+   "f1": 494,
+   "stop": "."
+  },
+  {
+   "text": "Hora do vamos ver…",
+   "start": 16.48,
+   "end": 17.52,
+   "f0": 494,
+   "f1": 526,
+   "stop": "."
+  },
+  {
+   "text": "e a arma travou.",
+   "start": 17.52,
+   "end": 18.64,
+   "f0": 526,
+   "f1": 559,
+   "stop": "."
+  },
+  {
+   "text": "Bem na hora H.",
+   "start": 18.64,
+   "end": 19.6,
+   "f0": 559,
+   "f1": 588,
+   "stop": "."
+  },
+  {
+   "text": "Plano B:",
+   "start": 19.6,
+   "end": 20.32,
+   "f0": 588,
+   "f1": 610,
+   "stop": ","
+  },
+  {
+   "text": "metralhadora num caminhão.",
+   "start": 20.32,
+   "end": 21.76,
+   "f0": 610,
+   "f1": 653,
+   "stop": "."
+  },
+  {
+   "text": "Só que emu corre a cinquenta por hora,",
+   "start": 21.76,
+   "end": 23.6,
+   "f0": 653,
+   "f1": 708,
+   "stop": ","
+  },
+  {
+   "text": "em zigue-zague.",
+   "start": 23.6,
+   "end": 24.47,
+   "f0": 708,
+   "f1": 734,
+   "stop": "."
+  },
+  {
+   "text": "Muita sacudida…",
+   "start": 24.55,
+   "end": 25.75,
+   "f0": 736,
+   "f1": 772,
+   "stop": "."
+  },
+  {
+   "text": "e nenhum resultado.",
+   "start": 25.75,
+   "end": 26.95,
+   "f0": 772,
+   "f1": 808,
+   "stop": "."
+  },
+  {
+   "text": "Uma semana depois,",
+   "start": 26.95,
+   "end": 27.91,
+   "f0": 808,
+   "f1": 837,
+   "stop": ","
+  },
+  {
+   "text": "o exército recuou.",
+   "start": 27.91,
+   "end": 29.03,
+   "f0": 837,
+   "f1": 871,
+   "stop": "."
+  },
+  {
+   "text": "Com o rabo entre as pernas.",
+   "start": 29.03,
+   "end": 30.55,
+   "f0": 871,
+   "f1": 916,
+   "stop": "."
+  },
+  {
+   "text": "Voltaram.",
+   "start": 30.55,
+   "end": 31.27,
+   "f0": 916,
+   "f1": 938,
+   "stop": "."
+  },
+  {
+   "text": "Quase dez mil balas.",
+   "start": 31.27,
+   "end": 32.71,
+   "f0": 938,
+   "f1": 981,
+   "stop": "."
+  },
+  {
+   "text": "Pelas contas do próprio major:",
+   "start": 32.71,
+   "end": 34.15,
+   "f0": 981,
+   "f1": 1024,
+   "stop": ","
+  },
+  {
+   "text": "dez tiros para derrubar cada passarinho.",
+   "start": 34.15,
+   "end": 36.23,
+   "f0": 1024,
+   "f1": 1087,
+   "stop": "."
+  },
+  {
+   "text": "E o relatório?",
+   "start": 36.23,
+   "end": 37.03,
+   "f0": 1087,
+   "f1": 1111,
+   "stop": "."
+  },
+  {
+   "text": "O major elogiou o inimigo:",
+   "start": 37.03,
+   "end": 38.63,
+   "f0": 1111,
+   "f1": 1159,
+   "stop": ","
+  },
+  {
+   "text": "disse que os emus aguentavam bala feito tanque de guerra.",
+   "start": 38.63,
+   "end": 41.27,
+   "f0": 1159,
+   "f1": 1238,
+   "stop": "."
+  },
+  {
+   "text": "Os fazendeiros chamaram o exército mais três vezes.",
+   "start": 41.27,
+   "end": 43.67,
+   "f0": 1238,
+   "f1": 1310,
+   "stop": "."
+  },
+  {
+   "text": "O exército nunca mais quis saber de passarinho.",
+   "start": 43.67,
+   "end": 45.67,
+   "f0": 1310,
+   "f1": 1370,
+   "stop": "."
+  },
+  {
+   "text": "Mande pro amigo que dá conta de um passarinho grande.",
+   "start": 45.67,
+   "end": 48.011,
+   "f0": 1370,
+   "f1": 1440,
+   "stop": "."
+  }
+ ],
+ "duration": 48.011,
+ "frames": 1440,
+ "method": "asr",
+ "silences": [
+  [
+   3.64,
+   3.88
+  ],
+  [
+   4.66,
+   4.96
+  ],
+  [
+   6.26,
+   6.47
+  ],
+  [
+   6.9,
+   7.03
+  ],
+  [
+   7.77,
+   8.07
+  ],
+  [
+   9.33,
+   9.62
+  ],
+  [
+   10.37,
+   10.67
+  ],
+  [
+   11.21,
+   11.5
+  ],
+  [
+   12.46,
+   12.67
+  ],
+  [
+   13.87,
+   14.17
+  ],
+  [
+   14.84,
+   15.14
+  ],
+  [
+   16.27,
+   16.56
+  ],
+  [
+   17.37,
+   17.67
+  ],
+  [
+   18.34,
+   18.64
+  ],
+  [
+   19.38,
+   19.68
+  ],
+  [
+   20.07,
+   20.37
+  ],
+  [
+   21.76,
+   21.96
+  ],
+  [
+   23.6,
+   23.8
+  ],
+  [
+   24.39,
+   24.68
+  ],
+  [
+   25.49,
+   25.79
+  ],
+  [
+   26.65,
+   26.94
+  ],
+  [
+   27.88,
+   28.16
+  ],
+  [
+   28.83,
+   29.13
+  ],
+  [
+   30.03,
+   30.17
+  ],
+  [
+   30.25,
+   30.55
+  ],
+  [
+   31.03,
+   31.33
+  ],
+  [
+   32.58,
+   32.88
+  ],
+  [
+   33.88,
+   34.18
+  ],
+  [
+   35.3,
+   35.42
+  ],
+  [
+   36.09,
+   36.39
+  ],
+  [
+   36.91,
+   37.21
+  ],
+  [
+   38.51,
+   38.81
+  ],
+  [
+   40.4,
+   40.56
+  ],
+  [
+   41.21,
+   41.51
+  ],
+  [
+   43.49,
+   43.79
+  ],
+  [
+   45.54,
+   45.84
+  ]
+ ]
+}

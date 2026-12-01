@@ -134,6 +134,21 @@ if abs(TEMPO - 1) > .005:
                     f'rubberband=tempo={TEMPO:.4f}:pitch=1:formant=preserved:pitchq=quality', '-ar', str(SR), os.path.join(vdir, 'voice.wav')], check=True)
     a, _ = sf.read(os.path.join(vdir, 'voice.wav'), dtype='float32')
 else: sf.write(os.path.join(vdir, 'voice.wav'), a, SR)
+PAUSA = float(cfg.get('pausa_max', 0))  # encurta silêncios longos entre frases (regra "sem pausas longas"); a fala não muda
+if PAUSA > 0:
+    j = int(.01 * SR); db = 20 * np.log10(np.sqrt(np.mean(a[:len(a) // j * j].reshape(-1, j) ** 2, 1)) + 1e-9)
+    quiet = db < cfg.get('pausa_db', -38); keep = np.ones(len(a), bool); i = 0; cortado = 0.
+    while i < len(quiet):
+        if quiet[i]:
+            k = i
+            while k < len(quiet) and quiet[k]: k += 1
+            if i > 0 and k < len(quiet) and (k - i) * .01 > PAUSA:  # só pausas no meio (início/fim intactos)
+                meio = PAUSA / 2; a0 = int((i * .01 + meio) * SR); a1 = int((k * .01 - meio) * SR)
+                keep[a0:a1] = False; cortado += (a1 - a0) / SR
+            i = k
+        else: i += 1
+    a = a[keep]; sf.write(os.path.join(vdir, 'voice.wav'), a, SR)
+    print(f'  pausas acima de {PAUSA:.2f} s encurtadas: −{cortado:.1f} s')
 CAUDA = float(cfg.get('cauda', 0))  # silêncio no fim (assinatura/CTA visual); não altera a fala
 if CAUDA > 0: a = np.concatenate([a, np.zeros(int(CAUDA * SR), np.float32)]); sf.write(os.path.join(vdir, 'voice.wav'), a, SR)
 print(f'voz: {len(a) / SR:.2f} s · {VOICE} / {model} · tempo ×{TEMPO} · cauda {CAUDA:.1f} s')
