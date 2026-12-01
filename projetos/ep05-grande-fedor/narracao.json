@@ -1,0 +1,11 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Voz grave de quem conta um caso nojento e vergonhoso para um amigo, segurando o riso. Primeira frase com indignação debochada, batendo forte em 'bosta' e 'merda'. Tom maroto e malicioso, esticando a palavra, em 'soltavam o barro', 'sopa de esgoto', 'na pele' e 'quer dizer, no nariz'; cara de nojo na voz em 'insuportável'; seco e sério nos números e em 'a cólera vinha da água suja'; pausa curta antes de 'na pele' e de 'Acertaram sem querer'; deboche leve no final",
+ "tempo": 1.12,
+ "cauda": 0.25,
+ "pausa_max": 0.3
+}

@@ -1,0 +1,337 @@
+{
+ "phrases": [
+  {
+   "text": "Londres só limpou a bosta do rio quando o cheiro de merda chegou no nariz dos políticos.",
+   "start": 0.16,
+   "end": 5.04,
+   "f0": 5,
+   "f1": 151,
+   "stop": "."
+  },
+  {
+   "text": "Quase três milhões de pessoas soltavam o barro…",
+   "start": 5.04,
+   "end": 7.92,
+   "f0": 151,
+   "f1": 238,
+   "stop": "."
+  },
+  {
+   "text": "direto no rio Tâmisa.",
+   "start": 7.92,
+   "end": 9.36,
+   "f0": 238,
+   "f1": 281,
+   "stop": "."
+  },
+  {
+   "text": "E muita gente bebia água desse mesmo rio.",
+   "start": 9.36,
+   "end": 11.52,
+   "f0": 281,
+   "f1": 346,
+   "stop": "."
+  },
+  {
+   "text": "No verão de mil oitocentos e cinquenta e oito,",
+   "start": 11.52,
+   "end": 13.28,
+   "f0": 346,
+   "f1": 398,
+   "stop": ","
+  },
+  {
+   "text": "com o calor,",
+   "start": 13.6,
+   "end": 14.32,
+   "f0": 408,
+   "f1": 430,
+   "stop": ","
+  },
+  {
+   "text": "o Tâmisa virou uma sopa de esgoto.",
+   "start": 14.32,
+   "end": 16.4,
+   "f0": 430,
+   "f1": 492,
+   "stop": "."
+  },
+  {
+   "text": "E o cheiro era insuportável.",
+   "start": 16.4,
+   "end": 18.24,
+   "f0": 492,
+   "f1": 547,
+   "stop": "."
+  },
+  {
+   "text": "E o Parlamento fica bem na beira do rio.",
+   "start": 18.24,
+   "end": 20.32,
+   "f0": 547,
+   "f1": 610,
+   "stop": "."
+  },
+  {
+   "text": "Encharcaram as cortinas com produto químico.",
+   "start": 20.32,
+   "end": 22.4,
+   "f0": 610,
+   "f1": 672,
+   "stop": "."
+  },
+  {
+   "text": "Não adiantou.",
+   "start": 22.4,
+   "end": 23.21,
+   "f0": 672,
+   "f1": 696,
+   "stop": "."
+  },
+  {
+   "text": "Deputado saindo com lenço no nariz.",
+   "start": 23.29,
+   "end": 25.29,
+   "f0": 699,
+   "f1": 759,
+   "stop": "."
+  },
+  {
+   "text": "Os políticos finalmente sentiram o problema…",
+   "start": 25.29,
+   "end": 27.45,
+   "f0": 759,
+   "f1": 824,
+   "stop": "."
+  },
+  {
+   "text": "na pele.",
+   "start": 27.45,
+   "end": 28.17,
+   "f0": 824,
+   "f1": 845,
+   "stop": "."
+  },
+  {
+   "text": "Quer dizer,",
+   "start": 28.17,
+   "end": 28.73,
+   "f0": 845,
+   "f1": 862,
+   "stop": ","
+  },
+  {
+   "text": "no nariz.",
+   "start": 28.73,
+   "end": 29.37,
+   "f0": 862,
+   "f1": 881,
+   "stop": "."
+  },
+  {
+   "text": "Aí a lei saiu em dezoito dias.",
+   "start": 29.37,
+   "end": 31.37,
+   "f0": 881,
+   "f1": 941,
+   "stop": "."
+  },
+  {
+   "text": "Construíram quase dois mil quilômetros de esgoto.",
+   "start": 31.37,
+   "end": 33.85,
+   "f0": 941,
+   "f1": 1016,
+   "stop": "."
+  },
+  {
+   "text": "Detalhe:",
+   "start": 33.85,
+   "end": 34.41,
+   "f0": 1016,
+   "f1": 1032,
+   "stop": ","
+  },
+  {
+   "text": "fizeram tudo por causa do cheiro.",
+   "start": 34.41,
+   "end": 36.01,
+   "f0": 1032,
+   "f1": 1080,
+   "stop": "."
+  },
+  {
+   "text": "Achavam que a doença vinha do fedor.",
+   "start": 36.01,
+   "end": 37.69,
+   "f0": 1080,
+   "f1": 1131,
+   "stop": "."
+  },
+  {
+   "text": "Estavam errados.",
+   "start": 37.69,
+   "end": 38.33,
+   "f0": 1131,
+   "f1": 1150,
+   "stop": "."
+  },
+  {
+   "text": "A cólera vinha da água suja.",
+   "start": 38.33,
+   "end": 39.69,
+   "f0": 1150,
+   "f1": 1191,
+   "stop": "."
+  },
+  {
+   "text": "Mas o esgoto tirou o cocô da água…",
+   "start": 39.69,
+   "end": 41.29,
+   "f0": 1191,
+   "f1": 1239,
+   "stop": "."
+  },
+  {
+   "text": "e a cólera foi sumindo do mesmo jeito.",
+   "start": 41.29,
+   "end": 43.21,
+   "f0": 1239,
+   "f1": 1296,
+   "stop": "."
+  },
+  {
+   "text": "Acertaram sem querer.",
+   "start": 43.21,
+   "end": 44.41,
+   "f0": 1296,
+   "f1": 1332,
+   "stop": "."
+  },
+  {
+   "text": "Manda pro amigo que deixa o banheiro igual ao Tâmisa.",
+   "start": 44.41,
+   "end": 46.893,
+   "f0": 1332,
+   "f1": 1407,
+   "stop": "."
+  }
+ ],
+ "duration": 46.893,
+ "frames": 1407,
+ "method": "asr",
+ "silences": [
+  [
+   4.73,
+   5.03
+  ],
+  [
+   5.24,
+   5.39
+  ],
+  [
+   7.48,
+   7.78
+  ],
+  [
+   9.16,
+   9.47
+  ],
+  [
+   11.29,
+   11.59
+  ],
+  [
+   13.35,
+   13.65
+  ],
+  [
+   14.29,
+   14.59
+  ],
+  [
+   16.19,
+   16.49
+  ],
+  [
+   18.03,
+   18.33
+  ],
+  [
+   20.11,
+   20.41
+  ],
+  [
+   22.31,
+   22.61
+  ],
+  [
+   23.02,
+   23.32
+  ],
+  [
+   24.97,
+   25.27
+  ],
+  [
+   27.27,
+   27.57
+  ],
+  [
+   27.95,
+   28.25
+  ],
+  [
+   28.47,
+   28.65
+  ],
+  [
+   29.26,
+   29.56
+  ],
+  [
+   31.06,
+   31.36
+  ],
+  [
+   33.49,
+   33.79
+  ],
+  [
+   34.2,
+   34.47
+  ],
+  [
+   34.72,
+   34.9
+  ],
+  [
+   35.82,
+   36.12
+  ],
+  [
+   37.44,
+   37.74
+  ],
+  [
+   38.14,
+   38.44
+  ],
+  [
+   39.46,
+   39.76
+  ],
+  [
+   41.13,
+   41.43
+  ],
+  [
+   42.99,
+   43.29
+  ],
+  [
+   44.18,
+   44.48
+  ]
+ ]
+}
