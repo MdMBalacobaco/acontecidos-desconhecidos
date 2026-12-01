@@ -86,10 +86,10 @@ const camFor = (f, s) => {
     case 'H3': return camFromKeys([k(s.a, [X + 0.42, 1.62, 1.6], [X + 0.4, 1.58, -0.8], 38), k(F.nariz0 - 2, [X + 0.42, 1.62, 1.45], [X + 0.4, 1.58, -0.8], 38), k(F.nariz0 + 4, [X + 0.42, 1.6, 0.95], [X + 0.4, 1.56, -0.8], 36, 0, 'out'), k(E, [X + 0.42, 1.6, 0.92], [X + 0.4, 1.56, -0.8], 36)], f, { kicks: [[F.nariz0, 0.7], [F.pol0, 0.3]] });
     case 'A1': return camFromKeys([k(s.a, [-16.9, 1.5, -9.6], [-16.9, 0.8, 0.5], 46), k(F.soltavam - 2, [-16.5, 1.3, -8.4], [-16.4, 0.75, 0.5], 44), k(F.barro - 3, [-15.6, 0.7, -6.0], [-15.3, 0.2, 0.2], 40, 0, 'out'), k(E, [-15.5, 0.62, -5.6], [-15.25, 0.1, 0.2], 40)], f, { kicks: [[F.barro, 0.6]] });
     case 'A2': return camFromKeys([k(s.a, [-14.0, -0.3, -5.6], [-14.6, -0.45, -2], 40), k(E, [-14.2, -0.32, -5.2], [-14.4, -0.45, -2], 40)], f, { kicks: [[F.direto + 6, 0.9]] });
-    case 'B1': return camFromKeys([k(s.a, [4.6, 0.95, -7.6], [3.7, 0.4, -1.2], 42), k(F.mesmo - 3, [4.6, 0.9, -7.2], [3.9, 0.35, -1.4], 42), k(F.mesmo + 4, [5.0, 0.3, -6.3], [5.3, -0.2, -3.6], 38, 0, 'out'), k(E, [5.0, 0.28, -6.25], [5.3, -0.2, -3.6], 38)], f, { kicks: [[F.mesmo, 0.4]] });
+    case 'B1': return camFromKeys([k(s.a, [4.6, 0.95, -7.6], [3.7, 0.4, -1.2], 42), k(F.mesmo - 3, [4.6, 0.9, -7.2], [3.9, 0.35, -1.4], 42), k(F.mesmo + 4, [5.65, 0.2, -6.5], [5.75, -0.45, -4.3], 38, 0, 'out'), k(E, [5.65, 0.2, -6.45], [5.75, -0.45, -4.3], 38)], f, { kicks: [[F.mesmo, 0.4]] });
     case 'C1': return camFromKeys([k(s.a, [-2.5, 1.55, 0.6], [-2.65, 1.5, 4.9], 42), k(F.oito - 3, [-2.55, 1.6, 1.4], [-2.75, 1.65, 4.9], 40), k(F.oito + 3, [-2.7, 1.75, 2.3], [-2.95, 1.95, 4.9], 38, 0, 'out'), k(E, [-2.7, 1.75, 2.35], [-2.95, 1.95, 4.9], 38)], f, { kicks: [[F.oito, 0.9]] });
     case 'C2': return camFromKeys([k(s.a, [-6, 0.35, -5.6], [-6, -0.55, -1.8], 42), k(F.sopa - 2, [-6, 0.3, -5.2], [-6, -0.55, -1.8], 42), k(F.sopa + 4, [-6, 0.05, -4.2], [-6, -0.5, -1.8], 40, 0, 'out'), k(E, [-6, 0.04, -4.15], [-6, -0.5, -1.8], 40)], f, { kicks: [[F.sopa, 0.6]] });
-    case 'C3': return camFromKeys([k(s.a, [9.1, 1.55, -2.0], [9.1, 1.35, 1.7], 40), k(F.insuportável - 3, [9.15, 1.5, -1.6], [9.2, 1.3, 1.7], 40), k(F.insuportável + 4, [9.45, 1.35, -0.6], [9.55, 1.1, 1.8], 40, 3, 'out'), k(E, [9.45, 1.35, -0.55], [9.55, 1.1, 1.8], 40, 3)], f, { kicks: [[F.insuportável, 0.5]] });
+    case 'C3': return camFromKeys([k(s.a, [9.1, 1.55, -2.0], [9.1, 1.35, 1.7], 40), k(F.insuportável - 3, [9.15, 1.5, -1.6], [9.2, 1.3, 1.7], 40), k(F.insuportável + 4, [9.35, 1.3, -0.6], [9.45, 1.1, 1.85], 42, 3, 'out'), k(E, [9.35, 1.3, -0.55], [9.45, 1.1, 1.85], 42, 3)], f, { kicks: [[F.insuportável, 0.5]] });
     case 'D1': return camFromKeys([k(s.a, [41, 0.4, -30], [41, 3.5, 4], 50), k(E, [41.5, 1.8, -28.5], [41.5, 8.5, 4], 50)], f);
     case 'D2': return camFromKeys([k(s.a, [X + 0.1, 1.95, 2.8], [X, 2.0, -2.5], 42), k(E, [X + 0.25, 2.0, 2.2], [X, 2.1, -2.5], 42)], f, { kicks: [[F.cortinas, 0.3]] });
     case 'D3': return camFromKeys([k(s.a, [X, 2.2, 1.6], [X, 2.35, -2.8], 40), k(E, [X, 2.15, 2.4], [X, 2.3, -2.8], 42, -3)], f, { kicks: [[F.adiantou, 1.0]] });
@@ -103,7 +103,7 @@ const camFor = (f, s) => {
     case 'G4': return camFromKeys([k(s.a, [13.6, 2.6, 1.6], [13.5, 2.75, -2.5], 40), k(F.fedor - 2, [13.55, 2.62, 1.0], [13.5, 2.75, -2.5], 40), k(F.fedor + 4, [13.5, 2.7, 0.2], [13.5, 2.75, -2.5], 38, 0, 'out'), k(E, [13.5, 2.7, 0.15], [13.5, 2.75, -2.5], 38)], f, { kicks: [[F.doença, 0.4], [F.fedor, 0.6]] });
     case 'G2': return camFromKeys([k(s.a, [14.4, 2.3, 1.9], [13.5, 2.7, -2.5], 42, -4), k(E, [14.3, 2.3, 1.7], [13.5, 2.7, -2.5], 42, -4)], f, { kicks: [[F.errados, 1.0]] });
     case 'G3': return camFromKeys([k(s.a, [6.05, 0.6, -1.5], [6, 0.55, 0.3], 36), k(F.suja - 2, [6.05, 0.58, -1.25], [6, 0.55, 0.3], 36), k(F.suja + 4, [6.02, 0.55, -0.75], [6, 0.52, 0.3], 34, 0, 'out'), k(E, [6.02, 0.55, -0.73], [6, 0.52, 0.3], 34)], f, { kicks: [[F.suja, 0.5]] });
-    case 'K1': return camFromKeys([k(s.a, [-88.5, 0.85, 60.55], [-96, 0.25, 60], 46), k(E, [-89.5, 0.8, 60.5], [-97, 0.25, 60], 46)], f, { kicks: [[F.cocô, 0.6]] });
+    case 'K1': return camFromKeys([k(s.a, [-92.6, 0.75, 60.5], [-97, 0.2, 60], 44), k(E, [-93.0, 0.72, 60.45], [-97.4, 0.2, 60], 44)], f, { kicks: [[F.cocô, 0.6]] });
     case 'K2': return camFromKeys([k(s.a, [-6, 0.5, -6.2], [-6, -0.25, -2], 42), k(E, [-6.2, 0.4, -5.6], [-6.1, -0.25, -2], 42)], f);
     case 'L1': return camFromKeys([k(s.a, [-6, 1.6, -2.6], [-6, 1.55, 1.6], 42), k(F.querer - 2, [-6, 1.6, -2.3], [-6, 1.55, 1.6], 42), k(F.querer + 4, [-6, 1.75, -0.9], [-6, 1.75, 1.6], 40, 0, 'out'), k(E, [-6, 1.75, -0.85], [-6, 1.75, 1.6], 40)], f, { kicks: [[F.querer, 0.4]] });
     default: return camFromKeys([k(s.a, [X, 1.55, 2.2], [X, 1.5, -2.4], 42), k(F.banheiro - 2, [X + 0.02, 1.45, 0.9], [X, 1.4, -2.6], 40), k(F.banheiro + 5, [X + 0.03, 1.4, -0.3], [X, 1.38, -2.7], 38, 0, 'out'), k(FRAMES + 5, [X + 0.03, 1.4, -0.35], [X, 1.38, -2.7], 38)], f, { kicks: [[F.tam2, 0.5]] });
@@ -169,7 +169,7 @@ const cast = (f, s, t) => {
   if (id === 'B1') { const dip = Math.sin(t * 3.4), drink = smooth(seg(f, F.bebia - 4, F.bebia + 8));
     card('wm', K.WATERMAN, 4.3, -2.5, alive(f, 41, { expr: 'smile', prop: { kind: 'bucket', side: 1 }, arms: [{ a: 8, e: 6 }, { a: 20 + 18 * dip, e: 10 }], tilt: 8 + 6 * dip, look: -0.3 }), { y: -0.24, res: 'mid' });
     card('lady', K.LADY(0), 2.6, 0.45, alive(f, 42, { expr: drink > 0.5 ? 'smile_closed' : 'smile', prop: { kind: 'mug', side: 1, ang: -40 * drink }, arms: [{ a: 8, e: 6 }, { a: 20 + 15 * drink, e: 30 + 110 * drink, front: true }], headTilt: -6 * drink }), { res: 'mid' });
-    const sh = f >= F.mesmo - 3; duckCard('duckB', 4.75, -3.3, duckAlive(f, 9, { eyes: sh ? 'shock' : 'open', beak: sh ? 'open' : 'closed', look: sh ? 0 : -0.6 }), { y: DUCK_Y, s: 0.5 }); }
+    const sh = f >= F.mesmo - 3; duckCard('duckB', 5.75, -4.3, duckAlive(f, 9, { eyes: sh ? 'shock' : 'open', beak: sh ? 'open' : 'closed', look: sh ? 0 : -0.6 }), { y: DUCK_Y, s: 0.5 }); }
   // ---------- C1: o calor ----------
   if (id === 'C1') { const k = smooth(seg(f, s.a, F.oito)), pop = seg(f, F.oito - 1, F.oito + 10);
     fx('thermo', -3.15, 1.85, 4.9, 0.6, `th|${q(k, 30)}|${q(pop, 10)}`, (p) => thermo(p, 0.3 + 0.7 * k, pop), 0.04 * Math.sin(t * 30) * k);
@@ -183,7 +183,7 @@ const cast = (f, s, t) => {
   // ---------- C3: insuportável ----------
   if (id === 'C3') { const fall = smooth(seg(f, F.insuportável - 3, F.insuportável + 10));
     card('ladyC', K.LADY(1), 8.6, 1.65, alive(f, 61, { expr: 'gag', green: 0.55, hanky: { side: 1, k: 1 } }), { res: 'mid' });
-    card('mpF', K.MP(3), 9.65, 1.85, alive(f, 62, { expr: fall > 0.3 ? 'dazed' : 'disgust', green: 0.4 + 0.4 * fall, hanky: fall < 0.3 ? { side: -1, k: 1 } : null, arms: [{ a: 20 + 60 * fall, e: 20 }, { a: 20 + 60 * fall, e: 20 }] }), { roll: -1.2 * fall, y: 0.1 * Math.sin(Math.PI * fall), res: 'mid' });
+    card('mpF', K.MP(3), 9.65, 1.85, alive(f, 62, { expr: fall > 0.3 ? 'dazed' : 'disgust', green: 0.4 + 0.4 * fall, hanky: fall < 0.3 ? { side: -1, k: 1 } : null, arms: [{ a: 20 + 60 * fall, e: 20 }, { a: 20 + 60 * fall, e: 20 }] }), { roll: -0.55 * fall, y: 0.1 * Math.sin(Math.PI * fall), res: 'mid' });
     stinkFx('pass', 7.4 + 1.2 * seg(f, s.a, s.b), 1.4, 1.1, 0.9, f, { alpha: 0.6 }); flies('c3f', f, 9.1, 1.9, 1.4, 3, 0.4); }
   // ---------- D1: o Parlamento na beira do rio ----------
   if (id === 'D1') { for (let i = 0; i < 7; i++) { const ph = ((f + i * 13) / 80) % 1; stinkFx('dp' + i, 33 + i * 2.2, 0.0 + 4 * ph, -10 + 9 * ph, 2.0 + 2.5 * ph, f, { alpha: 0.85 * Math.min(1, Math.sin(Math.PI * ph) * 1.5) }); } }
@@ -228,12 +228,12 @@ const cast = (f, s, t) => {
   // ---------- G3: a cólera vinha da água ----------
   if (id === 'G3') { fx('glass', 6, 0.42, 0.3, 0.62, `glass|${q(t, 8)}`, (p) => glassOf(p, q(t, 8))); }
   // ---------- K1: o esgoto leva o cocô embora ----------
-  if (id === 'K1') { for (let i = 0; i < 6; i++) { const x = -104 + ((f - s.a) * 0.16 + i * 3.2) % 19; fx('pk' + i, x, 0.14, 60 + 0.18 * Math.sin(i * 2), 0.22, `pooE|${i % 2}`, (p) => poo(p, i % 2 === 0), 0.2 * Math.sin(t * 3 + i));
-      if (i % 2) microbeFx('rid' + i, x + 0.05, 0.42, 60.05, 0.13, f, { mood: 'shock', col: i % 4 === 1 ? '#a86ad0' : '#7ac84a' }); } }
+  if (id === 'K1') { for (let i = 0; i < 6; i++) { const x = -104 + ((f - s.a) * 0.1 + i * 1.75) % 10.5; fx('pk' + i, x, 0.2, 60 + 0.18 * Math.sin(i * 2), 0.32, `pooE|${i % 2}`, (p) => poo(p, i % 2 === 0), 0.2 * Math.sin(t * 3 + i));
+      if (i % 2) microbeFx('rid' + i, x + 0.05, 0.55, 60.05, 0.2, f, { mood: 'shock', col: i % 4 === 1 ? '#a86ad0' : '#7ac84a' }); } }
   // ---------- K2: a cólera foi sumindo ----------
   if (id === 'K2') { const k = seg(f, s.a, s.b);
-    duckCard('duckK', -5.3, -2.6, duckAlive(f, 13, { eyes: 'happy', beak: 'smirk', wing: Math.abs(Math.sin(t * 5)) }), { y: DUCK_Y, s: 0.55 });
-    for (let i = 0; i < 3; i++) microbeFx('bye' + i, -7.0 + i * 0.5 - 1.2 * k, -0.2 - 0.25 * k - 0.1 * i, -2.8 - 0.6 * k, 0.24 * (1 - 0.5 * k), f, { mood: i === 1 ? 'sad' : 'bye', wave: 1, col: i === 2 ? '#a86ad0' : '#7ac84a', roll: 0.2 * Math.sin(t * 3 + i) }); }
+    duckCard('duckK', -5.65, -2.6, duckAlive(f, 13, { eyes: 'happy', beak: 'smirk', wing: Math.abs(Math.sin(t * 5)) }), { y: DUCK_Y, s: 0.55 });
+    for (let i = 0; i < 3; i++) microbeFx('bye' + i, -6.75 + i * 0.4 - 0.45 * k, -0.15 - 0.2 * k - 0.1 * i, -2.8 - 0.4 * k, 0.32 * (1 - 0.45 * k), f, { mood: i === 1 ? 'sad' : 'bye', wave: 1, col: i === 2 ? '#a86ad0' : '#7ac84a', roll: 0.2 * Math.sin(t * 3 + i) }); }
   // ---------- L1: acertaram sem querer ----------
   if (id === 'L1') { const sh = spring(seg(f, F.querer - 4, F.querer + 10), 8, 4);
     card('engL', K.ENGINEER, -6, 1.4, alive(f, 140, { expr: f >= F.querer - 4 ? 'smug' : 'proud', arms: [{ a: 30 + 25 * sh, e: 90 * sh }, { a: 30 + 25 * sh, e: 90 * sh }], headTilt: 8 * sh }), { y: 0.03 * sh });
