@@ -43,6 +43,7 @@ bash tools/instalar.sh     # pacotes Python + modelo Parakeet (GitHub) ; Playwri
 | 01 v3 | A mesma história com o porquê, o desfecho e a pergunta final (`projetos/ep01v3-praga-danca`) | 53 s | entregue |
 | 02 | O Exército Que Venceu Com Gatos (Pelúsio, 525 a.C. — lenda) | 46 s | entregue |
 | 03 | O micro-ondas e os dois dólares (Percy Spencer, 1945) | 39 s | entregue |
+| 04 | A Guerra dos Emus (Austrália, 1932) — retenção + humor quinta série | 48 s | entregue |
 
 ## Publicação automática
 GitHub Actions publica no YouTube todo dia às 17:07 (Brasília), um episódio por dia, a partir da fila `PUBLICADOR/fila/`

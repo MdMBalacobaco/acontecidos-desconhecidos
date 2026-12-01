@@ -92,8 +92,8 @@
    "palavra": "h",
    "antes": 0.05,
    "ate": "plano",
-   "y": 300,
-   "tam": 170,
+   "y": 305,
+   "tam": 330,
    "rot": -6
   },
   {
@@ -112,8 +112,8 @@
    "palavra": "resultado",
    "antes": 0.05,
    "ate": "uma",
-   "y": 300,
-   "tam": 170,
+   "y": 305,
+   "tam": 330,
    "rot": -6
   },
   {
