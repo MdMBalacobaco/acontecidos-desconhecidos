@@ -326,6 +326,8 @@ def main():
     ap.add_argument('--canais', default=os.path.join(AQUI, 'canais.json'))
     ap.add_argument('--simular', action='store_true', help='não publica nem altera a fila; só confere as credenciais (consultas de leitura)')
     ap.add_argument('--hoje', help='AAAA-MM-DD (testes)')
+    ap.add_argument('--turno', choices=['noite', 'meio-dia'], default='noite',
+                    help='meio-dia: só publica o PRIMEIRO post dos dias com "por_dia" >= 2 (o resto sai no horário da noite)')
     ap.add_argument('--renovar-instagram', metavar='ARQ', help='renova os tokens do Instagram e grava {segredo: token} em ARQ')
     ap.add_argument('--publicados', metavar='ARQ', help='grava aqui os ramos de vídeos já publicados em todas as plataformas')
     a = ap.parse_args()
@@ -360,9 +362,11 @@ def main():
                 resumo.append(f'{canal}/{plat}: {msg}'); return nonlocal_falhas
             limite = int((cfg.get('por_dia') or {}).get(str(hoje), cfg.get('max_por_dia', 1)))  # ex.: recuperar atraso
             feitos = publicados_hoje(itens, canal, plat, hoje)
+            if a.turno == 'meio-dia' and (limite < 2 or feitos):  # meio-dia: só o 1º post dos dias de 2 ou mais
+                resumo.append(f'{canal}/{plat}: turno do meio-dia sem post (hoje: {limite} por dia, {feitos} já publicado(s))'); continue
             if feitos >= limite:
                 falhas += sem_item(f'já publicou hoje (limite de {limite} por dia)'); continue
-            for vez in range(limite - feitos):
+            for vez in range(1 if a.turno == 'meio-dia' else limite - feitos):
                 if vez: time.sleep(60)  # um respiro entre dois posts no mesmo dia
                 it = escolher(itens, canal, plat, hoje)
                 if not it:
