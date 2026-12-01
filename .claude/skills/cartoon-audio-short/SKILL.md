@@ -74,6 +74,18 @@ O miolo era uma lista de fatos ("Detalhe: …") em vez de alguém tentando algo 
 - **Final em laço:** a última imagem rima com o quadro 0, para o replay parecer continuação.
 - Planos abertos vazios só por ≤ 1 s e sempre com algo entrando em quadro.
 
+## Humor e interação (a partir do EP04 — "não tem motivo pra comentar nem mandar pra ninguém")
+Mesmo padrão do Sobrevi-Valdo (`VALDO_FACTORY/docs/DIRETRIZES_EDITORIAIS.md`):
+- **Humor quinta série / duplo sentido leve** em todo vídeo: um trocadilho-âncora no GANCHO ("não deu conta de vinte mil
+  'passarinhos'"), retomado 2–4 vezes ao longo da história ("bem na hora H", "com o rabo entre as pernas") e fechado no CTA.
+- Na palavra da piada: personagem com **olhar malicioso** + zoom curto no rosto; na voz, tom maroto esticando a palavra
+  (indicar no `estilo` do narracao.json quais palavras).
+- **Limites:** nada de palavrão, nada sexual explícito, nenhuma piada com grupo de pessoas. A piada nunca troca o fato:
+  o dado histórico continua dito com clareza (números disputados com "pelas contas de…").
+- **CTA de compartilhamento com callback** da piada ("Manda pro amigo que também não dá conta de um passarinho"): é o
+  motivo para enviar o vídeo. Substitui a pergunta quando a piada for forte; os dois juntos, nunca.
+- Legenda: a palavra da piada em amarelo (`destaques`) e entre aspas quando o duplo sentido depender disso.
+
 ## Etapa 1 — Entrada
 Pergunte (AskUserQuestion): "Por onde começamos?" → 10 ideias + roteiro (padrão) · já tenho roteiro · já tenho narração.
 Idioma padrão pt-BR (~2,9 palavras/s com a voz Orus: 40 s ≈ 115, 50 s ≈ 145, 60 s ≈ 175 palavras). **Duração padrão 40–60 s,
