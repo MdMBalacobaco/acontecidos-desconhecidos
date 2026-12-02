@@ -12,5 +12,20 @@
  },
  "instagram": {
   "legenda": "Um exército inteiro passou vergonha porque não deu conta de 20 mil \"passarinhos\". 🪶\n\n📍 Austrália, 1932\n🐦 Emus de quase 2 metros invadiram as plantações de trigo\n🪖 O exército mandou… um major, dois soldados e duas metralhadoras\n🔧 Primeira emboscada: a arma travou. Bem na hora H\n🚚 Plano B: metralhadora num caminhão. Muita sacudida e nenhum resultado\n🏳️ Uma semana depois, recuaram. Voltaram com quase 10 mil balas\n📝 No relatório, o major disse que os emus aguentavam bala feito tanque\n☎️ Os fazendeiros pediram o exército mais 3 vezes. A resposta foi sempre: não\n\n😏 Manda pro amigo que dá conta de um passarinho grande\n\n#acontecidosdesconhecidos #guerradosemus #emu #historia #humor #reels"
+ },
+ "publicado": {
+  "youtube": {
+   "status": "ok",
+   "id": "A_qg7zWljSc",
+   "link": "https://youtube.com/shorts/A_qg7zWljSc",
+   "privacidade": "public",
+   "em": "2026-12-02T01:00:36+00:00"
+  },
+  "instagram": {
+   "status": "erro",
+   "tentativas": 1,
+   "ultimo_erro": "GET https://graph.instagram.com/v24.0/me -> HTTP 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AlP71-mhDrnNGRFbEWAFt1T\"}}",
+   "em": "2026-12-02T01:00:36+00:00"
+  }
  }
 }
