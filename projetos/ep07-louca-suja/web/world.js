@@ -99,7 +99,7 @@ export const build = () => {
   const H = new THREE.Group(); H.position.set(100, 0, 0);
   const hf = new THREE.Mesh(new THREE.PlaneGeometry(10, 8), TM(checker('#c8d0d8', '#eef2f4', 8), [3, 3])); hf.rotation.x = -Math.PI / 2; H.add(hf);
   const hw = tbox(10, 4, 0.2, TM(tilesW('#eef2f4', '#d8e0e8', 6), [1, 1]), 2.5); hw.position.set(0, 2, -2.6); H.add(hw);
-  const hwin = tbox(1.6, 1.4, 0.05, glowMat(1.3, 1.45, 1.6)); hwin.position.set(1.5, 2.3, -2.48); H.add(hwin);
+  const hwin = tbox(1.6, 1.4, 0.05, M('#ffffff')); hwin.material = new THREE.MeshBasicMaterial({ map: canvasTex(roofs()), fog: false }); hwin.position.set(1.5, 2.3, -2.48); H.add(hwin);
   const bed = tbox(2.2, 0.55, 1.1, M('#f6f8fa')); bed.position.set(0, 0.5, -1.4); H.add(bed);
   const blanket = tbox(1.5, 0.12, 1.14, M('#9ab4d0')); blanket.position.set(0.3, 0.83, -1.4); H.add(blanket);
   const head = tbox(0.08, 1.1, 1.1, M('#c9ccd2')); head.position.set(-1.1, 0.75, -1.4); H.add(head);

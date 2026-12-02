@@ -1,0 +1,139 @@
+{
+ "trocas": {
+  "dez": "10"
+ },
+ "destaques": [
+  "milhões",
+  "louça#0",
+  "mofado",
+  "de perto",
+  "morrido",
+  "matava",
+  "penicilina#0",
+  "10",
+  "tão pouco",
+  "xixi#0",
+  "xixi#1",
+  "bicicleta",
+  "melão podre",
+  "milhares",
+  "Nobel",
+  "louça#1"
+ ],
+ "juntar": [
+  "de vidas",
+  "a louça",
+  "de vidro",
+  "da mesa",
+  "de perto",
+  "do mofo",
+  "o remédio",
+  "10 anos",
+  "primeiro paciente",
+  "tão pouco",
+  "do xixi",
+  "de bicicleta",
+  "um mercado",
+  "melão podre",
+  "aos milhares",
+  "prêmio Nobel",
+  "pro amigo",
+  "na pia"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "selos": [
+  {
+   "texto": "LOUÇA SUJA",
+   "cor": "branco",
+   "t0": 0.0,
+   "dur": 2.15,
+   "y": 250,
+   "tam": 100
+  },
+  {
+   "texto": "SALVOU MILHÕES",
+   "cor": "amarelo",
+   "t0": 0.12,
+   "dur": 2.03,
+   "y": 360,
+   "tam": 88
+  },
+  {
+   "texto": "LONDRES, 1928",
+   "cor": "branco",
+   "palavra": "ele",
+   "antes": 0.1,
+   "ate": "e",
+   "y": 300,
+   "tam": 72
+  },
+  {
+   "texto": "PENICILINA",
+   "cor": "amarelo",
+   "palavra": "penicilina",
+   "antes": 0.05,
+   "ate": "problema",
+   "y": 300,
+   "tam": 110,
+   "rot": -5
+  },
+  {
+   "texto": "+10 ANOS",
+   "cor": "amarelo",
+   "palavra": "dez",
+   "antes": 0.05,
+   "ate": "quando",
+   "y": 300,
+   "tam": 120,
+   "rot": -6
+  },
+  {
+   "texto": "OXFORD, 1941",
+   "cor": "branco",
+   "palavra": "quando",
+   "antes": 0.05,
+   "ate": "que#1",
+   "y": 300,
+   "tam": 72
+  },
+  {
+   "texto": "EUA, 1943",
+   "cor": "branco",
+   "palavra": "mercado",
+   "antes": 0.05,
+   "ate": "na",
+   "y": 300,
+   "tam": 72
+  },
+  {
+   "texto": "AOS MILHARES",
+   "cor": "vermelho",
+   "palavra": "milhares",
+   "antes": 0.05,
+   "ate": "e#1",
+   "y": 300,
+   "tam": 96,
+   "rot": -5
+  }
+ ],
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ }
+}

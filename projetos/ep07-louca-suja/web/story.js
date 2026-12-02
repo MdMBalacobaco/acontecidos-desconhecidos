@@ -93,27 +93,27 @@ const camFor = (f, s) => {
   const k = (fr, pos, look, fov = 40, roll = 0, ease) => ({ f: fr, pos, look, fov, roll, ease });
   const E = s.b;
   switch (s.id) {
-    case 'H1': return camFromKeys([k(0, [0.75, 1.5, 0.3], [0.7, 1.25, -1.8], 40, -2), k(F.milhões - 2, [0.74, 1.48, 0.0], [0.7, 1.25, -1.8], 40, -1), k(F.vidas + 4, [0.72, 1.42, -0.5], [0.7, 1.25, -1.8], 38, 0, 'out'), k(E, [0.72, 1.42, -0.55], [0.7, 1.25, -1.8], 38)], f, { kicks: [[2, 0.5], [F.milhões, 0.5]] });
-    case 'H2': return camFromKeys([k(s.a, [-0.6, 1.45, 4.2], [-0.8, 1.2, -1], 44), k(F.sem0 - 2, [-0.9, 1.45, 3.8], [-1.1, 1.2, -1], 44), k(F.louca0 + 4, [-0.2, 1.4, 2.6], [0.1, 1.25, -1.5], 42, 0, 'out'), k(E, [-0.15, 1.4, 2.5], [0.15, 1.25, -1.5], 42)], f, { kicks: [[F.louca0, 0.5]] });
+    case 'H1': return camFromKeys([k(0, [0.75, 1.5, 0.3], [0.7, 1.25, -1.8], 40, -2), k(F.milhões - 2, [0.74, 1.48, 0.0], [0.7, 1.25, -1.8], 40, -1), k(F.vidas + 4, [0.72, 1.45, -0.15], [0.7, 1.3, -1.8], 38, 0, 'out'), k(E, [0.72, 1.45, -0.2], [0.7, 1.3, -1.8], 38)], f, { kicks: [[2, 0.5], [F.milhões, 0.5]] });
+    case 'H2': return camFromKeys([k(s.a, [-0.3, 1.45, 3.3], [-0.5, 1.2, -1], 44), k(F.sem0 - 2, [-1.3, 1.45, 2.9], [-1.5, 1.2, -1], 44), k(F.louca0 + 4, [-0.5, 1.4, 1.7], [0.3, 1.2, -1.8], 42, 0, 'out'), k(E, [-0.45, 1.4, 1.6], [0.35, 1.2, -1.8], 42)], f, { kicks: [[F.louca0, 0.5]] });
     case 'A1': return camFromKeys([k(s.a, [-1.4, 1.55, 2.4], [-1.5, 1.4, -1.2], 42), k(E, [-1.4, 1.5, 1.8], [-1.5, 1.35, -1.2], 40)], f, { kicks: [[F.plaquinhas, 0.3]] });
     case 'A2': return camFromKeys([k(s.a, [-0.4, 1.5, 3.4], [-0.5, 1.25, -1.2], 44), k(E, [-0.6, 1.5, 3.1], [-0.8, 1.25, -1.2], 44)], f, { kicks: [[F.largou + 2, 0.6]] });
     case 'B1': return camFromKeys([k(s.a, [-0.6, 1.5, 3.2], [-0.4, 1.3, -1.2], 44), k(F.mofado - 3, [-0.3, 1.45, 2.2], [-0.1, 1.2, -1.4], 42), k(F.mofado + 3, [-0.05, 1.3, 0.2], [-0.05, 1.05, -1.5], 38, 0, 'out'), k(E, [-0.05, 1.3, 0.15], [-0.05, 1.05, -1.5], 38)], f, { kicks: [[F.mofado, 0.8]] });
     case 'B2': return camFromKeys([k(s.a, [-1.5, 1.4, 2.6], [-2.1, 1.0, -0.8], 44), k(E, [-1.6, 1.35, 2.2], [-2.2, 1.0, -0.8], 42)], f, { kicks: [[F.fora, 0.4]] });
-    case 'B3': return camFromKeys([k(s.a, [-1.0, 1.75, 1.3], [-1.0, 1.72, -0.7], 40), k(F.perto - 2, [-1.0, 1.75, 1.05], [-1.0, 1.72, -0.7], 40), k(F.perto + 4, [-0.95, 1.73, 0.4], [-0.95, 1.72, -0.7], 36, 0, 'out'), k(E, [-0.95, 1.73, 0.38], [-0.95, 1.72, -0.7], 36)], f, { kicks: [[F.perto, 0.6]] });
+    case 'B3': return camFromKeys([k(s.a, [-1.0, 1.75, 1.3], [-1.0, 1.72, -0.7], 40), k(F.perto - 2, [-1.0, 1.75, 1.05], [-1.0, 1.72, -0.7], 40), k(F.perto + 4, [-0.98, 1.73, 0.75], [-0.98, 1.7, -0.7], 36, 0, 'out'), k(E, [-0.98, 1.73, 0.73], [-0.95, 1.72, -0.7], 36)], f, { kicks: [[F.perto, 0.6]] });
     case 'C1': case 'C2': return camFromKeys([k(s.a, [0, 1.55, 1.75], [0, 1.55, -0.6], 40), k(E, [0, 1.55, 1.45], [0, 1.55, -0.6], 40, s.id === 'C2' ? 3 : 0)], f, { kicks: [[F.morrido, 0.6], [F.matava, 0.8]] });
     case 'C3': return camFromKeys([k(s.a, [0.1, 1.6, 3.0], [0.1, 1.55, -1], 42), k(F.pen0 - 2, [0.1, 1.6, 2.7], [0.1, 1.6, -1], 42), k(F.pen0 + 4, [0.1, 1.75, 1.8], [0.1, 1.8, -1], 40, 0, 'out'), k(E, [0.1, 1.75, 1.75], [0.1, 1.8, -1], 40)], f, { kicks: [[F.pen0, 0.6]] });
-    case 'D1': return camFromKeys([k(s.a, [0.3, 1.5, 3.8], [0.3, 1.3, -1], 44), k(E, [0.3, 1.45, 3.2], [0.3, 1.25, -1], 44)], f, { kicks: [[F.fabricar, 0.5]] });
+    case 'D1': return camFromKeys([k(s.a, [0.3, 1.5, 4.4], [0.3, 1.3, -1], 44), k(E, [0.3, 1.45, 3.9], [0.3, 1.25, -1], 44)], f, { kicks: [[F.fabricar, 0.5]] });
     case 'D2': return camFromKeys([k(s.a, [-0.8, 1.45, 3.0], [-0.8, 1.3, -1], 42), k(F.dez - 2, [-0.8, 1.45, 2.7], [-0.8, 1.3, -1], 42), k(F.dez + 4, [-0.8, 1.5, 1.9], [-0.8, 1.4, -1], 40, 0, 'out'), k(E, [-0.8, 1.5, 1.85], [-0.8, 1.4, -1], 40)], f, { kicks: [[F.dez, 0.5]] });
-    case 'E1': return camFromKeys([k(s.a, [100.3, 1.6, 3.4], [100.2, 1.2, -1.4], 44), k(F.pouco - 2, [100.4, 1.55, 2.6], [100.4, 1.25, -1.2], 42), k(F.pouco + 4, [100.85, 1.5, 0.8], [100.85, 1.35, -1.0], 38, 0, 'out'), k(E, [100.85, 1.5, 0.75], [100.85, 1.35, -1.0], 38)], f, { kicks: [[F.pouco, 0.4]] });
-    case 'E2': return camFromKeys([k(s.a, [100.4, 1.55, 3.0], [100.4, 1.3, -1.2], 44), k(F.xixi0 - 2, [100.5, 1.55, 2.6], [100.5, 1.35, -1.2], 42), k(F.xixi0 + 4, [100.9, 1.45, 1.0], [100.95, 1.3, -0.6], 38, 2, 'out'), k(E, [100.9, 1.45, 0.95], [100.95, 1.3, -0.6], 38, 2)], f, { kicks: [[F.xixi0, 0.7]] });
-    case 'F1': return camFromKeys([k(s.a, [100.9, 1.75, 1.8], [100.9, 1.65, -0.6], 40), k(E, [100.9, 1.72, 1.2], [100.9, 1.65, -0.6], 38)], f, { kicks: [[F.sério, 0.6]] });
+    case 'E1': return camFromKeys([k(s.a, [100.35, 1.55, 2.6], [100.3, 1.15, -1.4], 44), k(F.pouco - 2, [100.4, 1.5, 2.2], [100.4, 1.2, -1.2], 42), k(F.pouco + 4, [100.75, 1.4, 0.9], [100.75, 1.3, -0.6], 38, 0, 'out'), k(E, [100.75, 1.4, 0.85], [100.75, 1.3, -0.6], 38)], f, { kicks: [[F.pouco, 0.4]] });
+    case 'E2': return camFromKeys([k(s.a, [100.4, 1.55, 3.0], [100.4, 1.3, -1.2], 44), k(F.xixi0 - 2, [100.5, 1.55, 2.6], [100.5, 1.35, -1.2], 42), k(F.xixi0 + 4, [101.0, 1.45, 1.4], [101.05, 1.35, -0.6], 38, 2, 'out'), k(E, [101.0, 1.45, 1.35], [101.05, 1.35, -0.6], 38, 2)], f, { kicks: [[F.xixi0, 0.7]] });
+    case 'F1': return camFromKeys([k(s.a, [101.05, 1.6, 2.0], [101.05, 1.5, -0.6], 40), k(E, [101.05, 1.58, 1.6], [101.05, 1.5, -0.6], 38)], f, { kicks: [[F.sério, 0.6]] });
     case 'F2': { const x = -118 + 14 * seg(f, s.a, s.b); return camFromKeys([k(s.a, [-118.6, 1.0, 3.6], [-118, 1.0, 0], 44), k(E, [-104.8, 1.0, 3.4], [-104, 1.05, 0], 44)], f, { kicks: [[F.bicicleta, 0.5]] }); }
-    case 'G1': return camFromKeys([k(s.a, [198.4, 1.55, 4.2], [199, 1.3, -1], 46), k(E, [199.2, 1.5, 3.5], [199.6, 1.3, -1], 44)], f, { kicks: [[F.mercado, 0.4]] });
-    case 'G2': return camFromKeys([k(s.a, [200, 1.8, 3.4], [200, 1.85, -0.5], 42), k(F.podre - 2, [200, 1.85, 2.9], [200, 1.95, -0.5], 42), k(F.podre + 4, [200, 2.0, 1.9], [200, 2.1, -0.5], 38, 0, 'out'), k(E, [200, 2.0, 1.85], [200, 2.1, -0.5], 38)], f, { kicks: [[F.melão, 0.4], [F.podre, 0.6]] });
+    case 'G1': return camFromKeys([k(s.a, [198.7, 1.5, 3.4], [199, 1.3, -1], 44), k(E, [199.4, 1.48, 2.9], [199.6, 1.3, -1], 42)], f, { kicks: [[F.mercado, 0.4]] });
+    case 'G2': return camFromKeys([k(s.a, [200, 1.6, 3.6], [200, 1.55, -0.5], 42), k(F.podre - 2, [200, 1.62, 3.1], [200, 1.6, -0.5], 42), k(F.podre + 4, [200, 1.75, 2.4], [200, 1.72, -0.5], 40, 0, 'out'), k(E, [200, 1.75, 2.35], [200, 1.72, -0.5], 40)], f, { kicks: [[F.melão, 0.4], [F.podre, 0.6]] });
     case 'W1': return camFromKeys([k(s.a, [-200.6, 1.55, 4.6], [-200.8, 1.4, -1], 46), k(E, [-200.9, 1.5, 3.8], [-201.1, 1.4, -1], 44)], f, { kicks: [[F.soldados, 0.4], [F.milhares, 0.5]] });
-    case 'N1': return camFromKeys([k(s.a, [300, 1.75, 4.4], [300, 1.6, -1], 44), k(F.nobel - 2, [300, 1.75, 3.9], [300, 1.65, -1], 44), k(F.nobel + 4, [300, 1.85, 2.7], [300, 1.8, -1], 40, 0, 'out'), k(E, [300, 1.85, 2.65], [300, 1.8, -1], 40)], f, { kicks: [[F.nobel, 0.7]] });
+    case 'N1': return camFromKeys([k(s.a, [300, 1.75, 3.7], [300, 1.65, -1], 44), k(F.nobel - 2, [300, 1.75, 3.3], [300, 1.7, -1], 44), k(F.nobel + 4, [300, 1.85, 2.7], [300, 1.8, -1], 40, 0, 'out'), k(E, [300, 1.85, 2.65], [300, 1.8, -1], 40)], f, { kicks: [[F.nobel, 0.7]] });
     case 'K1': return camFromKeys([k(s.a, [0.45, 1.5, 2.8], [0.35, 1.3, -1.4], 44), k(F.louca2 - 2, [0.5, 1.48, 2.3], [0.45, 1.25, -1.5], 42), k(F.louca2 + 4, [0.7, 1.38, 0.3], [0.7, 1.2, -1.8], 38, 0, 'out'), k(E, [0.7, 1.38, 0.25], [0.7, 1.2, -1.8], 38)], f, { kicks: [[F.louca2, 0.6]] });
-    default: return camFromKeys([k(s.a, [0.75, 1.5, 0.3], [0.7, 1.25, -1.8], 40, -2), k(F.coisa - 3, [0.73, 1.45, -0.3], [0.7, 1.25, -1.8], 38, -1), k(F.coisa + 4, [0.72, 1.38, -0.75], [0.7, 1.25, -1.8], 36, 0, 'out'), k(FRAMES + 5, [0.72, 1.38, -0.78], [0.7, 1.25, -1.8], 36)], f, { kicks: [[F.coisa, 0.4]] });
+    default: return camFromKeys([k(s.a, [0.75, 1.5, 0.3], [0.7, 1.25, -1.8], 40, -2), k(F.coisa - 3, [0.73, 1.47, 0.05], [0.7, 1.3, -1.8], 38, -1), k(F.coisa + 4, [0.72, 1.45, -0.2], [0.7, 1.32, -1.8], 37, 0, 'out'), k(FRAMES + 5, [0.72, 1.45, -0.22], [0.7, 1.32, -1.8], 37)], f, { kicks: [[F.coisa, 0.4]] });
   }
 };
 
@@ -128,7 +128,7 @@ export const frame = (f) => {
   const c = camFor(f, s);
   camera.position.set(...c.pos); camera.fov = c.fov; camera.up.set(0, 1, 0); camera.lookAt(...c.look); camera.rotateZ(THREE.MathUtils.degToRad(c.roll)); camera.updateProjectionMatrix();
   post.cInf = DOF[id] ?? 6; post.focus = Math.hypot(c.pos[0] - c.look[0], c.pos[1] - c.look[1], c.pos[2] - c.look[2]);
-  post.flash = id === 'N1' && f >= F.nobel - 1 && f < F.nobel + 6 ? 0.5 * (1 - (f - F.nobel + 1) / 7) : 0;
+  post.flash = id === 'N1' && f >= F.nobel - 1 && f < F.nobel + 6 ? 0.3 * (1 - (f - F.nobel + 1) / 7) : 0;
   post.vignette = id === 'N1' ? 0.34 : 0.22;
   beginCards(); cast(f, s, t); endCards();
 };
@@ -157,9 +157,9 @@ const cast = (f, s, t) => {
   if (id === 'A2') { const drop = smooth(seg(f, F.largou - 3, F.largou + 5)), p = smooth(seg(f, F.mesa - 6, s.b)), wl = walkLegs(t, 2.0, 0.35);
     card('fle', K.FLEMING_BEACH, lerp(-0.4, -2.6, p), -0.6, alive(f, 3, { expr: p > 0 ? 'grin' : 'smile', prop: drop < 0.5 ? { kind: 'petri', side: 1 } : { kind: 'suitcase', side: -1 }, arms: [{ a: 8, e: 6 }, { a: lerp(30, 70, drop), e: lerp(110, 20, drop), front: true }], ...(p > 0 ? wl : {}) }), { y: p > 0 ? wl.bob : 0 }); }
   // ---------- B1: voltou das férias… mofado ----------
-  if (id === 'B1') { const m = f >= F.mofado - 3, wl = walkLegs(t, 1.7, 0.3), p = smooth(seg(f, s.a, s.a + 30));
-    card('fle', TAN, lerp(-2.4, -0.9, p), -0.6, alive(f, 3, { expr: m ? 'disgust' : 'grin', prop: { kind: 'suitcase', side: -1 }, arms: [{ a: 8, e: 6 }, m ? { a: 40, e: 60 } : { a: 20, e: 10 }], look: m ? 0.8 : 0, ...(p < 1 ? wl : {}) }), { y: p < 1 ? wl.bob : 0, res: 'mid' });
-    const g = spring(seg(f, F.mofado - 3, F.mofado + 10), 9, 4); if (f >= F.mofado - 4) moldFx('pl', -0.05, 1.04, -1.5, 0.16 * Math.max(0.05, g), f, { mood: 'malicia', k: 1 }); }
+  if (id === 'B1') { const m = f >= F.mofado - 3, wl = walkLegs(t, 1.7, 0.3), p = smooth(seg(f, s.a, s.a + 20));
+    card('fle', TAN, lerp(-1.3, -0.9, p), -0.6, alive(f, 3, { expr: m ? 'disgust' : 'grin', prop: { kind: 'suitcase', side: -1 }, arms: [{ a: 8, e: 6 }, m ? { a: 40, e: 60 } : { a: 20, e: 10 }], look: m ? 0.8 : 0, ...(p < 1 ? wl : {}) }), { y: p < 1 ? wl.bob : 0, res: 'mid' });
+    const g = spring(seg(f, F.mofado - 3, F.mofado + 10), 9, 4); if (f >= F.mofado - 4) moldFx('pl', -0.05, 1.06, -1.5, 0.22 * Math.max(0.05, g), f, { mood: 'malicia', k: 1 }); }
   // ---------- B2: qualquer um jogaria fora ----------
   if (id === 'B2') { const tr = smooth(seg(f, s.a, F.fora)), stop = f >= F.fora + 4;
     card('fle', TAN, -1.75, -0.6, alive(f, 3, { expr: stop ? 'think' : 'disgust', prop: { kind: 'petri', side: -1 }, arms: [{ a: lerp(30, 70, tr) * (stop ? 0.6 : 1), e: 20 }, { a: 8, e: 6 }], look: stop ? -0.4 : -0.7 }), { res: 'hi' }); }
@@ -175,8 +175,8 @@ const cast = (f, s, t) => {
   // ---------- D1: ninguém conseguia fabricar ----------
   if (id === 'D1') { const sh = f >= F.fabricar - 3 ? Math.sin(t * 22) : 0;
     fx('flask', 0.3, 1.45, -1.2, 0.55, 'flask', (p) => flaskDrop(p, 0), 0.06 * sh);
-    card('fle', K.FLEMING, -0.75, -0.7, alive(f, 3, { expr: 'squint', arms: [{ a: 8, e: 6 }, { a: 25, e: 110, front: true }], look: 0.5 }), { res: 'hi' });
-    card('lb0', K.LABMATE(0), 1.35, -0.85, alive(f, 4, { expr: f >= F.fabricar ? 'pained' : 'think', arms: [{ a: 30, e: 120, front: true }, { a: 30, e: 120, front: true }], look: -0.5 }), { res: 'mid' }); }
+    card('fle', K.FLEMING, -0.4, -0.7, alive(f, 3, { expr: 'squint', arms: [{ a: 8, e: 6 }, { a: 25, e: 110, front: true }], look: 0.5 }), { res: 'hi' });
+    card('lb0', K.LABMATE(0), 1.0, -0.85, alive(f, 4, { expr: f >= F.fabricar ? 'pained' : 'think', arms: [{ a: 30, e: 120, front: true }, { a: 30, e: 120, front: true }], look: -0.5 }), { res: 'mid' }); }
   // ---------- D2: mais de dez anos ----------
   if (id === 'D2') { const yrs = clamp(seg(f, s.a + 3, F.anos + 2));
     card('fle', K.FLEMING, -0.8, -0.7, alive(f, 3, { expr: f >= F.dez ? 'snore' : 'tired', arms: [{ a: 25, e: 110, front: true }, { a: 25, e: 110, front: true }], headTilt: f >= F.dez ? 10 : 0 }));
@@ -186,11 +186,13 @@ const cast = (f, s, t) => {
   // ---------- E1 / E2 / F1: o primeiro paciente ----------
   if (id === 'E1' || id === 'E2' || id === 'F1') {
     const xx = id === 'E2' && f >= F.xixi0 - 3, e1 = id === 'E1';
-    card('pat', K.PATIENT, 99.6, -1.55, alive(f, 7, { expr: e1 ? (f >= F.pouco ? 'nervous' : 'hopeful') : xx ? 'embarrassed' : 'sheepish', arms: [{ a: 8, e: 6 }, { a: 8, e: 6 }] }), { y: 0.42, res: 'mid' });
-    card('nur', K.NURSE(0), 100.9, -0.6, alive(f, 8, e1 ? { expr: f >= F.pouco ? 'squint' : 'smile', prop: { kind: 'syringe', side: 1, ang: 0 }, arms: [{ a: 8, e: 6 }, { a: 30, e: 120, front: true }], look: -0.3 }
-      : id === 'F1' ? { expr: 'deadpan', prop: { kind: 'jar', side: 1 }, arms: [{ a: 8, e: 6 }, { a: 30, e: 120, front: true }], look: 0, headTilt: 0 }
-      : { expr: xx ? 'disgust' : 'smile', prop: { kind: 'jar', side: 1 }, arms: [{ a: 8, e: 6 }, { a: 30, e: 120, front: true }], look: xx ? 0.6 : -0.3 }));
-    if (e1) card('doc', K.LABMATE(1), 99.0, -0.4, alive(f, 9, { expr: f >= F.pouco ? 'think' : 'neutral', prop: { kind: 'magnifier', side: 1, ang: 30 }, arms: [{ a: 8, e: 6 }, { a: 40, e: 90, front: true }], look: 0.5 }), { res: 'mid' }); }
+    card('pat', K.PATIENT, 99.8, -1.55, alive(f, 7, { expr: e1 ? (f >= F.pouco ? 'nervous' : 'hopeful') : xx ? 'embarrassed' : 'sheepish', arms: [{ a: 8, e: 6 }, { a: 8, e: 6 }] }), { y: 0.42, res: 'mid' });
+    card('nur', K.NURSE(0), 100.75, -0.6, alive(f, 8, e1 ? { expr: f >= F.pouco ? 'squint' : 'smile', prop: { kind: 'syringe', side: 1, ang: 0 }, arms: [{ a: 8, e: 6 }, { a: 30, e: 120, front: true }], look: -0.3 }
+      : id === 'F1' ? { expr: 'deadpan', arms: [{ a: 8, e: 6 }, { a: 50, e: 80, front: true }], look: 0, headTilt: 0 }
+      : { expr: xx ? 'disgust' : 'smile', arms: [{ a: 8, e: 6 }, { a: 50, e: 80, front: true }], look: xx ? 0.6 : -0.3 }));
+    if (e1 && f >= F.pouco - 3) { const g = spring(seg(f, F.pouco - 3, F.pouco + 8), 8, 4); fx('dose', 100.62, 1.2, -0.1, 0.12 * g, 'dose', (p) => flaskDrop(p, 0)); }
+    if (!e1) { const g = id === 'F1' ? 1 : spring(seg(f, F.xixi0 - 4, F.xixi0 + 8), 8, 4); fx('jar', 101.2, 1.3 + 0.03 * Math.sin(t * 4), -0.15, 0.3 * Math.max(0.05, g), `jar|${id === 'F1' ? 'deadpan' : 'grin'}|${q(t, 8)}`, (p) => jarFace(p, { mood: id === 'F1' ? 'deadpan' : 'grin', t: q(t, 8) })); }
+    if (false) card('doc', K.LABMATE(1), 99.0, -0.4, alive(f, 9, { expr: f >= F.pouco ? 'think' : 'neutral', prop: { kind: 'magnifier', side: 1, ang: 30 }, arms: [{ a: 8, e: 6 }, { a: 40, e: 90, front: true }], look: 0.5 }), { res: 'mid' }); }
   // ---------- F2: o xixi de bicicleta ----------
   if (id === 'F2') { const x = lerp(-118, -104, seg(f, s.a, s.b)); fx('bike', x, 0.95, 0.3, 0.75, `bike|${q(t, 15)}`, (p) => bikeJar(p, q(t, 15)), 0.03 * Math.sin(t * 14)); }
   // ---------- G1 / G2: o melão do mercado ----------
@@ -199,7 +201,7 @@ const cast = (f, s, t) => {
     card('ven', K.VENDOR, 201.0, -1.0, alive(f, 12, { expr: 'smile', arms: [{ a: 8, e: 6 }, { a: 60, e: 40 }], look: -0.4 }), { res: 'mid' }); }
   if (id === 'G2') { const up = spring(seg(f, s.a, s.a + 16), 8, 4), gl = smooth(seg(f, F.melão - 4, F.melão + 6));
     card('mary', K.MARY, 200, -0.6, alive(f, 11, { expr: f >= F.podre - 2 ? 'eureka' : 'amazed', arms: [{ a: 150 * up, e: 15 }, { a: 150 * up, e: 15 }] }));
-    fx('melon', 200, 2.55 + 0.05 * Math.sin(t * 3), -0.55, 0.62, `mel|${q(t, 8)}|${q(gl, 10)}|${f >= F.rem3 - 4 ? 'proud' : f >= F.podre - 2 ? 'malicia' : 'grin'}`, (p) => melon(p, { t: q(t, 8), glow: gl, mood: f >= F.rem3 - 4 ? 'proud' : f >= F.podre - 2 ? 'malicia' : 'grin' })); }
+    fx('melon', 200.15, 2.2 + 0.05 * Math.sin(t * 3), -0.55, 0.62, `mel|${q(t, 8)}|${q(gl, 10)}|${f >= F.rem3 - 4 ? 'proud' : f >= F.podre - 2 ? 'malicia' : 'grin'}`, (p) => melon(p, { t: q(t, 8), glow: gl, mood: f >= F.rem3 - 4 ? 'proud' : f >= F.podre - 2 ? 'malicia' : 'grin' })); }
   // ---------- W1: Segunda Guerra, soldados aos milhares ----------
   if (id === 'W1') { const ch = f >= F.milhares - 4;
     for (let i = 0; i < 3; i++) card('gi' + i, K.GI(i), -201.9 + i * 0.95, -0.8 + 0.35 * (i % 2), alive(f, 20 + i, { expr: ch ? 'relief_open' : i === 1 ? 'pained' : 'grin', arms: ch ? [{ a: 150, e: 10 }, { a: 150, e: 10 }] : [{ a: 8, e: 6 }, { a: 8, e: 6 }] }), { y: ch ? 0.12 * Math.abs(Math.sin(t * 9 + i)) : 0, res: i === 1 ? 'hi' : 'mid' });
@@ -207,10 +209,10 @@ const cast = (f, s, t) => {
   // ---------- N1: o prêmio Nobel ----------
   if (id === 'N1') { const up = spring(seg(f, F.nobel - 4, F.nobel + 10), 8, 4), div = f >= F.dividiu - 2;
     card('fle', K.FLEMING_TUX, 300, -0.9, alive(f, 3, { expr: f >= F.nobel - 4 ? 'proud' : 'smile', prop: { kind: 'medal', side: 1 }, arms: [{ a: 8, e: 6 }, { a: 40 + 110 * up, e: 20 }] }));
-    card('flo', K.TUX(0), 298.95, -1.25, alive(f, 4, { expr: div ? 'grin' : 'smile', arms: [{ a: 8, e: 6 }, { a: div ? 60 : 8, e: div ? 50 : 6, front: true }], look: 0.6 }), { res: 'mid' });
-    card('cha', K.TUX(1), 301.05, -1.25, alive(f, 5, { expr: div ? 'grin' : 'smile', arms: [{ a: div ? 60 : 8, e: div ? 50 : 6, front: true }, { a: 8, e: 6 }], look: -0.6 }), { res: 'mid' });
+    card('flo', K.TUX(0), 299.2, -1.25, alive(f, 4, { expr: div ? 'grin' : 'smile', arms: [{ a: 8, e: 6 }, { a: div ? 60 : 8, e: div ? 50 : 6, front: true }], look: 0.6 }), { res: 'mid' });
+    card('cha', K.TUX(1), 300.8, -1.25, alive(f, 5, { expr: div ? 'grin' : 'smile', arms: [{ a: div ? 60 : 8, e: div ? 50 : 6, front: true }, { a: 8, e: 6 }], look: -0.6 }), { res: 'mid' });
     if (f >= F.nobel - 2) { const k = seg(f, F.nobel - 2, F.nobel + 14); fx('spk', 300.45, 2.6, -0.8, 0.45, `spk|${q(k, 12)}`, (p) => sparkleFx(p, k)); } }
   // ---------- K1: tudo porque não lavou a louça ----------
-  if (id === 'K1') { card('fle', K.FLEMING, -0.55, -0.75, alive(f, 3, { expr: f >= F.lavou - 2 ? 'sheepish' : 'proud', arms: [{ a: 8, e: 6 }, { a: 70, e: 20 }], look: 0.6 }), { res: 'hi' });
+  if (id === 'K1') { card('fle', K.FLEMING, -0.15, -0.75, alive(f, 3, { expr: f >= F.lavou - 2 ? 'sheepish' : 'proud', arms: [{ a: 8, e: 6 }, { a: 70, e: 20 }], look: 0.6 }), { res: 'hi' });
     pileMolds(f, { mood: f >= F.louca2 - 2 ? 'wink' : 'proud', halo: true }); }
 };
