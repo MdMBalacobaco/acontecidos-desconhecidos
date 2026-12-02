@@ -1,0 +1,361 @@
+{
+ "phrases": [
+  {
+   "text": "O remédio que salvou milhões de vidas nasceu porque um cientista saiu de férias sem lavar a louça.",
+   "start": 0.16,
+   "end": 5.76,
+   "f0": 5,
+   "f1": 173,
+   "stop": "."
+  },
+  {
+   "text": "Ele cultivava bactérias em plaquinhas de vidro.",
+   "start": 5.76,
+   "end": 7.84,
+   "f0": 173,
+   "f1": 235,
+   "stop": "."
+  },
+  {
+   "text": "E largou tudo em cima da mesa.",
+   "start": 7.84,
+   "end": 9.28,
+   "f0": 235,
+   "f1": 278,
+   "stop": "."
+  },
+  {
+   "text": "Voltou das férias…",
+   "start": 9.28,
+   "end": 10.32,
+   "f0": 278,
+   "f1": 310,
+   "stop": "."
+  },
+  {
+   "text": "e uma plaquinha tinha mofado.",
+   "start": 10.32,
+   "end": 11.84,
+   "f0": 310,
+   "f1": 355,
+   "stop": "."
+  },
+  {
+   "text": "Qualquer um jogaria fora.",
+   "start": 11.84,
+   "end": 13.12,
+   "f0": 355,
+   "f1": 394,
+   "stop": "."
+  },
+  {
+   "text": "Ele olhou de perto.",
+   "start": 13.12,
+   "end": 14.24,
+   "f0": 394,
+   "f1": 427,
+   "stop": "."
+  },
+  {
+   "text": "Em volta do mofo,",
+   "start": 14.24,
+   "end": 15.28,
+   "f0": 427,
+   "f1": 458,
+   "stop": ","
+  },
+  {
+   "text": "as bactérias tinham morrido.",
+   "start": 15.28,
+   "end": 16.64,
+   "f0": 458,
+   "f1": 499,
+   "stop": "."
+  },
+  {
+   "text": "O mofo matava bactéria.",
+   "start": 16.64,
+   "end": 18.24,
+   "f0": 499,
+   "f1": 547,
+   "stop": "."
+  },
+  {
+   "text": "Ele chamou aquilo de penicilina.",
+   "start": 18.24,
+   "end": 20.32,
+   "f0": 547,
+   "f1": 610,
+   "stop": "."
+  },
+  {
+   "text": "Problema:",
+   "start": 20.32,
+   "end": 20.96,
+   "f0": 610,
+   "f1": 629,
+   "stop": ","
+  },
+  {
+   "text": "ninguém conseguia fabricar o remédio.",
+   "start": 20.96,
+   "end": 22.72,
+   "f0": 629,
+   "f1": 682,
+   "stop": "."
+  },
+  {
+   "text": "Passaram mais de dez anos.",
+   "start": 22.88,
+   "end": 24.56,
+   "f0": 686,
+   "f1": 737,
+   "stop": "."
+  },
+  {
+   "text": "Quando testaram no primeiro paciente,",
+   "start": 24.56,
+   "end": 26.4,
+   "f0": 737,
+   "f1": 792,
+   "stop": ","
+  },
+  {
+   "text": "tinha tão pouco remédio…",
+   "start": 26.4,
+   "end": 27.76,
+   "f0": 792,
+   "f1": 833,
+   "stop": "."
+  },
+  {
+   "text": "que tiravam a penicilina do xixi dele pra usar de novo.",
+   "start": 27.76,
+   "end": 30.88,
+   "f0": 833,
+   "f1": 926,
+   "stop": "."
+  },
+  {
+   "text": "É sério.",
+   "start": 30.88,
+   "end": 31.6,
+   "f0": 926,
+   "f1": 948,
+   "stop": "."
+  },
+  {
+   "text": "O xixi ia de bicicleta pro laboratório.",
+   "start": 31.6,
+   "end": 34.0,
+   "f0": 948,
+   "f1": 1020,
+   "stop": "."
+  },
+  {
+   "text": "Aí a solução apareceu num mercado:",
+   "start": 34.0,
+   "end": 35.84,
+   "f0": 1020,
+   "f1": 1075,
+   "stop": ","
+  },
+  {
+   "text": "um melão podre,",
+   "start": 35.84,
+   "end": 36.88,
+   "f0": 1075,
+   "f1": 1106,
+   "stop": ","
+  },
+  {
+   "text": "com um mofo que fazia muito mais remédio.",
+   "start": 36.88,
+   "end": 39.04,
+   "f0": 1106,
+   "f1": 1171,
+   "stop": "."
+  },
+  {
+   "text": "Na Segunda Guerra,",
+   "start": 39.04,
+   "end": 39.84,
+   "f0": 1171,
+   "f1": 1195,
+   "stop": ","
+  },
+  {
+   "text": "a penicilina já salvava soldados aos milhares.",
+   "start": 39.84,
+   "end": 42.48,
+   "f0": 1195,
+   "f1": 1274,
+   "stop": "."
+  },
+  {
+   "text": "E o cientista dividiu um prêmio Nobel.",
+   "start": 42.48,
+   "end": 44.4,
+   "f0": 1274,
+   "f1": 1332,
+   "stop": "."
+  },
+  {
+   "text": "Tudo porque não lavou a louça.",
+   "start": 44.4,
+   "end": 46.14,
+   "f0": 1332,
+   "f1": 1384,
+   "stop": "."
+  },
+  {
+   "text": "Manda pro amigo que deixa a louça na pia…",
+   "start": 46.14,
+   "end": 47.9,
+   "f0": 1384,
+   "f1": 1437,
+   "stop": "."
+  },
+  {
+   "text": "vai que ele tá descobrindo alguma coisa.",
+   "start": 47.9,
+   "end": 49.883,
+   "f0": 1437,
+   "f1": 1496,
+   "stop": "."
+  }
+ ],
+ "duration": 49.883,
+ "frames": 1496,
+ "method": "asr",
+ "silences": [
+  [
+   3.9,
+   4.02
+  ],
+  [
+   4.4,
+   4.52
+  ],
+  [
+   5.5,
+   5.81
+  ],
+  [
+   7.73,
+   8.03
+  ],
+  [
+   9.06,
+   9.36
+  ],
+  [
+   10.19,
+   10.45
+  ],
+  [
+   11.59,
+   11.89
+  ],
+  [
+   12.85,
+   13.15
+  ],
+  [
+   13.93,
+   14.24
+  ],
+  [
+   15.18,
+   15.34
+  ],
+  [
+   16.38,
+   16.68
+  ],
+  [
+   17.29,
+   17.41
+  ],
+  [
+   18.05,
+   18.35
+  ],
+  [
+   19.12,
+   19.26
+  ],
+  [
+   19.97,
+   20.28
+  ],
+  [
+   20.68,
+   20.98
+  ],
+  [
+   22.58,
+   22.88
+  ],
+  [
+   24.41,
+   24.71
+  ],
+  [
+   26.13,
+   26.39
+  ],
+  [
+   26.6,
+   26.81
+  ],
+  [
+   27.59,
+   27.9
+  ],
+  [
+   30.65,
+   30.96
+  ],
+  [
+   31.51,
+   31.79
+  ],
+  [
+   33.82,
+   34.12
+  ],
+  [
+   35.61,
+   35.91
+  ],
+  [
+   36.69,
+   37.01
+  ],
+  [
+   38.81,
+   39.11
+  ],
+  [
+   39.84,
+   40.03
+  ],
+  [
+   42.35,
+   42.65
+  ],
+  [
+   44.24,
+   44.54
+  ],
+  [
+   45.93,
+   46.23
+  ],
+  [
+   47.65,
+   47.96
+  ]
+ ]
+}

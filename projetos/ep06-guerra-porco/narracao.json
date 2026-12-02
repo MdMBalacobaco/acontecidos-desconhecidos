@@ -1,0 +1,8 @@
+{
+ "voz": "Orus",
+ "modelos": ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview"],
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Voz grave de quem conta um caso absurdo para um amigo, segurando o riso. Primeira frase com espanto debochado, como manchete épica, batendo forte em 'guerra' e 'porco'. Pausa curta e seca antes de 'No porco.', dito com cara de quem não acredita. Escalada crescente e cada vez mais exagerada em 'soldados', 'navios de guerra', 'mais canhões' e 'todo mundo apontando pra todo mundo'. Voz grave e solene, imitando o almirante inglês, em 'não vou botar duas nações numa guerra por causa de um porco'. Pausa curta antes de 'por doze anos'. Tom de festa em 'Com festa, visita e jantar juntos'. Final seco e deadpan em 'A única vítima da guerra foi o porco', e deboche leve no último pedido",
+ "tempo": 1.1,
+ "cauda": 0.25,
+ "pausa_max": 0.3
+}

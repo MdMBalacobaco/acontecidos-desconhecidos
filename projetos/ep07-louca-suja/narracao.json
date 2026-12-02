@@ -1,0 +1,8 @@
+{
+ "voz": "Orus",
+ "modelos": ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview"],
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Voz grave de quem conta um caso inacreditável para um amigo, segurando o riso. Primeira frase com espanto debochado, batendo forte em 'milhões de vidas' e esticando, maroto, 'sem lavar a louça'. Suspense curto antes de 'e uma plaquinha tinha mofado'. Seco e sério em 'as bactérias tinham morrido' e nos números. Nojo divertido na voz em 'do xixi dele'. 'É sério.' dito seco, quase rindo, e 'de bicicleta' com riso contido. Tom de milagre em 'um melão podre'. Orgulho em 'prêmio Nobel'. Pausa curta antes de 'Tudo porque não lavou a louça', dito com deboche, e deboche leve no último pedido",
+ "tempo": 1.1,
+ "cauda": 0.25,
+ "pausa_max": 0.3
+}

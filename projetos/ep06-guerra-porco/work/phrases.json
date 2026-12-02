@@ -1,0 +1,357 @@
+{
+ "phrases": [
+  {
+   "text": "Dois impérios quase entraram em guerra…",
+   "start": 0.16,
+   "end": 2.32,
+   "f0": 5,
+   "f1": 70,
+   "stop": "."
+  },
+  {
+   "text": "porque um porco comeu as batatas do vizinho.",
+   "start": 2.32,
+   "end": 4.48,
+   "f0": 70,
+   "f1": 134,
+   "stop": "."
+  },
+  {
+   "text": "Numa ilha que americanos e ingleses diziam ser deles.",
+   "start": 4.48,
+   "end": 6.96,
+   "f0": 134,
+   "f1": 209,
+   "stop": "."
+  },
+  {
+   "text": "O fazendeiro americano pegou o porco no flagra,",
+   "start": 6.96,
+   "end": 9.2,
+   "f0": 209,
+   "f1": 276,
+   "stop": ","
+  },
+  {
+   "text": "na horta,",
+   "start": 9.2,
+   "end": 9.84,
+   "f0": 276,
+   "f1": 295,
+   "stop": ","
+  },
+  {
+   "text": "comendo as batatas dele.",
+   "start": 9.84,
+   "end": 10.96,
+   "f0": 295,
+   "f1": 329,
+   "stop": "."
+  },
+  {
+   "text": "E atirou.",
+   "start": 10.96,
+   "end": 11.76,
+   "f0": 329,
+   "f1": 353,
+   "stop": "."
+  },
+  {
+   "text": "No porco.",
+   "start": 11.76,
+   "end": 12.32,
+   "f0": 353,
+   "f1": 370,
+   "stop": "."
+  },
+  {
+   "text": "O dono do porco era da companhia inglesa.",
+   "start": 12.32,
+   "end": 14.24,
+   "f0": 370,
+   "f1": 427,
+   "stop": "."
+  },
+  {
+   "text": "O fazendeiro ofereceu dez dólares.",
+   "start": 14.24,
+   "end": 16.0,
+   "f0": 427,
+   "f1": 480,
+   "stop": "."
+  },
+  {
+   "text": "O inglês pediu cem.",
+   "start": 16.0,
+   "end": 17.12,
+   "f0": 480,
+   "f1": 514,
+   "stop": "."
+  },
+  {
+   "text": "Os ingleses ameaçaram prender o fazendeiro.",
+   "start": 17.12,
+   "end": 19.12,
+   "f0": 514,
+   "f1": 574,
+   "stop": "."
+  },
+  {
+   "text": "Os americanos mandaram soldados.",
+   "start": 19.12,
+   "end": 20.64,
+   "f0": 574,
+   "f1": 619,
+   "stop": "."
+  },
+  {
+   "text": "Os ingleses mandaram navios de guerra.",
+   "start": 20.64,
+   "end": 22.41,
+   "f0": 619,
+   "f1": 672,
+   "stop": "."
+  },
+  {
+   "text": "Chegaram mais soldados…",
+   "start": 22.49,
+   "end": 23.61,
+   "f0": 675,
+   "f1": 708,
+   "stop": "."
+  },
+  {
+   "text": "mais canhões…",
+   "start": 23.61,
+   "end": 24.49,
+   "f0": 708,
+   "f1": 735,
+   "stop": "."
+  },
+  {
+   "text": "e todo mundo apontando pra todo mundo.",
+   "start": 24.49,
+   "end": 26.09,
+   "f0": 735,
+   "f1": 783,
+   "stop": "."
+  },
+  {
+   "text": "Aí o almirante inglês olhou aquilo e disse:",
+   "start": 26.09,
+   "end": 28.09,
+   "f0": 783,
+   "f1": 843,
+   "stop": ","
+  },
+  {
+   "text": "não vou botar duas nações numa guerra por causa de um porco.",
+   "start": 28.09,
+   "end": 30.57,
+   "f0": 843,
+   "f1": 917,
+   "stop": "."
+  },
+  {
+   "text": "Ninguém atirou.",
+   "start": 30.57,
+   "end": 31.37,
+   "f0": 917,
+   "f1": 941,
+   "stop": "."
+  },
+  {
+   "text": "Os dois exércitos ficaram na ilha…",
+   "start": 31.37,
+   "end": 33.13,
+   "f0": 941,
+   "f1": 994,
+   "stop": "."
+  },
+  {
+   "text": "por doze anos.",
+   "start": 33.13,
+   "end": 33.93,
+   "f0": 994,
+   "f1": 1018,
+   "stop": "."
+  },
+  {
+   "text": "Com festa,",
+   "start": 33.93,
+   "end": 34.73,
+   "f0": 1018,
+   "f1": 1042,
+   "stop": ","
+  },
+  {
+   "text": "visita e jantar juntos.",
+   "start": 34.73,
+   "end": 36.01,
+   "f0": 1042,
+   "f1": 1080,
+   "stop": "."
+  },
+  {
+   "text": "No fim,",
+   "start": 36.01,
+   "end": 36.33,
+   "f0": 1080,
+   "f1": 1090,
+   "stop": ","
+  },
+  {
+   "text": "o imperador da Alemanha foi o juiz.",
+   "start": 36.33,
+   "end": 37.93,
+   "f0": 1090,
+   "f1": 1138,
+   "stop": "."
+  },
+  {
+   "text": "E deu a ilha pros americanos.",
+   "start": 37.93,
+   "end": 39.29,
+   "f0": 1138,
+   "f1": 1179,
+   "stop": "."
+  },
+  {
+   "text": "A única vítima da guerra foi o porco.",
+   "start": 39.29,
+   "end": 40.97,
+   "f0": 1179,
+   "f1": 1229,
+   "stop": "."
+  },
+  {
+   "text": "Manda pro amigo que vive comendo as batatas do vizinho.",
+   "start": 40.97,
+   "end": 43.414,
+   "f0": 1229,
+   "f1": 1302,
+   "stop": "."
+  }
+ ],
+ "duration": 43.414,
+ "frames": 1302,
+ "method": "asr",
+ "silences": [
+  [
+   2.06,
+   2.36
+  ],
+  [
+   2.63,
+   2.75
+  ],
+  [
+   4.14,
+   4.5
+  ],
+  [
+   6.86,
+   7.17
+  ],
+  [
+   9.09,
+   9.23
+  ],
+  [
+   9.72,
+   9.86
+  ],
+  [
+   10.79,
+   11.09
+  ],
+  [
+   11.46,
+   11.76
+  ],
+  [
+   12.13,
+   12.43
+  ],
+  [
+   14.05,
+   14.38
+  ],
+  [
+   15.9,
+   16.2
+  ],
+  [
+   16.88,
+   17.2
+  ],
+  [
+   18.76,
+   19.07
+  ],
+  [
+   20.46,
+   20.76
+  ],
+  [
+   22.25,
+   22.55
+  ],
+  [
+   23.47,
+   23.72
+  ],
+  [
+   24.34,
+   24.64
+  ],
+  [
+   25.93,
+   26.28
+  ],
+  [
+   27.86,
+   28.14
+  ],
+  [
+   30.34,
+   30.64
+  ],
+  [
+   31.16,
+   31.47
+  ],
+  [
+   32.8,
+   33.1
+  ],
+  [
+   33.86,
+   34.16
+  ],
+  [
+   35.71,
+   36.02
+  ],
+  [
+   36.36,
+   36.48
+  ],
+  [
+   37.8,
+   38.1
+  ],
+  [
+   39.05,
+   39.35
+  ],
+  [
+   40.26,
+   40.47
+  ],
+  [
+   40.84,
+   41.15
+  ]
+ ]
+}

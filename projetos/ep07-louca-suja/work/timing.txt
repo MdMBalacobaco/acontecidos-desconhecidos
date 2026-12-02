@@ -1,0 +1,28 @@
+    5-  173    0.16-  5.76s  O remédio que salvou milhões de vidas nasceu porque um cientista saiu de férias sem lavar a louça.
+  173-  235    5.76-  7.84s  Ele cultivava bactérias em plaquinhas de vidro.
+  235-  278    7.84-  9.28s  E largou tudo em cima da mesa.
+  278-  310    9.28- 10.32s  Voltou das férias…
+  310-  355   10.32- 11.84s  e uma plaquinha tinha mofado.
+  355-  394   11.84- 13.12s  Qualquer um jogaria fora.
+  394-  427   13.12- 14.24s  Ele olhou de perto.
+  427-  458   14.24- 15.28s  Em volta do mofo,
+  458-  499   15.28- 16.64s  as bactérias tinham morrido.
+  499-  547   16.64- 18.24s  O mofo matava bactéria.
+  547-  610   18.24- 20.32s  Ele chamou aquilo de penicilina.
+  610-  629   20.32- 20.96s  Problema:
+  629-  682   20.96- 22.72s  ninguém conseguia fabricar o remédio.
+  686-  737   22.88- 24.56s  Passaram mais de dez anos.
+  737-  792   24.56- 26.40s  Quando testaram no primeiro paciente,
+  792-  833   26.40- 27.76s  tinha tão pouco remédio…
+  833-  926   27.76- 30.88s  que tiravam a penicilina do xixi dele pra usar de novo.
+  926-  948   30.88- 31.60s  É sério.
+  948- 1020   31.60- 34.00s  O xixi ia de bicicleta pro laboratório.
+ 1020- 1075   34.00- 35.84s  Aí a solução apareceu num mercado:
+ 1075- 1106   35.84- 36.88s  um melão podre,
+ 1106- 1171   36.88- 39.04s  com um mofo que fazia muito mais remédio.
+ 1171- 1195   39.04- 39.84s  Na Segunda Guerra,
+ 1195- 1274   39.84- 42.48s  a penicilina já salvava soldados aos milhares.
+ 1274- 1332   42.48- 44.40s  E o cientista dividiu um prêmio Nobel.
+ 1332- 1384   44.40- 46.14s  Tudo porque não lavou a louça.
+ 1384- 1437   46.14- 47.90s  Manda pro amigo que deixa a louça na pia…
+ 1437- 1496   47.90- 49.88s  vai que ele tá descobrindo alguma coisa.
