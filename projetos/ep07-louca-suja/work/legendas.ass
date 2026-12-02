@@ -174,8 +174,8 @@ Dialogue: 0,0:00:48.97,0:00:49.21,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF
 Dialogue: 0,0:00:49.21,0:00:50.48,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}ALGUMA {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}COISA
 Dialogue: 1,0:00:48.28,0:00:50.58,Cap,,0,0,0,,{\an5\pos(540,300)\fs70\1c&H00FFFFFF&\fscx130\fscy130\t(0,160,\fscx100\fscy100)\fad(120,0)}ACONTECIDOS
 Dialogue: 1,0:00:48.40,0:00:50.58,Cap,,0,0,0,,{\an5\pos(540,373)\fs70\1c&H004AD8FF&\fscx130\fscy130\t(0,160,\fscx100\fscy100)\fad(120,0)}DESCONHECIDOS
-Dialogue: 2,0:00:00.00,0:00:02.15,Cap,,0,0,0,,{\an5\pos(540,250)\fs100\frz0\1c&H00FFFFFF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}LOUÇA SUJA
-Dialogue: 2,0:00:00.12,0:00:02.15,Cap,,0,0,0,,{\an5\pos(540,360)\fs88\frz0\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}SALVOU MILHÕES
+Dialogue: 2,0:00:00.00,0:00:02.15,Cap,,0,0,0,,{\an5\pos(540,160)\fs100\frz0\1c&H00FFFFFF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}LOUÇA SUJA
+Dialogue: 2,0:00:00.12,0:00:02.15,Cap,,0,0,0,,{\an5\pos(540,265)\fs88\frz0\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}SALVOU MILHÕES
 Dialogue: 2,0:00:05.66,0:00:07.74,Cap,,0,0,0,,{\an5\pos(540,300)\fs72\frz0\1c&H00FFFFFF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}LONDRES, 1928
 Dialogue: 2,0:00:19.15,0:00:20.22,Cap,,0,0,0,,{\an5\pos(540,300)\fs110\frz-5\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}PENICILINA
 Dialogue: 2,0:00:23.63,0:00:24.46,Cap,,0,0,0,,{\an5\pos(540,300)\fs120\frz-6\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}+10 ANOS
