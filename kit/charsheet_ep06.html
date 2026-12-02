@@ -1,0 +1,25 @@
+<!doctype html><html><body style="margin:0;background:#9ec5e8"><canvas id=c width=2400 height=1000></canvas>
+<script type=module>
+import * as K from '/kit/web/toon.js';
+const c=document.getElementById('c'), g=c.getContext('2d');
+const L=[
+ [K.CUTLAR,{expr:'stern',prop:{kind:'musket',side:1,ang:90},arms:[{a:60,e:60,front:true},{a:90,e:0}]}],
+ [K.GRIFFIN,{expr:'shock',prop:{kind:'money',side:1},arms:[{a:8,e:6},{a:40,e:90,front:true}]}],
+ [K.BLUECOAT(0),{expr:'stern',prop:{kind:'musket',side:1,ang:-8},arms:[{a:8,e:6},{a:20,e:150}]}],
+ [K.BLUECOAT(1),{expr:'grin',prop:{kind:'mug',side:1},arms:[{a:8,e:6},{a:150,e:10}]}],
+ [K.REDCOAT(0),{expr:'stern',prop:{kind:'musket',side:1,ang:90},arms:[{a:60,e:60,front:true},{a:90,e:0}]}],
+ [K.REDCOAT(2),{expr:'grin',prop:{kind:'mug',side:1},arms:[{a:8,e:6},{a:150,e:10}]}],
+ [K.PICKETT,{expr:'confident',arms:[{a:8,e:6},{a:120,e:10}]}],
+ [K.BAYNES,{expr:'stern',prop:{kind:'telescope',side:1,ang:60},arms:[{a:8,e:6},{a:40,e:90,front:true}]}],
+ [K.KAISER,{expr:'stern',prop:{kind:'gavel',side:1,ang:0},arms:[{a:8,e:6},{a:150,e:10}]}],
+ [K.FLEMING,{expr:'think',prop:{kind:'petri',side:1},arms:[{a:8,e:6},{a:30,e:110,front:true}]}],
+ [K.FLEMING_BEACH,{expr:'grin',prop:{kind:'suitcase',side:1},arms:[{a:8,e:6},{a:10,e:4}]}],
+ [K.FLEMING_TUX,{expr:'proud',prop:{kind:'medal',side:1},arms:[{a:8,e:6},{a:150,e:10}]}],
+ [K.NURSE(0),{expr:'smile',prop:{kind:'jar',side:1},arms:[{a:8,e:6},{a:30,e:110,front:true}]}],
+ [K.GI(0),{expr:'grin',prop:{kind:'syringe',side:1},arms:[{a:8,e:6},{a:30,e:110,front:true}]}],
+ [K.MARY,{expr:'eureka',arms:[{a:8,e:6},{a:150,e:10}]}],
+ [K.VENDOR,{expr:'smile'}],
+];
+L.forEach(([o,opts],i)=>{ g.save(); g.translate((i%8)*300,Math.floor(i/8)*500); g.scale(0.5,0.5); K.person(new K.Pen(g),o,{seed:i+1,t:0.3,...opts}); g.restore(); });
+window.done=true;
+</script></body></html>

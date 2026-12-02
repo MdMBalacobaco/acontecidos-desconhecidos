@@ -1,0 +1,167 @@
+{
+ "trocas": {
+  "dez dólares": "10 dólares",
+  "cem": "100",
+  "doze anos": "12 anos"
+ },
+ "destaques": [
+  "porco#0",
+  "batatas#0",
+  "flagra",
+  "atirou#0",
+  "No porco",
+  "10dólares",
+  "100",
+  "prender",
+  "soldados#0",
+  "navios",
+  "canhões",
+  "apontando",
+  "um porco",
+  "Ninguém atirou",
+  "12anos",
+  "festa",
+  "juiz",
+  "americanos#2",
+  "vítima",
+  "porco#5",
+  "batatas#2"
+ ],
+ "juntar": [
+  "um porco",
+  "as batatas",
+  "do vizinho",
+  "no flagra",
+  "na horta",
+  "No porco",
+  "10 dólares",
+  "pediu 100",
+  "navios de guerra",
+  "mais canhões",
+  "todo mundo",
+  "Ninguém atirou",
+  "na ilha",
+  "12 anos",
+  "o juiz",
+  "a ilha",
+  "pro amigo"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "selos": [
+  {
+   "texto": "GUERRA",
+   "cor": "branco",
+   "t0": 0.0,
+   "dur": 2.3,
+   "y": 250,
+   "tam": 100
+  },
+  {
+   "texto": "POR UM PORCO",
+   "cor": "amarelo",
+   "t0": 0.12,
+   "dur": 2.18,
+   "y": 360,
+   "tam": 92
+  },
+  {
+   "texto": "ILHA SAN JUAN, 1859",
+   "cor": "branco",
+   "palavra": "numa",
+   "antes": 0.1,
+   "ate": "o",
+   "y": 300,
+   "tam": 64
+  },
+  {
+   "texto": "$10",
+   "cor": "branco",
+   "palavra": "dez",
+   "antes": 0.05,
+   "ate": "os",
+   "y": 300,
+   "tam": 120,
+   "rot": -6
+  },
+  {
+   "texto": "$100",
+   "cor": "vermelho",
+   "palavra": "cem",
+   "antes": 0.05,
+   "ate": "os",
+   "y": 440,
+   "tam": 140,
+   "rot": 5
+  },
+  {
+   "texto": "+ SOLDADOS",
+   "cor": "branco",
+   "palavra": "soldados",
+   "antes": 0.05,
+   "ate": "aí",
+   "y": 250,
+   "tam": 78,
+   "rot": -4
+  },
+  {
+   "texto": "+ NAVIOS DE GUERRA",
+   "cor": "amarelo",
+   "palavra": "navios",
+   "antes": 0.05,
+   "ate": "aí",
+   "y": 340,
+   "tam": 70,
+   "rot": -4
+  },
+  {
+   "texto": "+ CANHÕES",
+   "cor": "vermelho",
+   "palavra": "canhões",
+   "antes": 0.05,
+   "ate": "aí",
+   "y": 430,
+   "tam": 78,
+   "rot": -4
+  },
+  {
+   "texto": "12 ANOS",
+   "cor": "amarelo",
+   "palavra": "doze",
+   "antes": 0.05,
+   "ate": "com",
+   "y": 300,
+   "tam": 120,
+   "rot": -6
+  },
+  {
+   "texto": "ÚNICA VÍTIMA",
+   "cor": "vermelho",
+   "palavra": "vítima",
+   "antes": 0.05,
+   "ate": "manda",
+   "y": 300,
+   "tam": 84,
+   "rot": -5
+  }
+ ],
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ }
+}

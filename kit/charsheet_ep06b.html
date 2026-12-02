@@ -1,0 +1,10 @@
+<!doctype html><html><body style="margin:0;background:#9ec5e8"><canvas id=c width=2400 height=1000></canvas>
+<script type=module>
+import * as K from '/kit/web/toon.js';
+const c=document.getElementById('c'), g=c.getContext('2d');
+const P=[{eyes:'malicia',mouth:'chew',potato:1,chew:.3},{eyes:'open'},{eyes:'shock',mouth:'open'},{eyes:'lid',angel:1,wing:.5,mouth:'smirk',mud:0},{eyes:'wink',angel:1,wing:1,mouth:'smirk',potato:.8},{eyes:'x'},{eyes:'happy',walk:.25}];
+P.forEach((o,i)=>{ g.save(); g.translate((i%4)*600,Math.floor(i/4)*500); g.scale(0.5,0.5); K.pig(new K.Pen(g),{t:.3,...o}); g.restore(); });
+['grin','malicia','wink','shock','sleep'].forEach((m,i)=>{ g.save(); g.translate(1800+ (i%2)*300, Math.floor(i/2)*330-40); g.scale(.9,.9); K.mold(new K.Pen(g),{mood:m,t:.2,halo:i===2?1:0}); g.restore(); });
+g.save(); g.translate(1200,500); K.microbe(new K.Pen(g),{mood:'x',col:'#e8c84a'}); g.restore();
+window.done=true;
+</script></body></html>
