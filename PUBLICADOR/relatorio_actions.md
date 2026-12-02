@@ -1,6 +1,6 @@
 # Publicador Acontecidos Desconhecidos
 
-2026-12-02 18:25 (Brasília) · evento: schedule · execução: 46974072544
+2026-12-02 18:45 (Brasília) · evento: schedule · execução: 46977638489
 
 ```
 acontecidos/instagram: segredo AD_IG_TOKEN não existe; usando AD_IG_ACCESS_TOKEN
@@ -9,5 +9,5 @@ acontecidos/instagram: publicando 2026-12-02_acontecidos_ep04-guerra-emus.json�
 
 Resumo:
   acontecidos/youtube: já publicou hoje (limite de 1 por dia)
-  acontecidos/instagram: ERRO em 2026-12-02_acontecidos_ep04-guerra-emus.json: GET https://graph.facebook.com/v24.0/me -> HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (instagram_business_account)","type":"OAuthException","code":100,"fbtrace_id":"AKc-RJz8iD6_rwQmEDTyPc2"}}
+  acontecidos/instagram: ERRO em 2026-12-02_acontecidos_ep04-guerra-emus.json: GET https://graph.facebook.com/v24.0/me -> HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (instagram_business_account)","type":"OAuthException","code":100,"fbtrace_id":"AeFhiLPmmTX-51KVEh1HQOg"}}
 ```
