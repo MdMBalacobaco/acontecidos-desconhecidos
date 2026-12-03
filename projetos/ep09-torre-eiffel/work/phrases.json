@@ -1,0 +1,337 @@
+{
+ "phrases": [
+  {
+   "text": "Um homem vendeu a Torre Eiffel…",
+   "start": 0.16,
+   "end": 1.92,
+   "f0": 5,
+   "f1": 58,
+   "stop": "."
+  },
+  {
+   "text": "e depois voltou pra vender de novo.",
+   "start": 1.92,
+   "end": 3.36,
+   "f0": 58,
+   "f1": 101,
+   "stop": "."
+  },
+  {
+   "text": "A torre tava enferrujando e o conserto custava uma fortuna.",
+   "start": 3.36,
+   "end": 6.32,
+   "f0": 101,
+   "f1": 190,
+   "stop": "."
+  },
+  {
+   "text": "Um golpista leu isso no jornal e teve uma ideia.",
+   "start": 6.32,
+   "end": 8.64,
+   "f0": 190,
+   "f1": 259,
+   "stop": "."
+  },
+  {
+   "text": "Fez papel falso do governo,",
+   "start": 8.64,
+   "end": 9.92,
+   "f0": 259,
+   "f1": 298,
+   "stop": ","
+  },
+  {
+   "text": "alugou suíte de hotel chique e chamou cinco donos de ferro-velho.",
+   "start": 9.92,
+   "end": 13.2,
+   "f0": 298,
+   "f1": 396,
+   "stop": "."
+  },
+  {
+   "text": "Contou,",
+   "start": 13.2,
+   "end": 13.6,
+   "f0": 396,
+   "f1": 408,
+   "stop": ","
+  },
+  {
+   "text": "em segredo:",
+   "start": 13.6,
+   "end": 14.4,
+   "f0": 408,
+   "f1": 432,
+   "stop": ","
+  },
+  {
+   "text": "o governo vai vender a torre como ferro-velho.",
+   "start": 14.4,
+   "end": 16.64,
+   "f0": 432,
+   "f1": 499,
+   "stop": "."
+  },
+  {
+   "text": "Um deles mordeu a isca.",
+   "start": 16.64,
+   "end": 18.0,
+   "f0": 499,
+   "f1": 540,
+   "stop": "."
+  },
+  {
+   "text": "Pagou pela torre…",
+   "start": 18.0,
+   "end": 18.88,
+   "f0": 540,
+   "f1": 566,
+   "stop": "."
+  },
+  {
+   "text": "e ainda deu propina pro \"funcionário\".",
+   "start": 18.88,
+   "end": 20.88,
+   "f0": 566,
+   "f1": 626,
+   "stop": "."
+  },
+  {
+   "text": "E fugiu do país com uma mala de dinheiro.",
+   "start": 20.88,
+   "end": 22.96,
+   "f0": 626,
+   "f1": 689,
+   "stop": "."
+  },
+  {
+   "text": "E a polícia?",
+   "start": 22.96,
+   "end": 23.65,
+   "f0": 689,
+   "f1": 710,
+   "stop": "."
+  },
+  {
+   "text": "Nada.",
+   "start": 23.81,
+   "end": 24.21,
+   "f0": 714,
+   "f1": 726,
+   "stop": "."
+  },
+  {
+   "text": "O comprador ficou com tanta vergonha que nem denunciou.",
+   "start": 24.21,
+   "end": 26.85,
+   "f0": 726,
+   "f1": 806,
+   "stop": "."
+  },
+  {
+   "text": "O homem do ferro-velho se ferrou.",
+   "start": 26.85,
+   "end": 28.61,
+   "f0": 806,
+   "f1": 858,
+   "stop": "."
+  },
+  {
+   "text": "Aí o golpista voltou…",
+   "start": 28.61,
+   "end": 29.81,
+   "f0": 858,
+   "f1": 894,
+   "stop": "."
+  },
+  {
+   "text": "e tentou vender a torre de novo!",
+   "start": 29.81,
+   "end": 31.57,
+   "f0": 894,
+   "f1": 947,
+   "stop": "."
+  },
+  {
+   "text": "Dessa vez,",
+   "start": 31.57,
+   "end": 32.05,
+   "f0": 947,
+   "f1": 961,
+   "stop": ","
+  },
+  {
+   "text": "o comprador chamou a polícia…",
+   "start": 32.05,
+   "end": 33.33,
+   "f0": 961,
+   "f1": 1000,
+   "stop": "."
+  },
+  {
+   "text": "e ele fugiu de novo.",
+   "start": 33.33,
+   "end": 34.37,
+   "f0": 1000,
+   "f1": 1031,
+   "stop": "."
+  },
+  {
+   "text": "Só foi preso anos depois,",
+   "start": 34.37,
+   "end": 35.81,
+   "f0": 1031,
+   "f1": 1074,
+   "stop": ","
+  },
+  {
+   "text": "nos Estados Unidos,",
+   "start": 35.81,
+   "end": 36.77,
+   "f0": 1074,
+   "f1": 1103,
+   "stop": ","
+  },
+  {
+   "text": "por fazer dinheiro falso.",
+   "start": 36.77,
+   "end": 37.97,
+   "f0": 1103,
+   "f1": 1139,
+   "stop": "."
+  },
+  {
+   "text": "Foi parar em Alcatraz.",
+   "start": 37.97,
+   "end": 39.41,
+   "f0": 1139,
+   "f1": 1182,
+   "stop": "."
+  },
+  {
+   "text": "Manda pro amigo que sempre se ferra em negócio da China.",
+   "start": 39.41,
+   "end": 42.378,
+   "f0": 1182,
+   "f1": 1271,
+   "stop": "."
+  }
+ ],
+ "duration": 42.378,
+ "frames": 1271,
+ "method": "asr",
+ "silences": [
+  [
+   3.23,
+   3.53
+  ],
+  [
+   5.88,
+   6.01
+  ],
+  [
+   6.21,
+   6.51
+  ],
+  [
+   8.45,
+   8.82
+  ],
+  [
+   9.95,
+   10.09
+  ],
+  [
+   11.11,
+   11.38
+  ],
+  [
+   12.84,
+   13.14
+  ],
+  [
+   14.13,
+   14.43
+  ],
+  [
+   14.93,
+   15.05
+  ],
+  [
+   16.39,
+   16.69
+  ],
+  [
+   17.67,
+   17.97
+  ],
+  [
+   18.78,
+   18.97
+  ],
+  [
+   19.51,
+   19.63
+  ],
+  [
+   20.78,
+   21.08
+  ],
+  [
+   22.79,
+   23.09
+  ],
+  [
+   23.54,
+   23.84
+  ],
+  [
+   24.07,
+   24.37
+  ],
+  [
+   25.16,
+   25.29
+  ],
+  [
+   26.61,
+   26.91
+  ],
+  [
+   28.08,
+   28.2
+  ],
+  [
+   28.46,
+   28.76
+  ],
+  [
+   29.65,
+   29.95
+  ],
+  [
+   31.41,
+   31.71
+  ],
+  [
+   33.18,
+   33.39
+  ],
+  [
+   34.24,
+   34.54
+  ],
+  [
+   36.61,
+   36.91
+  ],
+  [
+   37.87,
+   38.18
+  ],
+  [
+   39.29,
+   39.59
+  ]
+ ]
+}

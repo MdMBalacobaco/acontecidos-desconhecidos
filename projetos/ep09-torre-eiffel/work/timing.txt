@@ -1,0 +1,27 @@
+    5-   58    0.16-  1.92s  Um homem vendeu a Torre Eiffel…
+   58-  101    1.92-  3.36s  e depois voltou pra vender de novo.
+  101-  190    3.36-  6.32s  A torre tava enferrujando e o conserto custava uma fortuna.
+  190-  259    6.32-  8.64s  Um golpista leu isso no jornal e teve uma ideia.
+  259-  298    8.64-  9.92s  Fez papel falso do governo,
+  298-  396    9.92- 13.20s  alugou suíte de hotel chique e chamou cinco donos de ferro-velho.
+  396-  408   13.20- 13.60s  Contou,
+  408-  432   13.60- 14.40s  em segredo:
+  432-  499   14.40- 16.64s  o governo vai vender a torre como ferro-velho.
+  499-  540   16.64- 18.00s  Um deles mordeu a isca.
+  540-  566   18.00- 18.88s  Pagou pela torre…
+  566-  626   18.88- 20.88s  e ainda deu propina pro "funcionário".
+  626-  689   20.88- 22.96s  E fugiu do país com uma mala de dinheiro.
+  689-  710   22.96- 23.65s  E a polícia?
+  714-  726   23.81- 24.21s  Nada.
+  726-  806   24.21- 26.85s  O comprador ficou com tanta vergonha que nem denunciou.
+  806-  858   26.85- 28.61s  O homem do ferro-velho se ferrou.
+  858-  894   28.61- 29.81s  Aí o golpista voltou…
+  894-  947   29.81- 31.57s  e tentou vender a torre de novo!
+  947-  961   31.57- 32.05s  Dessa vez,
+  961- 1000   32.05- 33.33s  o comprador chamou a polícia…
+ 1000- 1031   33.33- 34.37s  e ele fugiu de novo.
+ 1031- 1074   34.37- 35.81s  Só foi preso anos depois,
+ 1074- 1103   35.81- 36.77s  nos Estados Unidos,
+ 1103- 1139   36.77- 37.97s  por fazer dinheiro falso.
+ 1139- 1182   37.97- 39.41s  Foi parar em Alcatraz.
+ 1182- 1271   39.41- 42.38s  Manda pro amigo que sempre se ferra em negócio da China.
