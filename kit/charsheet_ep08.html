@@ -1,0 +1,18 @@
+<!doctype html><html><body style="margin:0;background:#9ec5e8"><canvas id=c width=2400 height=1000></canvas>
+<script type=module>
+import * as K from '/kit/web/toon.js';
+const c=document.getElementById('c'), g=c.getContext('2d');
+const people=[[K.KY_WIFE,{expr:'shock',arms:[{a:40,e:60},{a:150,e:10}]}],[K.NEIGHBOR(0),{expr:'malicia',prop:{kind:'meat',side:1},arms:[{a:8,e:6},{a:30,e:120,front:true}]}],[K.NEIGHBOR(1),{expr:'disgust',skin:'#9ac47a'}],
+ [K.SCI_ALGA,{expr:'proud',prop:{kind:'alga',side:1},arms:[{a:8,e:6},{a:150,e:10}]}],[K.SCI_MICRO,{expr:'amazed'}],[K.LUSTIG,{expr:'malicia',prop:{kind:'newspaper',side:1},arms:[{a:30,e:120,front:true},{a:30,e:120,front:true}]}],
+ [K.DEALER(0),{expr:'think'}],[K.DEALER(1),{expr:'amazed'}],[K.POISSON,{expr:'embarrassed',prop:{kind:'envelope',side:1},arms:[{a:8,e:6},{a:40,e:80,front:true}]}],[K.GENDARME(0),{expr:'stern'}],[K.CONVICT,{expr:'malicia'}]];
+people.forEach(([o,opt],i)=>{ g.save(); g.translate(i*200,0); g.scale(0.36,0.36); const oo=opt.skin?{...o,skin:opt.skin}:o; K.person(new K.Pen(g),oo,{seed:i+1,...opt}); g.restore(); });
+const V=[{mood:'cool',shades:1},{mood:'shock',puff:1,flap:.6},{mood:'sick',sick:1,vomit:.4},{mood:'happy',thin:1,flap:1,t:.2},{mood:'wink'}];
+V.forEach((o,i)=>{ g.save(); g.translate(i*240,470); g.scale(1,1); K.vulture(new K.Pen(g),{t:.3,...o}); g.restore(); });
+g.save(); g.translate(1200,460); K.vultureFly(new K.Pen(g),{t:.2,wink:1}); g.restore();
+g.save(); g.translate(1450,520); g.scale(.8,.8); K.chicken(new K.Pen(g),{mood:'shock',run:.3,flap:1}); g.restore();
+g.save(); g.translate(1650,500); g.scale(.8,.8); K.sheep(new K.Pen(g),{mood:'angry'}); g.restore();
+g.save(); g.translate(1880,520); g.scale(.8,.8); K.deer(new K.Pen(g),{}); g.restore();
+g.save(); g.translate(2120,520); g.scale(.8,.8); K.lung(new K.Pen(g),{}); g.restore();
+for(let i=0;i<3;i++){ g.save(); g.translate(1200+i*90,700); g.scale(.4,.4); K.meatChunk(new K.Pen(g),i+1); g.restore(); }
+window.done=true;
+</script></body></html>

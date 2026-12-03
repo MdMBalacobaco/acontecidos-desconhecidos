@@ -1,0 +1,125 @@
+{
+ "trocas": {
+  "dez": "10"
+ },
+ "destaques": [
+  "carne#0",
+  "provou",
+  "carne#1",
+  "10",
+  "provaram",
+  "carneiro",
+  "pulmão",
+  "urubu#0",
+  "vomita",
+  "aliviou",
+  "vômito"
+ ],
+ "juntar": [
+  "do céu",
+  "de céu",
+  "no Kentucky",
+  "de sabão",
+  "no quintal",
+  "10 centímetros",
+  "vários minutos",
+  "o quintal",
+  "dois vizinhos",
+  "pessoa sensata",
+  "de carneiro",
+  "de veado",
+  "essa carne",
+  "em potes",
+  "era alga",
+  "no microscópio",
+  "carne mesmo",
+  "até pulmão",
+  "mais aceita",
+  "até hoje",
+  "se assusta",
+  "a comida",
+  "no alto",
+  "a carga",
+  "de urubu",
+  "pro amigo",
+  "no prato"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "selos": [
+  {
+   "texto": "CHOVEU",
+   "cor": "branco",
+   "t0": 0.0,
+   "dur": 2.5,
+   "y": 160,
+   "tam": 110
+  },
+  {
+   "texto": "CARNE",
+   "cor": "vermelho",
+   "t0": 0.12,
+   "dur": 2.38,
+   "y": 280,
+   "tam": 120
+  },
+  {
+   "texto": "KENTUCKY, EUA, 1876",
+   "cor": "branco",
+   "palavra": "manhã",
+   "antes": 0.05,
+   "ate": "a",
+   "y": 300,
+   "tam": 64
+  },
+  {
+   "texto": "ATÉ 10 CM",
+   "cor": "amarelo",
+   "palavra": "dez",
+   "antes": 0.05,
+   "ate": "por",
+   "y": 300,
+   "tam": 110,
+   "rot": -5
+  },
+  {
+   "texto": "URUBU",
+   "cor": "amarelo",
+   "palavra": "urubu",
+   "antes": 0.03,
+   "ate": "quando",
+   "y": 300,
+   "tam": 130,
+   "rot": -6
+  },
+  {
+   "texto": "VÔMITO DE URUBU",
+   "cor": "vermelho",
+   "palavra": "vômito",
+   "antes": 0.05,
+   "ate": "manda",
+   "y": 300,
+   "tam": 84,
+   "rot": -5
+  }
+ ],
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ }
+}
