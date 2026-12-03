@@ -1031,3 +1031,81 @@ Object.assign(PROP, {
   envelope(p, h, u) { p.poly(rrect(h[0] - 26 * u, h[1] - 36 * u, h[0] + 26 * u, h[1] - 4 * u, 2 * u), "#e8dcc0", 2.2 * u); p.stroke([[h[0] - 26 * u, h[1] - 36 * u], [h[0], h[1] - 18 * u], [h[0] + 26 * u, h[1] - 36 * u]], 1.6 * u);
     p.ell(h[0], h[1] - 18 * u, 5 * u, 5 * u, "#c9373a", 1 * u); p.dot(h[0], h[1], 5.5 * u); },
 });
+
+// ---- EP09: Torre Eiffel 1925 ----
+Object.assign(FACE, { wink: { eye: ["dot", "happy"], brow: [-2, -6], mouth: "smirk" } });
+const txt = (p, s, x, y, size, col = INK, font = "bold", stroke = 0) => { const g = p.g; g.save(); g.font = `${font} ${size}px sans-serif`; g.textAlign = "center"; g.textBaseline = "middle";
+  if (stroke) { g.lineWidth = stroke; g.strokeStyle = INK; g.lineJoin = "round"; g.strokeText(s, x, y); } g.fillStyle = col; g.fillText(s, x, y); g.restore(); };
+export const drawText = txt;
+/** placa de madeira "VENDE-SE" pendurada num prego (espaço 300x500, centro 150,300) */
+export const forSale = (p, o = {}) => { const { label = "VENDE-SE", sway = 0, sub = "", stake = 0, again = 0 } = o; p.g.save(); p.g.translate(150, stake ? 500 : 170); p.g.rotate(rad(sway)); p.g.translate(-150, stake ? -500 : -170);
+  if (stake) p.band([[150, 300], [150, 520]], "#8a5a34", 26, 5); else { p.stroke([[150, 170], [52, 250]], 5, "#5a3b22"); p.stroke([[150, 170], [248, 250]], 5, "#5a3b22"); }
+  p.poly(rrect(22, 240, 278, 370, 10), "#d9a865", 7); for (let i = 0; i < 3; i++) p.stroke([[36, 270 + i * 36], [264, 268 + i * 36]], 2.5, "rgba(122,75,42,0.45)");
+  txt(p, label, 150, sub ? 290 : 306, label.length > 6 ? 42 : 50, "#c0302a"); if (sub) txt(p, sub, 150, 340, 30, INK);
+  if (!stake) p.dot(150, 170, 9, "#8a8f96"); p.dot(46, 256, 6, "#8a8f96"); p.dot(254, 256, 6, "#8a8f96");
+  if (again > 0) { p.g.save(); p.g.translate(150, 312); p.g.rotate(-0.22); p.g.scale(again, again); p.poly(rrect(-140, -30, 140, 30, 6), "#c0302a", 6); txt(p, "DE NOVO!", 0, 2, 40, "#ffffff"); p.g.restore(); }
+  p.g.restore(); };
+/** telefone de castiçal de 1925 em cima da mesa (base em y≈470). off 0..1 = fone fora do gancho */
+export const phone1925 = (p, o = {}) => { const { off = 0, ring = 0, t = 0 } = o, sh = ring ? 4 * Math.sin(t * 60) : 0;
+  p.g.save(); p.g.translate(sh, 0);
+  p.ell(150, 462, 70, 18, "#1b1512", 6); p.poly([[96, 462], [204, 462], [190, 430], [110, 430]], "#2b2730", 6); p.ell(150, 430, 40, 10, "#3a3540", 5);
+  p.band([[150, 430], [150, 220]], "#2b2730", 18, 4); p.poly([[150, 208], [206, 176], [214, 214], [150, 232]], "#2b2730", 6); p.ell(210, 195, 12, 22, "#1b1512", 5);
+  p.stroke([[150, 300], [186, 300], [186, 280]], 7, "#8a8f96");
+  if (off < 1) { p.g.save(); p.g.translate(0, -off * 60); p.band([[192, 270], [192, 350]], "#1b1512", 13, 3, "round"); p.ell(192, 360, 18, 12, "#1b1512", 4); p.g.restore(); }
+  p.stroke(curve([150, 455], [240, 470], [270, 420]), 4, "#1b1512"); p.g.restore();
+  if (ring) for (let i = 0; i < 3; i++) p.arc(150, 200, 60 + i * 22, 50 + i * 20, 200, 340, 5); };
+/** torre Eiffel em miniatura (base 150,470, topo y≈70). crush 0..1 vira sucata */
+export const towerIcon = (p, o = {}) => { const { crush = 0, col = "#8a5a3a" } = o, k = 1 - 0.75 * crush, Y = (y) => 470 - (470 - y) * k;
+  if (crush > 0.5) { for (let i = 0; i < 9; i++) { const x = 70 + 160 * rnd(i, 3), y = 470 - 50 * rnd(i, 4); p.g.save(); p.g.translate(x, y); p.g.rotate(rnd(i, 5) * 3); p.poly(rrect(-40, -6, 40, 6, 2), i % 2 ? col : "#a86a3a", 4); p.g.restore(); } return; }
+  const L = [[60, 470], [110, 380], [128, 300], [140, 200], [146, 110], [150, 70]], pts = L.map(([x, y]) => [x, Y(y)]), R = pts.map(([x, y]) => [300 - x, y]).reverse();
+  p.poly([...pts, ...R], col, 6); p.ell(150, Y(470), 52, Y(430) - Y(470) + 28, "#cfe2f2", 5, 180, 360);
+  for (const y of [380, 300]) p.stroke([[pts[1][0] - (y === 300 ? -14 : 8), Y(y)], [300 - pts[1][0] + (y === 300 ? -14 : 8), Y(y)]], 7);
+  for (let i = 0; i < 6; i++) { const y0 = Y(380 - i * 50), y1 = Y(330 - i * 50); p.stroke([[136 - 2 * i, y0], [164 + 2 * i, y1]], 2.5, "rgba(36,23,38,0.6)"); p.stroke([[164 + 2 * i, y0], [136 - 2 * i, y1]], 2.5, "rgba(36,23,38,0.6)"); }
+  p.stroke([[150, Y(70)], [150, Y(40)]], 5); };
+/** contrato de venda (folha de papel, espaço 300x500) */
+export const contract = (p, o = {}) => { const { seal = 1 } = o;
+  p.poly(rrect(36, 70, 264, 480, 6), "#f4efe2", 6); txt(p, "CONTRATO", 150, 112, 34, INK); txt(p, "TORRE EIFFEL", 150, 148, 22, "#7a2430");
+  p.g.save(); p.g.translate(150, 250); p.g.scale(0.32, 0.32); p.g.translate(-150, -270); towerIcon(p, {}); p.g.restore();
+  for (let i = 0; i < 4; i++) p.stroke([[60, 350 + i * 18], [240 - 30 * (i % 2), 350 + i * 18]], 3, "rgba(36,23,38,0.4)");
+  p.stroke(curve([70, 452], [110, 420], [130, 456]), 3); p.stroke(curve([130, 456], [150, 430], [170, 452]), 3);
+  if (seal) { p.ell(214, 440, 30 * seal, 30 * seal, "#c0302a", 4); txt(p, "OK", 214, 440, 20 * seal, "#f4efe2"); } };
+/** papel "oficial" com carimbo (espaço 300x500). k 0..1 = carimbo batido */
+export const govPaper = (p, o = {}) => { const { k = 0 } = o;
+  p.poly(rrect(40, 80, 260, 470, 6), "#f4efe2", 6); p.ell(150, 130, 26, 26, "#2f4a8a", 4); p.poly([[138, 120], [162, 120], [150, 144]], "#f4efe2", 0);
+  txt(p, "GOVERNO", 150, 182, 30, INK); txt(p, "DA FRANÇA", 150, 212, 22, INK);
+  for (let i = 0; i < 6; i++) p.stroke([[66, 250 + i * 22], [234 - 40 * (i % 3 === 2), 250 + i * 22]], 3, "rgba(36,23,38,0.4)");
+  if (k > 0) { p.g.save(); p.g.translate(160, 410); p.g.rotate(-0.2); p.g.globalAlpha = Math.min(1, k * 1.5); p.g.scale(1 + 0.4 * (1 - k), 1 + 0.4 * (1 - k));
+    p.poly(rrect(-78, -30, 78, 30, 8), null, 6); p.g.strokeStyle = "#c0302a"; p.g.lineWidth = 6; p.g.strokeRect(-74, -26, 148, 52); txt(p, "OFICIAL", 0, 2, 34, "#c0302a"); p.g.restore(); } };
+/** lâmpada da ideia (centro 150,280) */
+export const bulb = (p, o = {}) => { const { on = 1 } = o;
+  if (on) for (let i = 0; i < 8; i++) { const a = rad(-90 + (i - 3.5) * 26); p.stroke([[150 + 100 * Math.cos(a), 270 + 100 * Math.sin(a)], [150 + 132 * Math.cos(a), 270 + 132 * Math.sin(a)]], 8, "#ffe27a"); }
+  p.ell(150, 260, 62, 66, on ? "#ffe27a" : "#e8e4d8", 7); p.poly(rrect(122, 318, 178, 364, 6), "#8a8f96", 6); p.stroke([[124, 334], [176, 334]], 4); p.stroke([[124, 348], [176, 348]], 4);
+  p.stroke(curve([132, 300], [150, 250], [168, 300]), 4, "#c9a043"); p.arc(128, 232, 22, 26, 200, 260, 6, "rgba(255,255,255,0.8)"); };
+/** bigorna (centro 150,300, base em ~400) */
+export const anvil = (p) => { p.poly([[70, 230], [250, 230], [236, 262], [196, 270], [190, 330], [228, 360], [228, 396], [72, 396], [72, 360], [110, 330], [104, 270], [40, 256]], "#3a3a44", 7);
+  p.stroke([[80, 240], [240, 240]], 4, "#6a6a78"); txt(p, "FERRO", 150, 376, 26, "#cfcfd8"); };
+/** algemas (centro 150,300). k 0..1 fecha */
+export const cuffs = (p, o = {}) => { const { k = 1 } = o; for (const sx of [-1, 1]) { const x = 150 + sx * 70; p.ell(x, 300, 46, 46, null, 12); p.ell(x, 300, 46, 46, null, 0);
+    p.g.save(); p.g.strokeStyle = "#b8bcc6"; p.g.lineWidth = 9; p.g.beginPath(); p.g.arc(x, 300, 46, rad(200 - 140 * (1 - k)), rad(520 - 140 * (1 - k))); p.g.stroke(); p.g.restore(); }
+  p.stroke([[118, 300], [182, 300]], 8, INK); for (let i = 0; i < 3; i++) p.ell(130 + i * 20, 300, 10, 6, "#b8bcc6", 4); };
+/** prensa de dinheiro falso (base 470). t anima os rolos */
+export const press = (p, o = {}) => { const { t = 0 } = o;
+  p.poly(rrect(50, 220, 250, 470, 10), "#5a6a7a", 7); p.poly(rrect(70, 250, 230, 330, 8), "#3a4450", 5);
+  for (const x of [110, 190]) { p.ell(x, 290, 30, 30, "#8a8f96", 5); const a = t * 6; p.stroke([[x + 22 * Math.cos(a), 290 + 22 * Math.sin(a)], [x - 22 * Math.cos(a), 290 - 22 * Math.sin(a)]], 5); }
+  p.poly([[40, 360], [260, 360], [260, 380], [40, 380]], "#3a4450", 5); p.ell(150, 420, 18, 18, "#c0302a", 5); txt(p, "$", 150, 160, 70, "#5fa86a", "bold", 8); };
+/** nota de dinheiro voando (centro 150,300) */
+export const bill = (p, o = {}) => { const { usd = 0 } = o; p.poly(rrect(60, 250, 240, 350, 8), usd ? "#9ac88a" : "#e8c8a0", 6); p.ell(150, 300, 30, 30, null, 4); txt(p, usd ? "$" : "F", 150, 302, 40, INK); };
+/** anzol com uma torrezinha de isca (linha descendo do topo; anzol em 150,330) */
+export const hook = (p, o = {}) => { const { t = 0 } = o; p.stroke([[150, -20], [150, 270]], 3, "#e8e4d8");
+  p.stroke(curve([150, 270], [150, 380], [110, 360]), 9, "#8a8f96"); p.stroke([[110, 360], [118, 340]], 8, "#8a8f96");
+  p.g.save(); p.g.translate(150, 300 + 4 * Math.sin(t * 5)); p.g.scale(0.3, 0.3); p.g.translate(-150, -470); towerIcon(p, { col: "#c9a043" }); p.g.restore(); };
+/** sinal de tinta para "psiu!" (balão pequeno, texto) */
+export const whisper = (p, o = {}) => { const { label = "psiu!" } = o; p.poly(rrect(40, 220, 260, 340, 40), "#ffffff", 6); p.poly([[90, 330], [70, 390], [130, 336]], "#ffffff", 6); p.poly([[92, 326], [128, 326], [80, 370]], "#ffffff", 0);
+  txt(p, label, 150, 282, 56, INK); };
+Object.assign(PROP, {
+  whistle(p, h, u) { p.poly(rrect(h[0] - 4 * u, h[1] - 14 * u, h[0] + 20 * u, h[1] - 2 * u, 5 * u), "#c9ccd4", 2 * u); p.ell(h[0] + 14 * u, h[1] - 2 * u, 9 * u, 9 * u, "#c9ccd4", 2 * u); },
+  hammer(p, h, u, ang = 0) { const a = rad(ang), R2 = (pts) => rotPts(pts, a, h[0], h[1]); p.band(R2([[h[0], h[1] + 16 * u], [h[0], h[1] - 52 * u]]), "#a8682f", 7 * u, 1.8 * u, "round");
+    p.poly(R2(rrect(h[0] - 18 * u, h[1] - 66 * u, h[0] + 20 * u, h[1] - 48 * u, 3 * u)), "#5a5a66", 2.2 * u); },
+  sign(p, h, u) { p.poly(rrect(h[0] - 50 * u, h[1] - 60 * u, h[0] + 50 * u, h[1] - 10 * u, 4 * u), "#d9a865", 2.4 * u);
+    const g = p.g; g.save(); g.font = `bold ${15 * u}px sans-serif`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = "#c0302a"; g.fillText("VENDE-SE", h[0], h[1] - 35 * u); g.restore(); },
+});

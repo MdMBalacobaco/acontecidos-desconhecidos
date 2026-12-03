@@ -1,0 +1,13 @@
+<!doctype html><html><body style="margin:0;background:#9ec5e8"><canvas id=c width=2400 height=1000></canvas>
+<script type=module>
+import * as K from '/kit/web/toon.js';
+const c=document.getElementById('c'), g=c.getContext('2d');
+const people=[[K.LUSTIG,{expr:'wink',prop:{kind:'hammer',side:1,ang:20},arms:[{a:8,e:6},{a:120,e:40}]}],[K.LUSTIG,{expr:'malicia',prop:{kind:'suitcase',side:1},arms:[{a:150,e:20},{a:20,e:10}]}],
+ [K.DEALER(2),{expr:'stern',prop:{kind:'whistle',side:1},arms:[{a:8,e:6},{a:40,e:150,front:true}]}],[K.DEALER(3),{expr:'suspicious'}],[K.DEALER(4),{expr:'hopeful'}],
+ [K.POISSON,{expr:'amazed',prop:{kind:'suitcase',side:1},arms:[{a:8,e:6},{a:50,e:40}]}],[K.POISSON_HOME,{expr:'shock',prop:{kind:'lawpaper',side:1},arms:[{a:40,e:80,front:true},{a:40,e:80,front:true}],sweat:1}],
+ [{...K.POISSON_HOME,skin:'#e89a8a'},{expr:'embarrassed',prop:{kind:'earpiece',side:1},arms:[{a:8,e:6},{a:40,e:150,front:true}]}],[K.GENDARME(1),{expr:'shock',prop:{kind:'whistle',side:1},arms:[{a:8,e:6},{a:40,e:150,front:true}]}],[K.CONVICT,{expr:'wink',prop:{kind:'sign',side:1},arms:[{a:8,e:6},{a:100,e:40}]}]];
+people.forEach(([o,opt],i)=>{ g.save(); g.translate(i*215,0); g.scale(0.36,0.36); K.person(new K.Pen(g),o,{seed:i+1,...opt}); g.restore(); });
+const D=[[K.forSale,{}],[K.phone1925,{}],[K.phone1925,{off:1}],[K.contract,{}],[K.govPaper,{k:1}],[K.towerIcon,{}],[K.towerIcon,{crush:1}],[K.bulb,{}],[K.anvil,{}],[K.cuffs,{k:1}],[K.press,{t:.3}],[K.bill,{usd:1}],[K.hook,{}],[K.whisper,{}]];
+D.forEach(([fn,o],i)=>{ g.save(); g.translate((i%7)*340, 380+Math.floor(i/7)*310); g.scale(.6,.6); fn(new K.Pen(g),o); g.restore(); });
+window.done=true;
+</script></body></html>

@@ -1,0 +1,130 @@
+{
+ "trocas": {},
+ "destaques": [
+  "torre eiffel#0",
+  "novo#0",
+  "fortuna",
+  "golpista#0",
+  "falso#0",
+  "cinco",
+  "segredo",
+  "ferro-velho#1",
+  "isca",
+  "propina",
+  "nada",
+  "vergonha",
+  "ferrou",
+  "novo#1",
+  "polícia#1",
+  "preso",
+  "falso#1",
+  "alcatraz",
+  "china"
+ ],
+ "juntar": [
+  "a torre",
+  "uma fortuna",
+  "no jornal",
+  "uma ideia",
+  "papel falso",
+  "do governo",
+  "de hotel",
+  "cinco donos",
+  "de ferro-velho",
+  "em segredo",
+  "a isca",
+  "pela torre",
+  "pro funcionário",
+  "do país",
+  "uma mala",
+  "de dinheiro",
+  "a polícia",
+  "tanta vergonha",
+  "o comprador",
+  "o golpista",
+  "de novo",
+  "anos depois",
+  "estados unidos",
+  "dinheiro falso",
+  "em alcatraz",
+  "pro amigo",
+  "negócio da china"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "selos": [
+  {
+   "texto": "VENDEU A",
+   "cor": "branco",
+   "t0": 0.0,
+   "dur": 2.9,
+   "y": 160,
+   "tam": 104
+  },
+  {
+   "texto": "TORRE EIFFEL",
+   "cor": "amarelo",
+   "t0": 0.12,
+   "dur": 2.78,
+   "y": 280,
+   "tam": 112
+  },
+  {
+   "texto": "PARIS, 1925",
+   "cor": "branco",
+   "palavra": "a#1",
+   "antes": 0.05,
+   "ate": "um#1",
+   "y": 300,
+   "tam": 84
+  },
+  {
+   "texto": "SE FERROU",
+   "cor": "vermelho",
+   "palavra": "ferrou",
+   "antes": 0.05,
+   "ate": "aí",
+   "y": 300,
+   "tam": 120,
+   "rot": -5
+  },
+  {
+   "texto": "EUA",
+   "cor": "branco",
+   "palavra": "estados",
+   "antes": 0.05,
+   "ate": "foi#1",
+   "y": 300,
+   "tam": 120
+  },
+  {
+   "texto": "ALCATRAZ",
+   "cor": "amarelo",
+   "palavra": "alcatraz",
+   "antes": 0.03,
+   "ate": "manda",
+   "y": 300,
+   "tam": 130,
+   "rot": -6
+  }
+ ],
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ }
+}
