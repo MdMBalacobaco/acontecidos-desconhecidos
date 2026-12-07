@@ -86,7 +86,7 @@ export const build = () => {
   const lid = new THREE.Mesh(new THREE.ConeGeometry(13.4, 2.4, 48), M('#7a7e86')); lid.position.set(0, 16.2, -62); add(lid);
   WORLD.tank = [tank, lid]; WORLD.tankMat = tankMat; WORLD.tankPos = [0, 7.5, -62];
   // escadinha + passarela do tanque
-  for (let i = 0; i < 14; i++) { const st2 = tbox(1.2, 0.1, 0.4, M('#5a5a62')); st2.position.set(-6 + i * 0.35, 0.5 + i * 1.05, -50.4 + i * 0.05); add(st2); }
+  for (let i = 0; i < 14; i++) { const st2 = tbox(1.2, 0.1, 0.4, M('#5a5a62')); st2.position.set(-6 + i * 0.35, 0.5 + i * 1.05, -50.4 + i * 0.05); add(st2); WORLD.tank.push(st2); }
   // neve
   WORLD.snow = [];
   for (let i = 0; i < 40; i++) { const s = new THREE.Mesh(new THREE.SphereGeometry(0.6 + 0.8 * rnd(i, 1), 10, 6), M('#f4f6fa')); s.scale.y = 0.18; s.position.set((rnd(i, 2) > 0.5 ? 1 : -1) * (6.6 + 2.6 * rnd(i, 3)), 0.15, 8 - 80 * rnd(i, 4)); add(s); WORLD.snow.push(s); }

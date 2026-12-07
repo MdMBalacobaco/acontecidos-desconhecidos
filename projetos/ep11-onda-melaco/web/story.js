@@ -49,14 +49,16 @@ const JG = K.JOGGER, BS = K.BOSS, JD = K.JUDGE;
 // ---------------- desenhos de efeito (300x500) ----------------
 const MOL = '#6a3410', MOL2 = '#8a4a1c', HI = '#d8904a';
 /** a onda de melaço: parede marrom com crista enrolando pra frente, brilhos e pingos */
-const waveFx = (p, t) => { const w = (k) => 8 * Math.sin(t * 7 + k);
-  const body = [[-10, 500], [-10, 200 + w(1)], [20, 150 + w(2)], [70, 118 + w(3)], [130, 100 + w(4)], [190, 104 + w(5)], [240, 124 + w(6)], [290, 160 + w(7)], [310, 200], [310, 500]];
-  p.poly(body, MOL, 7);
-  const lip = [[30, 150 + w(2)], [90, 112 + w(3)], [160, 98 + w(4)], [230, 112 + w(5)], [290, 150 + w(7)], [292, 196 + w(8)], [262, 214], [240, 184 + w(9)], [180, 168], [110, 170], [50, 190], [26, 186]];
-  p.poly(lip, MOL2, 6);
-  for (let i = 0; i < 6; i++) { const x = 40 + i * 44 + 6 * Math.sin(t * 3 + i), len = 30 + 26 * ((t * 1.4 + i * 0.37) % 1); p.band([[x, 180 + (i % 2) * 10], [x, 180 + len]], MOL2, 12, 4, 'round'); p.ell(x, 186 + len, 8, 10, MOL2, 4); }
-  for (let i = 0; i < 5; i++) { const y = 250 + i * 50; p.stroke([[30 + 20 * Math.sin(t * 2 + i), y + w(i)], [150 + 20 * Math.sin(t * 2.3 + i), y - 14 + w(i + 1)], [270, y + 6]], 6, 'rgba(216,144,74,0.55)'); }
-  p.stroke([[70, 124 + w(3)], [140, 106 + w(4)], [200, 112 + w(5)]], 7, HI); };
+const waveFx = (p, t) => { // frente da onda: parede marrom com rolos enrolando no topo, espuma, respingos voando
+  const lumps = [[20, 210, 62], [88, 176, 70], [160, 160, 78], [232, 180, 68], [292, 214, 58]];
+  const body = [[-20, 520], [-20, 230]]; for (const [x, y, r] of lumps) body.push([x, y - r * 0.6 + 6 * Math.sin(t * 6 + x)]); body.push([320, 240], [320, 520]);
+  p.poly(body, MOL, 0);
+  for (const [x, y, r] of lumps) { const yy = y + 6 * Math.sin(t * 6 + x); p.ell(x, yy, r, r * 0.82, MOL2, 7); p.ell(x - r * 0.25, yy - r * 0.3, r * 0.45, r * 0.25, 'rgba(216,144,74,0.7)', 0);
+    p.arc(x, yy, r * 0.6, r * 0.5, 200 + 40 * Math.sin(t * 5 + x), 330 + 40 * Math.sin(t * 5 + x), 5, MOL); }
+  p.stroke([[-20, 520], [-20, 230]], 7); p.stroke([[320, 240], [320, 520]], 7);
+  for (let i = 0; i < 7; i++) { const y = 290 + i * 34; p.stroke([[0, y + 8 * Math.sin(t * 3 + i)], [100, y - 10 + 8 * Math.sin(t * 3.4 + i)], [200, y + 6], [300, y - 8 + 8 * Math.sin(t * 2.6 + i)]], 5, 'rgba(216,144,74,0.45)'); }
+  for (let i = 0; i < 10; i++) { const ph = (t * 1.3 + i * 0.137) % 1, x = 10 + i * 31, y = 120 - 110 * ph + 160 * ph * ph; p.ell(x + 30 * ph * (i % 2 ? 1 : -1), y, 9 - 5 * ph, 11 - 6 * ph, MOL2, 3); }
+  for (let i = 0; i < 6; i++) { const x = 20 + i * 54, k = (t * 2 + i * 0.3) % 1; p.ell(x, 500 - 20 * k, 30 + 10 * k, 14, MOL2, 5); } };
 const rewindFx = (p) => { for (const dx of [0, 70]) p.poly([[160 - dx, 240], [160 - dx, 360], [80 - dx + 0, 300]].map(([x, y]) => [x + 40, y]), '#ffffff', 7); K.drawText(p, 'REW', 150, 420, 44, '#ffffff', 'bold', 8); };
 const tankCut = (p, k) => { p.poly([[40, 140], [260, 140], [260, 460], [40, 460]], 'rgba(255,255,255,0.18)', 7); p.ell(150, 140, 110, 22, 'rgba(255,255,255,0.3)', 6);
   const y = lerp(460, 160, k); p.clip([[40, 140], [260, 140], [260, 460], [40, 460]], () => { p.poly([[40, y], [260, y], [260, 470], [40, 470]], MOL, 0); p.ell(150, y, 110, 16, MOL2, 4); });
@@ -82,15 +84,17 @@ const shout = (p, txt) => { p.poly([[10, 200], [290, 190], [286, 330], [120, 330
 const blueprint = (p, k) => { p.poly([[20, 100], [280, 100], [280, 460], [20, 460]], '#2f5a9a', 7); p.g.save(); p.g.strokeStyle = '#dce8f6'; p.g.lineWidth = 4; p.g.strokeRect(80, 170, 140, 220); p.g.beginPath(); p.g.ellipse(150, 170, 70, 16, 0, 0, 7); p.g.stroke(); p.g.restore();
   K.drawText(p, 'TANQUE', 150, 134, 30, '#dce8f6'); if (k > 0) { p.stroke([[100, 180], [130, 260], [110, 330], [140, 390]], 6, '#ffd84a'); p.g.save(); p.g.globalAlpha = Math.min(1, k * 2); p.stroke([[60, 150], [240, 420]], 16, '#c0302a'); p.stroke([[240, 150], [60, 420]], 16, '#c0302a'); p.g.restore(); } };
 const calendar = (p, y) => { p.poly([[50, 140], [250, 140], [250, 440], [50, 440]], '#f6f2ea', 7); p.poly([[50, 140], [250, 140], [250, 200], [50, 200]], '#c0302a', 7); for (const x of [100, 200]) p.ell(x, 140, 10, 16, '#3a3c44', 4); K.drawText(p, String(y), 150, 320, 70, INKC); };
-const smell = (p, t) => { for (let i = 0; i < 3; i++) { const pts = []; for (let j = 0; j < 10; j++) { const y = 460 - j * 40; pts.push([100 + i * 50 + 18 * Math.sin(t * 4 + j * 0.9 + i), y]); } p.line(pts, null, 8); p.stroke(pts, 6, 'rgba(176,104,40,0.85)'); } };
+const smell = (p, t) => { for (let i = 0; i < 3; i++) { const pts = []; for (let j = 0; j < 10; j++) { const y = 460 - j * 40; pts.push([100 + i * 50 + 18 * Math.sin(t * 4 + j * 0.9 + i), y]); } p.stroke(pts, 4, 'rgba(176,104,40,0.6)'); } };
 const strands = (p, k) => { for (let i = 0; i < 4; i++) { const x = 110 + i * 26; p.stroke([[x, 300 - 160 * k], [x + 6 * Math.sin(i), 400], [x, 480]], 6 - 2 * k, MOL); } };
 const sparkleFx = (p, k) => { for (let i = 0; i < 5; i++) { const a = i * 1.26, r = 40 + 90 * k, x = 150 + r * Math.cos(a), y = 300 + r * Math.sin(a), s = 18 * (1 - k) + 4; p.poly([[x, y - s * 2], [x + s * 0.5, y - s * 0.5], [x + s * 2, y], [x + s * 0.5, y + s * 0.5], [x, y + s * 2], [x - s * 0.5, y + s * 0.5], [x - s * 2, y], [x - s * 0.5, y - s * 0.5]], '#ffe27a', 4); } };
 const comment = (p, k) => { p.g.save(); p.g.translate(150, 300); p.g.scale(k, k); p.g.translate(-150, -300);
   p.poly([[16, 200], [284, 200], [284, 360], [120, 360], [70, 410], [80, 360], [16, 360]], '#ffffff', 7); K.drawText(p, 'MELAÇO', 150, 282, 56, '#8a4a1c', 'bold', 0); p.g.restore(); };
 const signFx = (p) => { p.poly([[20, 240], [280, 240], [280, 340], [20, 340]], '#c9a043', 7); K.drawText(p, 'EMPRESA', 150, 292, 52, INKC); p.stroke([[60, 340], [60, 480]], 10, '#5a3b22'); p.stroke([[240, 340], [240, 480]], 10, '#5a3b22'); };
 
+const waveRow = (x, y, z, s, t) => { fx('wave', x, y, z, s, `wv|${q(t, 15)}`, (p) => waveFx(p, q(t, 15)));
+  for (const k of [-1, 1]) fx('wave' + (k > 0 ? 'R' : 'L'), x + k * 1.05 * s, y - 0.06 * s, z - 0.3, 0.92 * s, `wv|${q(t + k * 0.7, 15)}`, (p) => waveFx(p, q(t + k * 0.7, 15))); };
 // ---------------- câmeras ----------------
-const waveZ = (f) => lerp(-30, -9, seg(f, 0, 77)); // a onda na sua rua (H1)
+const waveZ = (f) => lerp(-13, -3.5, seg(f, 0, 77)); // a onda na sua rua (H1)
 const camFor = (f, s) => {
   const k = (fr, pos, look, fov = 40, roll = 0, ease) => ({ f: fr, pos, look, fov, roll, ease });
   const E = s.b;
@@ -123,7 +127,7 @@ const camFor = (f, s) => {
 
 const LIGHT = { H1: 'today', H2: 'today', Z1: 'today', H3: 'winter', A1: 'winter', A2: 'winter', B1: 'winter', B2: 'winter', B3: 'winter', C1: 'winter', C2: 'warm', D1: 'warm', D2: 'warm', E1: 'warm', E2: 'warm',
   F1: 'warm', F2: 'warm', G1: 'dusk', H4: 'office', H5: 'office', J1: 'warm', K1: 'warm', K2: 'warm' };
-const DOF = { H1: 3, H2: 3, H3: 3, A1: 3, A2: 4, B1: 6, B2: 8, B3: 5, C1: 6, C2: 3, D1: 3, D2: 4, E1: 4, E2: 4, F1: 8, F2: 8, G1: 4, H4: 8, H5: 8, J1: 6, K1: 8, K2: 8, Z1: 8 };
+const DOF = { H1: 4, H2: 4, H3: 3, A1: 3, A2: 4, B1: 3, B2: 8, B3: 5, C1: 6, C2: 3, D1: 3, D2: 4, E1: 4, E2: 4, F1: 8, F2: 8, G1: 4, H4: 8, H5: 8, J1: 6, K1: 8, K2: 8, Z1: 8 };
 const CENTER = { H1: [SX, -10], H2: [SX, -10], Z1: [SX, 0], A1: [0, -55], A2: [0, -45], B1: [0, -46], B2: [0, -44], B3: [0, -44], C1: [0, -44], C2: [0, -40], E2: [0, -16], H4: [OX, -1], H5: [CX, -1] };
 
 export const frame = (f) => {
@@ -139,7 +143,7 @@ export const frame = (f) => {
   const c = camFor(f, s);
   camera.position.set(...c.pos); camera.fov = c.fov; camera.up.set(0, 1, 0); camera.lookAt(...c.look); camera.rotateZ(THREE.MathUtils.degToRad(c.roll)); camera.updateProjectionMatrix();
   post.cInf = DOF[id] ?? 6; post.focus = Math.hypot(c.pos[0] - c.look[0], c.pos[1] - c.look[1], c.pos[2] - c.look[2]);
-  post.flash = id === 'C2' ? 0.35 * Math.max(0, 1 - Math.abs(f - F.estourou + 1) / 4) : 0;
+  post.flash = id === 'C2' ? 0.18 * Math.max(0, 1 - Math.abs(f - F.estourou + 1) / 4) : 0;
   post.vignette = id === 'G1' ? 0.34 : id === 'H2' ? 0.4 : 0.22;
   beginCards(); cast(f, s, t); endCards();
 };
@@ -148,14 +152,14 @@ export const frame = (f) => {
 const cast = (f, s, t) => {
   const id = s.id;
   // ---------- H1: a onda descendo a SUA rua; o corredor foge ----------
-  if (id === 'H1') { const wz = waveZ(f), run = walkLegs(t, 3.4, 0.6), jz = lerp(-1.5, 2.4, seg(f, 0, 77));
-    fx('wave', SX, 6.4, wz, 7.2, `wv|${q(t, 15)}`, (p) => waveFx(p, q(t, 15)));
+  if (id === 'H1') { const wz = waveZ(f), run = walkLegs(t, 3.4, 0.6), jz = lerp(1.8, 4.2, seg(f, 0, 77));
+    waveRow(SX, 4.2, wz, 6.0, t);
     card('jg', JG, SX - 0.6 + 0.3 * Math.sin(t * 2), jz, alive(f, 4, { expr: 'frantic', look: f % 40 < 20 ? 0.8 : -0.3, tilt: 12, sweat: 1, arms: [{ a: 150, e: 30 }, { a: 150, e: 30 }], ...run }), { y: run.bob });
     if (f >= F.sua - 4) { const k = seg(f, F.sua - 4, F.sua + 14); fx('spl', SX + 4.9, 1.2, Math.max(wz + 1.5, 0.6), 1.2, `sp|${q(k, 12)}`, (p) => splash(p, k)); } }
   // ---------- H2: "bom…" — rebobina ----------
   if (id === 'H2') { const wz = lerp(waveZ(77), -60, easeIn(seg(f, s.a, s.b))), back = walkLegs(-t, 3.4, 0.6);
-    fx('wave', SX, 6.4, wz, 7.2, `wv|${q(-t, 15)}`, (p) => waveFx(p, q(-t, 15)));
-    card('jg', JG, SX - 0.6, lerp(2.4, -1, seg(f, s.a, s.b)), alive(f, 4, { expr: 'dazed', look: 0, arms: [{ a: 150, e: 30 }, { a: 150, e: 30 }], ...back }), { y: back.bob });
+    waveRow(SX, 4.2, wz, 6.0, -t);
+    card('jg', JG, SX - 0.6, lerp(4.2, 1.5, seg(f, s.a, s.b)), alive(f, 4, { expr: 'dazed', look: 0, arms: [{ a: 150, e: 30 }, { a: 150, e: 30 }], ...back }), { y: back.bob });
     fx('rew', SX + 0.6, 2.4, 4.2, 0.55, 'rew', rewindFx); }
   // ---------- H3: Boston, 1919 ----------
   if (id === 'H3') { for (let i = 0; i < 4; i++) { const wl = walkLegs(t + i * 0.3, 1.6, 0.3), x = [-5.5, -4, 4.6, 5.8][i], z = lerp([-6, -12, -9, -16][i], [-6, -12, -9, -16][i] + (i % 2 ? 1.2 : -1.2), seg(f, s.a, s.b));
@@ -165,7 +169,7 @@ const cast = (f, s, t) => {
   // ---------- A2: 8 milhões de litros ----------
   if (id === 'A2') { const k = easeOut(seg(f, F.guardava - 2, F.litros + 4)); fx('cut', 0, 8.5, -45, 8, `tc|${q(k, 30)}`, (p) => tankCut(p, k)); }
   // ---------- B1: o tanque vazava ----------
-  if (id === 'B1') { fx('drp', 0, 2.6, -48.6, 3.2, `dr|${q(t, 10)}`, (p) => drips(p, q(t, 10))); }
+  if (id === 'B1') { fx('drp', 0, 2.6, -48.6, 1.6, `dr|${q(t, 10)}`, (p) => drips(p, q(t, 10))); }
   // ---------- B2: a empresa não consertou ----------
   if (id === 'B2') { const sh = f >= F.consertou - 2;
     card('bs', BS, 0.2, -45, alive(f, 7, { expr: sh ? 'smug' : 'suspicious', look: sh ? 0 : -0.5, headTilt: sh ? 8 : 0, arms: sh ? [{ a: 70, e: 110 }, { a: 70, e: 110 }] : [{ a: 8, e: 6 }, { a: 8, e: 6 }] }));
@@ -184,25 +188,25 @@ const cast = (f, s, t) => {
     else { const k = seg(f, F.estourou - 1, s.b); fx('brs', 0, 8, -55, 18, `br|${q(k, 20)}`, (p) => burst(p, k)); fx('wave', 0, 7, lerp(-55, -40, k), 12, `wv|${q(t, 15)}`, (p) => waveFx(p, q(t, 15))); } }
   // ---------- D1: a onda varre as ruas ----------
   if (id === 'D1') { const wz = lerp(-34, -6, seg(f, s.a, s.b));
-    fx('wave', 0, 5.4, wz, 6.4, `wv|${q(t, 15)}`, (p) => waveFx(p, q(t, 15)));
+    waveRow(0, 5.4, wz, 6.4, t);
     for (let i = 0; i < 2; i++) { const run = walkLegs(t + i * 0.2, 3.4, 0.6); card('r' + i, K.BOSTONIAN(i), [-1.5, 1.6][i], wz + 6 + i * 1.5, alive(f, 21 + i, { expr: 'frantic', look: 0.6, tilt: 12, arms: [{ a: 150, e: 30 }, { a: 150, e: 30 }], ...run }), { y: run.bob, res: 'mid' }); } }
   // ---------- D2: +50 km/h (segundo relatos) ----------
   if (id === 'D2') { const zz = lerp(-6, 6, seg(f, s.a, s.b)), v = 52 * easeOut(seg(f, F.cinquenta - 4, F.hora));
-    fx('wave', -1, 4.6, zz - 5.5, 5.4, `wv|${q(t, 15)}`, (p) => waveFx(p, q(t, 15)));
+    waveRow(-1, 4.6, zz - 5.5, 5.4, t);
     fx('spd', 3.6, 2.9, zz + 1.6, 0.9, `sd|${q(v, 2)}`, (p) => speedo(p, v), 0);
     if (f >= F.segundo - 3) { const g = spring(seg(f, F.segundo - 3, F.segundo + 8), 8, 4); fx('nws', 2.2, 1.6, zz + 2.4, 0.75 * g, 'news', news, -0.06); } }
   // ---------- E1: derrubou casas ----------
   if (id === 'E1') { if (f >= F.casas - 2 && f < F.casas + 22) { const k = seg(f, F.casas - 2, F.casas + 22); fx('spl', -5.5, 1.2, -5, 2.4, `sp|${q(k, 12)}`, (p) => splash(p, k)); }
-    fx('wave', -3, 3.4, -10, 3.8, `wv|${q(t, 15)}`, (p) => waveFx(p, q(t, 15))); }
+    waveRow(-3, 3.4, -10, 3.8, t); }
   // ---------- E2: entortou até o trilho do trem ----------
   if (id === 'E2') { if (f >= F.entortou && f < F.entortou + 20) { const k = seg(f, F.entortou, F.entortou + 20); fx('spk', 0, 4.2, -17, 2.2, `sk|${q(k, 12)}`, (p) => sparks(p, k)); }
     if (f >= F.entortou - 2 && f < F.entortou + 12) { const k = seg(f, F.entortou - 2, F.entortou + 12); fx('bang', 0, 4.0, -16.5, 2.6, `bg|${q(k, 10)}`, (p) => bang(p, k)); } }
   // ---------- F1/F2: quanto mais se mexia, mais grudava ----------
   if (id === 'F1' || id === 'F2') { const stuck = f >= F.grudava - 2, mex = f >= F.quanto - 4 && !stuck, sink = stuck ? 0.25 * easeOut(seg(f, F.grudava - 2, F.grudava + 10)) : 0;
     card('st', K.BOSTONIAN(0), 2.0, -0.4, alive(f, 22, { expr: stuck ? 'tired' : mex ? 'frantic' : 'nervous', look: 0, tilt: mex ? 10 * Math.sin(t * 16) : 0,
-      arms: mex ? [{ a: 120 + 40 * Math.sin(t * 14), e: 40 }, { a: 120 + 40 * Math.sin(t * 14 + 2), e: 40 }] : stuck ? [{ a: 60, e: 20 }, { a: 60, e: 20 }] : [{ a: 40, e: 30 }, { a: 40, e: 30 }] }), { y: -0.55 - sink }); }
+      arms: mex ? [{ a: 120 + 40 * Math.sin(t * 14), e: 40 }, { a: 120 + 40 * Math.sin(t * 14 + 2), e: 40 }] : stuck ? [{ a: 60, e: 20 }, { a: 60, e: 20 }] : [{ a: 40, e: 30 }, { a: 40, e: 30 }] }), { y: -0.25 - sink }); }
   // ---------- G1: vinte e uma pessoas morreram (sem piada) ----------
-  if (id === 'G1') fx('hat', 0.6, 0.62, -2, 0.45, `ht`, hatFloat, 0.04 * Math.sin(t * 1.2));
+  if (id === 'G1') fx('hat', 0.5, 0.65, 0.5, 0.4, `ht`, hatFloat, 0.04 * Math.sin(t * 1.2));
   // ---------- H4: a empresa culpou anarquistas ----------
   if (id === 'H4') { const sh = f >= F.culpou - 2;
     card('bs', BS, OX + 0.1, -1.6, alive(f, 7, { expr: sh ? 'stubborn' : 'nervous', look: sh ? 0.8 : 0, tilt: sh ? 6 : 0, arms: [{ a: 8, e: 6 }, sh ? { a: 95, e: 5 } : { a: 20, e: 20 }] }));
@@ -210,15 +214,15 @@ const cast = (f, s, t) => {
   // ---------- H5: a justiça não comprou — mal feito ----------
   if (id === 'H5') { const no = f >= F.não2 - 2, hit = f >= F.mal - 2, up = !hit && f >= F.mal - 8;
     card('jd', JD, CX, -2.2, alive(f, 9, { expr: hit ? 'stern' : no ? 'deadpan' : 'suspicious', look: 0, headTilt: no && !hit ? 10 * Math.sin((f - F.não2) / 30 * 14) : 0, prop: { kind: 'gavel', side: 1 },
-      arms: [{ a: 8, e: 6 }, up ? { a: 150, e: 30 } : hit ? { a: 70, e: 60 } : { a: 40, e: 40 }] }), { y: 0.35 });
+      arms: [{ a: 8, e: 6 }, up ? { a: 150, e: 30 } : hit ? { a: 70, e: 60 } : { a: 40, e: 40 }] }), { y: 0.8 });
     card('bs', BS, CX + 1.4, 0.2, alive(f, 7, { expr: hit ? 'shock' : 'nervous', look: -0.6, sweat: 1 }), { flip: true, res: 'mid' });
-    const k = hit ? seg(f, F.mal - 2, F.mal + 6) : 0; fx('bp', CX - 1.1, 1.3, -0.6, 0.6, `bp|${q(k, 10)}`, (p) => blueprint(p, k), 0.05);
+    const k = hit ? seg(f, F.mal - 2, F.mal + 6) : 0; fx('bp', CX - 0.55, 1.25, -0.2, 0.5, `bp|${q(k, 10)}`, (p) => blueprint(p, k), 0.05 + 0.04 * Math.sin(t * 2.2));
     if (hit && f < F.mal + 12) { const b = seg(f, F.mal - 2, F.mal + 12); fx('bang', CX + 0.4, 1.7, -1.5, 0.5, `bg|${q(b, 10)}`, (p) => bang(p, b)); } }
   // ---------- J1: o cheiro doce por décadas ----------
   if (id === 'J1') { const yr = 1919 + 10 * Math.min(4, Math.floor(seg(f, F.doce, F.décadas + 6) * 5));
     for (let i = 0; i < 2; i++) card('n' + i, K.BOSTONIAN(i + 2), -0.5 + i * 1.6, 0, alive(f, 23 + i, { expr: i ? 'disgust' : 'sniff', look: i ? -0.3 : 0.3, headTilt: -8 }), { flip: i === 1 });
     fx('sm', 0.3, 1.6, 0.5, 0.9, `sm|${q(t, 8)}`, (p) => smell(p, q(t, 8)));
-    fx('cal', 1.6, 2.4, 0.8, 0.5, `cal|${yr}`, (p) => calendar(p, yr), 0.06 * Math.sin(t * 3)); }
+    fx('cal', 1.05, 2.55, 0.8, 0.42, `cal|${yr}`, (p) => calendar(p, yr), 0.06 * Math.sin(t * 3)); }
   // ---------- K1: a cidade ficou melada ----------
   if (id === 'K1') { const k = Math.abs(Math.sin((f - s.a) / 30 * 3));
     card('mp', K.BOSTONIAN(4), 0.2, -0.2, alive(f, 24, { expr: 'disgust', look: 0.2, headTilt: -12, legs: { l: 0.7 * k, r: 0 }, arms: [{ a: 40, e: 20 }, { a: 40, e: 20 }] }));
@@ -231,7 +235,6 @@ const cast = (f, s, t) => {
   // ---------- Z1: sua rua — o corredor lambe o dedo; comenta MELAÇO ----------
   if (id === 'Z1') { const lick = f >= F.comenta + 2;
     card('jg', JG, SX + 0.0, 0, alive(f, 4, { expr: lick ? 'lick' : 'dazed', look: 0, arms: [{ a: 8, e: 6 }, lick ? { a: 40, e: 150, front: true } : { a: 30, e: 20 }] }));
-    fx('drp', SX, 2.45, 0.15, 0.32, `dr|${q(t, 10)}`, (p) => drips(p, q(t, 10)));
-    if (f >= F.melaço3 - 3) { const g = spring(seg(f, F.melaço3 - 3, F.melaço3 + 8), 8, 4); fx('cm', SX + 0.75, 1.3, 0.6, 0.48 * g, 'cm', (p) => comment(p, 1), -0.06);
-      const k = seg(f, F.melaço3, F.melaço3 + 16); fx('spk', SX + 0.75, 1.4, 0.7, 0.4, `spk|${q(k, 12)}`, (pp) => sparkleFx(pp, k)); } }
+    if (f >= F.melaço3 - 3) { const g = spring(seg(f, F.melaço3 - 3, F.melaço3 + 8), 8, 4); fx('cm', SX + 0.55, 1.3, 0.8, 0.42 * g, 'cm', (p) => comment(p, 1), -0.06);
+      const k = seg(f, F.melaço3, F.melaço3 + 16); fx('spk', SX + 0.55, 1.4, 0.9, 0.4, `spk|${q(k, 12)}`, (pp) => sparkleFx(pp, k)); } }
 };
