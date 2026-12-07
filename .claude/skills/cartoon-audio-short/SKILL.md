@@ -5,6 +5,8 @@ description: Faz um curta vertical de desenho (personagens 2D "cabeça de feijã
 
 # Curta de desenho: ideia → roteiro → narração → MP4 (fábrica `desenho-curto`, canal Acontecidos Desconhecidos)
 
+> **Regras comuns das 4 fábricas:** `docs/REGRAS_COMUNS.md`. Em caso de conflito com este guia, vale o arquivo comum. Variar o CTA entre vídeos seguidos: não repetir "Manda pro amigo que…" em dois vídeos seguidos.
+
 Visual: personagens 2D desenhados em canvas (cartões com contorno ameixa) num mundo 3D de primitivas com texturas pintadas,
 tinta preta nas bordas, profundidade de campo e câmeras deslizando. Saída 1080x1920, 30 fps, do tamanho exato da narração.
 Música e efeitos sintetizados ficam a 50 % do nível da voz. Provado em **EP01 "A Cidade Que Não Conseguia Parar de Dançar"** (31 s, 11 tomadas; v3 de 40–60 s em produção).
@@ -88,8 +90,8 @@ Mesmo padrão do Sobrevi-Valdo (`VALDO_FACTORY/docs/DIRETRIZES_EDITORIAIS.md`):
 
 ## Etapa 1 — Entrada
 Pergunte (AskUserQuestion): "Por onde começamos?" → 10 ideias + roteiro (padrão) · já tenho roteiro · já tenho narração.
-Idioma padrão pt-BR (~2,9 palavras/s com a voz Orus: 40 s ≈ 115, 50 s ≈ 145, 60 s ≈ 175 palavras). **Duração padrão 40–60 s,
-alvo 45–50 s**: o tempo extra só entra se trouxer informação nova (o porquê, o desfecho), nunca para esticar.
+Idioma padrão pt-BR (~2,9 palavras/s com a voz Orus: 40 s ≈ 115, 50 s ≈ 145 palavras). **Duração padrão 40–50 s (teto 50 s)**,
+padrão comum das 4 fábricas (`docs/REGRAS_COMUNS.md`). O tempo extra só entra se trouxer informação nova (o porquê, o desfecho), nunca para esticar.
 
 ## Etapa 2 — 10 ideias (numeradas, uma resposta)
 Título (5–8 palavras) · gancho (paradoxo dito como fato) · reviravolta (1 linha) · por que anima bem (2–3 momentos) ·
