@@ -57,6 +57,7 @@ o `narrar.py` detecta com o ASR local e corta sozinho (aviso "o modelo leu X s d
 - **Trilha:** instrumental leve e constante, sem paradas dramáticas, a **−12 dB** da voz (`tools/mix.py` já usa esses padrões).
 - **Legendas:** 2 a 4 palavras por bloco (`max_palavras`), sem palavra solta quando couber, fora da área central de rostos/ação (altura ≈1500).
 - **CTA:** colado ao fechamento, pergunta específica ligada ao dilema do vídeo.
+- **CTA por palavra-chave (regra 4 do virality):** "Comenta GUERRA: fontes fixadas." Só vale se a palavra entregar algo real e já publicado (fontes no comentário fixado); nunca promessa de DM que não existe.
 - **Encerramento:** cortar logo após a ideia/CTA (`cauda` ≈0,2 s); a assinatura entra por cima da pergunta, sem tela vazia no fim.
 
 ## Retenção (a partir do EP04 — o público saía nos 3 primeiros segundos)
@@ -104,7 +105,7 @@ verdade ou lenda. Verifique tudo que for "verdade" com WebSearch; lenda é narra
 3. **Escalada:** 2–4 batidas, cada uma maior, com 1 exagero visual (piada nos objetos).
 4. **Por quê:** a explicação real; se for disputada, "uma das hipóteses é…", "relatos da época falam em…".
 5. **Reviravolta:** curta e irônica; depois dela só cabe um desfecho de 1–2 frases (de preferência com uma 2ª ironia).
-6. **CTA:** UMA pergunta ligada à história, ≤ 2 s, depois da reviravolta, por cima da imagem final (sem tela final, sem
+6. **CTA:** UMA pergunta ligada à história OU uma palavra-chave de comentário que entrega algo já publicado, ≤ 2 s, depois da reviravolta, por cima da imagem final (sem tela final, sem
    "curte e segue"). Ex.: "E você: entrava na dança ou fugia da praça?"
 Precisão: números e mortes disputados nunca viram fato; exagero cômico só quando for obviamente piada.
 Narração de quem conta um caso, não de enciclopédia: frases curtas, pausa ("…") antes das revelações.
