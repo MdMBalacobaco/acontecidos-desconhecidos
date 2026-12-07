@@ -171,6 +171,24 @@ const hat1518 = (p, o, hp, H, cx, hc, light, seed, facing) => {
     const yb = crown + 0.14 * HH, pts = R([[cx - 0.6 * H.a, yb], [cx - 0.48 * H.a, yb - 0.22 * HH], [cx + 0.48 * H.a, yb - 0.22 * HH], [cx + 0.6 * H.a, yb]]);
     p.poly(pts, "#ffffff", ow * 0.8); const [rx, ry] = R([[cx, yb - 0.11 * HH]])[0];
     p.stroke([[rx - 7 * u, ry], [rx + 7 * u, ry]], 3.4 * u, "#c9373a"); p.stroke([[rx, ry - 7 * u], [rx, ry + 7 * u]], 3.4 * u, "#c9373a");
+  } else if (o.hat === "turban") { // turbante enrolado (Zanzibar, 1896): faixas diagonais, faixa colorida e joia
+    const col = o.turban || "#f4efe2", yb = crown + 0.3 * HH;
+    const dome = R([...ellPts(cx, yb - 0.06 * HH, 1.16 * H.a, 0.52 * HH, 180, 360), [cx + 1.1 * H.a, yb + 0.05 * HH], [cx - 1.1 * H.a, yb + 0.05 * HH]]);
+    p.shadedFill(dome, col, mul(col, SH_FELT), light, H.a, 0.4); p.poly(dome, null, ow);
+    p.clip(dome, () => { for (let i = 0; i < 4; i++) p.stroke(R([[cx - 1.2 * H.a, yb - (0.02 + 0.13 * i) * HH], [cx + 1.2 * H.a, yb - (0.2 + 0.13 * i) * HH]]), 1.8 * u, shade(col, 0.7)); });
+    if (o.turbanBand) p.band(R([[cx - 1.08 * H.a, yb - 0.01 * HH], [cx + 1.08 * H.a, yb - 0.01 * HH]]), o.turbanBand, 0.07 * HH, 1.2 * u, "round");
+    if (o.jewel) { const [jx, jy] = R([[cx + 5 * u * (facing || 0), yb - 0.2 * HH]])[0]; p.ell(jx, jy, 7 * u, 8 * u, o.jewel, 1.6 * u); p.dot(jx - 1.5 * u, jy - 2.5 * u, 2.2 * u, "#ffffff"); }
+  } else if (o.hat === "sailor") { // boné redondo de marinheiro (Marinha britânica, 1896): copa branca e faixa preta
+    const yb = crown + 0.22 * HH, col = o.hatCol || "#f6f6f2";
+    const wall = R([[cx - 0.9 * H.a, yb], [cx - 0.98 * H.a, yb - 0.17 * HH], [cx + 0.98 * H.a, yb - 0.17 * HH], [cx + 0.9 * H.a, yb]]);
+    p.poly(wall, "#1b1d28", ow);
+    p.band(R([[cx - 0.5 * H.a, yb - 0.085 * HH], [cx + 0.5 * H.a, yb - 0.085 * HH]]), "#e8b53a", 0.018 * HH, 0);
+    const top = R(ellPts(cx, yb - 0.19 * HH, 1.22 * H.a, 0.13 * HH, 0, 360));
+    p.shadedFill(top, col, shade(col, 0.8), light, H.a, 0.4); p.poly(top, null, ow);
+  } else if (o.hat === "bandage") { // atadura na testa com esparadrapo
+    cap(0.3, o.hair || "#5a3b2a", 1.04, true);
+    const yb = crown + 0.3 * HH; p.band(R([[cx - 1.02 * H.a, yb], [cx + 1.02 * H.a, yb - 0.04 * HH]]), "#f6f6f2", 0.11 * HH, 1.4 * u, "round");
+    const [bx, by] = R([[cx + 0.42 * H.a, yb - 0.03 * HH]])[0]; p.stroke([[bx - 7 * u, by - 7 * u], [bx + 7 * u, by + 7 * u]], 2.4 * u, "#c9373a"); p.stroke([[bx + 7 * u, by - 7 * u], [bx - 7 * u, by + 7 * u]], 2.4 * u, "#c9373a");
   } else hatOn(p, o, hp, H, cx, hc, light, seed, facing, false);
 };
 
@@ -1109,3 +1127,23 @@ Object.assign(PROP, {
   sign(p, h, u) { p.poly(rrect(h[0] - 50 * u, h[1] - 60 * u, h[0] + 50 * u, h[1] - 10 * u, 4 * u), "#d9a865", 2.4 * u);
     const g = p.g; g.save(); g.font = `bold ${15 * u}px sans-serif`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = "#c0302a"; g.fillText("VENDE-SE", h[0], h[1] - 35 * u); g.restore(); },
 });
+
+// ---- EP10: guerra de 38 minutos (Zanzibar, 1896) + o motoboy da sua pizza ----
+export const MOTOBOY = { jacket: "#c9373a", pants: "#2b2f3a", boots: "#1b1512", skin: SKINS[2], hat: "helmet", hatCol: "#e8b53a", collar: "#2b2f3a" };
+export const KHALID = { jacket: "#f1ece0", dress: "#ebe3d0", robe: true, pants: "#3a3030", boots: "#5a3b22", skin: "#b07a52", hat: "turban", turban: "#f4efe2", turbanBand: "#c9373a", jewel: "#3aa860", moustache: "#1b1512", sash: "#c9373a", belt: "#d9a441" };
+export const HAMOUD = { jacket: "#2a3550", dress: "#2f3a5a", robe: true, pants: "#3a3030", boots: "#5a3b22", skin: "#a8724c", hat: "turban", turban: "#f6f6f2", turbanBand: "#e8b53a", jewel: "#c9373a", beardLong: "#d9d6cf", sash: "#e8b53a", build: "stout" };
+export const ADMIRAL = { jacket: "#1f2a4a", pants: "#1b1d28", boots: INK, skin: SKINS[0], hat: "peaked", hatCol: "#1f2a4a", hatBand: "#1b1512", buttons2: "#e8c45a", epaul: "#e8b53a", beard: "#e4e1da", moustache: "#e4e1da", build: "stout", collar: "#ffffff" };
+export const SAILOR = (v = 0) => ({ jacket: "#22305a", pants: "#22305a", boots: INK, skin: SKINS[v % 4], hat: v === 9 ? "bandage" : "sailor", hair: "#5a3b2a", collar: "#f6f6f2", tie: "#1b1512" });
+export const CONSUL = { jacket: "#2b2730", vest: "#5a5040", tie: "#1b1d24", collar: "#ffffff", pants: "#3a3640", boots: INK, skin: SKINS[1], hat: "bowler", moustache: "#5a3b2a", build: "stout" };
+export const ASKARI = (v = 0) => ({ jacket: ["#f1ece0", "#e8dcc0", "#efe6d0"][v % 3], dress: ["#ebe3d0", "#e0d4b8", "#e8dfca"][v % 3], robe: true, pants: "#3a3030", boots: "#5a3b22",
+  skin: ["#a8724c", "#8a5a3a", "#b07a52", "#7a4e32"][v % 4], hat: "turban", turban: ["#c9373a", "#f4efe2", "#2f4a6a"][v % 3], belt: "#5a3b22", moustache: v % 2 ? "#1b1512" : null });
+Object.assign(PROP, {
+  pizza(p, h, u) { const x0 = h[0] - 48 * u, x1 = h[0] + 48 * u, y1 = h[1] - 2 * u, y0 = y1 - 16 * u;
+    p.poly([[x0, y0], [x1, y0], [x1, y1], [x0, y1]], "#e2c48e", 2.4 * u); p.poly([[x0 + 8 * u, y0 - 12 * u], [x1 - 8 * u, y0 - 12 * u], [x1, y0], [x0, y0]], "#f3e2bc", 2.4 * u);
+    txt(p, "PIZZA", h[0], y0 + 8.5 * u, 12 * u, "#c9373a"); },
+});
+// ---- EP11: onda de melaço (Boston, 1919) ----
+export const JOGGER = { jacket: "#3a8ad0", pants: "#2b2f3a", boots: "#f4f4f0", skin: SKINS[3], hat: "cap", cap: "#c9373a", collar: "#f4f4f0" };
+export const JUDGE = { jacket: "#1b1d24", dress: "#1b1d24", robe: true, collar: "#ffffff", pants: "#1b1d24", boots: INK, skin: SKINS[0], hat: "hair", hair: "#c9c6bf", glasses: true, moustache: "#c9c6bf", build: "stout" };
+export const PAINTER = (v = 0) => ({ jacket: ["#d9c8a0", "#a8b0b8"][v % 2], pants: ["#5a4a3a", "#4a4f5e"][v % 2], boots: "#3a2a20", skin: SKINS[(v + 1) % 4], hat: "cap", cap: ["#4a4f5e", "#7a4a2a"][v % 2], apron: "#8a5a2a", belt: "#5a3b22" });
+export const BOSTONIAN = (v = 0) => v % 2 ? LADY(v) : { jacket: ["#4a4038", "#3a4a5a", "#5a4a3a"][v % 3], vest: "#2b2730", pants: "#3a3640", boots: INK, skin: SKINS[v % 4], hat: "bowler", hatCol: ["#2b2730", "#4a3a30"][v % 2], moustache: v % 4 === 0 ? "#5a3b2a" : null };
