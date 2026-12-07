@@ -1,0 +1,11 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "tempo": 0.97,
+ "cauda": 0.25,
+ "pausa_max": 0.3,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início: a primeira palavra sai no primeiro instante. Voz grave de quem conta um truque genial para um amigo, segurando o riso. Primeira frase com espanto debochado, batendo forte em 'borracha' e em 'enganou'. Malícia em 'que não atirava: enchia'. Orgulho divertido em 'pareciam de verdade'. Tom de conspiração em 'mensagens falsas pelo rádio'. Suspense curto antes de 'o exército de verdade atacava por outro lado'. Respeito em 'salvaram entre quinze e trinta mil vidas'. Malícia, esticando, em 'encher… o saco do inimigo', com pausa curta antes de 'o saco', e deboche em 'E encheram'. Último pedido rápido e direto."
+}

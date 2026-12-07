@@ -1,0 +1,128 @@
+{
+ "trocas": {
+  "trinta e oito": "38",
+  "nove e dois": "9h02",
+  "quinhentos": "500"
+ },
+ "destaques": [
+  "pizza#0",
+  "38#0",
+  "zanzibar",
+  "licença",
+  "nove",
+  "pé",
+  "fogo",
+  "retirada",
+  "alemanha",
+  "chamas",
+  "curta",
+  "marinheiro",
+  "500",
+  "chegando",
+  "guerra#2"
+ ],
+ "juntar": [
+  "a sua pizza",
+  "38 minutos",
+  "em zanzibar",
+  "o sultão",
+  "o sobrinho",
+  "o palácio",
+  "sem pedir licença",
+  "aos ingleses",
+  "até as nove",
+  "da manhã",
+  "o pé",
+  "de jeito nenhum",
+  "de soldados",
+  "e canhões",
+  "às 9h02",
+  "os navios",
+  "abriram fogo",
+  "em retirada",
+  "do vizinho",
+  "o consulado",
+  "da alemanha",
+  "em chamas",
+  "mais curta",
+  "da história",
+  "um marinheiro",
+  "cerca de 500",
+  "mortos e feridos",
+  "de confiança",
+  "no lugar",
+  "sua pizza",
+  "tava chegando",
+  "fontes fixadas"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "selos": [
+  {
+   "texto": "MENOS QUE",
+   "cor": "branco",
+   "palavra": "menos",
+   "antes": 0.05,
+   "ate": "trinta",
+   "y": 170,
+   "tam": 104
+  },
+  {
+   "texto": "SUA PIZZA",
+   "cor": "amarelo",
+   "palavra": "sua#0",
+   "antes": 0.05,
+   "ate": "trinta",
+   "y": 290,
+   "tam": 118
+  },
+  {
+   "texto": "38 MINUTOS",
+   "cor": "vermelho",
+   "palavra": "trinta#0",
+   "antes": 0.05,
+   "ate": "em#0",
+   "y": 230,
+   "tam": 124,
+   "rot": -5
+  },
+  {
+   "texto": "ZANZIBAR, 1896",
+   "cor": "branco",
+   "palavra": "zanzibar",
+   "antes": 0.05,
+   "ate": "os#0",
+   "y": 300,
+   "tam": 84
+  },
+  {
+   "texto": "EM RETIRADA",
+   "cor": "vermelho",
+   "palavra": "retirada",
+   "antes": 0.03,
+   "dur": 1.3,
+   "y": 300,
+   "tam": 110,
+   "rot": -6
+  }
+ ],
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ }
+}

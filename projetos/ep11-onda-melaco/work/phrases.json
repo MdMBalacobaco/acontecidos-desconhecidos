@@ -1,0 +1,337 @@
+{
+ "phrases": [
+  {
+   "text": "Uma onda de melaço atravessou sua rua.",
+   "start": 0.16,
+   "end": 2.64,
+   "f0": 5,
+   "f1": 79,
+   "stop": "."
+  },
+  {
+   "text": "Bom…",
+   "start": 2.64,
+   "end": 2.96,
+   "f0": 79,
+   "f1": 89,
+   "stop": "."
+  },
+  {
+   "text": "uma rua de Boston.",
+   "start": 2.96,
+   "end": 4.24,
+   "f0": 89,
+   "f1": 127,
+   "stop": "."
+  },
+  {
+   "text": "Um tanque gigante guardava mais de oito milhões de litros de melaço.",
+   "start": 4.24,
+   "end": 8.88,
+   "f0": 127,
+   "f1": 266,
+   "stop": "."
+  },
+  {
+   "text": "O tanque vazava.",
+   "start": 8.88,
+   "end": 10.16,
+   "f0": 266,
+   "f1": 305,
+   "stop": "."
+  },
+  {
+   "text": "A empresa não consertou…",
+   "start": 10.16,
+   "end": 11.36,
+   "f0": 305,
+   "f1": 341,
+   "stop": "."
+  },
+  {
+   "text": "pintou de marrom,",
+   "start": 11.36,
+   "end": 12.32,
+   "f0": 341,
+   "f1": 370,
+   "stop": ","
+  },
+  {
+   "text": "pra ninguém ver.",
+   "start": 12.32,
+   "end": 13.28,
+   "f0": 370,
+   "f1": 398,
+   "stop": "."
+  },
+  {
+   "text": "Um dia,",
+   "start": 13.28,
+   "end": 13.92,
+   "f0": 398,
+   "f1": 418,
+   "stop": ","
+  },
+  {
+   "text": "esquentou de repente…",
+   "start": 13.92,
+   "end": 15.12,
+   "f0": 418,
+   "f1": 454,
+   "stop": "."
+  },
+  {
+   "text": "e o tanque estourou.",
+   "start": 15.12,
+   "end": 16.16,
+   "f0": 454,
+   "f1": 485,
+   "stop": "."
+  },
+  {
+   "text": "A onda varreu as ruas a mais de cinquenta quilômetros por hora,",
+   "start": 16.16,
+   "end": 19.52,
+   "f0": 485,
+   "f1": 586,
+   "stop": ","
+  },
+  {
+   "text": "segundo relatos.",
+   "start": 19.52,
+   "end": 20.48,
+   "f0": 586,
+   "f1": 614,
+   "stop": "."
+  },
+  {
+   "text": "Derrubou casas e entortou até o trilho do trem.",
+   "start": 20.48,
+   "end": 23.19,
+   "f0": 614,
+   "f1": 696,
+   "stop": "."
+  },
+  {
+   "text": "E o pior:",
+   "start": 23.35,
+   "end": 24.39,
+   "f0": 700,
+   "f1": 732,
+   "stop": ","
+  },
+  {
+   "text": "quanto mais a pessoa se mexia,",
+   "start": 24.39,
+   "end": 26.23,
+   "f0": 732,
+   "f1": 787,
+   "stop": ","
+  },
+  {
+   "text": "mais grudava.",
+   "start": 26.23,
+   "end": 27.51,
+   "f0": 787,
+   "f1": 825,
+   "stop": "."
+  },
+  {
+   "text": "Vinte e uma pessoas morreram.",
+   "start": 27.51,
+   "end": 29.11,
+   "f0": 825,
+   "f1": 873,
+   "stop": "."
+  },
+  {
+   "text": "A empresa culpou anarquistas.",
+   "start": 29.11,
+   "end": 30.79,
+   "f0": 873,
+   "f1": 924,
+   "stop": "."
+  },
+  {
+   "text": "A justiça não comprou:",
+   "start": 30.79,
+   "end": 32.23,
+   "f0": 924,
+   "f1": 967,
+   "stop": ","
+  },
+  {
+   "text": "o tanque era mal feito.",
+   "start": 32.23,
+   "end": 33.27,
+   "f0": 967,
+   "f1": 998,
+   "stop": "."
+  },
+  {
+   "text": "E o cheiro doce ficou no bairro por décadas.",
+   "start": 33.27,
+   "end": 35.83,
+   "f0": 998,
+   "f1": 1075,
+   "stop": "."
+  },
+  {
+   "text": "A cidade ficou melada…",
+   "start": 35.83,
+   "end": 37.27,
+   "f0": 1075,
+   "f1": 1118,
+   "stop": "."
+  },
+  {
+   "text": "e a empresa melou de vez.",
+   "start": 37.27,
+   "end": 38.87,
+   "f0": 1118,
+   "f1": 1166,
+   "stop": "."
+  },
+  {
+   "text": "Comenta MELAÇO:",
+   "start": 38.87,
+   "end": 40.15,
+   "f0": 1166,
+   "f1": 1204,
+   "stop": ","
+  },
+  {
+   "text": "fontes fixadas.",
+   "start": 40.15,
+   "end": 41.483,
+   "f0": 1204,
+   "f1": 1244,
+   "stop": "."
+  }
+ ],
+ "duration": 41.483,
+ "frames": 1244,
+ "method": "asr",
+ "silences": [
+  [
+   2.45,
+   2.75
+  ],
+  [
+   2.86,
+   3.15
+  ],
+  [
+   3.79,
+   4.06
+  ],
+  [
+   4.07,
+   4.37
+  ],
+  [
+   6.06,
+   6.21
+  ],
+  [
+   8.56,
+   8.86
+  ],
+  [
+   8.87,
+   9.17
+  ],
+  [
+   9.95,
+   10.24
+  ],
+  [
+   11.11,
+   11.41
+  ],
+  [
+   12.81,
+   13.09
+  ],
+  [
+   13.1,
+   13.4
+  ],
+  [
+   14.97,
+   15.27
+  ],
+  [
+   15.95,
+   16.25
+  ],
+  [
+   17.92,
+   18.08
+  ],
+  [
+   20.28,
+   20.58
+  ],
+  [
+   22.24,
+   22.37
+  ],
+  [
+   23.01,
+   23.31
+  ],
+  [
+   23.32,
+   23.62
+  ],
+  [
+   24.08,
+   24.38
+  ],
+  [
+   25.97,
+   26.26
+  ],
+  [
+   26.96,
+   27.26
+  ],
+  [
+   27.27,
+   27.57
+  ],
+  [
+   28.93,
+   29.21
+  ],
+  [
+   30.61,
+   30.9
+  ],
+  [
+   31.98,
+   32.28
+  ],
+  [
+   33.23,
+   33.52
+  ],
+  [
+   35.65,
+   35.95
+  ],
+  [
+   37.16,
+   37.45
+  ],
+  [
+   38.68,
+   38.91
+  ],
+  [
+   39.89,
+   40.12
+  ]
+ ]
+}

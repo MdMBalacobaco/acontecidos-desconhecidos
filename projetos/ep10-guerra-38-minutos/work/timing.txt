@@ -1,0 +1,27 @@
+    5-   74    0.16-  2.48s  Uma guerra durou menos que a sua pizza.
+   74-  110    2.48-  3.68s  Trinta e oito minutos.
+  110-  142    3.68-  4.72s  Em Zanzibar,
+  142-  166    4.72-  5.52s  o sultão morre,
+  166-  257    5.52-  8.56s  e o sobrinho toma o palácio sem pedir licença aos ingleses.
+  257-  302    8.56- 10.08s  Os ingleses mandam recado:
+  302-  353   10.08- 11.76s  sai daí até as nove da manhã.
+  353-  391   11.76- 13.04s  O sobrinho bateu o pé:
+  391-  415   13.04- 13.84s  de jeito nenhum.
+  415-  485   13.84- 16.16s  E encheu o palácio de soldados e canhões.
+  485-  514   16.16- 17.12s  Às nove e dois,
+  514-  569   17.12- 18.96s  os navios ingleses abriram fogo.
+  569-  614   18.96- 20.48s  Aí o valente bateu…
+  614-  641   20.48- 21.36s  em retirada.
+  641-  684   21.36- 22.80s  Correu pra casa do vizinho:
+  684-  723   22.80- 24.11s  o consulado da Alemanha.
+  723-  762   24.11- 25.39s  Trinta e oito minutos depois,
+  762-  812   25.39- 27.07s  o palácio estava em chamas.
+  812-  867   27.07- 28.91s  Fim da guerra mais curta da história.
+  867-  915   28.91- 30.51s  Um marinheiro inglês ferido.
+  915-  939   30.51- 31.31s  Do outro lado,
+  939- 1009   31.31- 33.63s  cerca de quinhentos entre mortos e feridos.
+ 1009- 1086   33.63- 36.19s  Os ingleses botaram um sultão de confiança no lugar.
+ 1086- 1117   36.19- 37.23s  E a sua pizza?
+ 1117- 1146   37.23- 38.19s  Ainda tava chegando.
+ 1146- 1179   38.19- 39.31s  Comenta GUERRA:
+ 1179- 1220   39.31- 40.67s  fontes fixadas.

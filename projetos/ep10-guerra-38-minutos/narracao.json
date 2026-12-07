@@ -1,0 +1,11 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "tempo": 1.05,
+ "cauda": 0.25,
+ "pausa_max": 0.3,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início: a primeira palavra sai no primeiro instante. Voz grave de quem conta uma história absurda para um amigo, segurando o riso. Primeira frase com espanto debochado, batendo forte em 'menos que a sua pizza'. 'Trinta e oito minutos.' seco e enfático. Tom de ultimato em 'sai daí até as nove da manhã'. Teimosia exagerada em 'bateu o pé: de jeito nenhum'. Tensão curta em 'abriram fogo'. Malícia, esticando, em 'bateu… em retirada', com pausa curta antes de 'em retirada'. Sério e respeitoso em 'cerca de quinhentos entre mortos e feridos'. Deboche leve em 'E a sua pizza? Ainda tava chegando.' Último pedido rápido e direto."
+}

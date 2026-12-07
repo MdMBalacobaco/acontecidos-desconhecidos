@@ -1,0 +1,333 @@
+{
+ "phrases": [
+  {
+   "text": "Uma guerra durou menos que a sua pizza.",
+   "start": 0.16,
+   "end": 2.48,
+   "f0": 5,
+   "f1": 74,
+   "stop": "."
+  },
+  {
+   "text": "Trinta e oito minutos.",
+   "start": 2.48,
+   "end": 3.68,
+   "f0": 74,
+   "f1": 110,
+   "stop": "."
+  },
+  {
+   "text": "Em Zanzibar,",
+   "start": 3.68,
+   "end": 4.72,
+   "f0": 110,
+   "f1": 142,
+   "stop": ","
+  },
+  {
+   "text": "o sultão morre,",
+   "start": 4.72,
+   "end": 5.52,
+   "f0": 142,
+   "f1": 166,
+   "stop": ","
+  },
+  {
+   "text": "e o sobrinho toma o palácio sem pedir licença aos ingleses.",
+   "start": 5.52,
+   "end": 8.56,
+   "f0": 166,
+   "f1": 257,
+   "stop": "."
+  },
+  {
+   "text": "Os ingleses mandam recado:",
+   "start": 8.56,
+   "end": 10.08,
+   "f0": 257,
+   "f1": 302,
+   "stop": ","
+  },
+  {
+   "text": "sai daí até as nove da manhã.",
+   "start": 10.08,
+   "end": 11.76,
+   "f0": 302,
+   "f1": 353,
+   "stop": "."
+  },
+  {
+   "text": "O sobrinho bateu o pé:",
+   "start": 11.76,
+   "end": 13.04,
+   "f0": 353,
+   "f1": 391,
+   "stop": ","
+  },
+  {
+   "text": "de jeito nenhum.",
+   "start": 13.04,
+   "end": 13.84,
+   "f0": 391,
+   "f1": 415,
+   "stop": "."
+  },
+  {
+   "text": "E encheu o palácio de soldados e canhões.",
+   "start": 13.84,
+   "end": 16.16,
+   "f0": 415,
+   "f1": 485,
+   "stop": "."
+  },
+  {
+   "text": "Às nove e dois,",
+   "start": 16.16,
+   "end": 17.12,
+   "f0": 485,
+   "f1": 514,
+   "stop": ","
+  },
+  {
+   "text": "os navios ingleses abriram fogo.",
+   "start": 17.12,
+   "end": 18.96,
+   "f0": 514,
+   "f1": 569,
+   "stop": "."
+  },
+  {
+   "text": "Aí o valente bateu…",
+   "start": 18.96,
+   "end": 20.48,
+   "f0": 569,
+   "f1": 614,
+   "stop": "."
+  },
+  {
+   "text": "em retirada.",
+   "start": 20.48,
+   "end": 21.36,
+   "f0": 614,
+   "f1": 641,
+   "stop": "."
+  },
+  {
+   "text": "Correu pra casa do vizinho:",
+   "start": 21.36,
+   "end": 22.8,
+   "f0": 641,
+   "f1": 684,
+   "stop": ","
+  },
+  {
+   "text": "o consulado da Alemanha.",
+   "start": 22.8,
+   "end": 24.11,
+   "f0": 684,
+   "f1": 723,
+   "stop": "."
+  },
+  {
+   "text": "Trinta e oito minutos depois,",
+   "start": 24.11,
+   "end": 25.39,
+   "f0": 723,
+   "f1": 762,
+   "stop": ","
+  },
+  {
+   "text": "o palácio estava em chamas.",
+   "start": 25.39,
+   "end": 27.07,
+   "f0": 762,
+   "f1": 812,
+   "stop": "."
+  },
+  {
+   "text": "Fim da guerra mais curta da história.",
+   "start": 27.07,
+   "end": 28.91,
+   "f0": 812,
+   "f1": 867,
+   "stop": "."
+  },
+  {
+   "text": "Um marinheiro inglês ferido.",
+   "start": 28.91,
+   "end": 30.51,
+   "f0": 867,
+   "f1": 915,
+   "stop": "."
+  },
+  {
+   "text": "Do outro lado,",
+   "start": 30.51,
+   "end": 31.31,
+   "f0": 915,
+   "f1": 939,
+   "stop": ","
+  },
+  {
+   "text": "cerca de quinhentos entre mortos e feridos.",
+   "start": 31.31,
+   "end": 33.63,
+   "f0": 939,
+   "f1": 1009,
+   "stop": "."
+  },
+  {
+   "text": "Os ingleses botaram um sultão de confiança no lugar.",
+   "start": 33.63,
+   "end": 36.19,
+   "f0": 1009,
+   "f1": 1086,
+   "stop": "."
+  },
+  {
+   "text": "E a sua pizza?",
+   "start": 36.19,
+   "end": 37.23,
+   "f0": 1086,
+   "f1": 1117,
+   "stop": "."
+  },
+  {
+   "text": "Ainda tava chegando.",
+   "start": 37.23,
+   "end": 38.19,
+   "f0": 1117,
+   "f1": 1146,
+   "stop": "."
+  },
+  {
+   "text": "Comenta GUERRA:",
+   "start": 38.19,
+   "end": 39.31,
+   "f0": 1146,
+   "f1": 1179,
+   "stop": ","
+  },
+  {
+   "text": "fontes fixadas.",
+   "start": 39.31,
+   "end": 40.67,
+   "f0": 1179,
+   "f1": 1220,
+   "stop": "."
+  }
+ ],
+ "duration": 40.67,
+ "frames": 1220,
+ "method": "asr",
+ "silences": [
+  [
+   2.22,
+   2.53
+  ],
+  [
+   3.42,
+   3.98
+  ],
+  [
+   4.53,
+   4.66
+  ],
+  [
+   6.11,
+   6.24
+  ],
+  [
+   8.36,
+   8.67
+  ],
+  [
+   9.85,
+   10.16
+  ],
+  [
+   11.5,
+   11.81
+  ],
+  [
+   12.72,
+   13.03
+  ],
+  [
+   13.75,
+   14.05
+  ],
+  [
+   16.03,
+   16.34
+  ],
+  [
+   17.0,
+   17.2
+  ],
+  [
+   18.6,
+   19.18
+  ],
+  [
+   20.28,
+   20.54
+  ],
+  [
+   21.01,
+   21.15
+  ],
+  [
+   21.16,
+   21.49
+  ],
+  [
+   22.63,
+   22.81
+  ],
+  [
+   23.87,
+   24.18
+  ],
+  [
+   25.39,
+   25.62
+  ],
+  [
+   26.75,
+   27.07
+  ],
+  [
+   28.73,
+   29.04
+  ],
+  [
+   30.19,
+   30.54
+  ],
+  [
+   31.12,
+   31.34
+  ],
+  [
+   33.29,
+   33.91
+  ],
+  [
+   36.02,
+   36.33
+  ],
+  [
+   36.95,
+   37.28
+  ],
+  [
+   38.01,
+   38.32
+  ],
+  [
+   39.07,
+   39.4
+  ]
+ ]
+}

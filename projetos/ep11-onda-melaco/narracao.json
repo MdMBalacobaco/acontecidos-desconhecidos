@@ -1,0 +1,11 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "tempo": 0.95,
+ "cauda": 0.25,
+ "pausa_max": 0.3,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início: a primeira palavra sai no primeiro instante. Voz grave de quem conta um desastre absurdo para um amigo. Primeira frase com espanto, batendo forte em 'onda de melaço' e em 'sua rua'. 'Bom… uma rua de Boston.' como quem se corrige, maroto. Indignação debochada em 'pintou de marrom, pra ninguém ver'. Tensão crescente em 'esquentou de repente' e impacto em 'estourou'. Rápido e urgente em 'varreu as ruas'. 'E o pior:' com suspense curto. Sério, lento e respeitoso em 'Vinte e uma pessoas morreram.', sem deboche. Ironia seca em 'A justiça não comprou'. Malícia, esticando, em 'melada' e em 'melou de vez'. Último pedido rápido e direto."
+}

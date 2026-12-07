@@ -1,0 +1,132 @@
+{
+ "trocas": {
+  "dois mil e vinte e dois": "2022",
+  "mil e cem": "1.100",
+  "quarenta": "40",
+  "vinte": "20",
+  "quinze e trinta mil": "15 e 30 mil"
+ },
+ "destaques": [
+  "borracha#0",
+  "nazistas",
+  "secreta",
+  "enchia",
+  "artistas",
+  "verdade#0",
+  "quilos",
+  "motores",
+  "falsas",
+  "fantasma",
+  "verdade#1",
+  "vidas",
+  "saco",
+  "encheram",
+  "ouro",
+  "borracha#2"
+ ],
+ "juntar": [
+  "de borracha",
+  "os nazistas",
+  "segunda guerra",
+  "unidade secreta",
+  "1.100 soldados",
+  "não atirava",
+  "pintores e designers",
+  "de longe",
+  "de verdade",
+  "uns 40 quilos",
+  "em alto-falantes",
+  "de motores",
+  "mensagens falsas",
+  "pelo rádio",
+  "o inimigo",
+  "o exército",
+  "outro lado",
+  "20 vezes",
+  "15 e 30 mil",
+  "o saco",
+  "do inimigo",
+  "40 anos",
+  "medalha de ouro",
+  "do congresso",
+  "fontes fixadas"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "selos": [
+  {
+   "texto": "TANQUE DE",
+   "cor": "branco",
+   "palavra": "tanque#0",
+   "antes": 0.0,
+   "ate": "segunda",
+   "y": 170,
+   "tam": 108
+  },
+  {
+   "texto": "BORRACHA",
+   "cor": "amarelo",
+   "palavra": "borracha#0",
+   "antes": 0.05,
+   "ate": "segunda",
+   "y": 300,
+   "tam": 130
+  },
+  {
+   "texto": "EUROPA, 1944",
+   "cor": "branco",
+   "palavra": "segunda",
+   "antes": 0.05,
+   "ate": "muitos",
+   "y": 300,
+   "tam": 88
+  },
+  {
+   "texto": "42 KG",
+   "cor": "amarelo",
+   "palavra": "quarenta#0",
+   "antes": 0.03,
+   "dur": 1.4,
+   "y": 300,
+   "tam": 130,
+   "rot": -5
+  },
+  {
+   "texto": "15 A 30 MIL VIDAS",
+   "cor": "amarelo",
+   "palavra": "quinze",
+   "antes": 0.03,
+   "dur": 2.0,
+   "y": 300,
+   "tam": 92
+  },
+  {
+   "texto": "MEDALHA DE OURO",
+   "cor": "amarelo",
+   "palavra": "medalha",
+   "antes": 0.03,
+   "dur": 1.8,
+   "y": 300,
+   "tam": 96
+  }
+ ],
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ }
+}
