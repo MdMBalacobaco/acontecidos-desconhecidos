@@ -189,6 +189,11 @@ const hat1518 = (p, o, hp, H, cx, hc, light, seed, facing) => {
     cap(0.3, o.hair || "#5a3b2a", 1.04, true);
     const yb = crown + 0.3 * HH; p.band(R([[cx - 1.02 * H.a, yb], [cx + 1.02 * H.a, yb - 0.04 * HH]]), "#f6f6f2", 0.11 * HH, 1.4 * u, "round");
     const [bx, by] = R([[cx + 0.42 * H.a, yb - 0.03 * HH]])[0]; p.stroke([[bx - 7 * u, by - 7 * u], [bx + 7 * u, by + 7 * u]], 2.4 * u, "#c9373a"); p.stroke([[bx + 7 * u, by - 7 * u], [bx - 7 * u, by + 7 * u]], 2.4 * u, "#c9373a");
+  } else if (o.hat === "stahl") { // capacete alemão de 1944 (sem insígnias): domo fundo com aba saliente atrás
+    const yb = crown + 0.34 * HH, col = o.hatCol || "#5a6250";
+    const dome = R([...ellPts(cx, yb, 1.1 * H.a, 0.56 * HH, 180, 360), [cx + 1.16 * H.a, yb + 0.06 * HH], [cx + 1.34 * H.a, yb + 0.28 * HH], [cx + 0.96 * H.a, yb + 0.16 * HH], [cx - 0.96 * H.a, yb + 0.16 * HH], [cx - 1.34 * H.a, yb + 0.28 * HH], [cx - 1.16 * H.a, yb + 0.06 * HH]]);
+    p.shadedFill(dome, col, shade(col, 0.66), light, H.a, 0.4); p.poly(dome, null, ow);
+    p.stroke(R([[cx - 1.0 * H.a, yb + 0.02 * HH], [cx + 1.0 * H.a, yb + 0.02 * HH]]), 1.4 * u, shade(col, 0.6));
   } else hatOn(p, o, hp, H, cx, hc, light, seed, facing, false);
 };
 
@@ -1147,3 +1152,13 @@ export const JOGGER = { jacket: "#3a8ad0", pants: "#2b2f3a", boots: "#f4f4f0", s
 export const JUDGE = { jacket: "#1b1d24", dress: "#1b1d24", robe: true, collar: "#ffffff", pants: "#1b1d24", boots: INK, skin: SKINS[0], hat: "hair", hair: "#c9c6bf", glasses: true, moustache: "#c9c6bf", build: "stout" };
 export const PAINTER = (v = 0) => ({ jacket: ["#d9c8a0", "#a8b0b8"][v % 2], pants: ["#5a4a3a", "#4a4f5e"][v % 2], boots: "#3a2a20", skin: SKINS[(v + 1) % 4], hat: "cap", cap: ["#4a4f5e", "#7a4a2a"][v % 2], apron: "#8a5a2a", belt: "#5a3b22" });
 export const BOSTONIAN = (v = 0) => v % 2 ? LADY(v) : { jacket: ["#4a4038", "#3a4a5a", "#5a4a3a"][v % 3], vest: "#2b2730", pants: "#3a3640", boots: INK, skin: SKINS[v % 4], hat: "bowler", hatCol: ["#2b2730", "#4a3a30"][v % 2], moustache: v % 4 === 0 ? "#5a3b2a" : null };
+
+// ---- EP12: exército fantasma (1944) ----
+export const GERMAN = (v = 0) => ({ jacket: ["#7a8088", "#727a82", "#808890"][v % 3], pants: "#5a6068", boots: "#1b1512", skin: SKINS[(v + 1) % 4], hat: "stahl", hatCol: "#4e5458", belt: "#2b2730", collar: "#4a5058", moustache: v % 3 === 1 ? "#5a3b2a" : null });
+export const ARTIST_GI = (v = 0) => ({ ...GI(v), hat: "beret", beret: ["#2b2730", "#7a2430"][v % 2], apron: "#d9cfb0" });
+export const VETERAN = { jacket: "#2f3a5a", vest: "#24305a", tie: "#c9373a", collar: "#ffffff", pants: "#2b2f3a", boots: INK, skin: SKINS[0], hat: "hair", hair: "#eeebe4", glasses: true, moustache: "#eeebe4" };
+Object.assign(PROP, {
+  binoc(p, h, u) { for (const dx of [-11, 11]) { p.poly(rrect(h[0] + dx * u - 9 * u, h[1] - 34 * u, h[0] + dx * u + 9 * u, h[1] - 2 * u, 3 * u), "#2b2c32", 2.2 * u); p.ell(h[0] + dx * u, h[1] - 34 * u, 9 * u, 4 * u, "#8ab0d0", 2 * u); } },
+  pump(p, h, u) { p.stroke([[h[0] - 22 * u, h[1] - 4 * u], [h[0] + 22 * u, h[1] - 4 * u]], 7 * u, "#2b2730"); p.stroke([[h[0], h[1] - 4 * u], [h[0], h[1] + 46 * u]], 4 * u, "#8a8f96");
+    p.poly(rrect(h[0] - 10 * u, h[1] + 40 * u, h[0] + 10 * u, h[1] + 130 * u, 4 * u), "#3a7a3a", 2.4 * u); p.stroke([[h[0] + 10 * u, h[1] + 110 * u], [h[0] + 50 * u, h[1] + 140 * u]], 4 * u, "#1b1512"); },
+});
