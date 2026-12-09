@@ -1,0 +1,305 @@
+{
+ "phrases": [
+  {
+   "text": "Uma cidade está pegando fogo por baixo da terra.",
+   "start": 0.16,
+   "end": 2.8,
+   "f0": 5,
+   "f1": 84,
+   "stop": "."
+  },
+  {
+   "text": "Desde mil novecentos e sessenta e dois.",
+   "start": 2.8,
+   "end": 4.4,
+   "f0": 84,
+   "f1": 132,
+   "stop": "."
+  },
+  {
+   "text": "Naquele ano,",
+   "start": 4.96,
+   "end": 5.6,
+   "f0": 149,
+   "f1": 168,
+   "stop": ","
+  },
+  {
+   "text": "queimaram o lixo de um aterro.",
+   "start": 5.6,
+   "end": 7.36,
+   "f0": 168,
+   "f1": 221,
+   "stop": "."
+  },
+  {
+   "text": "Uma das teorias diz que o fogo desceu pela mina.",
+   "start": 7.36,
+   "end": 9.76,
+   "f0": 221,
+   "f1": 293,
+   "stop": "."
+  },
+  {
+   "text": "A mina tem corredores de carvão.",
+   "start": 9.76,
+   "end": 11.36,
+   "f0": 293,
+   "f1": 341,
+   "stop": "."
+  },
+  {
+   "text": "E carvão é combustível:",
+   "start": 11.36,
+   "end": 12.8,
+   "f0": 341,
+   "f1": 384,
+   "stop": ","
+  },
+  {
+   "text": "o fogo tem comida garantida.",
+   "start": 12.8,
+   "end": 14.32,
+   "f0": 384,
+   "f1": 430,
+   "stop": "."
+  },
+  {
+   "text": "Hoje ele chega a uns noventa metros de fundo e avança uns vinte metros por ano.",
+   "start": 14.32,
+   "end": 18.32,
+   "f0": 430,
+   "f1": 550,
+   "stop": "."
+  },
+  {
+   "text": "O governo tentou apagar.",
+   "start": 18.32,
+   "end": 19.76,
+   "f0": 550,
+   "f1": 593,
+   "stop": "."
+  },
+  {
+   "text": "Gastou três milhões e trezentos mil dólares em dezesseis anos.",
+   "start": 19.76,
+   "end": 23.32,
+   "f0": 593,
+   "f1": 700,
+   "stop": "."
+  },
+  {
+   "text": "Sem resultado.",
+   "start": 23.4,
+   "end": 24.28,
+   "f0": 702,
+   "f1": 728,
+   "stop": "."
+  },
+  {
+   "text": "A cidade esvaziou.",
+   "start": 24.28,
+   "end": 25.4,
+   "f0": 728,
+   "f1": 762,
+   "stop": "."
+  },
+  {
+   "text": "De mil moradores em mil novecentos e oitenta,",
+   "start": 25.4,
+   "end": 27.64,
+   "f0": 762,
+   "f1": 829,
+   "stop": ","
+  },
+  {
+   "text": "para cinco em dois mil e vinte.",
+   "start": 27.64,
+   "end": 29.4,
+   "f0": 829,
+   "f1": 882,
+   "stop": "."
+  },
+  {
+   "text": "Por que cinco pessoas ficaram numa cidade queimando?",
+   "start": 29.4,
+   "end": 31.96,
+   "f0": 882,
+   "f1": 959,
+   "stop": "."
+  },
+  {
+   "text": "O estado desapropriou as casas,",
+   "start": 31.96,
+   "end": 33.64,
+   "f0": 959,
+   "f1": 1009,
+   "stop": ","
+  },
+  {
+   "text": "e uma parte dos moradores resistiu.",
+   "start": 33.64,
+   "end": 35.56,
+   "f0": 1009,
+   "f1": 1067,
+   "stop": "."
+  },
+  {
+   "text": "Não queriam sair de casa.",
+   "start": 35.56,
+   "end": 36.76,
+   "f0": 1067,
+   "f1": 1103,
+   "stop": "."
+  },
+  {
+   "text": "Resumo:",
+   "start": 36.76,
+   "end": 37.4,
+   "f0": 1103,
+   "f1": 1122,
+   "stop": ","
+  },
+  {
+   "text": "a cidade começou com um lixo.",
+   "start": 37.4,
+   "end": 38.92,
+   "f0": 1122,
+   "f1": 1168,
+   "stop": "."
+  },
+  {
+   "text": "E ficou com o fogo debaixo dos pés.",
+   "start": 38.92,
+   "end": 40.84,
+   "f0": 1168,
+   "f1": 1225,
+   "stop": "."
+  },
+  {
+   "text": "Você moraria numa cidade assim?",
+   "start": 40.84,
+   "end": 42.44,
+   "f0": 1225,
+   "f1": 1273,
+   "stop": "."
+  },
+  {
+   "text": "Por quê?",
+   "start": 42.44,
+   "end": 43.013,
+   "f0": 1273,
+   "f1": 1290,
+   "stop": "."
+  }
+ ],
+ "duration": 43.013,
+ "frames": 1290,
+ "method": "asr",
+ "silences": [
+  [
+   2.52,
+   2.82
+  ],
+  [
+   4.78,
+   5.08
+  ],
+  [
+   5.6,
+   5.78
+  ],
+  [
+   7.07,
+   7.37
+  ],
+  [
+   9.59,
+   9.89
+  ],
+  [
+   11.19,
+   11.49
+  ],
+  [
+   12.55,
+   12.85
+  ],
+  [
+   14.09,
+   14.38
+  ],
+  [
+   18.14,
+   18.44
+  ],
+  [
+   19.41,
+   19.56
+  ],
+  [
+   19.58,
+   19.7
+  ],
+  [
+   20.03,
+   20.16
+  ],
+  [
+   23.12,
+   23.42
+  ],
+  [
+   24.1,
+   24.4
+  ],
+  [
+   25.19,
+   25.45
+  ],
+  [
+   27.52,
+   27.69
+  ],
+  [
+   29.11,
+   29.41
+  ],
+  [
+   31.64,
+   31.93
+  ],
+  [
+   31.94,
+   32.1
+  ],
+  [
+   33.49,
+   33.79
+  ],
+  [
+   35.37,
+   35.67
+  ],
+  [
+   36.48,
+   36.78
+  ],
+  [
+   37.19,
+   37.49
+  ],
+  [
+   38.68,
+   38.96
+  ],
+  [
+   40.61,
+   40.91
+  ],
+  [
+   42.19,
+   42.49
+  ]
+ ]
+}

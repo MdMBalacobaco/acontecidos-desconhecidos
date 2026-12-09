@@ -1,0 +1,325 @@
+{
+ "phrases": [
+  {
+   "text": "Príncipe de um país que cabe no mar.",
+   "start": 0.24,
+   "end": 2.48,
+   "f0": 7,
+   "f1": 74,
+   "stop": "."
+  },
+  {
+   "text": "Dá pra virar um.",
+   "start": 2.48,
+   "end": 3.52,
+   "f0": 74,
+   "f1": 106,
+   "stop": "."
+  },
+  {
+   "text": "Sealand.",
+   "start": 3.52,
+   "end": 4.24,
+   "f0": 106,
+   "f1": 127,
+   "stop": "."
+  },
+  {
+   "text": "Um major inglês tomou uma plataforma abandonada,",
+   "start": 4.24,
+   "end": 6.8,
+   "f0": 127,
+   "f1": 204,
+   "stop": ","
+  },
+  {
+   "text": "no meio do mar.",
+   "start": 6.8,
+   "end": 7.68,
+   "f0": 204,
+   "f1": 230,
+   "stop": "."
+  },
+  {
+   "text": "Ele expulsou os piratas da rádio que já estavam lá.",
+   "start": 7.68,
+   "end": 10.4,
+   "f0": 230,
+   "f1": 312,
+   "stop": "."
+  },
+  {
+   "text": "Queria montar a própria rádio…",
+   "start": 10.4,
+   "end": 12.08,
+   "f0": 312,
+   "f1": 362,
+   "stop": "."
+  },
+  {
+   "text": "e nunca transmitiu nada.",
+   "start": 12.08,
+   "end": 13.76,
+   "f0": 362,
+   "f1": 413,
+   "stop": "."
+  },
+  {
+   "text": "Mesmo assim,",
+   "start": 13.76,
+   "end": 14.48,
+   "f0": 413,
+   "f1": 434,
+   "stop": ","
+  },
+  {
+   "text": "declarou independência:",
+   "start": 14.48,
+   "end": 15.84,
+   "f0": 434,
+   "f1": 475,
+   "stop": ","
+  },
+  {
+   "text": "o Principado de Sealand.",
+   "start": 15.84,
+   "end": 17.92,
+   "f0": 475,
+   "f1": 538,
+   "stop": "."
+  },
+  {
+   "text": "Com bandeira e tudo.",
+   "start": 17.92,
+   "end": 19.12,
+   "f0": 538,
+   "f1": 574,
+   "stop": "."
+  },
+  {
+   "text": "E sim,",
+   "start": 19.12,
+   "end": 19.84,
+   "f0": 574,
+   "f1": 595,
+   "stop": ","
+  },
+  {
+   "text": "dá pra virar príncipe.",
+   "start": 19.84,
+   "end": 21.28,
+   "f0": 595,
+   "f1": 638,
+   "stop": "."
+  },
+  {
+   "text": "Basta pagar uma taxinha pro príncipe.",
+   "start": 21.28,
+   "end": 23.34,
+   "f0": 638,
+   "f1": 700,
+   "stop": "."
+  },
+  {
+   "text": "Nobreza de bolso,",
+   "start": 23.42,
+   "end": 24.62,
+   "f0": 703,
+   "f1": 739,
+   "stop": ","
+  },
+  {
+   "text": "né?",
+   "start": 24.62,
+   "end": 25.1,
+   "f0": 739,
+   "f1": 753,
+   "stop": "."
+  },
+  {
+   "text": "Literalmente.",
+   "start": 25.1,
+   "end": 25.98,
+   "f0": 753,
+   "f1": 779,
+   "stop": "."
+  },
+  {
+   "text": "Mas quem é o príncipe hoje?",
+   "start": 25.98,
+   "end": 27.66,
+   "f0": 779,
+   "f1": 830,
+   "stop": "."
+  },
+  {
+   "text": "Depende de quem você pergunta.",
+   "start": 27.66,
+   "end": 29.26,
+   "f0": 830,
+   "f1": 878,
+   "stop": "."
+  },
+  {
+   "text": "O fundador morreu em dois mil e doze.",
+   "start": 29.26,
+   "end": 31.1,
+   "f0": 878,
+   "f1": 933,
+   "stop": "."
+  },
+  {
+   "text": "E as fontes não concordam sobre quem herdou o trono.",
+   "start": 31.1,
+   "end": 33.9,
+   "f0": 933,
+   "f1": 1017,
+   "stop": "."
+  },
+  {
+   "text": "Resumo:",
+   "start": 33.9,
+   "end": 34.46,
+   "f0": 1017,
+   "f1": 1034,
+   "stop": ","
+  },
+  {
+   "text": "o menor país do mundo nasceu de uma rádio que nunca saiu do ar.",
+   "start": 34.46,
+   "end": 38.46,
+   "f0": 1034,
+   "f1": 1154,
+   "stop": "."
+  },
+  {
+   "text": "Se você pudesse ser nobre de um país de mentira,",
+   "start": 38.46,
+   "end": 41.18,
+   "f0": 1154,
+   "f1": 1235,
+   "stop": ","
+  },
+  {
+   "text": "qual título escolheria?",
+   "start": 41.18,
+   "end": 42.698,
+   "f0": 1235,
+   "f1": 1281,
+   "stop": "."
+  }
+ ],
+ "duration": 42.698,
+ "frames": 1281,
+ "method": "asr",
+ "silences": [
+  [
+   1.42,
+   1.63
+  ],
+  [
+   2.23,
+   2.54
+  ],
+  [
+   3.22,
+   3.53
+  ],
+  [
+   4.06,
+   4.37
+  ],
+  [
+   7.49,
+   7.8
+  ],
+  [
+   10.24,
+   10.55
+  ],
+  [
+   11.07,
+   11.21
+  ],
+  [
+   11.82,
+   12.12
+  ],
+  [
+   13.55,
+   13.86
+  ],
+  [
+   14.43,
+   14.57
+  ],
+  [
+   15.54,
+   15.83
+  ],
+  [
+   16.34,
+   16.53
+  ],
+  [
+   17.52,
+   17.94
+  ],
+  [
+   18.88,
+   19.18
+  ],
+  [
+   19.57,
+   19.86
+  ],
+  [
+   21.11,
+   21.41
+  ],
+  [
+   23.04,
+   23.43
+  ],
+  [
+   24.75,
+   25.02
+  ],
+  [
+   25.81,
+   26.11
+  ],
+  [
+   27.36,
+   27.66
+  ],
+  [
+   27.78,
+   27.91
+  ],
+  [
+   29.01,
+   29.31
+  ],
+  [
+   30.96,
+   31.27
+  ],
+  [
+   33.54,
+   33.85
+  ],
+  [
+   34.32,
+   34.46
+  ],
+  [
+   38.1,
+   38.42
+  ],
+  [
+   40.99,
+   41.29
+  ]
+ ]
+}

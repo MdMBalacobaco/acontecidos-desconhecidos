@@ -1,0 +1,11 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "tempo": 0.97,
+ "cauda": 0.25,
+ "pausa_max": 0.3,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início: a primeira palavra sai no primeiro instante. Voz grave de quem conta um mistério real para um amigo, com espanto contido. Primeira frase forte, batendo em 'pegando fogo' e em 'por baixo da terra'. Tom de cuidado em 'Uma das teorias'. Ironia leve em 'o fogo tem comida garantida'. Seco em 'Sem resultado'. Espanto em 'para cinco'. Suspense na pergunta 'Por que cinco pessoas ficaram'. Respeito em 'Não queriam sair de casa'. Malícia curta, esticando 'debaixo dos pés'. Pergunta final rápida e direta."
+}

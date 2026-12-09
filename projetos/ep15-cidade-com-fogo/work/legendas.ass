@@ -1,0 +1,148 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Luckiest Guy,94,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H64000000&,0,0,0,0,100,100,2,0,1,8,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.11,0:00:00.43,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}UMA {\alpha&HFF&\fscx100\fscy100}CIDADE {\alpha&HFF&\fscx100\fscy100}ESTÁ
+Dialogue: 0,0:00:00.43,0:00:00.91,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}UMA {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CIDADE {\alpha&HFF&\fscx100\fscy100}ESTÁ
+Dialogue: 0,0:00:00.91,0:00:01.07,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}UMA {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}CIDADE {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}ESTÁ
+Dialogue: 0,0:00:01.07,0:00:01.39,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}PEGANDO {\alpha&HFF&\fscx100\fscy100}FOGO
+Dialogue: 0,0:00:01.39,0:00:01.71,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}PEGANDO {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}FOGO
+Dialogue: 0,0:00:01.71,0:00:01.87,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}POR {\alpha&HFF&\fscx100\fscy100}BAIXO
+Dialogue: 0,0:00:01.87,0:00:02.11,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}POR {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}BAIXO
+Dialogue: 0,0:00:02.11,0:00:02.27,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DA {\alpha&HFF&\fscx100\fscy100}TERRA
+Dialogue: 0,0:00:02.27,0:00:02.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DA {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}TERRA
+Dialogue: 0,0:00:02.75,0:00:03.15,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DESDE {\alpha&HFF&\fscx100\fscy100}1962
+Dialogue: 0,0:00:03.15,0:00:04.91,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DESDE {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}1962
+Dialogue: 0,0:00:04.91,0:00:05.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NAQUELE {\alpha&HFF&\fscx100\fscy100}ANO
+Dialogue: 0,0:00:05.31,0:00:05.55,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}NAQUELE {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}ANO
+Dialogue: 0,0:00:05.55,0:00:06.11,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUEIMARAM {\alpha&HFF&\fscx100\fscy100}O {\alpha&HFF&\fscx100\fscy100}LIXO
+Dialogue: 0,0:00:06.11,0:00:06.19,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}QUEIMARAM {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}O {\alpha&HFF&\fscx100\fscy100}LIXO
+Dialogue: 0,0:00:06.19,0:00:06.51,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}QUEIMARAM {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}O {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}LIXO
+Dialogue: 0,0:00:06.51,0:00:06.59,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DE {\alpha&HFF&\fscx100\fscy100}UM {\alpha&HFF&\fscx100\fscy100}ATERRO
+Dialogue: 0,0:00:06.59,0:00:06.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DE {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}UM {\alpha&HFF&\fscx100\fscy100}ATERRO
+Dialogue: 0,0:00:06.75,0:00:07.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DE {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}UM {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}ATERRO
+Dialogue: 0,0:00:07.31,0:00:07.47,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}UMA {\alpha&HFF&\fscx100\fscy100}DAS {\alpha&HFF&\fscx100\fscy100}TEORIAS
+Dialogue: 0,0:00:07.47,0:00:07.63,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}UMA {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DAS {\alpha&HFF&\fscx100\fscy100}TEORIAS
+Dialogue: 0,0:00:07.63,0:00:08.03,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}UMA {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DAS {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}TEORIAS
+Dialogue: 0,0:00:08.03,0:00:08.27,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DIZ {\alpha&HFF&\fscx100\fscy100}QUE {\alpha&HFF&\fscx100\fscy100}O {\alpha&HFF&\fscx100\fscy100}FOGO
+Dialogue: 0,0:00:08.27,0:00:08.35,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DIZ {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUE {\alpha&HFF&\fscx100\fscy100}O {\alpha&HFF&\fscx100\fscy100}FOGO
+Dialogue: 0,0:00:08.35,0:00:08.43,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DIZ {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}QUE {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}O {\alpha&HFF&\fscx100\fscy100}FOGO
+Dialogue: 0,0:00:08.43,0:00:08.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DIZ {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}QUE {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}O {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}FOGO
+Dialogue: 0,0:00:08.75,0:00:09.07,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DESCEU {\alpha&HFF&\fscx100\fscy100}PELA {\alpha&HFF&\fscx100\fscy100}MINA
+Dialogue: 0,0:00:09.07,0:00:09.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DESCEU {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}PELA {\alpha&HFF&\fscx100\fscy100}MINA
+Dialogue: 0,0:00:09.31,0:00:09.71,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DESCEU {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}PELA {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}MINA
+Dialogue: 0,0:00:09.71,0:00:09.79,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}A {\alpha&HFF&\fscx100\fscy100}MINA {\alpha&HFF&\fscx100\fscy100}TEM
+Dialogue: 0,0:00:09.79,0:00:10.11,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}A {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}MINA {\alpha&HFF&\fscx100\fscy100}TEM
+Dialogue: 0,0:00:10.11,0:00:10.27,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}A {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}MINA {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}TEM
+Dialogue: 0,0:00:10.27,0:00:10.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CORREDORES
+Dialogue: 0,0:00:10.75,0:00:10.83,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DE {\alpha&HFF&\fscx100\fscy100}CARVÃO
+Dialogue: 0,0:00:10.83,0:00:11.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DE {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CARVÃO
+Dialogue: 0,0:00:11.31,0:00:11.55,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}E {\alpha&HFF&\fscx100\fscy100}CARVÃO
+Dialogue: 0,0:00:11.55,0:00:11.87,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}E {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CARVÃO
+Dialogue: 0,0:00:11.87,0:00:12.03,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}É {\alpha&HFF&\fscx100\fscy100}COMBUSTÍVEL
+Dialogue: 0,0:00:12.03,0:00:12.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}É {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}COMBUSTÍVEL
+Dialogue: 0,0:00:12.75,0:00:12.83,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}O {\alpha&HFF&\fscx100\fscy100}FOGO {\alpha&HFF&\fscx100\fscy100}TEM
+Dialogue: 0,0:00:12.83,0:00:13.07,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}O {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}FOGO {\alpha&HFF&\fscx100\fscy100}TEM
+Dialogue: 0,0:00:13.07,0:00:13.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}O {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}FOGO {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}TEM
+Dialogue: 0,0:00:13.31,0:00:13.63,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}COMIDA {\alpha&HFF&\fscx100\fscy100}GARANTIDA
+Dialogue: 0,0:00:13.63,0:00:14.27,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H004AD8FF&\alpha&H00&\fscx100\fscy100}COMIDA {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}GARANTIDA
+Dialogue: 0,0:00:14.27,0:00:14.51,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}HOJE {\alpha&HFF&\fscx100\fscy100}ELE {\alpha&HFF&\fscx100\fscy100}CHEGA
+Dialogue: 0,0:00:14.51,0:00:14.67,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}HOJE {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}ELE {\alpha&HFF&\fscx100\fscy100}CHEGA
+Dialogue: 0,0:00:14.67,0:00:14.91,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}HOJE {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}ELE {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CHEGA
+Dialogue: 0,0:00:14.91,0:00:14.99,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}A {\alpha&HFF&\fscx100\fscy100}UNS {\alpha&HFF&\fscx100\fscy100}90 {\alpha&HFF&\fscx100\fscy100}METROS
+Dialogue: 0,0:00:14.99,0:00:15.23,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}A {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}UNS {\alpha&HFF&\fscx100\fscy100}90 {\alpha&HFF&\fscx100\fscy100}METROS
+Dialogue: 0,0:00:15.23,0:00:15.63,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}A {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}UNS {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}90 {\alpha&HFF&\fscx100\fscy100}METROS
+Dialogue: 0,0:00:15.63,0:00:15.95,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}A {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}UNS {\1c&H004AD8FF&\alpha&H00&\fscx100\fscy100}90 {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}METROS
+Dialogue: 0,0:00:15.95,0:00:16.03,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DE {\alpha&HFF&\fscx100\fscy100}FUNDO {\alpha&HFF&\fscx100\fscy100}E {\alpha&HFF&\fscx100\fscy100}AVANÇA
+Dialogue: 0,0:00:16.03,0:00:16.35,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DE {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}FUNDO {\alpha&HFF&\fscx100\fscy100}E {\alpha&HFF&\fscx100\fscy100}AVANÇA
+Dialogue: 0,0:00:16.35,0:00:16.51,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DE {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}FUNDO {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}E {\alpha&HFF&\fscx100\fscy100}AVANÇA
+Dialogue: 0,0:00:16.51,0:00:16.99,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DE {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}FUNDO {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}E {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}AVANÇA
+Dialogue: 0,0:00:16.99,0:00:17.15,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}UNS {\alpha&HFF&\fscx100\fscy100}20 METROS
+Dialogue: 0,0:00:17.15,0:00:17.79,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}UNS {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}20 METROS
+Dialogue: 0,0:00:17.79,0:00:17.87,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}POR {\alpha&HFF&\fscx100\fscy100}ANO
+Dialogue: 0,0:00:17.87,0:00:18.27,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}POR {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}ANO
+Dialogue: 0,0:00:18.27,0:00:18.35,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}O {\alpha&HFF&\fscx100\fscy100}GOVERNO {\alpha&HFF&\fscx100\fscy100}TENTOU
+Dialogue: 0,0:00:18.35,0:00:18.67,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}O {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}GOVERNO {\alpha&HFF&\fscx100\fscy100}TENTOU
+Dialogue: 0,0:00:18.67,0:00:19.15,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}O {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}GOVERNO {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}TENTOU
+Dialogue: 0,0:00:19.15,0:00:19.71,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}APAGAR
+Dialogue: 0,0:00:19.71,0:00:20.14,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}GASTOU
+Dialogue: 0,0:00:20.14,0:00:22.03,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}US$ 3,3 MILHÕES
+Dialogue: 0,0:00:22.03,0:00:22.19,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}EM {\alpha&HFF&\fscx100\fscy100}16 {\alpha&HFF&\fscx100\fscy100}ANOS
+Dialogue: 0,0:00:22.19,0:00:22.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}EM {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}16 {\alpha&HFF&\fscx100\fscy100}ANOS
+Dialogue: 0,0:00:22.75,0:00:23.35,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}EM {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}16 {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}ANOS
+Dialogue: 0,0:00:23.35,0:00:23.59,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}SEM {\alpha&HFF&\fscx100\fscy100}RESULTADO
+Dialogue: 0,0:00:23.59,0:00:24.23,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}SEM {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}RESULTADO
+Dialogue: 0,0:00:24.23,0:00:24.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}A {\alpha&HFF&\fscx100\fscy100}CIDADE {\alpha&HFF&\fscx100\fscy100}ESVAZIOU
+Dialogue: 0,0:00:24.31,0:00:24.63,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}A {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CIDADE {\alpha&HFF&\fscx100\fscy100}ESVAZIOU
+Dialogue: 0,0:00:24.63,0:00:25.35,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}A {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}CIDADE {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}ESVAZIOU
+Dialogue: 0,0:00:25.35,0:00:25.51,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DE {\alpha&HFF&\fscx100\fscy100}MIL {\alpha&HFF&\fscx100\fscy100}MORADORES
+Dialogue: 0,0:00:25.51,0:00:25.83,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DE {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}MIL {\alpha&HFF&\fscx100\fscy100}MORADORES
+Dialogue: 0,0:00:25.83,0:00:26.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DE {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}MIL {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}MORADORES
+Dialogue: 0,0:00:26.31,0:00:26.47,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}EM {\alpha&HFF&\fscx100\fscy100}1980
+Dialogue: 0,0:00:26.47,0:00:27.59,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}EM {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}1980
+Dialogue: 0,0:00:27.59,0:00:27.83,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}PARA {\alpha&HFF&\fscx100\fscy100}CINCO
+Dialogue: 0,0:00:27.83,0:00:28.23,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}PARA {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CINCO
+Dialogue: 0,0:00:28.23,0:00:28.39,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}EM {\alpha&HFF&\fscx100\fscy100}2020
+Dialogue: 0,0:00:28.39,0:00:29.35,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}EM {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}2020
+Dialogue: 0,0:00:29.35,0:00:29.51,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}POR
+Dialogue: 0,0:00:29.51,0:00:29.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUE {\alpha&HFF&\fscx100\fscy100}CINCO {\alpha&HFF&\fscx100\fscy100}PESSOAS
+Dialogue: 0,0:00:29.75,0:00:30.07,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}QUE {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CINCO {\alpha&HFF&\fscx100\fscy100}PESSOAS
+Dialogue: 0,0:00:30.07,0:00:30.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}QUE {\1c&H004AD8FF&\alpha&H00&\fscx100\fscy100}CINCO {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}PESSOAS
+Dialogue: 0,0:00:30.31,0:00:30.71,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}FICARAM {\alpha&HFF&\fscx100\fscy100}NUMA {\alpha&HFF&\fscx100\fscy100}CIDADE
+Dialogue: 0,0:00:30.71,0:00:30.95,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}FICARAM {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NUMA {\alpha&HFF&\fscx100\fscy100}CIDADE
+Dialogue: 0,0:00:30.95,0:00:31.19,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}FICARAM {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}NUMA {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CIDADE
+Dialogue: 0,0:00:31.19,0:00:31.91,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUEIMANDO?
+Dialogue: 0,0:00:31.91,0:00:32.07,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}O {\alpha&HFF&\fscx100\fscy100}ESTADO
+Dialogue: 0,0:00:32.07,0:00:32.39,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}O {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}ESTADO
+Dialogue: 0,0:00:32.39,0:00:33.11,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DESAPROPRIOU
+Dialogue: 0,0:00:33.11,0:00:33.19,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}AS {\alpha&HFF&\fscx100\fscy100}CASAS
+Dialogue: 0,0:00:33.19,0:00:33.59,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}AS {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CASAS
+Dialogue: 0,0:00:33.59,0:00:33.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}E {\alpha&HFF&\fscx100\fscy100}UMA {\alpha&HFF&\fscx100\fscy100}PARTE
+Dialogue: 0,0:00:33.75,0:00:33.99,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}E {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}UMA {\alpha&HFF&\fscx100\fscy100}PARTE
+Dialogue: 0,0:00:33.99,0:00:34.15,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}E {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}UMA {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}PARTE
+Dialogue: 0,0:00:34.15,0:00:34.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DOS {\alpha&HFF&\fscx100\fscy100}MORADORES
+Dialogue: 0,0:00:34.31,0:00:34.87,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DOS {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}MORADORES
+Dialogue: 0,0:00:34.87,0:00:35.51,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}RESISTIU
+Dialogue: 0,0:00:35.51,0:00:35.67,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NÃO {\alpha&HFF&\fscx100\fscy100}QUERIAM {\alpha&HFF&\fscx100\fscy100}SAIR
+Dialogue: 0,0:00:35.67,0:00:35.99,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}NÃO {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUERIAM {\alpha&HFF&\fscx100\fscy100}SAIR
+Dialogue: 0,0:00:35.99,0:00:36.23,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}NÃO {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}QUERIAM {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}SAIR
+Dialogue: 0,0:00:36.23,0:00:36.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DE {\alpha&HFF&\fscx100\fscy100}CASA
+Dialogue: 0,0:00:36.31,0:00:36.71,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DE {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CASA
+Dialogue: 0,0:00:36.71,0:00:37.35,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}RESUMO
+Dialogue: 0,0:00:37.35,0:00:37.43,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}A {\alpha&HFF&\fscx100\fscy100}CIDADE {\alpha&HFF&\fscx100\fscy100}COMEÇOU
+Dialogue: 0,0:00:37.43,0:00:37.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}A {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CIDADE {\alpha&HFF&\fscx100\fscy100}COMEÇOU
+Dialogue: 0,0:00:37.75,0:00:38.07,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}A {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}CIDADE {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}COMEÇOU
+Dialogue: 0,0:00:38.07,0:00:38.23,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}COM {\alpha&HFF&\fscx100\fscy100}UM {\alpha&HFF&\fscx100\fscy100}LIXO
+Dialogue: 0,0:00:38.23,0:00:38.31,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}COM {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}UM {\alpha&HFF&\fscx100\fscy100}LIXO
+Dialogue: 0,0:00:38.31,0:00:38.87,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}COM {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}UM {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}LIXO
+Dialogue: 0,0:00:38.87,0:00:39.03,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}E {\alpha&HFF&\fscx100\fscy100}FICOU
+Dialogue: 0,0:00:39.03,0:00:39.27,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}E {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}FICOU
+Dialogue: 0,0:00:39.27,0:00:39.43,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}COM {\alpha&HFF&\fscx100\fscy100}O {\alpha&HFF&\fscx100\fscy100}FOGO
+Dialogue: 0,0:00:39.43,0:00:39.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}COM {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}O {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}FOGO
+Dialogue: 0,0:00:39.75,0:00:40.07,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DEBAIXO {\alpha&HFF&\fscx100\fscy100}DOS {\alpha&HFF&\fscx100\fscy100}PÉS
+Dialogue: 0,0:00:40.07,0:00:40.23,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DEBAIXO {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DOS {\alpha&HFF&\fscx100\fscy100}PÉS
+Dialogue: 0,0:00:40.23,0:00:40.79,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DEBAIXO {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}DOS {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}PÉS
+Dialogue: 0,0:00:40.79,0:00:41.03,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}VOCÊ {\alpha&HFF&\fscx100\fscy100}MORARIA
+Dialogue: 0,0:00:41.03,0:00:41.51,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}VOCÊ {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}MORARIA
+Dialogue: 0,0:00:41.51,0:00:41.75,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NUMA {\alpha&HFF&\fscx100\fscy100}CIDADE {\alpha&HFF&\fscx100\fscy100}ASSIM?
+Dialogue: 0,0:00:41.75,0:00:41.99,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}NUMA {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CIDADE {\alpha&HFF&\fscx100\fscy100}ASSIM?
+Dialogue: 0,0:00:41.99,0:00:42.39,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}NUMA {\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}CIDADE {\1c&H004AD8FF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}ASSIM?
+Dialogue: 0,0:00:42.39,0:00:42.55,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}POR {\alpha&HFF&\fscx100\fscy100}QUÊ?
+Dialogue: 0,0:00:42.55,0:00:43.61,Cap,,0,0,0,,{\an5\pos(540,1500)}{\1c&H00FFFFFF&\alpha&H00&\fscx100\fscy100}POR {\1c&H00FFFFFF&\alpha&H00&\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUÊ?
+Dialogue: 1,0:00:41.41,0:00:43.71,Cap,,0,0,0,,{\an5\pos(540,300)\fs70\1c&H00FFFFFF&\fscx130\fscy130\t(0,160,\fscx100\fscy100)\fad(120,0)}ACONTECIDOS
+Dialogue: 1,0:00:41.53,0:00:43.71,Cap,,0,0,0,,{\an5\pos(540,373)\fs70\1c&H004AD8FF&\fscx130\fscy130\t(0,160,\fscx100\fscy100)\fad(120,0)}DESCONHECIDOS
+Dialogue: 2,0:00:01.24,0:00:02.70,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\frz0\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}FOGO
+Dialogue: 2,0:00:01.44,0:00:02.70,Cap,,0,0,0,,{\an5\pos(540,150)\fs88\frz0\1c&H00FFFFFF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}DEBAIXO DA CIDADE
+Dialogue: 2,0:00:02.75,0:00:04.86,Cap,,0,0,0,,{\an5\pos(540,300)\fs110\frz0\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}DESDE 1962
+Dialogue: 2,0:00:15.25,0:00:16.65,Cap,,0,0,0,,{\an5\pos(540,300)\fs130\frz-5\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}90 M
+Dialogue: 2,0:00:20.16,0:00:21.96,Cap,,0,0,0,,{\an5\pos(540,300)\fs120\frz0\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}US$ 3,3 MI
+Dialogue: 2,0:00:25.85,0:00:01.66,Cap,,0,0,0,,{\an5\pos(540,300)\fs96\frz0\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}DE 1.000 PARA 5

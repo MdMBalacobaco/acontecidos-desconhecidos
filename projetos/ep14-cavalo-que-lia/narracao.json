@@ -1,0 +1,11 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "tempo": 0.97,
+ "cauda": 0.25,
+ "pausa_max": 0.3,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início: a primeira palavra sai no primeiro instante. Voz grave de quem revela um truque para um amigo, segurando o riso. Primeira frase com espanto, batendo em 'cavalo' e em 'de cabeça'; pausa curtíssima e deboche em 'Ou não fazia'. Pronuncie 'Pfungst' como 'Pfúngst' e 'Clever Hans' em inglês, 'Clé-ver Rrans'. Tom de desafio em 'e se quem perguntava não soubesse a resposta?'. Revelação em 'o cavalo travava'. Malícia em 'especialista em ler a cara de gente', esticando 'cara'. Virada com ironia em 'Sabia ler você'. Último pedido rápido e maroto."
+}

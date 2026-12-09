@@ -1,0 +1,357 @@
+{
+ "phrases": [
+  {
+   "text": "Esse cavalo fazia conta de cabeça.",
+   "start": 0.16,
+   "end": 2.72,
+   "f0": 5,
+   "f1": 82,
+   "stop": "."
+  },
+  {
+   "text": "Ou não fazia.",
+   "start": 2.72,
+   "end": 3.76,
+   "f0": 82,
+   "f1": 113,
+   "stop": "."
+  },
+  {
+   "text": "Em Berlim,",
+   "start": 3.76,
+   "end": 4.48,
+   "f0": 113,
+   "f1": 134,
+   "stop": ","
+  },
+  {
+   "text": "Hans batia a pata e acertava somas e divisões.",
+   "start": 4.48,
+   "end": 7.6,
+   "f0": 134,
+   "f1": 228,
+   "stop": "."
+  },
+  {
+   "text": "Uma comissão estudou ele por mais de um ano.",
+   "start": 7.6,
+   "end": 9.84,
+   "f0": 228,
+   "f1": 295,
+   "stop": "."
+  },
+  {
+   "text": "Conclusão:",
+   "start": 9.84,
+   "end": 10.48,
+   "f0": 295,
+   "f1": 314,
+   "stop": ","
+  },
+  {
+   "text": "sem truque nenhum.",
+   "start": 10.48,
+   "end": 11.6,
+   "f0": 314,
+   "f1": 348,
+   "stop": "."
+  },
+  {
+   "text": "Aí entrou o psicólogo Oskar Pfungst.",
+   "start": 11.6,
+   "end": 13.84,
+   "f0": 348,
+   "f1": 415,
+   "stop": "."
+  },
+  {
+   "text": "Teste simples:",
+   "start": 13.84,
+   "end": 14.64,
+   "f0": 415,
+   "f1": 439,
+   "stop": ","
+  },
+  {
+   "text": "e se quem perguntava não soubesse a resposta?",
+   "start": 14.64,
+   "end": 16.96,
+   "f0": 439,
+   "f1": 509,
+   "stop": "."
+  },
+  {
+   "text": "Resultado:",
+   "start": 16.96,
+   "end": 17.68,
+   "f0": 509,
+   "f1": 530,
+   "stop": ","
+  },
+  {
+   "text": "o cavalo travava.",
+   "start": 17.68,
+   "end": 18.96,
+   "f0": 530,
+   "f1": 569,
+   "stop": "."
+  },
+  {
+   "text": "Sem saber a conta,",
+   "start": 18.96,
+   "end": 19.84,
+   "f0": 569,
+   "f1": 595,
+   "stop": ","
+  },
+  {
+   "text": "não tinha o que bater.",
+   "start": 19.84,
+   "end": 20.88,
+   "f0": 595,
+   "f1": 626,
+   "stop": "."
+  },
+  {
+   "text": "Ele batia até a pessoa se inclinar.",
+   "start": 20.88,
+   "end": 22.78,
+   "f0": 626,
+   "f1": 683,
+   "stop": "."
+  },
+  {
+   "text": "Sem perceber,",
+   "start": 22.78,
+   "end": 23.74,
+   "f0": 683,
+   "f1": 712,
+   "stop": ","
+  },
+  {
+   "text": "o próprio corpo entregava a resposta.",
+   "start": 23.74,
+   "end": 25.74,
+   "f0": 712,
+   "f1": 772,
+   "stop": "."
+  },
+  {
+   "text": "Não era gênio da matemática.",
+   "start": 25.74,
+   "end": 27.26,
+   "f0": 772,
+   "f1": 818,
+   "stop": "."
+  },
+  {
+   "text": "Era especialista em ler a cara de gente.",
+   "start": 27.26,
+   "end": 29.26,
+   "f0": 818,
+   "f1": 878,
+   "stop": "."
+  },
+  {
+   "text": "Pfungst publicou o estudo em mil novecentos e sete.",
+   "start": 29.26,
+   "end": 31.98,
+   "f0": 878,
+   "f1": 959,
+   "stop": "."
+  },
+  {
+   "text": "Até hoje,",
+   "start": 31.98,
+   "end": 32.54,
+   "f0": 959,
+   "f1": 976,
+   "stop": ","
+  },
+  {
+   "text": "o efeito leva o nome do cavalo:",
+   "start": 32.54,
+   "end": 34.38,
+   "f0": 976,
+   "f1": 1031,
+   "stop": ","
+  },
+  {
+   "text": "efeito Clever Hans.",
+   "start": 34.38,
+   "end": 35.82,
+   "f0": 1031,
+   "f1": 1075,
+   "stop": "."
+  },
+  {
+   "text": "Moral:",
+   "start": 35.82,
+   "end": 36.3,
+   "f0": 1075,
+   "f1": 1089,
+   "stop": ","
+  },
+  {
+   "text": "o cavalo não sabia contar.",
+   "start": 36.3,
+   "end": 37.82,
+   "f0": 1089,
+   "f1": 1135,
+   "stop": "."
+  },
+  {
+   "text": "Sabia ler você.",
+   "start": 37.82,
+   "end": 38.86,
+   "f0": 1135,
+   "f1": 1166,
+   "stop": "."
+  },
+  {
+   "text": "E ler gente rende mais que conta.",
+   "start": 38.86,
+   "end": 40.94,
+   "f0": 1166,
+   "f1": 1228,
+   "stop": "."
+  },
+  {
+   "text": "Manda pro amigo que responde na prova lendo a cara do professor.",
+   "start": 40.94,
+   "end": 43.962,
+   "f0": 1228,
+   "f1": 1319,
+   "stop": "."
+  }
+ ],
+ "duration": 43.961,
+ "frames": 1319,
+ "method": "asr",
+ "silences": [
+  [
+   1.32,
+   1.44
+  ],
+  [
+   2.24,
+   2.53
+  ],
+  [
+   2.6,
+   2.89
+  ],
+  [
+   3.57,
+   3.87
+  ],
+  [
+   4.38,
+   4.63
+  ],
+  [
+   5.33,
+   5.49
+  ],
+  [
+   7.39,
+   7.69
+  ],
+  [
+   9.56,
+   9.86
+  ],
+  [
+   10.34,
+   10.56
+  ],
+  [
+   11.36,
+   11.66
+  ],
+  [
+   13.58,
+   13.88
+  ],
+  [
+   14.56,
+   14.85
+  ],
+  [
+   16.69,
+   16.99
+  ],
+  [
+   17.5,
+   17.8
+  ],
+  [
+   18.69,
+   18.98
+  ],
+  [
+   20.61,
+   20.91
+  ],
+  [
+   22.54,
+   22.82
+  ],
+  [
+   23.43,
+   23.72
+  ],
+  [
+   24.17,
+   24.29
+  ],
+  [
+   25.54,
+   25.84
+  ],
+  [
+   27.07,
+   27.37
+  ],
+  [
+   29.16,
+   29.45
+  ],
+  [
+   31.77,
+   32.07
+  ],
+  [
+   32.59,
+   32.74
+  ],
+  [
+   34.03,
+   34.33
+  ],
+  [
+   35.52,
+   35.82
+  ],
+  [
+   36.08,
+   36.37
+  ],
+  [
+   37.5,
+   37.8
+  ],
+  [
+   38.71,
+   39.01
+  ],
+  [
+   39.65,
+   39.89
+  ],
+  [
+   40.78,
+   41.07
+  ]
+ ]
+}

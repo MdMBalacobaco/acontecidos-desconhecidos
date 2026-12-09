@@ -1,0 +1,14 @@
+{
+ "trocas": {"dois mil e doze": "2012"},
+ "destaques": ["príncipe#0", "no mar#0", "sealand#0", "abandonada", "piratas", "nada", "independência", "bandeira", "taxinha", "bolso", "literalmente", "hoje", "pergunta", "2012", "trono", "menor", "nunca#1", "mentira", "título"],
+ "juntar": ["um país", "major inglês", "no meio do mar", "da rádio", "própria rádio", "o principado", "de sealand", "com bandeira", "pro príncipe", "de bolso", "o príncipe", "em 2012", "as fontes", "o trono", "o menor país", "do mundo", "uma rádio", "do ar", "de mentira", "qual título"],
+ "fonte": "Luckiest Guy", "tamanho": 94, "altura": 1500, "max_letras": 17, "max_palavras": 4,
+ "selos": [
+  {"texto": "UM PAÍS", "cor": "branco", "palavra": "que#0", "antes": 0.05, "ate": "sealand#0", "y": 170, "tam": 112},
+  {"texto": "NO MAR", "cor": "amarelo", "palavra": "cabe", "antes": 0.05, "ate": "sealand#0", "y": 300, "tam": 136},
+  {"texto": "MAR DO NORTE, 1967", "cor": "branco", "palavra": "sealand#0", "antes": 0.05, "ate": "ele", "y": 300, "tam": 84},
+  {"texto": "2012", "cor": "amarelo", "palavra": "dois", "antes": 0.03, "dur": 1.5, "y": 300, "tam": 130, "rot": -5},
+  {"texto": "MENOR PAÍS DO MUNDO", "cor": "amarelo", "palavra": "menor", "antes": 0.03, "dur": 2.0, "y": 300, "tam": 84}
+ ],
+ "assinatura": {"linhas": [["ACONTECIDOS", "branco"], ["DESCONHECIDOS", "amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2}
+}

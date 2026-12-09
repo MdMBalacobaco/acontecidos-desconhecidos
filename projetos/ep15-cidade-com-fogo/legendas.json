@@ -1,0 +1,149 @@
+{
+ "trocas": {
+  "mil novecentos e sessenta e dois": "1962",
+  "três milhões e trezentos mil dólares": "US$ 3,3 milhões",
+  "mil novecentos e oitenta": "1980",
+  "dois mil e vinte": "2020",
+  "noventa": "90",
+  "vinte metros": "20 metros",
+  "dezesseis": "16"
+ },
+ "destaques": [
+  "fogo#0",
+  "1962",
+  "lixo#0",
+  "mina#0",
+  "carvão#0",
+  "comida",
+  "90",
+  "20 metros",
+  "apagar",
+  "us$ 3,3 milhões",
+  "resultado",
+  "esvaziou",
+  "cinco#0",
+  "cinco#1",
+  "desapropriou",
+  "resistiu",
+  "casa",
+  "lixo#1",
+  "pés",
+  "assim"
+ ],
+ "juntar": [
+  "uma cidade",
+  "pegando fogo",
+  "por baixo",
+  "da terra",
+  "desde 1962",
+  "naquele ano",
+  "o lixo",
+  "de um aterro",
+  "uma das teorias",
+  "pela mina",
+  "a mina",
+  "de carvão",
+  "o fogo",
+  "comida garantida",
+  "uns 90 metros",
+  "de fundo",
+  "uns 20 metros",
+  "por ano",
+  "o governo",
+  "us$ 3,3 milhões",
+  "em 16 anos",
+  "sem resultado",
+  "a cidade",
+  "mil moradores",
+  "em 1980",
+  "em 2020",
+  "cinco pessoas",
+  "o estado",
+  "as casas",
+  "uma parte",
+  "dos moradores",
+  "de casa",
+  "um lixo",
+  "debaixo dos pés",
+  "numa cidade",
+  "por quê"
+ ],
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "selos": [
+  {
+   "texto": "FOGO",
+   "cor": "amarelo",
+   "palavra": "fogo#0",
+   "antes": 0.2,
+   "ate": "desde",
+   "y": 300,
+   "tam": 150
+  },
+  {
+   "texto": "DEBAIXO DA CIDADE",
+   "cor": "branco",
+   "palavra": "fogo#0",
+   "antes": 0.0,
+   "ate": "desde",
+   "y": 150,
+   "tam": 88
+  },
+  {
+   "texto": "DESDE 1962",
+   "cor": "amarelo",
+   "palavra": "desde",
+   "antes": 0.05,
+   "ate": "naquele",
+   "y": 300,
+   "tam": 110
+  },
+  {
+   "texto": "90 M",
+   "cor": "amarelo",
+   "palavra": "noventa",
+   "antes": 0.03,
+   "dur": 1.4,
+   "y": 300,
+   "tam": 130,
+   "rot": -5
+  },
+  {
+   "texto": "US$ 3,3 MI",
+   "cor": "amarelo",
+   "palavra": "três",
+   "antes": 0.03,
+   "dur": 1.8,
+   "y": 300,
+   "tam": 120
+  },
+  {
+   "texto": "DE 1.000 PARA 5",
+   "cor": "amarelo",
+   "palavra": "moradores",
+   "antes": 0.03,
+   "ate": "por",
+   "y": 300,
+   "tam": 96
+  }
+ ],
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ }
+}

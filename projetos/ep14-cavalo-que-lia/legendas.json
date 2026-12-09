@@ -1,0 +1,14 @@
+{
+ "trocas": {"mil novecentos e sete": "1907"},
+ "destaques": ["cavalo#0", "não#0", "pata", "comissão", "truque", "pfungst#0", "resposta#0", "travava", "bater", "inclinar", "corpo", "gênio", "cara#0", "1907", "clever hans", "contar", "você", "rende", "cara#1"],
+ "juntar": ["esse cavalo", "de cabeça", "em berlim", "a pata", "somas e divisões", "uma comissão", "um ano", "sem truque", "o psicólogo", "oskar pfungst", "teste simples", "a resposta", "o cavalo", "a conta", "a pessoa", "o próprio corpo", "da matemática", "a cara", "de gente", "o estudo", "em 1907", "até hoje", "o nome", "do cavalo", "efeito clever hans", "ler você", "pro amigo", "na prova", "do professor"],
+ "fonte": "Luckiest Guy", "tamanho": 94, "altura": 1500, "max_letras": 17, "max_palavras": 4,
+ "selos": [
+  {"texto": "CAVALO", "cor": "branco", "palavra": "conta#0", "antes": 0.2, "ate": "em", "y": 170, "tam": 112},
+  {"texto": "DE CONTA?", "cor": "amarelo", "palavra": "conta#0", "antes": 0.0, "ate": "em", "y": 300, "tam": 130},
+  {"texto": "BERLIM, 1904", "cor": "branco", "palavra": "berlim", "antes": 0.15, "ate": "uma", "y": 300, "tam": 92},
+  {"texto": "1907", "cor": "amarelo", "palavra": "mil", "antes": 0.03, "dur": 1.5, "y": 300, "tam": 130, "rot": -5},
+  {"texto": "EFEITO CLEVER HANS", "cor": "amarelo", "palavra": "efeito#1", "antes": 0.03, "dur": 1.5, "y": 300, "tam": 84}
+ ],
+ "assinatura": {"linhas": [["ACONTECIDOS", "branco"], ["DESCONHECIDOS", "amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2}
+}

@@ -1,0 +1,11 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "tempo": 0.97,
+ "cauda": 0.25,
+ "pausa_max": 0.3,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início: a primeira palavra sai no primeiro instante. Voz grave de quem conta uma maluquice real para um amigo, segurando o riso. Primeira frase com espanto debochado, batendo forte em 'Príncipe' e em 'cabe no mar'; malícia curta em 'Dá pra virar um'. Ação rápida em 'expulsou os piratas'. Pausa curta antes de 'e nunca transmitiu nada', dito com ironia seca. Orgulho exagerado em 'Com bandeira e tudo'. Deboche esticando 'taxinha'. Malícia em 'Nobreza de bolso', esticando 'bolso', e cara de pau em 'Literalmente'. Suspense em 'Depende de quem você pergunta'. Ironia na virada 'nunca saiu do ar'. Pergunta final rápida e direta, curiosa."
+}

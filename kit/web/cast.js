@@ -117,6 +117,17 @@ const hat1518 = (p, o, hp, H, cx, hc, light, seed, facing) => {
     pts.push([cx + w0, yb]);
     const rp = R(pts); p.shadedFill(rp, gold, "#b8862a", light, H.a, 0.4); p.poly(rp, null, ow);
     for (const k of [-0.5, 0, 0.5]) { const [jx, jy] = R([[cx + k * w0, yb - ht * 0.4]])[0]; p.ell(jx, jy, 5 * u, 6 * u, k ? "#2f6a9a" : "#c9373a", 1.6 * u); }
+  } else if (o.hat === "crownK") { // coroa real europeia (EP13): veludo vermelho, aro dourado, 5 pontas com pérolas
+    const yb = crown + 0.2 * HH, ht = 0.5 * HH, w0 = 0.8 * H.a, gold = "#e8b53a";
+    const vel = R([[cx - w0 * 0.8, yb - ht * 0.3], [cx - w0 * 0.62, yb - ht * 0.92], [cx, yb - ht * 1.08], [cx + w0 * 0.62, yb - ht * 0.92], [cx + w0 * 0.8, yb - ht * 0.3]]);
+    p.shadedFill(vel, "#c0302a", "#8a1c26", light, H.a, 0.4); p.poly(vel, null, ow);
+    const pts = [[cx - w0, yb]], n = 4;
+    for (let i = 0; i <= n; i++) { const x0 = cx - w0 + (2 * w0 * i) / n; pts.push([x0, yb - ht]); if (i < n) pts.push([x0 + w0 / n, yb - ht * 0.42]); }
+    pts.push([cx + w0, yb]);
+    const rp = R(pts); p.shadedFill(rp, gold, "#b8862a", light, H.a, 0.4); p.poly(rp, null, ow);
+    for (let i = 0; i <= n; i++) { const [jx, jy] = R([[cx - w0 + (2 * w0 * i) / n, yb - ht - 5 * u]])[0]; p.ell(jx, jy, 6.5 * u, 6.5 * u, "#f6f2e8", 1.6 * u); }
+    p.band(R([[cx - w0, yb - 0.07 * HH], [cx + w0, yb - 0.07 * HH]]), "#d9a02a", 0.09 * HH, 1.2 * u);
+    for (const k of [-0.5, 0, 0.5]) { const [jx, jy] = R([[cx + k * w0, yb - 0.07 * HH]])[0]; p.ell(jx, jy, 5 * u, 6 * u, k ? "#2f6a9a" : "#c9373a", 1.6 * u); }
   } else if (o.hat === "slouch" || o.hat === "bush") { // chapéu australiano de aba larga (slouch: aba esquerda dobrada para cima, com insígnia)
     const yb = crown + 0.22 * HH, col = o.hatCol || (o.hat === "slouch" ? "#9a8452" : "#8a6a42"), dk = shade(col, 0.72);
     const body = R([[cx - 0.66 * H.a, yb], [cx - 0.58 * H.a, yb - 0.36 * HH], [cx - 0.2 * H.a, yb - 0.42 * HH], [cx, yb - 0.34 * HH], [cx + 0.2 * H.a, yb - 0.42 * HH], [cx + 0.58 * H.a, yb - 0.36 * HH], [cx + 0.66 * H.a, yb]]);
@@ -389,7 +400,7 @@ export const person = (p, o, opts = {}) => {
     for (let r = 0; r < 3; r++) for (let c = -2; c <= 2; c++) p.arc(300 + c * 0.2 * H.a, hc + (0.6 + 0.28 * r) * H.b, 5 * u, 4 * u, 20, 200, 1.6 * u, shade(o.beardLong, 0.6));
   }
   hat1518(p, o, hp, H, 300, hc, light, seed, facing);
-  const brim = o.hat === "straw" || o.hat === "beret" || o.hat === "feather" || o.hat === "baker" || o.hat === "tiara" || o.hat === "crownP" || o.hat === "slouch" || o.hat === "bush" || o.hat === "peaked" || o.hat === "kepi" || o.hat === "bicorne" || o.hat === "pickel" || o.hat === "helmet" || o.hat === "bowler";
+  const brim = o.hat === "straw" || o.hat === "beret" || o.hat === "feather" || o.hat === "baker" || o.hat === "tiara" || o.hat === "crownP" || o.hat === "crownK" || o.hat === "slouch" || o.hat === "bush" || o.hat === "peaked" || o.hat === "kepi" || o.hat === "bicorne" || o.hat === "pickel" || o.hat === "helmet" || o.hat === "bowler";
   if (opts.goo) { const k = opts.goo; // ovo estourado: clara + gema escorrendo pelo rosto
     p.clip(hp, () => { const gp = []; for (let i = 0; i <= 24; i++) { const a2 = Math.PI * i / 24; gp.push([300 + 1.15 * H.a * Math.cos(a2 + Math.PI), hc - 0.2 * H.b + (0.25 + 0.55 * k + 0.2 * Math.sin(i * 1.7) * k) * H.b * (i % 2 ? 1.25 : 1)]); }
       p.poly([[300 - 1.2 * H.a, hc - 1.2 * H.b], [300 + 1.2 * H.a, hc - 1.2 * H.b], ...gp.reverse()], "rgba(255,248,220,0.82)", 0);
@@ -1162,3 +1173,87 @@ Object.assign(PROP, {
   pump(p, h, u) { p.stroke([[h[0] - 22 * u, h[1] - 4 * u], [h[0] + 22 * u, h[1] - 4 * u]], 7 * u, "#2b2730"); p.stroke([[h[0], h[1] - 4 * u], [h[0], h[1] + 46 * u]], 4 * u, "#8a8f96");
     p.poly(rrect(h[0] - 10 * u, h[1] + 40 * u, h[0] + 10 * u, h[1] + 130 * u, 4 * u), "#3a7a3a", 2.4 * u); p.stroke([[h[0] + 10 * u, h[1] + 110 * u], [h[0] + 50 * u, h[1] + 140 * u]], 4 * u, "#1b1512"); },
 });
+
+// ===================== EP13 (Sealand, 1967), EP14 (Hans, Berlim), EP15 (Centralia) =====================
+export const ROY = { jacket: "#2f3a4a", pants: "#3a3a44", boots: INK, skin: SKINS[0], hat: "cap", cap: "#2b2f3a", moustache: "#6a4a2a", collar: "#d9cfb0", belt: "#2b2730" };
+export const ROY_KING = { ...ROY, hat: "crownK" };
+export const DJ = (v = 0) => ({ jacket: ["#d9a441", "#c46b8a"][v % 2], pants: ["#3a4a6a", "#5a4a3a"][v % 2], boots: "#3a2a20", skin: SKINS[(v + 1) % 4], hat: "hair", hair: ["#5a3b2a", "#2b211b"][v % 2], beard: v % 2 ? null : "#5a3b2a", collar: "#f4efe2" });
+export const VIEWER = (v = 0) => ({ jacket: ["#3a8ad0", "#5aa05a"][v % 2], pants: "#2b2f3a", boots: "#f4f4f0", skin: SKINS[(v + 2) % 4], hat: "hair", hair: ["#2b211b", "#a86a35"][v % 2], collar: "#f4f4f0" });
+export const VIEWER_KING = (v = 0) => ({ ...VIEWER(v), hat: "crownK" });
+export const OSTEN = { jacket: "#2b2730", vest: "#4a4038", collar: "#ffffff", pants: "#2b2730", boots: INK, skin: SKINS[0], hat: "bowler", hatCol: "#1b1512", beard: "#eeebe4", moustache: "#eeebe4", build: "stout" };
+export const SAVANT = (v = 0) => ({ jacket: ["#2b2730", "#3a3440", "#4a4038"][v % 3], vest: ["#d9c8a0", "#8a7a5a", "#7a2430"][v % 3], collar: "#ffffff", tie: "#2b2730", pants: ["#2b2730", "#3a3a44", "#4a4038"][v % 3],
+  boots: INK, skin: SKINS[v % 4], hat: "tophat", moustache: ["#5a3b2a", "#e4e1da", "#2b211b"][v % 3], beard: v % 3 === 1 ? "#e4e1da" : null });
+export const PFUNGST = { jacket: "#5a4a3a", vest: "#8a7a5a", bow: "#2f4a6a", collar: "#ffffff", pants: "#4a4038", boots: INK, skin: SKINS[1], hat: "hair", hair: "#2b211b", glasses: true, moustache: "#2b211b" };
+export const STUDENT = { jacket: "#e8c45a", pants: "#3a4a6a", boots: "#f4f4f0", skin: SKINS[2], hat: "hair", hair: "#2b211b", collar: "#ffffff" };
+export const TEACHER = { jacket: "#5a6a7a", tie: "#7a2430", collar: "#ffffff", pants: "#3a3a44", boots: INK, skin: SKINS[3], hat: "hair", hair: "#9a9a9a", glasses: true, moustache: "#9a9a9a" };
+export const TOWN = (v = 0) => v % 3 === 2 ? { jacket: ["#8a5a7a", "#c9606a"][v % 2], dress: ["#5d7aa8", "#7a5ac9"][v % 2], pants: "#4a3a33", boots: "#3a2a20", skin: SKINS[(v + 1) % 4], hat: "hair", hair: ["#a86a35", "#2b211b"][v % 2] }
+  : { jacket: ["#7a4a2a", "#4f7bb0", "#6a7a44", "#c0503a", "#8a6a9a"][v % 5], pants: ["#3a4a6a", "#4a4038", "#3a3a44"][v % 3], boots: "#3a2a20", skin: SKINS[v % 4],
+      hat: v % 2 ? "cap" : "hair", cap: ["#c9373a", "#2f4a6a"][v % 2], hair: ["#5a3b2a", "#2b211b", "#d9b46a"][v % 3], moustache: v % 4 === 1 ? "#5a3b2a" : null };
+export const FIREMAN = (v = 0) => ({ jacket: "#2b2730", pants: "#2b2730", boots: INK, skin: SKINS[(v + 1) % 4], hat: "helmet", hatCol: "#c9373a", belt: "#e8c45a", collar: "#e8c45a", moustache: v % 2 ? "#5a3b2a" : null });
+export const OFFICIAL = { jacket: "#3a4a5a", tie: "#7a2430", collar: "#ffffff", pants: "#3a3a44", boots: INK, skin: SKINS[0], hat: "hair", hair: "#5a3b2a", glasses: true };
+export const GRANNY = { jacket: "#8a5a7a", dress: "#5d7aa8", apron: "#f6f0e0", pants: "#4a3a33", boots: "#3a2a20", skin: SKINS[0], hat: "hair", hair: "#e4e1da", glasses: true };
+Object.assign(PROP, {
+  mic(p, h, u) { p.band([[h[0], h[1] + 10 * u], [h[0], h[1] - 30 * u]], "#2b2c32", 6 * u, 1.4 * u, "round"); p.ell(h[0], h[1] - 40 * u, 13 * u, 16 * u, "#8a8f96", 2 * u);
+    for (let i = -1; i <= 1; i++) p.stroke([[h[0] - 10 * u, h[1] - 40 * u + i * 6 * u], [h[0] + 10 * u, h[1] - 40 * u + i * 6 * u]], 1.2 * u, "#4a4e56"); },
+  flagS(p, h, u, ang = 0, t = 0) { p.stroke([[h[0], h[1] + 20 * u], [h[0], h[1] - 120 * u]], 4 * u, "#5a3b22");
+    const w = (x, y) => [x, y + 5 * u * Math.sin(t * 6 + x * 0.05)], x0 = h[0] + 2 * u, y0 = h[1] - 118 * u, W2 = 80 * u, H2 = 52 * u;
+    p.poly([w(x0, y0), w(x0 + W2, y0), w(x0, y0 + H2)], "#c9302a", 2 * u); p.poly([w(x0 + W2, y0), w(x0 + W2, y0 + H2), w(x0, y0 + H2)], "#1b1512", 2 * u);
+    p.band([w(x0 + 4 * u, y0 + H2 - 4 * u), w(x0 + W2 - 4 * u, y0 + 4 * u)], "#ffffff", 12 * u, 0); },
+  pencil(p, h, u, ang = 0) { const a = rad(ang), R2 = (pts) => rotPts(pts, a, h[0], h[1]); p.poly(R2([[h[0] - 4 * u, h[1] + 10 * u], [h[0] + 4 * u, h[1] + 10 * u], [h[0] + 4 * u, h[1] - 44 * u], [h[0] - 4 * u, h[1] - 44 * u]]), "#e8c45a", 1.6 * u);
+    p.poly(R2([[h[0] - 4 * u, h[1] + 10 * u], [h[0] + 4 * u, h[1] + 10 * u], [h[0], h[1] + 22 * u]]), "#e8c8a0", 1.4 * u); },
+  hose(p, h, u, ang = 0, t = 0) { p.stroke(curve([h[0] - 40 * u, h[1] + 80 * u], [h[0] - 10 * u, h[1] + 30 * u], [h[0], h[1]]), 9 * u, "#3a3a44");
+    p.poly(rrect(h[0] - 6 * u, h[1] - 30 * u, h[0] + 6 * u, h[1] + 2 * u, 3 * u), "#c9ccd4", 1.8 * u);
+    for (let i = 0; i < 5; i++) { const ph = (t * 2.2 + i / 5) % 1; p.ell(h[0] + 10 * u + 60 * ph * u, h[1] - 36 * u - 40 * ph * u + 70 * ph * ph * u, (5 + 6 * ph) * u, (4 + 4 * ph) * u, "rgba(150,200,240,0.9)", 1.2 * u); } },
+  cardQ(p, h, u) { p.poly(rrect(h[0] - 30 * u, h[1] - 70 * u, h[0] + 30 * u, h[1] - 4 * u, 4 * u), "#f4efe2", 2.2 * u); txt(p, "?", h[0], h[1] - 36 * u, 44 * u, "#c0302a"); },
+  cardBlank(p, h, u) { p.poly(rrect(h[0] - 30 * u, h[1] - 70 * u, h[0] + 30 * u, h[1] - 4 * u, 4 * u), "#f4efe2", 2.2 * u); },
+  coin(p, h, u) { p.ell(h[0], h[1] - 16 * u, 15 * u, 15 * u, "#e8b53a", 2.2 * u); p.ell(h[0], h[1] - 16 * u, 9 * u, 9 * u, "#f2cf5a", 0); txt(p, "$", h[0], h[1] - 15 * u, 14 * u, "#8a6a1a"); },
+  box(p, h, u) { p.poly(rrect(h[0] - 34 * u, h[1] - 50 * u, h[0] + 34 * u, h[1] + 4 * u, 4 * u), "#7a2430", 2.4 * u); p.poly(rrect(h[0] - 14 * u, h[1] - 48 * u, h[0] + 14 * u, h[1] - 42 * u, 2 * u), "#1b1512", 0);
+    txt(p, "TAXA", h[0], h[1] - 22 * u, 14 * u, "#e8c45a"); },
+  carrot(p, h, u) { p.poly([[h[0] - 8 * u, h[1] - 50 * u], [h[0] + 8 * u, h[1] - 50 * u], [h[0], h[1] + 8 * u]], "#e8782a", 2 * u); for (const dx of [-6, 0, 6]) p.stroke([[h[0], h[1] - 50 * u], [h[0] + dx * u, h[1] - 70 * u]], 3 * u, "#4a8a34"); },
+});
+
+/** cavalo de desenho (cartão 600x1000, base y=975, cabeça para +x).
+ *  opts: eyes (critterEyes), mouth 'closed'|'smile'|'smirk'|'open'|'chew', look, blink, t, tilt (graus), tap 0..1 (pata dianteira levantada),
+ *  head (graus, inclina a cabeça), glasses 0/1 (óculos escuros), cap 0/1 (capelo), carrot 0..1 (cenoura na boca), chew (fase), sweat 0/1, walk (fase) */
+export const horse = (p, opts = {}) => {
+  const { eyes = "open", mouth = "closed", look = 0, blink = 0, t = 0, tilt = 0, tap = 0, head = 0, glasses = 0, cap = 0, carrot = 0, chew = 0, sweat = 0, walk = null } = opts;
+  const light = rad(-120), thick = thickAngle(light), ow = 9, body = "#8a5634", sh = "#64391f", mane = "#2b1a12", muz = "#c9a07a", hoof = "#2b2730";
+  p.g.save(); p.g.translate(300, 975); p.g.rotate(rad(tilt)); p.g.translate(-300, -975);
+  const by = 660;
+  { const sw = 16 * Math.sin(t * 3); const pts = curve([108, by - 50], [58 + sw, by + 50], [74 + 1.5 * sw, by + 210]); p.stroke(pts, 50, INK); p.stroke(pts, 34, mane); }
+  [[150, 0, true, false], [218, 0.5, false, false], [392, 0.5, true, true], [452, 0, false, true]].forEach(([x, ph, far, front]) => {
+    const w = walk == null ? 0 : Math.sin((walk + ph) * 6.283), lift = front && !far ? tap : 0;
+    const top = [x, by + 50], foot = [x + 18 * w + 46 * lift, 952 - (walk == null ? 0 : Math.max(0, w) * 22) - 150 * lift], knee = [x + 8 * w + 74 * lift, (top[1] + 952) / 2 - 70 * lift];
+    const pts = curve(top, knee, foot); p.stroke(pts, 46, INK); p.stroke(pts, 32, far ? sh : body);
+    p.poly(rrect(foot[0] - 22, foot[1] - 8, foot[0] + 22, foot[1] + 20, 5), hoof, 5); });
+  const th = rad(-38 + head), rot = (dx, dy) => [dx * Math.cos(th) - dy * Math.sin(th), dx * Math.sin(th) + dy * Math.cos(th)];
+  const hc = [500 + 5 * look, 400 + 4 * Math.sin(t * 2)], at = (dx, dy) => { const [rx, ry] = rot(dx, dy); return [hc[0] + rx, hc[1] + ry]; };
+  const nk = curve([410, by - 10], [462, 530], [hc[0] - 26, hc[1] + 36]); p.stroke(nk, 156, INK); p.stroke(nk, 138, body);
+  for (let i = 0; i < nk.length - 1; i += 2) { const [x, y] = nk[i], [x2, y2] = nk[i + 1], dx = x2 - x, dy = y2 - y, L = Math.hypot(dx, dy) || 1;
+    if (y < by - 60) p.ell(x + (dy / L) * 62, y - (dx / L) * 62, 26, 34, mane, 5, 0, 360, -30); }
+  const B = { a: 200, b: 112, nTop: 2.3, nBot: 2.2, egg: 0.04, asym: 0, rot: rad(-2), noise: 0.01, seed: 7 }, bp = blobPts(290, by, B);
+  p.shadedFill(bp, body, sh, light, B.a); p.inkRing(bp, ow, thick);
+  p.clip(bp, () => { const nk2 = curve([410, by - 10], [440, by - 60], [462, by - 120]); p.stroke(nk2, 138, body); });
+  for (const [ex, k] of [[-44, 0.85], [-8, 1]]) { const b0 = at(ex - 20, -96), b1 = at(ex + 16, -100), tip = at(ex - 6 + 4 * Math.sin(t * 4 + ex), -170 * k);
+    p.poly([b0, tip, b1], body, 7); p.poly([at(ex - 10, -102), at(ex - 6, -150 * k), at(ex + 6, -104)], sh, 0); }
+  const H = { a: 70, b: 118, nTop: 2.2, nBot: 2.0, egg: 0.12, asym: 0, rot: th, noise: 0.01, seed: 11 }, hp = blobPts(hc[0], hc[1], H);
+  p.shadedFill(hp, body, sh, light, H.a); p.inkRing(hp, ow * 0.9, thick);
+  p.clip(hp, () => { const [bx, by2] = at(6, 10); p.ell(bx, by2, 13, 70, "#f4efe2", 0, 0, 360, -38 + head); });
+  const m = at(0, 82); p.ell(m[0], m[1], 56, 46, muz, 6, 0, 360, -38 + head); const nn = at(26, 88); p.ell(nn[0], nn[1], 8, 12, "#5a3a2a", 0, 0, 360, -38 + head);
+  const mo = at(-8, 122 + 4 * Math.sin(chew * 6.283));
+  if (mouth === "open") p.ell(mo[0], mo[1], 20, 14, "#7a1e2c", 5);
+  else if (mouth === "chew") p.ell(mo[0], mo[1], 18, 7 + 5 * Math.abs(Math.sin(chew * 6.283)), "#7a1e2c", 5);
+  else if (mouth === "smirk") p.stroke([at(-28, 118), at(-4, 124), at(18, 112)], 6);
+  else if (mouth === "smile") p.arc(mo[0], mo[1] - 10, 22, 12, 20, 160, 6);
+  else p.stroke([at(-24, 120), at(14, 122)], 6);
+  if (carrot > 0) { const c0 = mo, k = carrot; for (const dy of [-12, 0, 12]) p.stroke([[c0[0] - 6, c0[1]], [c0[0] - 30 * k, c0[1] - 16 + dy]], 6, "#4a8a34");
+    p.poly([[c0[0] - 4, c0[1] - 12], [c0[0] + 86 * k, c0[1] + 22 * k], [c0[0] - 4, c0[1] + 12]], "#e8782a", 5); }
+  const e = at(-20, -36); critterEyes(p, [e[0] - 22, e[0] + 22], e[1], eyes, look, blink, body, 0.9);
+  for (let i = 0; i < 4; i++) { const f0 = at(-34 + i * 10, -112); p.ell(f0[0], f0[1] + 10, 18, 26, mane, 4, 0, 360, -20 + 15 * i); }
+  if (glasses) { for (const dx of [-22, 22]) p.poly(rrect(e[0] + dx - 24, e[1] - 16, e[0] + dx + 24, e[1] + 18, 10), "#1b1d22", 4); p.stroke([[e[0] - 2, e[1] - 6], [e[0] + 2, e[1] - 6]], 5);
+    p.ell(e[0] - 30, e[1] - 6, 6, 4, "rgba(255,255,255,0.7)", 0); p.ell(e[0] + 14, e[1] - 6, 6, 4, "rgba(255,255,255,0.7)", 0); }
+  if (cap) { const c = at(-22, -128); p.poly([[c[0] - 60, c[1] - 6], [c[0], c[1] - 30], [c[0] + 60, c[1] - 6], [c[0], c[1] + 18]], "#1b1d22", 5); p.poly(rrect(c[0] - 26, c[1] - 2, c[0] + 26, c[1] + 26, 4), "#1b1d22", 5);
+    p.stroke([[c[0], c[1] - 6], [c[0] + 40, c[1] + 4], [c[0] + 44, c[1] + 40]], 4, "#e8c45a"); p.ell(c[0] + 44, c[1] + 46, 6, 9, "#e8c45a", 2); }
+  if (sweat) for (let i = 0; i < 3; i++) { const ph = (t * 1.6 + i / 3) % 1, s0 = at(-70 - 10 * i, -60 + 30 * i); p.poly([[s0[0], s0[1] - 18 + 30 * ph], [s0[0] - 8, s0[1] + 30 * ph], [s0[0] + 8, s0[1] + 30 * ph]], "#9fd4ff", 3); }
+  p.g.restore();
+};

@@ -1,0 +1,24 @@
+    5-   84    0.16-  2.80s  Uma cidade está pegando fogo por baixo da terra.
+   84-  132    2.80-  4.40s  Desde mil novecentos e sessenta e dois.
+  149-  168    4.96-  5.60s  Naquele ano,
+  168-  221    5.60-  7.36s  queimaram o lixo de um aterro.
+  221-  293    7.36-  9.76s  Uma das teorias diz que o fogo desceu pela mina.
+  293-  341    9.76- 11.36s  A mina tem corredores de carvão.
+  341-  384   11.36- 12.80s  E carvão é combustível:
+  384-  430   12.80- 14.32s  o fogo tem comida garantida.
+  430-  550   14.32- 18.32s  Hoje ele chega a uns noventa metros de fundo e avança uns vinte metros por ano.
+  550-  593   18.32- 19.76s  O governo tentou apagar.
+  593-  700   19.76- 23.32s  Gastou três milhões e trezentos mil dólares em dezesseis anos.
+  702-  728   23.40- 24.28s  Sem resultado.
+  728-  762   24.28- 25.40s  A cidade esvaziou.
+  762-  829   25.40- 27.64s  De mil moradores em mil novecentos e oitenta,
+  829-  882   27.64- 29.40s  para cinco em dois mil e vinte.
+  882-  959   29.40- 31.96s  Por que cinco pessoas ficaram numa cidade queimando?
+  959- 1009   31.96- 33.64s  O estado desapropriou as casas,
+ 1009- 1067   33.64- 35.56s  e uma parte dos moradores resistiu.
+ 1067- 1103   35.56- 36.76s  Não queriam sair de casa.
+ 1103- 1122   36.76- 37.40s  Resumo:
+ 1122- 1168   37.40- 38.92s  a cidade começou com um lixo.
+ 1168- 1225   38.92- 40.84s  E ficou com o fogo debaixo dos pés.
+ 1225- 1273   40.84- 42.44s  Você moraria numa cidade assim?
+ 1273- 1290   42.44- 43.01s  Por quê?
