@@ -31,9 +31,9 @@ Um cavalo famoso em Berlim parecia resolver contas batendo a pata. Um psicólogo
 | 1 | 0–3 s | Esse cavalo fazia conta de cabeça. Ou não fazia. | Cavalo, pata, número explodindo |
 | 2 | 3–6 s | Berlim, por volta de 1900. Hans batia a pata e acertava somas e divisões. | Plateia de bonecos aplaudindo |
 | 3 | 6–10 s | Uma comissão estudou ele por mais de um ano. Conclusão: sem truque nenhum. | Carimbo "APROVADO" com sinal de dúvida |
-| 4 | 10–14 s | Aí entrou o psicólogo Oskar Pfungst. Ele fez um teste simples: e se quem perguntava não soubesse a resposta? | Pfungst de lupa, cartão em branco no lugar da conta |
+| 4 | 10–14 s | Aí entrou o psicólogo Oskar Pfungst. Teste simples: e se quem perguntava não soubesse a resposta? | Pfungst de lupa, cartão em branco no lugar da conta |
 | 5 | 14–17 s | Resultado: sem resposta, o cavalo travava. Sem saber a conta, não tinha o que bater. | Pata parada, ponto de interrogação |
-| 6 | 17–20 s | Ele batia até a pessoa se inclinar um pouquinho. Sem perceber, ela dava a resposta com o corpo. | Bonequinho se inclina (zoom leve, reação) |
+| 6 | 17–20 s | Ele batia até a pessoa se inclinar. Sem perceber, ela dava a resposta com o corpo. | Bonequinho se inclina (zoom leve, reação) |
 | 7 | 20–24 s | **Re-gancho (≈ 50 %):** Não era gênio da matemática. Era especialista em ler a cara de gente. | Cavalo de óculos escuros lendo o rosto do dono |
 | 8 | 24–29 s | Pfungst publicou o estudo em 1907. Até hoje o efeito leva o nome do cavalo: "efeito Clever Hans". | Capa de livro, nome do cavalo na faixa |
 | 9 | 29–35 s | **Virada:** Moral: o cavalo não sabia contar. Sabia ler você. E ler gente rende mais que conta. | Cavalo com pata erguida, sobe o letreiro "LEITOR" |
