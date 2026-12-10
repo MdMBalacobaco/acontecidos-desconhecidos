@@ -51,13 +51,45 @@ Nenhuma skill foi instalada. As marcadas como referência foram só lidas, nos c
 
 ## 5. Medições do render e QA
 
-(preenchido ao fim do render)
+Tudo abaixo foi medido nesta produção (máquina de 4 CPUs, 15,7 GB, render por software SwiftShader).
+
+**Render (14.698 quadros, 1920×1080)**
+
+| Etapa | Configuração | Quadros | Tempo |
+|---|---|---|---|
+| Render completo, 1ª passada | 3 navegadores × 2 páginas | 11.840 | ~2 h 00 (~99 quadros/min); parou no limite de 2 h de tarefa em segundo plano |
+| Retomada (`RESUME=1`, só os blocos que faltavam) | 3 × 2 | 2.858 | ~33 min |
+| **Total do render completo** | | **14.698** | **~2 h 33 min** |
+| Correção do valor US$ 3,3 mi (3 trechos) | 3 × 2 | 696 | 8 min 56 s |
+| Correção das câmeras E02, G06 e G09 | 1 navegador × 3 páginas | 798 | 24 min 38 s (1,85 s/quadro) |
+| Finalização (`finish_h.py`: SRT, textos, master, H.264, QA) | | | 8 min 20 s |
+
+- **Memória:** pico de 9,6 GB usados de 15,7 GB; mínimo de 6,4 GB livres. Nenhuma falha de memória no render (o teste de colisão de câmera, que não faz parte do render, estourou e foi refeito em blocos com recarga de página).
+- **Disco:** 2,44 GB de quadros JPEG. O MP4 tem 104,4 MB.
+- **Retomada e emendas:** todos os 14.698 JPEG íntegros (FFD8/FFD9). Nos trechos re-renderizados, os quadros das pontas saíram idênticos aos originais e a diferença nas emendas ficou na faixa do movimento normal.
+
+**QA final do MP4**
+- H.264 1920×1080, 30 fps, 489,93 s (8:10); AAC.
+- Loudness −14,1 LUFS; true peak −1,7 dBTP (limite −0,9); sem clipping.
+- Congelamento > 2 s: 0. Trechos pretos: 0. Quadros pretos: 0. Silêncio > 1 s: nenhum.
+- Teste de colisão de câmera nas 106 tomadas: a câmera atravessava a placa CENTRALIA no início do E02 e uma árvore no G06. As duas foram corrigidas e o teste refeito sem colisões. No E02, o rótulo "sem cor, sem cheiro" ficava fora do quadro e passou a aparecer.
+- Folha 16:9 com 1 quadro a cada 10 s: `out/qa_sheet.jpg`.
+
+**Comparação com os Shorts (perfil vertical)**
+- Nenhum arquivo vertical foi alterado: `git diff` entre o commit anterior ao longo e o atual está vazio para motor, render vertical, `finish.sh`, `mix.py`, legendas, narração, EP15 e publicador. O longo só acrescentou arquivos.
+- Regressão: os quadros 0–89 do EP15, renderizados de novo com o `render.mjs` vertical original, saíram idênticos byte a byte aos quadros de produção (90/90).
+- Custo relativo: um Short de ~43 s tem ~1.290 quadros; o longo tem 11,4 vezes mais. Com 3 navegadores × 2 páginas, o render do longo levou ~2 h 33 min.
+
+**Tempo total de produção:** de 11:25 a ~16:10 UTC de 10/12, ~4 h 45 min de relógio, incluindo pesquisa, roteiro, narração, mundo, 106 tomadas, render e duas rodadas de correção. Não está medido quanto disso foi trabalho de Claude e quanto foi espera de render.
+
+**Não medido:** tokens de Claude por etapa (a sessão não expõe esse contador).
 
 ## 6. Pendências e limitações
 
 - **"vivo" (5:09):** o ASR local ouviu "não teria saído" e não "vivo". Há energia depois de "saído", mas o teste foi inconclusivo. A legenda SRT segue o roteiro. Vale ouvir esse trecho antes de publicar.
 - **O modelo de voz leu a instrução de estilo** no início do bloco 3 (~48 s). Cortei no silêncio antes de "Em 1983" (mesmo tipo de corte que o `narrar.py` faz), sem mexer em nenhuma palavra do texto.
 - **Fatos disputados**, ditos como versão ou estimativa: a causa do fogo, a profundidade do buraco do Todd (o roteiro diz só "fundo") e a duração futura do fogo.
+- **Render maior que 2 h:** tarefas em segundo plano param em 2 h; o render precisou de uma retomada. Para o próximo longo, dividir o render em duas tarefas desde o início.
 - **Distribuição visual:** gráficos ocupam 18% do tempo de tela, abaixo dos 25% de referência; o corte da mina (26%) faz parte desse papel.
 - **Publicador:** `enfileirar.py` e `publicar.py` são só para Shorts (limite de 95 MB, título com #shorts). O longo precisa de upload manual ou de um perfil novo no publicador, que eu não criei.
 - **Fotografias históricas:** não usei, por falta de direitos garantidos. Documentos, manchetes e mapas foram redesenhados no estilo do canal.
