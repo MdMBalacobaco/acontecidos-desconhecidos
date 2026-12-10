@@ -1,0 +1,163 @@
+{
+ "manchete": {
+  "texto": "ESSA RUA ESTÁ PEGANDO FOGO",
+  "amarelo": [
+   "FOGO"
+  ],
+  "ate": 3.4
+ },
+ "capitulos": [
+  {
+   "t": 33.4,
+   "n": "1",
+   "titulo": "Uma cidade em cima de carvão"
+  },
+  {
+   "t": 82.1,
+   "n": "2",
+   "titulo": "O lixo de maio de 1962"
+  },
+  {
+   "t": 155.0,
+   "n": "3",
+   "titulo": "Trinta mil dólares"
+  },
+  {
+   "t": 230.70000000000002,
+   "n": "4",
+   "titulo": "O fogo embaixo das casas"
+  },
+  {
+   "t": 271.5,
+   "n": "5",
+   "titulo": "O quintal da avó"
+  },
+  {
+   "t": 315.2,
+   "n": "6",
+   "titulo": "A conta de 663 milhões"
+  },
+  {
+   "t": 381.1,
+   "n": "7",
+   "titulo": "Quem ficou"
+  },
+  {
+   "t": 399.1,
+   "n": "8",
+   "titulo": "O que sobrou"
+  },
+  {
+   "t": 455.0,
+   "n": "9",
+   "titulo": "A resposta"
+  }
+ ],
+ "fontes": [
+  {
+   "t": 102.80000000000001,
+   "texto": "Versão oficial: Departamento de Proteção Ambiental da Pensilvânia (PA DEP)"
+  },
+  {
+   "t": 112.2,
+   "texto": "Lenda contestada por quem viveu a época"
+  },
+  {
+   "t": 161.5,
+   "texto": "Fonte: U.S. Bureau of Mines, relatório RI 8799 (1983)"
+  },
+  {
+   "t": 194.0,
+   "texto": "U.S. Bureau of Mines, RI 8799 (1983): \"nenhum controle efetivo foi alcançado\""
+  },
+  {
+   "t": 206.1,
+   "texto": "Fonte: U.S. Bureau of Mines (tabela de projetos 1962–1978) · PA DEP"
+  },
+  {
+   "t": 234.9,
+   "texto": "Fonte: U.S. Bureau of Mines, RI 8799 (1983)"
+  },
+  {
+   "t": 275.4,
+   "texto": "Fonte: National Geographic (2013)"
+  },
+  {
+   "t": 319.4,
+   "texto": "Fonte: PA DEP (estimativa de 1983)"
+  },
+  {
+   "t": 330.5,
+   "texto": "Fonte: PA DEP · Associated Press"
+  },
+  {
+   "t": 385.3,
+   "texto": "Fonte: Associated Press (2013)"
+  },
+  {
+   "t": 392.79999999999995,
+   "texto": "Fonte: Censo dos EUA (1960–2020)"
+  },
+  {
+   "t": 434.8,
+   "texto": "Estimativas de reportagens; não há número oficial"
+  },
+  {
+   "t": 447.5,
+   "texto": "Fonte: History.com (incêndios ativos em minas da Pensilvânia)"
+  }
+ ],
+ "pergunta": {
+  "t": 483.0,
+  "texto": "E VOCÊ: VENDIA… OU FICAVA, EM CIMA DO FOGO?",
+  "amarelo": [
+   "VENDIA",
+   "FICAVA",
+   "FOGO"
+  ]
+ },
+ "assinatura": 3.0,
+ "srt_trocas": {
+  "mil novecentos e sessenta e dois": "1962",
+  "mil novecentos e sessenta e nove": "1969",
+  "mil novecentos e setenta e oito": "1978",
+  "mil novecentos e oitenta e um": "1981",
+  "mil novecentos e oitenta e três": "1983",
+  "mil novecentos e oitenta e quatro": "1984",
+  "mil novecentos e noventa e um": "1991",
+  "mil novecentos e noventa e dois": "1992",
+  "dois mil e dois": "2002",
+  "dois mil e treze": "2013",
+  "dois mil e vinte": "2020",
+  "anos trinta": "anos 30",
+  "sessenta anos": "60 anos",
+  "mil e cem": "1.100",
+  "cem anos": "100 anos",
+  "vinte metros": "20 metros",
+  "quinze de fundo": "15 de fundo",
+  "sessenta metros": "60 metros",
+  "vinte e três minas": "23 minas",
+  "Cento e quarenta trabalhadores": "140 trabalhadores",
+  "trinta mil dólares": "30 mil dólares",
+  "Trinta mil.": "30 mil.",
+  "quarenta mil metros cúbicos": "40 mil metros cúbicos",
+  "oitenta furos": "80 furos",
+  "oito tentativas": "8 tentativas",
+  "três milhões e trezentos mil dólares": "US$ 3,3 milhões",
+  "setenta e oito graus": "78 graus",
+  "doze anos": "12 anos",
+  "Catorze de fevereiro": "14 de fevereiro",
+  "catorze anos": "14 anos",
+  "seiscentos e sessenta e três milhões de dólares": "663 milhões de dólares",
+  "seiscentos e sessenta e três milhões": "663 milhões",
+  "quarenta e dois milhões de dólares": "42 milhões de dólares",
+  "quinhentas e quarenta e cinco": "545",
+  "mais de mil pessoas": "mais de 1.000 pessoas",
+  "mais de vinte anos": "mais de 20 anos",
+  "cinco moradores": "5 moradores",
+  "duzentos e cinquenta anos": "250 anos",
+  "vinte anos depois": "20 anos depois",
+  "Dez anos depois": "10 anos depois",
+  "quatrocentos graus": "400 graus"
+ }
+}

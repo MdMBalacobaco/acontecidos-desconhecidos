@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 1.0,
+ "cauda": 0.1,
+ "pausa_max": 0.55,
+ "estilo": "Em português do Brasil, narrador de documentário de YouTube contando um caso real e intrigante para um amigo: voz grave, ritmo firme e natural, cerca de três palavras por segundo, pausas curtas entre parágrafos e nenhuma pausa longa. Comece a falar IMEDIATAMENTE. Tom de mistério contido, sem exagero teatral; ironia leve onde houver; respeito e calma nos trechos sobre pessoas em perigo. Nomes: 'Centrália' com acento no 'trá'; 'Todd Domboski' em inglês ('Tód Dombóski'). Ironia leve em 'Guarda esse número'. Seco em 'nenhum controle efetivo' e em 'Não estava'. Tensão crescente no trecho do menino, calma e respeito em 'provavelmente não teria saído vivo'. Pergunta final firme: 'quanto custa apagar?'."
+}

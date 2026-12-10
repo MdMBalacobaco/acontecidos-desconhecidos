@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 1.0,
+ "cauda": 0.1,
+ "pausa_max": 0.55,
+ "estilo": "Em português do Brasil, narrador de documentário de YouTube contando um caso real e intrigante para um amigo: voz grave, ritmo firme e natural, cerca de três palavras por segundo, pausas curtas entre parágrafos e nenhuma pausa longa. Comece a falar IMEDIATAMENTE. Tom de mistério contido, sem exagero teatral; ironia leve onde houver; respeito e calma nos trechos sobre pessoas em perigo. Nomes: 'Centrália' com acento no 'trá'; 'Todd Domboski' em inglês ('Tód Dombóski'). Primeira frase forte e imediata, batendo em 'pegando fogo' e em 'Por baixo'. Suspense na pergunta 'Como é que um fogo começa'. Curiosidade em 'Só faltava a faísca'. Cuidado em 'ninguém sabe com certeza'. Seco em 'Não estava'."
+}

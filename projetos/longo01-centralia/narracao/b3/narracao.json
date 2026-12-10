@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 1.0,
+ "cauda": 0.4,
+ "pausa_max": 0.55,
+ "estilo": "Em português do Brasil, narrador de documentário de YouTube contando um caso real e intrigante para um amigo: voz grave, ritmo firme e natural, cerca de três palavras por segundo, pausas curtas entre parágrafos e nenhuma pausa longa. Comece a falar IMEDIATAMENTE. Tom de mistério contido, sem exagero teatral; ironia leve onde houver; respeito e calma nos trechos sobre pessoas em perigo. Nomes: 'Centrália' com acento no 'trá'; 'Todd Domboski' em inglês ('Tód Dombóski'). Peso em 'seiscentos e sessenta e três milhões'. Respeito no trecho dos moradores que ficaram. Espanto contido em 'Cinco'. Conclusão clara e calma. Pergunta final direta e próxima, com pausa curta antes de 'ou ficava'."
+}

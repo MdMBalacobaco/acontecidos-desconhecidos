@@ -1,0 +1,3301 @@
+{
+ "phrases": [
+  {
+   "text": "Essa rua está pegando fogo.",
+   "start": 0.16,
+   "end": 2.64,
+   "f0": 5,
+   "f1": 79,
+   "stop": "."
+  },
+  {
+   "text": "Por baixo.",
+   "start": 2.64,
+   "end": 3.6,
+   "f0": 79,
+   "f1": 108,
+   "stop": "."
+  },
+  {
+   "text": "Não é vulcão,",
+   "start": 3.6,
+   "end": 4.72,
+   "f0": 108,
+   "f1": 142,
+   "stop": ","
+  },
+  {
+   "text": "nem efeito especial.",
+   "start": 4.72,
+   "end": 6.16,
+   "f0": 142,
+   "f1": 185,
+   "stop": "."
+  },
+  {
+   "text": "É uma cidade dos Estados Unidos,",
+   "start": 6.16,
+   "end": 8.32,
+   "f0": 185,
+   "f1": 250,
+   "stop": ","
+  },
+  {
+   "text": "e o fogo debaixo dela começou em mil novecentos e sessenta e dois.",
+   "start": 8.32,
+   "end": 11.68,
+   "f0": 250,
+   "f1": 350,
+   "stop": "."
+  },
+  {
+   "text": "Hoje,",
+   "start": 12.48,
+   "end": 13.12,
+   "f0": 374,
+   "f1": 394,
+   "stop": ","
+  },
+  {
+   "text": "ele continua aceso.",
+   "start": 13.12,
+   "end": 14.64,
+   "f0": 394,
+   "f1": 439,
+   "stop": "."
+  },
+  {
+   "text": "Nesse tempo,",
+   "start": 14.64,
+   "end": 15.28,
+   "f0": 439,
+   "f1": 458,
+   "stop": ","
+  },
+  {
+   "text": "o governo cavou,",
+   "start": 15.28,
+   "end": 16.48,
+   "f0": 458,
+   "f1": 494,
+   "stop": ","
+  },
+  {
+   "text": "inundou,",
+   "start": 16.48,
+   "end": 17.28,
+   "f0": 494,
+   "f1": 518,
+   "stop": ","
+  },
+  {
+   "text": "abriu valas,",
+   "start": 17.28,
+   "end": 18.4,
+   "f0": 518,
+   "f1": 552,
+   "stop": ","
+  },
+  {
+   "text": "gastou milhões…",
+   "start": 18.4,
+   "end": 19.44,
+   "f0": 552,
+   "f1": 583,
+   "stop": "."
+  },
+  {
+   "text": "e a cidade teve que ir embora.",
+   "start": 19.44,
+   "end": 21.12,
+   "f0": 583,
+   "f1": 634,
+   "stop": "."
+  },
+  {
+   "text": "Quase inteira.",
+   "start": 21.12,
+   "end": 22.04,
+   "f0": 634,
+   "f1": 661,
+   "stop": "."
+  },
+  {
+   "text": "Porque algumas pessoas se recusaram a sair.",
+   "start": 22.04,
+   "end": 24.6,
+   "f0": 661,
+   "f1": 738,
+   "stop": "."
+  },
+  {
+   "text": "Como é que um fogo começa,",
+   "start": 24.6,
+   "end": 26.12,
+   "f0": 738,
+   "f1": 784,
+   "stop": ","
+  },
+  {
+   "text": "e ninguém consegue apagar por mais de sessenta anos?",
+   "start": 26.12,
+   "end": 29.16,
+   "f0": 784,
+   "f1": 875,
+   "stop": "."
+  },
+  {
+   "text": "A resposta começa com uma coisa que você joga fora toda semana.",
+   "start": 29.16,
+   "end": 33.24,
+   "f0": 875,
+   "f1": 997,
+   "stop": "."
+  },
+  {
+   "text": "Essa é Centrália,",
+   "start": 33.24,
+   "end": 34.44,
+   "f0": 997,
+   "f1": 1033,
+   "stop": ","
+  },
+  {
+   "text": "na Pensilvânia.",
+   "start": 34.44,
+   "end": 35.48,
+   "f0": 1033,
+   "f1": 1064,
+   "stop": "."
+  },
+  {
+   "text": "Em mil novecentos e sessenta e dois,",
+   "start": 35.48,
+   "end": 36.84,
+   "f0": 1064,
+   "f1": 1105,
+   "stop": ","
+  },
+  {
+   "text": "umas mil e cem pessoas moravam aqui.",
+   "start": 37.08,
+   "end": 39.16,
+   "f0": 1112,
+   "f1": 1175,
+   "stop": "."
+  },
+  {
+   "text": "Tinha igreja,",
+   "start": 39.16,
+   "end": 40.28,
+   "f0": 1175,
+   "f1": 1208,
+   "stop": ","
+  },
+  {
+   "text": "escola,",
+   "start": 40.28,
+   "end": 41.08,
+   "f0": 1208,
+   "f1": 1232,
+   "stop": ","
+  },
+  {
+   "text": "bar,",
+   "start": 41.08,
+   "end": 41.72,
+   "f0": 1232,
+   "f1": 1252,
+   "stop": ","
+  },
+  {
+   "text": "banco e posto de gasolina.",
+   "start": 41.72,
+   "end": 43.64,
+   "f0": 1252,
+   "f1": 1309,
+   "stop": "."
+  },
+  {
+   "text": "Uma cidadezinha normal…",
+   "start": 43.64,
+   "end": 45.08,
+   "f0": 1309,
+   "f1": 1352,
+   "stop": "."
+  },
+  {
+   "text": "com um detalhe:",
+   "start": 45.08,
+   "end": 46.17,
+   "f0": 1352,
+   "f1": 1385,
+   "stop": ","
+  },
+  {
+   "text": "ela foi construída em cima de carvão.",
+   "start": 46.33,
+   "end": 48.57,
+   "f0": 1390,
+   "f1": 1457,
+   "stop": "."
+  },
+  {
+   "text": "E não qualquer carvão.",
+   "start": 48.57,
+   "end": 50.09,
+   "f0": 1457,
+   "f1": 1503,
+   "stop": "."
+  },
+  {
+   "text": "Antracito:",
+   "start": 50.09,
+   "end": 51.29,
+   "f0": 1503,
+   "f1": 1539,
+   "stop": ","
+  },
+  {
+   "text": "o mais duro de todos,",
+   "start": 51.29,
+   "end": 52.73,
+   "f0": 1539,
+   "f1": 1582,
+   "stop": ","
+  },
+  {
+   "text": "que queima devagar e por muito tempo.",
+   "start": 52.73,
+   "end": 55.29,
+   "f0": 1582,
+   "f1": 1659,
+   "stop": "."
+  },
+  {
+   "text": "Por mais de cem anos,",
+   "start": 55.29,
+   "end": 56.41,
+   "f0": 1659,
+   "f1": 1692,
+   "stop": ","
+  },
+  {
+   "text": "foi ele que pagou as contas da cidade.",
+   "start": 56.41,
+   "end": 58.25,
+   "f0": 1692,
+   "f1": 1748,
+   "stop": "."
+  },
+  {
+   "text": "Os homens desciam nas minas,",
+   "start": 58.25,
+   "end": 59.77,
+   "f0": 1748,
+   "f1": 1793,
+   "stop": ","
+  },
+  {
+   "text": "abriam túneis e tiravam o carvão de debaixo das próprias casas.",
+   "start": 59.77,
+   "end": 63.53,
+   "f0": 1793,
+   "f1": 1906,
+   "stop": "."
+  },
+  {
+   "text": "Só que,",
+   "start": 63.53,
+   "end": 63.93,
+   "f0": 1906,
+   "f1": 1918,
+   "stop": ","
+  },
+  {
+   "text": "quando uma mina fecha,",
+   "start": 63.93,
+   "end": 65.21,
+   "f0": 1918,
+   "f1": 1956,
+   "stop": ","
+  },
+  {
+   "text": "ela não some.",
+   "start": 65.21,
+   "end": 66.33,
+   "f0": 1956,
+   "f1": 1990,
+   "stop": "."
+  },
+  {
+   "text": "Fica lá embaixo:",
+   "start": 66.33,
+   "end": 67.66,
+   "f0": 1990,
+   "f1": 2030,
+   "stop": ","
+  },
+  {
+   "text": "um labirinto de túneis vazios,",
+   "start": 67.74,
+   "end": 69.82,
+   "f0": 2032,
+   "f1": 2095,
+   "stop": ","
+  },
+  {
+   "text": "com ar circulando e paredes de carvão que sobraram.",
+   "start": 69.82,
+   "end": 73.26,
+   "f0": 2095,
+   "f1": 2198,
+   "stop": "."
+  },
+  {
+   "text": "Ou seja:",
+   "start": 73.26,
+   "end": 74.14,
+   "f0": 2198,
+   "f1": 2224,
+   "stop": ","
+  },
+  {
+   "text": "debaixo de Centrália tinha tudo que um fogo precisa.",
+   "start": 74.14,
+   "end": 77.82,
+   "f0": 2224,
+   "f1": 2335,
+   "stop": "."
+  },
+  {
+   "text": "Comida,",
+   "start": 77.82,
+   "end": 78.46,
+   "f0": 2335,
+   "f1": 2354,
+   "stop": ","
+  },
+  {
+   "text": "e ar para respirar.",
+   "start": 78.46,
+   "end": 80.06,
+   "f0": 2354,
+   "f1": 2402,
+   "stop": "."
+  },
+  {
+   "text": "Só faltava a faísca.",
+   "start": 80.06,
+   "end": 81.9,
+   "f0": 2402,
+   "f1": 2457,
+   "stop": "."
+  },
+  {
+   "text": "Ela veio em maio de mil novecentos e sessenta e dois.",
+   "start": 81.9,
+   "end": 84.46,
+   "f0": 2457,
+   "f1": 2534,
+   "stop": "."
+  },
+  {
+   "text": "Na beira da cidade,",
+   "start": 85.34,
+   "end": 86.62,
+   "f0": 2560,
+   "f1": 2599,
+   "stop": ","
+  },
+  {
+   "text": "perto do cemitério,",
+   "start": 86.62,
+   "end": 87.74,
+   "f0": 2599,
+   "f1": 2632,
+   "stop": ","
+  },
+  {
+   "text": "tinha um buraco enorme:",
+   "start": 87.74,
+   "end": 88.98,
+   "f0": 2632,
+   "f1": 2669,
+   "stop": ","
+  },
+  {
+   "text": "uma antiga mina a céu aberto,",
+   "start": 89.14,
+   "end": 91.06,
+   "f0": 2674,
+   "f1": 2732,
+   "stop": ","
+  },
+  {
+   "text": "com uns vinte metros de largura e quinze de fundo.",
+   "start": 91.06,
+   "end": 93.94,
+   "f0": 2732,
+   "f1": 2818,
+   "stop": "."
+  },
+  {
+   "text": "A prefeitura usava esse buraco como depósito de lixo.",
+   "start": 93.94,
+   "end": 97.06,
+   "f0": 2818,
+   "f1": 2912,
+   "stop": "."
+  },
+  {
+   "text": "E naquele mês,",
+   "start": 97.06,
+   "end": 98.1,
+   "f0": 2912,
+   "f1": 2943,
+   "stop": ","
+  },
+  {
+   "text": "o lixo pegou fogo.",
+   "start": 98.1,
+   "end": 99.54,
+   "f0": 2943,
+   "f1": 2986,
+   "stop": "."
+  },
+  {
+   "text": "Como,",
+   "start": 99.54,
+   "end": 99.94,
+   "f0": 2986,
+   "f1": 2998,
+   "stop": ","
+  },
+  {
+   "text": "exatamente,",
+   "start": 99.94,
+   "end": 100.82,
+   "f0": 2998,
+   "f1": 3025,
+   "stop": ","
+  },
+  {
+   "text": "ninguém sabe com certeza.",
+   "start": 100.82,
+   "end": 102.5,
+   "f0": 3025,
+   "f1": 3075,
+   "stop": "."
+  },
+  {
+   "text": "O órgão ambiental da Pensilvânia diz que foi uma queima de lixo feita de propósito,",
+   "start": 102.5,
+   "end": 107.3,
+   "f0": 3075,
+   "f1": 3219,
+   "stop": ","
+  },
+  {
+   "text": "para limpar o aterro.",
+   "start": 107.3,
+   "end": 108.74,
+   "f0": 3219,
+   "f1": 3262,
+   "stop": "."
+  },
+  {
+   "text": "Outras versões falam em cinza quente jogada ali.",
+   "start": 108.74,
+   "end": 111.86,
+   "f0": 3262,
+   "f1": 3356,
+   "stop": "."
+  },
+  {
+   "text": "E tem quem jure que o fogo já estava na mina desde os anos trinta.",
+   "start": 111.86,
+   "end": 115.78,
+   "f0": 3356,
+   "f1": 3473,
+   "stop": "."
+  },
+  {
+   "text": "Os registros não sustentam essa última:",
+   "start": 115.78,
+   "end": 118.1,
+   "f0": 3473,
+   "f1": 3543,
+   "stop": ","
+  },
+  {
+   "text": "ela é tratada como lenda.",
+   "start": 118.1,
+   "end": 119.62,
+   "f0": 3543,
+   "f1": 3589,
+   "stop": "."
+  },
+  {
+   "text": "Mas sobre o que veio depois,",
+   "start": 119.62,
+   "end": 121.38,
+   "f0": 3589,
+   "f1": 3641,
+   "stop": ","
+  },
+  {
+   "text": "as fontes concordam.",
+   "start": 121.38,
+   "end": 122.82,
+   "f0": 3641,
+   "f1": 3685,
+   "stop": "."
+  },
+  {
+   "text": "Os funcionários jogaram água.",
+   "start": 122.98,
+   "end": 124.74,
+   "f0": 3689,
+   "f1": 3742,
+   "stop": "."
+  },
+  {
+   "text": "Cobriram tudo com argila.",
+   "start": 124.74,
+   "end": 126.5,
+   "f0": 3742,
+   "f1": 3795,
+   "stop": "."
+  },
+  {
+   "text": "O fogo parecia apagado.",
+   "start": 126.5,
+   "end": 128.34,
+   "f0": 3795,
+   "f1": 3850,
+   "stop": "."
+  },
+  {
+   "text": "Não estava.",
+   "start": 128.34,
+   "end": 129.22,
+   "f0": 3850,
+   "f1": 3877,
+   "stop": "."
+  },
+  {
+   "text": "As paredes do buraco não tinham proteção nenhuma contra fogo,",
+   "start": 129.22,
+   "end": 132.34,
+   "f0": 3877,
+   "f1": 3970,
+   "stop": ","
+  },
+  {
+   "text": "e davam para os túneis antigos.",
+   "start": 132.34,
+   "end": 134.45,
+   "f0": 3970,
+   "f1": 4033,
+   "stop": "."
+  },
+  {
+   "text": "Por ali,",
+   "start": 134.45,
+   "end": 135.09,
+   "f0": 4033,
+   "f1": 4053,
+   "stop": ","
+  },
+  {
+   "text": "o fogo encontrou o carvão.",
+   "start": 135.09,
+   "end": 136.85,
+   "f0": 4053,
+   "f1": 4106,
+   "stop": "."
+  },
+  {
+   "text": "Dois meses depois,",
+   "start": 136.85,
+   "end": 138.21,
+   "f0": 4106,
+   "f1": 4146,
+   "stop": ","
+  },
+  {
+   "text": "ele já tinha avançado uns sessenta metros por dentro da terra.",
+   "start": 138.21,
+   "end": 141.57,
+   "f0": 4146,
+   "f1": 4247,
+   "stop": "."
+  },
+  {
+   "text": "E começou a soltar gases nas minas que ainda funcionavam ali perto.",
+   "start": 141.57,
+   "end": 145.01,
+   "f0": 4247,
+   "f1": 4350,
+   "stop": "."
+  },
+  {
+   "text": "O estado mandou fechar vinte e três minas.",
+   "start": 145.01,
+   "end": 147.41,
+   "f0": 4350,
+   "f1": 4422,
+   "stop": "."
+  },
+  {
+   "text": "Cento e quarenta trabalhadores ficaram sem emprego.",
+   "start": 147.41,
+   "end": 150.37,
+   "f0": 4422,
+   "f1": 4511,
+   "stop": "."
+  },
+  {
+   "text": "O lixo da cidade tinha acabado de virar um problema do estado.",
+   "start": 150.37,
+   "end": 154.77,
+   "f0": 4511,
+   "f1": 4643,
+   "stop": "."
+  },
+  {
+   "text": "E o estado fez as contas.",
+   "start": 154.77,
+   "end": 156.62,
+   "f0": 4643,
+   "f1": 4699,
+   "stop": "."
+  },
+  {
+   "text": "A ideia era simples:",
+   "start": 156.7,
+   "end": 157.98,
+   "f0": 4701,
+   "f1": 4739,
+   "stop": ","
+  },
+  {
+   "text": "cavar em volta do fogo e tirar o carvão que estava queimando.",
+   "start": 157.98,
+   "end": 161.18,
+   "f0": 4739,
+   "f1": 4835,
+   "stop": "."
+  },
+  {
+   "text": "Custo estimado:",
+   "start": 161.18,
+   "end": 162.14,
+   "f0": 4835,
+   "f1": 4864,
+   "stop": ","
+  },
+  {
+   "text": "uns trinta mil dólares.",
+   "start": 162.14,
+   "end": 163.82,
+   "f0": 4864,
+   "f1": 4915,
+   "stop": "."
+  },
+  {
+   "text": "Trinta mil.",
+   "start": 163.82,
+   "end": 164.94,
+   "f0": 4915,
+   "f1": 4948,
+   "stop": "."
+  },
+  {
+   "text": "Guarda esse número.",
+   "start": 164.94,
+   "end": 166.3,
+   "f0": 4948,
+   "f1": 4989,
+   "stop": "."
+  },
+  {
+   "text": "Em agosto,",
+   "start": 166.3,
+   "end": 167.02,
+   "f0": 4989,
+   "f1": 5011,
+   "stop": ","
+  },
+  {
+   "text": "as escavadeiras começaram.",
+   "start": 167.02,
+   "end": 168.78,
+   "f0": 5011,
+   "f1": 5063,
+   "stop": "."
+  },
+  {
+   "text": "Tiraram mais de quarenta mil metros cúbicos de terra.",
+   "start": 168.78,
+   "end": 171.9,
+   "f0": 5063,
+   "f1": 5157,
+   "stop": "."
+  },
+  {
+   "text": "Em outubro,",
+   "start": 171.9,
+   "end": 172.78,
+   "f0": 5157,
+   "f1": 5183,
+   "stop": ","
+  },
+  {
+   "text": "pararam.",
+   "start": 172.78,
+   "end": 173.58,
+   "f0": 5183,
+   "f1": 5207,
+   "stop": "."
+  },
+  {
+   "text": "Quando os técnicos olharam de novo,",
+   "start": 173.58,
+   "end": 175.42,
+   "f0": 5207,
+   "f1": 5263,
+   "stop": ","
+  },
+  {
+   "text": "o fogo já tinha passado da área escavada.",
+   "start": 175.42,
+   "end": 177.9,
+   "f0": 5263,
+   "f1": 5337,
+   "stop": "."
+  },
+  {
+   "text": "Ele andava mais rápido que as máquinas.",
+   "start": 177.9,
+   "end": 179.98,
+   "f0": 5337,
+   "f1": 5399,
+   "stop": "."
+  },
+  {
+   "text": "Plano B:",
+   "start": 179.98,
+   "end": 180.79,
+   "f0": 5399,
+   "f1": 5424,
+   "stop": ","
+  },
+  {
+   "text": "entupir os túneis.",
+   "start": 180.95,
+   "end": 182.55,
+   "f0": 5428,
+   "f1": 5476,
+   "stop": "."
+  },
+  {
+   "text": "Fizeram oitenta furos no chão e despejaram por eles rejeito fino de carvão misturado com água,",
+   "start": 182.55,
+   "end": 187.75,
+   "f0": 5476,
+   "f1": 5632,
+   "stop": ","
+  },
+  {
+   "text": "para tirar o ar do fogo.",
+   "start": 187.75,
+   "end": 189.27,
+   "f0": 5632,
+   "f1": 5678,
+   "stop": "."
+  },
+  {
+   "text": "Faltava água,",
+   "start": 189.27,
+   "end": 190.39,
+   "f0": 5678,
+   "f1": 5712,
+   "stop": ","
+  },
+  {
+   "text": "o inverno atrapalhava,",
+   "start": 190.39,
+   "end": 191.83,
+   "f0": 5712,
+   "f1": 5755,
+   "stop": ","
+  },
+  {
+   "text": "e o dinheiro acabou em março.",
+   "start": 191.83,
+   "end": 193.67,
+   "f0": 5755,
+   "f1": 5810,
+   "stop": "."
+  },
+  {
+   "text": "Resultado,",
+   "start": 193.67,
+   "end": 194.39,
+   "f0": 5810,
+   "f1": 5832,
+   "stop": ","
+  },
+  {
+   "text": "nas palavras do relatório oficial:",
+   "start": 194.39,
+   "end": 196.39,
+   "f0": 5832,
+   "f1": 5892,
+   "stop": ","
+  },
+  {
+   "text": "nenhum controle efetivo.",
+   "start": 196.39,
+   "end": 198.23,
+   "f0": 5892,
+   "f1": 5947,
+   "stop": "."
+  },
+  {
+   "text": "Plano C:",
+   "start": 198.23,
+   "end": 199.27,
+   "f0": 5947,
+   "f1": 5978,
+   "stop": ","
+  },
+  {
+   "text": "uma vala enorme,",
+   "start": 199.27,
+   "end": 200.47,
+   "f0": 5978,
+   "f1": 6014,
+   "stop": ","
+  },
+  {
+   "text": "para cortar o caminho do fogo.",
+   "start": 200.47,
+   "end": 202.32,
+   "f0": 6014,
+   "f1": 6070,
+   "stop": "."
+  },
+  {
+   "text": "Antes de a vala ficar pronta,",
+   "start": 202.32,
+   "end": 203.68,
+   "f0": 6070,
+   "f1": 6110,
+   "stop": ","
+  },
+  {
+   "text": "o fogo apareceu dos dois lados dela.",
+   "start": 203.68,
+   "end": 205.76,
+   "f0": 6110,
+   "f1": 6173,
+   "stop": "."
+  },
+  {
+   "text": "Nos anos seguintes vieram mais furos,",
+   "start": 205.76,
+   "end": 208.0,
+   "f0": 6173,
+   "f1": 6240,
+   "stop": ","
+  },
+  {
+   "text": "mais barreiras,",
+   "start": 208.0,
+   "end": 208.88,
+   "f0": 6240,
+   "f1": 6266,
+   "stop": ","
+  },
+  {
+   "text": "mais projetos.",
+   "start": 208.88,
+   "end": 210.0,
+   "f0": 6266,
+   "f1": 6300,
+   "stop": "."
+  },
+  {
+   "text": "Até mil novecentos e setenta e oito,",
+   "start": 210.0,
+   "end": 211.6,
+   "f0": 6300,
+   "f1": 6348,
+   "stop": ","
+  },
+  {
+   "text": "foram oito tentativas e três milhões e trezentos mil dólares.",
+   "start": 211.6,
+   "end": 215.52,
+   "f0": 6348,
+   "f1": 6466,
+   "stop": "."
+  },
+  {
+   "text": "E o fogo?",
+   "start": 215.52,
+   "end": 216.56,
+   "f0": 6466,
+   "f1": 6497,
+   "stop": "."
+  },
+  {
+   "text": "Continuava lá embaixo.",
+   "start": 216.56,
+   "end": 218.08,
+   "f0": 6497,
+   "f1": 6542,
+   "stop": "."
+  },
+  {
+   "text": "Ninguém na cidade via chama nenhuma.",
+   "start": 218.08,
+   "end": 220.16,
+   "f0": 6542,
+   "f1": 6605,
+   "stop": "."
+  },
+  {
+   "text": "Só fumaça saindo de um bueiro aqui,",
+   "start": 220.16,
+   "end": 222.4,
+   "f0": 6605,
+   "f1": 6672,
+   "stop": ","
+  },
+  {
+   "text": "de uma rachadura ali.",
+   "start": 222.4,
+   "end": 223.8,
+   "f0": 6672,
+   "f1": 6714,
+   "stop": "."
+  },
+  {
+   "text": "Por isso,",
+   "start": 223.96,
+   "end": 224.76,
+   "f0": 6719,
+   "f1": 6743,
+   "stop": ","
+  },
+  {
+   "text": "durante anos,",
+   "start": 224.76,
+   "end": 225.96,
+   "f0": 6743,
+   "f1": 6779,
+   "stop": ","
+  },
+  {
+   "text": "muita gente em Centrália achou que o problema estava longe.",
+   "start": 225.96,
+   "end": 229.48,
+   "f0": 6779,
+   "f1": 6884,
+   "stop": "."
+  },
+  {
+   "text": "Não estava.",
+   "start": 229.48,
+   "end": 230.52,
+   "f0": 6884,
+   "f1": 6916,
+   "stop": "."
+  },
+  {
+   "text": "Em mil novecentos e sessenta e nove,",
+   "start": 230.52,
+   "end": 231.96,
+   "f0": 6916,
+   "f1": 6959,
+   "stop": ","
+  },
+  {
+   "text": "o fogo já passava embaixo das casas.",
+   "start": 232.36,
+   "end": 234.68,
+   "f0": 6971,
+   "f1": 7040,
+   "stop": "."
+  },
+  {
+   "text": "Nos furos de medição,",
+   "start": 234.68,
+   "end": 236.12,
+   "f0": 7040,
+   "f1": 7084,
+   "stop": ","
+  },
+  {
+   "text": "os termômetros marcaram mais de quatrocentos graus.",
+   "start": 236.12,
+   "end": 239.32,
+   "f0": 7084,
+   "f1": 7180,
+   "stop": "."
+  },
+  {
+   "text": "Num porão,",
+   "start": 239.32,
+   "end": 240.12,
+   "f0": 7180,
+   "f1": 7204,
+   "stop": ","
+  },
+  {
+   "text": "faltava oxigênio e apareceu monóxido de carbono,",
+   "start": 240.12,
+   "end": 243.08,
+   "f0": 7204,
+   "f1": 7292,
+   "stop": ","
+  },
+  {
+   "text": "aquele gás sem cor e sem cheiro.",
+   "start": 243.08,
+   "end": 245.16,
+   "f0": 7292,
+   "f1": 7355,
+   "stop": "."
+  },
+  {
+   "text": "Três famílias tiveram que sair de casa.",
+   "start": 245.16,
+   "end": 247.38,
+   "f0": 7355,
+   "f1": 7421,
+   "stop": "."
+  },
+  {
+   "text": "Dez anos depois,",
+   "start": 247.38,
+   "end": 248.74,
+   "f0": 7421,
+   "f1": 7462,
+   "stop": ","
+  },
+  {
+   "text": "o dono do posto de gasolina,",
+   "start": 248.74,
+   "end": 250.5,
+   "f0": 7462,
+   "f1": 7515,
+   "stop": ","
+  },
+  {
+   "text": "que também era o prefeito,",
+   "start": 250.5,
+   "end": 251.94,
+   "f0": 7515,
+   "f1": 7558,
+   "stop": ","
+  },
+  {
+   "text": "foi conferir o nível do tanque enterrado.",
+   "start": 251.94,
+   "end": 254.26,
+   "f0": 7558,
+   "f1": 7628,
+   "stop": "."
+  },
+  {
+   "text": "A vareta voltou quente.",
+   "start": 254.26,
+   "end": 256.1,
+   "f0": 7628,
+   "f1": 7683,
+   "stop": "."
+  },
+  {
+   "text": "Ele baixou um termômetro.",
+   "start": 256.1,
+   "end": 257.7,
+   "f0": 7683,
+   "f1": 7731,
+   "stop": "."
+  },
+  {
+   "text": "A gasolina estava a setenta e oito graus.",
+   "start": 257.7,
+   "end": 260.82,
+   "f0": 7731,
+   "f1": 7825,
+   "stop": "."
+  },
+  {
+   "text": "Gasolina quente,",
+   "start": 260.82,
+   "end": 262.34,
+   "f0": 7825,
+   "f1": 7870,
+   "stop": ","
+  },
+  {
+   "text": "embaixo de um posto,",
+   "start": 262.34,
+   "end": 264.02,
+   "f0": 7870,
+   "f1": 7921,
+   "stop": ","
+  },
+  {
+   "text": "no meio da cidade.",
+   "start": 264.02,
+   "end": 265.54,
+   "f0": 7921,
+   "f1": 7966,
+   "stop": "."
+  },
+  {
+   "text": "E mesmo assim,",
+   "start": 265.54,
+   "end": 266.66,
+   "f0": 7966,
+   "f1": 8000,
+   "stop": ","
+  },
+  {
+   "text": "quem mudou a história de Centrália foi um menino de doze anos.",
+   "start": 266.66,
+   "end": 271.19,
+   "f0": 8000,
+   "f1": 8136,
+   "stop": "."
+  },
+  {
+   "text": "Catorze de fevereiro de mil novecentos e oitenta e um.",
+   "start": 271.27,
+   "end": 273.51,
+   "f0": 8138,
+   "f1": 8205,
+   "stop": "."
+  },
+  {
+   "text": "Todd Domboski estava no quintal da avó quando viu vapor saindo do chão.",
+   "start": 273.75,
+   "end": 278.15,
+   "f0": 8212,
+   "f1": 8344,
+   "stop": "."
+  },
+  {
+   "text": "Chegou perto para olhar.",
+   "start": 278.15,
+   "end": 279.59,
+   "f0": 8344,
+   "f1": 8388,
+   "stop": "."
+  },
+  {
+   "text": "E o chão abriu embaixo dos pés dele.",
+   "start": 279.59,
+   "end": 281.83,
+   "f0": 8388,
+   "f1": 8455,
+   "stop": "."
+  },
+  {
+   "text": "O buraco tinha pouco mais de um metro de largura.",
+   "start": 281.83,
+   "end": 284.39,
+   "f0": 8455,
+   "f1": 8532,
+   "stop": "."
+  },
+  {
+   "text": "E era fundo.",
+   "start": 284.39,
+   "end": 285.59,
+   "f0": 8532,
+   "f1": 8568,
+   "stop": "."
+  },
+  {
+   "text": "Muito fundo.",
+   "start": 285.59,
+   "end": 286.55,
+   "f0": 8568,
+   "f1": 8596,
+   "stop": "."
+  },
+  {
+   "text": "Todd se agarrou numa raiz de árvore e gritou.",
+   "start": 286.55,
+   "end": 289.35,
+   "f0": 8596,
+   "f1": 8680,
+   "stop": "."
+  },
+  {
+   "text": "O primo dele,",
+   "start": 289.35,
+   "end": 290.15,
+   "f0": 8680,
+   "f1": 8704,
+   "stop": ","
+  },
+  {
+   "text": "Eric,",
+   "start": 290.15,
+   "end": 290.71,
+   "f0": 8704,
+   "f1": 8721,
+   "stop": ","
+  },
+  {
+   "text": "de catorze anos,",
+   "start": 290.71,
+   "end": 291.83,
+   "f0": 8721,
+   "f1": 8755,
+   "stop": ","
+  },
+  {
+   "text": "correu e puxou o menino para fora.",
+   "start": 291.83,
+   "end": 293.84,
+   "f0": 8755,
+   "f1": 8815,
+   "stop": "."
+  },
+  {
+   "text": "Depois,",
+   "start": 293.84,
+   "end": 294.32,
+   "f0": 8815,
+   "f1": 8830,
+   "stop": ","
+  },
+  {
+   "text": "mediram o vapor que saía daquele buraco.",
+   "start": 294.32,
+   "end": 296.64,
+   "f0": 8830,
+   "f1": 8899,
+   "stop": "."
+  },
+  {
+   "text": "Tinha monóxido de carbono em nível mortal.",
+   "start": 296.64,
+   "end": 299.44,
+   "f0": 8899,
+   "f1": 8983,
+   "stop": "."
+  },
+  {
+   "text": "Se o Todd ficasse ali mais alguns minutos,",
+   "start": 299.44,
+   "end": 302.32,
+   "f0": 8983,
+   "f1": 9070,
+   "stop": ","
+  },
+  {
+   "text": "provavelmente não teria saído vivo.",
+   "start": 302.32,
+   "end": 304.38,
+   "f0": 9070,
+   "f1": 9131,
+   "stop": "."
+  },
+  {
+   "text": "O fogo de Centrália quase engoliu uma criança.",
+   "start": 304.32,
+   "end": 307.36,
+   "f0": 9130,
+   "f1": 9221,
+   "stop": "."
+  },
+  {
+   "text": "A notícia correu o país.",
+   "start": 307.36,
+   "end": 309.04,
+   "f0": 9221,
+   "f1": 9271,
+   "stop": "."
+  },
+  {
+   "text": "E a pergunta deixou de ser \"como apagar o fogo\".",
+   "start": 309.04,
+   "end": 312.24,
+   "f0": 9271,
+   "f1": 9367,
+   "stop": "."
+  },
+  {
+   "text": "Virou:",
+   "start": 312.24,
+   "end": 313.12,
+   "f0": 9367,
+   "f1": 9394,
+   "stop": ","
+  },
+  {
+   "text": "quanto custa apagar?",
+   "start": 313.12,
+   "end": 314.84,
+   "f0": 9394,
+   "f1": 9445,
+   "stop": "."
+  },
+  {
+   "text": "Em mil novecentos e oitenta e três,",
+   "start": 315.0,
+   "end": 316.44,
+   "f0": 9450,
+   "f1": 9493,
+   "stop": ","
+  },
+  {
+   "text": "um estudo do governo federal respondeu.",
+   "start": 316.76,
+   "end": 319.08,
+   "f0": 9503,
+   "f1": 9572,
+   "stop": "."
+  },
+  {
+   "text": "Lembra dos trinta mil dólares do começo?",
+   "start": 319.08,
+   "end": 321.32,
+   "f0": 9572,
+   "f1": 9640,
+   "stop": "."
+  },
+  {
+   "text": "Para apagar o fogo de vez,",
+   "start": 321.32,
+   "end": 322.92,
+   "f0": 9640,
+   "f1": 9688,
+   "stop": ","
+  },
+  {
+   "text": "a nova conta era de seiscentos e sessenta e três milhões de dólares.",
+   "start": 322.92,
+   "end": 327.16,
+   "f0": 9688,
+   "f1": 9815,
+   "stop": "."
+  },
+  {
+   "text": "Saía muito mais barato tirar a cidade de cima do fogo.",
+   "start": 327.16,
+   "end": 330.2,
+   "f0": 9815,
+   "f1": 9906,
+   "stop": "."
+  },
+  {
+   "text": "Em mil novecentos e oitenta e quatro,",
+   "start": 330.2,
+   "end": 331.56,
+   "f0": 9906,
+   "f1": 9947,
+   "stop": ","
+  },
+  {
+   "text": "o Congresso americano liberou quarenta e dois milhões de dólares para comprar as casas de quem quisesse ir embora.",
+   "start": 331.72,
+   "end": 336.98,
+   "f0": 9952,
+   "f1": 10109,
+   "stop": "."
+  },
+  {
+   "text": "E a maioria quis.",
+   "start": 336.98,
+   "end": 338.34,
+   "f0": 10109,
+   "f1": 10150,
+   "stop": "."
+  },
+  {
+   "text": "Até mil novecentos e noventa e um,",
+   "start": 338.34,
+   "end": 339.86,
+   "f0": 10150,
+   "f1": 10196,
+   "stop": ","
+  },
+  {
+   "text": "o governo comprou quinhentas e quarenta e cinco casas e comércios.",
+   "start": 340.1,
+   "end": 343.62,
+   "f0": 10203,
+   "f1": 10309,
+   "stop": "."
+  },
+  {
+   "text": "Mais de mil pessoas se mudaram.",
+   "start": 343.62,
+   "end": 345.54,
+   "f0": 10309,
+   "f1": 10366,
+   "stop": "."
+  },
+  {
+   "text": "As casas vazias foram derrubadas,",
+   "start": 345.54,
+   "end": 347.62,
+   "f0": 10366,
+   "f1": 10429,
+   "stop": ","
+  },
+  {
+   "text": "uma por uma.",
+   "start": 347.62,
+   "end": 348.9,
+   "f0": 10429,
+   "f1": 10467,
+   "stop": "."
+  },
+  {
+   "text": "Mas nem todo mundo aceitou.",
+   "start": 348.9,
+   "end": 350.9,
+   "f0": 10467,
+   "f1": 10527,
+   "stop": "."
+  },
+  {
+   "text": "Uns achavam que o perigo estava sendo exagerado.",
+   "start": 350.9,
+   "end": 353.46,
+   "f0": 10527,
+   "f1": 10604,
+   "stop": "."
+  },
+  {
+   "text": "Outros simplesmente não queriam deixar a casa de uma vida inteira.",
+   "start": 353.46,
+   "end": 356.74,
+   "f0": 10604,
+   "f1": 10702,
+   "stop": "."
+  },
+  {
+   "text": "A cidade rachou:",
+   "start": 356.74,
+   "end": 358.02,
+   "f0": 10702,
+   "f1": 10741,
+   "stop": ","
+  },
+  {
+   "text": "quem vendeu de um lado,",
+   "start": 358.02,
+   "end": 359.3,
+   "f0": 10741,
+   "f1": 10779,
+   "stop": ","
+  },
+  {
+   "text": "quem ficou do outro.",
+   "start": 359.3,
+   "end": 360.75,
+   "f0": 10779,
+   "f1": 10822,
+   "stop": "."
+  },
+  {
+   "text": "Em mil novecentos e noventa e dois,",
+   "start": 360.75,
+   "end": 362.11,
+   "f0": 10822,
+   "f1": 10863,
+   "stop": ","
+  },
+  {
+   "text": "o estado desapropriou o que restava.",
+   "start": 362.27,
+   "end": 364.35,
+   "f0": 10868,
+   "f1": 10930,
+   "stop": "."
+  },
+  {
+   "text": "No papel,",
+   "start": 364.35,
+   "end": 365.15,
+   "f0": 10930,
+   "f1": 10954,
+   "stop": ","
+  },
+  {
+   "text": "as casas passaram a ser do governo,",
+   "start": 365.15,
+   "end": 367.07,
+   "f0": 10954,
+   "f1": 11012,
+   "stop": ","
+  },
+  {
+   "text": "com gente morando dentro.",
+   "start": 367.07,
+   "end": 368.51,
+   "f0": 11012,
+   "f1": 11055,
+   "stop": "."
+  },
+  {
+   "text": "Os moradores foram à justiça e perderam.",
+   "start": 368.51,
+   "end": 371.23,
+   "f0": 11055,
+   "f1": 11137,
+   "stop": "."
+  },
+  {
+   "text": "Em dois mil e dois,",
+   "start": 371.23,
+   "end": 372.27,
+   "f0": 11137,
+   "f1": 11168,
+   "stop": ","
+  },
+  {
+   "text": "até o código postal de Centrália foi cancelado.",
+   "start": 372.27,
+   "end": 374.75,
+   "f0": 11168,
+   "f1": 11242,
+   "stop": "."
+  },
+  {
+   "text": "Para os Correios,",
+   "start": 374.75,
+   "end": 375.79,
+   "f0": 11242,
+   "f1": 11274,
+   "stop": ","
+  },
+  {
+   "text": "a cidade deixou de existir.",
+   "start": 375.79,
+   "end": 377.39,
+   "f0": 11274,
+   "f1": 11322,
+   "stop": "."
+  },
+  {
+   "text": "Só que ela ainda tinha moradores.",
+   "start": 377.39,
+   "end": 379.31,
+   "f0": 11322,
+   "f1": 11379,
+   "stop": "."
+  },
+  {
+   "text": "E eles continuavam lá.",
+   "start": 379.31,
+   "end": 380.91,
+   "f0": 11379,
+   "f1": 11427,
+   "stop": "."
+  },
+  {
+   "text": "Em dois mil e treze,",
+   "start": 380.91,
+   "end": 382.03,
+   "f0": 11427,
+   "f1": 11461,
+   "stop": ","
+  },
+  {
+   "text": "depois de mais de vinte anos de briga,",
+   "start": 382.03,
+   "end": 384.03,
+   "f0": 11461,
+   "f1": 11521,
+   "stop": ","
+  },
+  {
+   "text": "saiu um acordo.",
+   "start": 384.03,
+   "end": 385.26,
+   "f0": 11521,
+   "f1": 11558,
+   "stop": "."
+  },
+  {
+   "text": "Os últimos moradores podiam ficar até o fim da vida.",
+   "start": 385.26,
+   "end": 388.22,
+   "f0": 11558,
+   "f1": 11647,
+   "stop": "."
+  },
+  {
+   "text": "Depois,",
+   "start": 388.22,
+   "end": 388.94,
+   "f0": 11647,
+   "f1": 11668,
+   "stop": ","
+  },
+  {
+   "text": "cada casa passa para o estado.",
+   "start": 388.94,
+   "end": 390.62,
+   "f0": 11668,
+   "f1": 11719,
+   "stop": "."
+  },
+  {
+   "text": "E eles receberam uma indenização.",
+   "start": 390.62,
+   "end": 392.54,
+   "f0": 11719,
+   "f1": 11776,
+   "stop": "."
+  },
+  {
+   "text": "No censo de dois mil e vinte,",
+   "start": 392.54,
+   "end": 394.14,
+   "f0": 11776,
+   "f1": 11824,
+   "stop": ","
+  },
+  {
+   "text": "Centrália tinha cinco moradores.",
+   "start": 394.14,
+   "end": 396.46,
+   "f0": 11824,
+   "f1": 11894,
+   "stop": "."
+  },
+  {
+   "text": "Cinco,",
+   "start": 396.46,
+   "end": 397.1,
+   "f0": 11894,
+   "f1": 11913,
+   "stop": ","
+  },
+  {
+   "text": "numa cidade que já teve mais de mil.",
+   "start": 397.1,
+   "end": 398.94,
+   "f0": 11913,
+   "f1": 11968,
+   "stop": "."
+  },
+  {
+   "text": "E como ela é hoje?",
+   "start": 398.94,
+   "end": 400.14,
+   "f0": 11968,
+   "f1": 12004,
+   "stop": "."
+  },
+  {
+   "text": "Quem chega lá não vê uma cidade em chamas.",
+   "start": 400.14,
+   "end": 402.86,
+   "f0": 12004,
+   "f1": 12086,
+   "stop": "."
+  },
+  {
+   "text": "Vê ruas com o asfalto rachado,",
+   "start": 402.86,
+   "end": 404.86,
+   "f0": 12086,
+   "f1": 12146,
+   "stop": ","
+  },
+  {
+   "text": "calçadas que levam a lugar nenhum e mato onde antes tinha casa.",
+   "start": 404.86,
+   "end": 409.13,
+   "f0": 12146,
+   "f1": 12274,
+   "stop": "."
+  },
+  {
+   "text": "Numa manhã fria,",
+   "start": 409.13,
+   "end": 410.17,
+   "f0": 12274,
+   "f1": 12305,
+   "stop": ","
+  },
+  {
+   "text": "sai vapor das rachaduras e dos tubos de medição espetados no chão.",
+   "start": 410.17,
+   "end": 414.41,
+   "f0": 12305,
+   "f1": 12432,
+   "stop": "."
+  },
+  {
+   "text": "Um trecho da estrada principal afundou e foi fechado.",
+   "start": 414.41,
+   "end": 417.93,
+   "f0": 12432,
+   "f1": 12538,
+   "stop": "."
+  },
+  {
+   "text": "Durante anos,",
+   "start": 417.93,
+   "end": 418.65,
+   "f0": 12538,
+   "f1": 12560,
+   "stop": ","
+  },
+  {
+   "text": "virou atração:",
+   "start": 418.65,
+   "end": 419.85,
+   "f0": 12560,
+   "f1": 12596,
+   "stop": ","
+  },
+  {
+   "text": "a estrada do grafite,",
+   "start": 419.85,
+   "end": 421.61,
+   "f0": 12596,
+   "f1": 12648,
+   "stop": ","
+  },
+  {
+   "text": "coberta de pichação de visitantes.",
+   "start": 421.61,
+   "end": 423.77,
+   "f0": 12648,
+   "f1": 12713,
+   "stop": "."
+  },
+  {
+   "text": "Em dois mil e vinte,",
+   "start": 423.77,
+   "end": 424.65,
+   "f0": 12713,
+   "f1": 12740,
+   "stop": ","
+  },
+  {
+   "text": "os donos do terreno enterraram tudo.",
+   "start": 424.65,
+   "end": 426.73,
+   "f0": 12740,
+   "f1": 12802,
+   "stop": "."
+  },
+  {
+   "text": "E o fogo?",
+   "start": 426.73,
+   "end": 427.69,
+   "f0": 12802,
+   "f1": 12831,
+   "stop": "."
+  },
+  {
+   "text": "Continua queimando nos túneis,",
+   "start": 427.69,
+   "end": 429.69,
+   "f0": 12831,
+   "f1": 12891,
+   "stop": ","
+  },
+  {
+   "text": "dezenas de metros abaixo do chão.",
+   "start": 429.69,
+   "end": 431.85,
+   "f0": 12891,
+   "f1": 12956,
+   "stop": "."
+  },
+  {
+   "text": "Até onde ele vai,",
+   "start": 431.85,
+   "end": 432.97,
+   "f0": 12956,
+   "f1": 12989,
+   "stop": ","
+  },
+  {
+   "text": "e por quanto tempo,",
+   "start": 432.97,
+   "end": 433.89,
+   "f0": 12989,
+   "f1": 13017,
+   "stop": ","
+  },
+  {
+   "text": "ninguém sabe ao certo.",
+   "start": 434.13,
+   "end": 435.49,
+   "f0": 13024,
+   "f1": 13065,
+   "stop": "."
+  },
+  {
+   "text": "Já se falou em mais um século.",
+   "start": 435.49,
+   "end": 437.49,
+   "f0": 13065,
+   "f1": 13125,
+   "stop": "."
+  },
+  {
+   "text": "Algumas reportagens falam em duzentos e cinquenta anos.",
+   "start": 437.49,
+   "end": 440.37,
+   "f0": 13125,
+   "f1": 13211,
+   "stop": "."
+  },
+  {
+   "text": "Não existe um número confiável.",
+   "start": 440.37,
+   "end": 442.05,
+   "f0": 13211,
+   "f1": 13262,
+   "stop": "."
+  },
+  {
+   "text": "O que existe é medição:",
+   "start": 442.05,
+   "end": 443.89,
+   "f0": 13262,
+   "f1": 13317,
+   "stop": ","
+  },
+  {
+   "text": "todo ano,",
+   "start": 443.89,
+   "end": 444.85,
+   "f0": 13317,
+   "f1": 13346,
+   "stop": ","
+  },
+  {
+   "text": "técnicos do estado voltam lá para conferir.",
+   "start": 444.85,
+   "end": 447.17,
+   "f0": 13346,
+   "f1": 13415,
+   "stop": "."
+  },
+  {
+   "text": "E Centrália não é um caso único.",
+   "start": 447.17,
+   "end": 449.25,
+   "f0": 13415,
+   "f1": 13478,
+   "stop": "."
+  },
+  {
+   "text": "Só na Pensilvânia,",
+   "start": 449.25,
+   "end": 450.45,
+   "f0": 13478,
+   "f1": 13514,
+   "stop": ","
+  },
+  {
+   "text": "existem dezenas de minas abandonadas pegando fogo.",
+   "start": 450.45,
+   "end": 453.25,
+   "f0": 13514,
+   "f1": 13598,
+   "stop": "."
+  },
+  {
+   "text": "Ela é só a mais famosa.",
+   "start": 453.25,
+   "end": 454.77,
+   "f0": 13598,
+   "f1": 13643,
+   "stop": "."
+  },
+  {
+   "text": "Então,",
+   "start": 454.77,
+   "end": 455.31,
+   "f0": 13643,
+   "f1": 13659,
+   "stop": ","
+  },
+  {
+   "text": "voltando à pergunta do começo:",
+   "start": 455.31,
+   "end": 457.07,
+   "f0": 13659,
+   "f1": 13712,
+   "stop": ","
+  },
+  {
+   "text": "por que ninguém conseguiu apagar?",
+   "start": 457.07,
+   "end": 459.39,
+   "f0": 13712,
+   "f1": 13782,
+   "stop": "."
+  },
+  {
+   "text": "Porque,",
+   "start": 459.39,
+   "end": 459.87,
+   "f0": 13782,
+   "f1": 13796,
+   "stop": ","
+  },
+  {
+   "text": "nos primeiros meses,",
+   "start": 459.87,
+   "end": 461.23,
+   "f0": 13796,
+   "f1": 13837,
+   "stop": ","
+  },
+  {
+   "text": "o fogo era pequeno,",
+   "start": 461.23,
+   "end": 462.59,
+   "f0": 13837,
+   "f1": 13878,
+   "stop": ","
+  },
+  {
+   "text": "e o dinheiro também.",
+   "start": 462.59,
+   "end": 463.79,
+   "f0": 13878,
+   "f1": 13914,
+   "stop": "."
+  },
+  {
+   "text": "Cada tentativa chegou atrasada e acabou antes de terminar.",
+   "start": 463.79,
+   "end": 467.39,
+   "f0": 13914,
+   "f1": 14022,
+   "stop": "."
+  },
+  {
+   "text": "Quando o fogo alcançou os túneis,",
+   "start": 467.39,
+   "end": 469.23,
+   "f0": 14022,
+   "f1": 14077,
+   "stop": ","
+  },
+  {
+   "text": "tinha carvão para décadas e ar de sobra.",
+   "start": 469.23,
+   "end": 471.95,
+   "f0": 14077,
+   "f1": 14158,
+   "stop": "."
+  },
+  {
+   "text": "O que em mil novecentos e sessenta e dois custava trinta mil dólares,",
+   "start": 471.95,
+   "end": 475.63,
+   "f0": 14158,
+   "f1": 14269,
+   "stop": ","
+  },
+  {
+   "text": "vinte anos depois custava seiscentos e sessenta e três milhões.",
+   "start": 475.63,
+   "end": 479.57,
+   "f0": 14269,
+   "f1": 14387,
+   "stop": "."
+  },
+  {
+   "text": "Tudo por causa de uma coisa que você joga fora toda semana.",
+   "start": 479.73,
+   "end": 483.09,
+   "f0": 14392,
+   "f1": 14493,
+   "stop": "."
+  },
+  {
+   "text": "E você:",
+   "start": 483.09,
+   "end": 483.89,
+   "f0": 14493,
+   "f1": 14517,
+   "stop": ","
+  },
+  {
+   "text": "se o governo quisesse comprar a sua casa,",
+   "start": 483.89,
+   "end": 486.45,
+   "f0": 14517,
+   "f1": 14594,
+   "stop": ","
+  },
+  {
+   "text": "você vendia…",
+   "start": 486.45,
+   "end": 487.49,
+   "f0": 14594,
+   "f1": 14625,
+   "stop": "."
+  },
+  {
+   "text": "ou ficava,",
+   "start": 487.49,
+   "end": 488.61,
+   "f0": 14625,
+   "f1": 14658,
+   "stop": ","
+  },
+  {
+   "text": "em cima do fogo?",
+   "start": 488.61,
+   "end": 489.931,
+   "f0": 14658,
+   "f1": 14698,
+   "stop": "."
+  }
+ ],
+ "duration": 489.931,
+ "frames": 14698,
+ "method": "asr",
+ "silences": [
+  [
+   0.96,
+   1.21
+  ],
+  [
+   2.15,
+   2.7
+  ],
+  [
+   3.27,
+   3.82
+  ],
+  [
+   4.48,
+   4.9
+  ],
+  [
+   5.78,
+   6.33
+  ],
+  [
+   8.07,
+   8.56
+  ],
+  [
+   9.78,
+   10.0
+  ],
+  [
+   12.04,
+   12.59
+  ],
+  [
+   12.87,
+   13.28
+  ],
+  [
+   14.22,
+   14.79
+  ],
+  [
+   16.16,
+   16.56
+  ],
+  [
+   17.04,
+   17.4
+  ],
+  [
+   18.26,
+   18.39
+  ],
+  [
+   19.22,
+   19.7
+  ],
+  [
+   20.69,
+   21.24
+  ],
+  [
+   21.74,
+   22.3
+  ],
+  [
+   24.18,
+   24.74
+  ],
+  [
+   26.05,
+   26.34
+  ],
+  [
+   28.75,
+   29.3
+  ],
+  [
+   29.87,
+   30.07
+  ],
+  [
+   32.05,
+   32.31
+  ],
+  [
+   32.91,
+   33.47
+  ],
+  [
+   34.16,
+   34.48
+  ],
+  [
+   35.04,
+   35.59
+  ],
+  [
+   36.87,
+   37.23
+  ],
+  [
+   38.77,
+   39.33
+  ],
+  [
+   40.01,
+   40.28
+  ],
+  [
+   40.79,
+   41.08
+  ],
+  [
+   41.34,
+   41.79
+  ],
+  [
+   42.12,
+   42.45
+  ],
+  [
+   43.23,
+   43.78
+  ],
+  [
+   44.69,
+   45.24
+  ],
+  [
+   45.8,
+   46.35
+  ],
+  [
+   48.13,
+   48.68
+  ],
+  [
+   49.67,
+   50.22
+  ],
+  [
+   50.9,
+   51.4
+  ],
+  [
+   52.53,
+   52.96
+  ],
+  [
+   53.77,
+   54.11
+  ],
+  [
+   54.85,
+   55.4
+  ],
+  [
+   57.92,
+   58.48
+  ],
+  [
+   59.7,
+   59.84
+  ],
+  [
+   60.59,
+   60.95
+  ],
+  [
+   63.16,
+   63.71
+  ],
+  [
+   64.97,
+   65.26
+  ],
+  [
+   65.79,
+   66.39
+  ],
+  [
+   67.2,
+   67.76
+  ],
+  [
+   69.5,
+   69.91
+  ],
+  [
+   70.96,
+   71.42
+  ],
+  [
+   72.7,
+   73.25
+  ],
+  [
+   73.86,
+   74.3
+  ],
+  [
+   75.91,
+   76.06
+  ],
+  [
+   77.3,
+   77.83
+  ],
+  [
+   78.33,
+   78.71
+  ],
+  [
+   79.61,
+   80.17
+  ],
+  [
+   81.46,
+   82.01
+  ],
+  [
+   84.96,
+   85.52
+  ],
+  [
+   87.56,
+   87.91
+  ],
+  [
+   88.91,
+   89.33
+  ],
+  [
+   92.74,
+   92.89
+  ],
+  [
+   93.63,
+   94.18
+  ],
+  [
+   96.71,
+   97.26
+  ],
+  [
+   97.96,
+   98.33
+  ],
+  [
+   99.05,
+   99.61
+  ],
+  [
+   100.68,
+   100.88
+  ],
+  [
+   102.15,
+   102.7
+  ],
+  [
+   104.37,
+   104.76
+  ],
+  [
+   107.07,
+   107.38
+  ],
+  [
+   108.36,
+   108.91
+  ],
+  [
+   111.57,
+   112.04
+  ],
+  [
+   112.98,
+   113.12
+  ],
+  [
+   113.68,
+   113.8
+  ],
+  [
+   115.4,
+   115.95
+  ],
+  [
+   117.8,
+   118.22
+  ],
+  [
+   119.27,
+   119.82
+  ],
+  [
+   120.76,
+   120.89
+  ],
+  [
+   121.34,
+   121.57
+  ],
+  [
+   122.57,
+   123.14
+  ],
+  [
+   124.49,
+   124.87
+  ],
+  [
+   125.26,
+   125.41
+  ],
+  [
+   126.12,
+   126.67
+  ],
+  [
+   127.86,
+   128.41
+  ],
+  [
+   128.94,
+   129.49
+  ],
+  [
+   132.11,
+   132.54
+  ],
+  [
+   133.94,
+   134.49
+  ],
+  [
+   134.91,
+   135.21
+  ],
+  [
+   136.38,
+   136.93
+  ],
+  [
+   138.04,
+   138.39
+  ],
+  [
+   141.26,
+   141.81
+  ],
+  [
+   144.7,
+   145.25
+  ],
+  [
+   147.07,
+   147.42
+  ],
+  [
+   150.04,
+   150.6
+  ],
+  [
+   151.46,
+   151.72
+  ],
+  [
+   152.47,
+   152.75
+  ],
+  [
+   154.04,
+   155.05
+  ],
+  [
+   156.31,
+   156.86
+  ],
+  [
+   157.75,
+   158.12
+  ],
+  [
+   160.83,
+   161.38
+  ],
+  [
+   163.33,
+   163.89
+  ],
+  [
+   164.39,
+   165.04
+  ],
+  [
+   165.83,
+   166.38
+  ],
+  [
+   167.05,
+   167.21
+  ],
+  [
+   168.4,
+   168.95
+  ],
+  [
+   171.52,
+   172.08
+  ],
+  [
+   172.61,
+   172.86
+  ],
+  [
+   173.2,
+   173.75
+  ],
+  [
+   175.21,
+   175.53
+  ],
+  [
+   177.55,
+   178.1
+  ],
+  [
+   179.59,
+   180.14
+  ],
+  [
+   180.52,
+   181.07
+  ],
+  [
+   182.15,
+   182.71
+  ],
+  [
+   184.2,
+   184.44
+  ],
+  [
+   187.58,
+   187.9
+  ],
+  [
+   188.9,
+   189.45
+  ],
+  [
+   190.2,
+   190.54
+  ],
+  [
+   191.57,
+   192.04
+  ],
+  [
+   193.16,
+   193.72
+  ],
+  [
+   195.92,
+   196.47
+  ],
+  [
+   197.79,
+   198.38
+  ],
+  [
+   198.84,
+   199.39
+  ],
+  [
+   200.29,
+   200.68
+  ],
+  [
+   201.78,
+   202.33
+  ],
+  [
+   203.45,
+   203.77
+  ],
+  [
+   205.44,
+   205.99
+  ],
+  [
+   208.73,
+   208.92
+  ],
+  [
+   209.67,
+   210.22
+  ],
+  [
+   211.45,
+   211.59
+  ],
+  [
+   212.86,
+   213.12
+  ],
+  [
+   215.15,
+   215.7
+  ],
+  [
+   216.15,
+   216.7
+  ],
+  [
+   217.77,
+   218.29
+  ],
+  [
+   219.79,
+   220.34
+  ],
+  [
+   222.32,
+   222.53
+  ],
+  [
+   223.52,
+   224.07
+  ],
+  [
+   228.96,
+   229.51
+  ],
+  [
+   230.13,
+   230.68
+  ],
+  [
+   232.29,
+   232.41
+  ],
+  [
+   234.37,
+   234.92
+  ],
+  [
+   237.59,
+   237.75
+  ],
+  [
+   239.02,
+   239.57
+  ],
+  [
+   242.81,
+   243.1
+  ],
+  [
+   244.8,
+   245.35
+  ],
+  [
+   246.99,
+   247.55
+  ],
+  [
+   248.55,
+   248.9
+  ],
+  [
+   250.36,
+   250.55
+  ],
+  [
+   251.66,
+   252.13
+  ],
+  [
+   253.15,
+   253.27
+  ],
+  [
+   253.99,
+   254.54
+  ],
+  [
+   255.31,
+   255.46
+  ],
+  [
+   255.79,
+   256.34
+  ],
+  [
+   257.33,
+   257.84
+  ],
+  [
+   259.08,
+   259.22
+  ],
+  [
+   260.34,
+   260.89
+  ],
+  [
+   261.43,
+   261.59
+  ],
+  [
+   261.94,
+   262.41
+  ],
+  [
+   263.09,
+   263.25
+  ],
+  [
+   263.68,
+   264.02
+  ],
+  [
+   265.15,
+   265.7
+  ],
+  [
+   266.49,
+   266.82
+  ],
+  [
+   268.41,
+   268.66
+  ],
+  [
+   270.47,
+   271.02
+  ],
+  [
+   273.51,
+   274.06
+  ],
+  [
+   275.94,
+   276.13
+  ],
+  [
+   276.71,
+   276.86
+  ],
+  [
+   277.77,
+   278.33
+  ],
+  [
+   279.3,
+   279.85
+  ],
+  [
+   281.49,
+   282.04
+  ],
+  [
+   284.07,
+   284.47
+  ],
+  [
+   285.09,
+   285.51
+  ],
+  [
+   286.37,
+   286.92
+  ],
+  [
+   288.84,
+   289.39
+  ],
+  [
+   290.46,
+   290.73
+  ],
+  [
+   291.6,
+   292.01
+  ],
+  [
+   293.46,
+   294.06
+  ],
+  [
+   296.26,
+   296.78
+  ],
+  [
+   298.84,
+   298.99
+  ],
+  [
+   299.14,
+   299.69
+  ],
+  [
+   302.15,
+   302.34
+  ],
+  [
+   303.98,
+   304.53
+  ],
+  [
+   305.49,
+   305.65
+  ],
+  [
+   306.95,
+   307.5
+  ],
+  [
+   308.75,
+   309.32
+  ],
+  [
+   310.41,
+   310.7
+  ],
+  [
+   311.74,
+   312.29
+  ],
+  [
+   312.63,
+   313.18
+  ],
+  [
+   313.54,
+   313.71
+  ],
+  [
+   314.54,
+   315.18
+  ],
+  [
+   316.68,
+   316.82
+  ],
+  [
+   318.66,
+   319.21
+  ],
+  [
+   320.94,
+   321.49
+  ],
+  [
+   322.54,
+   322.97
+  ],
+  [
+   326.82,
+   327.37
+  ],
+  [
+   329.81,
+   330.36
+  ],
+  [
+   331.55,
+   331.96
+  ],
+  [
+   336.69,
+   337.24
+  ],
+  [
+   337.9,
+   338.48
+  ],
+  [
+   339.92,
+   340.34
+  ],
+  [
+   343.22,
+   343.77
+  ],
+  [
+   345.11,
+   345.66
+  ],
+  [
+   347.1,
+   347.65
+  ],
+  [
+   347.87,
+   348.15
+  ],
+  [
+   348.41,
+   348.97
+  ],
+  [
+   350.5,
+   351.05
+  ],
+  [
+   353.03,
+   353.58
+  ],
+  [
+   353.92,
+   354.06
+  ],
+  [
+   356.32,
+   356.87
+  ],
+  [
+   357.57,
+   358.12
+  ],
+  [
+   359.01,
+   359.43
+  ],
+  [
+   360.26,
+   360.81
+  ],
+  [
+   362.04,
+   362.47
+  ],
+  [
+   363.97,
+   364.53
+  ],
+  [
+   364.92,
+   365.37
+  ],
+  [
+   366.71,
+   367.09
+  ],
+  [
+   368.17,
+   368.72
+  ],
+  [
+   370.07,
+   370.41
+  ],
+  [
+   370.83,
+   371.38
+  ],
+  [
+   372.04,
+   372.45
+  ],
+  [
+   374.44,
+   374.99
+  ],
+  [
+   375.54,
+   375.94
+  ],
+  [
+   377.02,
+   377.57
+  ],
+  [
+   378.95,
+   379.52
+  ],
+  [
+   380.55,
+   381.1
+  ],
+  [
+   381.92,
+   382.14
+  ],
+  [
+   383.68,
+   384.14
+  ],
+  [
+   384.8,
+   385.35
+  ],
+  [
+   386.88,
+   387.09
+  ],
+  [
+   387.75,
+   388.33
+  ],
+  [
+   388.87,
+   389.11
+  ],
+  [
+   390.34,
+   390.69
+  ],
+  [
+   390.71,
+   390.83
+  ],
+  [
+   392.19,
+   392.74
+  ],
+  [
+   394.0,
+   394.25
+  ],
+  [
+   395.13,
+   395.27
+  ],
+  [
+   396.14,
+   396.59
+  ],
+  [
+   396.79,
+   397.22
+  ],
+  [
+   398.53,
+   399.08
+  ],
+  [
+   399.78,
+   400.33
+  ],
+  [
+   400.94,
+   401.16
+  ],
+  [
+   402.53,
+   403.0
+  ],
+  [
+   404.69,
+   404.95
+  ],
+  [
+   406.58,
+   406.73
+  ],
+  [
+   406.75,
+   407.05
+  ],
+  [
+   407.53,
+   407.69
+  ],
+  [
+   408.67,
+   409.22
+  ],
+  [
+   409.96,
+   410.34
+  ],
+  [
+   410.65,
+   410.82
+  ],
+  [
+   411.88,
+   412.01
+  ],
+  [
+   413.33,
+   413.45
+  ],
+  [
+   413.98,
+   414.53
+  ],
+  [
+   415.93,
+   416.27
+  ],
+  [
+   416.7,
+   417.0
+  ],
+  [
+   417.58,
+   417.85
+  ],
+  [
+   417.86,
+   418.09
+  ],
+  [
+   419.4,
+   419.91
+  ],
+  [
+   420.86,
+   420.99
+  ],
+  [
+   421.23,
+   421.74
+  ],
+  [
+   423.38,
+   423.93
+  ],
+  [
+   424.61,
+   424.84
+  ],
+  [
+   426.28,
+   426.83
+  ],
+  [
+   427.27,
+   427.82
+  ],
+  [
+   429.26,
+   429.64
+  ],
+  [
+   431.4,
+   431.95
+  ],
+  [
+   432.92,
+   433.08
+  ],
+  [
+   433.95,
+   434.3
+  ],
+  [
+   435.11,
+   435.67
+  ],
+  [
+   437.34,
+   437.55
+  ],
+  [
+   440.02,
+   440.51
+  ],
+  [
+   441.61,
+   442.16
+  ],
+  [
+   442.72,
+   442.91
+  ],
+  [
+   443.38,
+   443.93
+  ],
+  [
+   444.47,
+   444.94
+  ],
+  [
+   446.84,
+   447.39
+  ],
+  [
+   448.03,
+   448.18
+  ],
+  [
+   449.0,
+   449.41
+  ],
+  [
+   450.25,
+   450.41
+  ],
+  [
+   452.9,
+   453.34
+  ],
+  [
+   454.38,
+   454.93
+  ],
+  [
+   455.2,
+   455.34
+  ],
+  [
+   456.51,
+   457.06
+  ],
+  [
+   457.18,
+   457.31
+  ],
+  [
+   457.52,
+   457.7
+  ],
+  [
+   458.89,
+   459.45
+  ],
+  [
+   459.72,
+   459.88
+  ],
+  [
+   461.05,
+   461.42
+  ],
+  [
+   462.24,
+   462.81
+  ],
+  [
+   463.39,
+   463.94
+  ],
+  [
+   465.49,
+   465.68
+  ],
+  [
+   466.16,
+   466.3
+  ],
+  [
+   467.01,
+   467.57
+  ],
+  [
+   469.09,
+   469.47
+  ],
+  [
+   470.64,
+   470.83
+  ],
+  [
+   471.55,
+   472.1
+  ],
+  [
+   473.67,
+   473.93
+  ],
+  [
+   474.23,
+   474.41
+  ],
+  [
+   475.3,
+   475.64
+  ],
+  [
+   476.64,
+   476.9
+  ],
+  [
+   479.27,
+   479.82
+  ],
+  [
+   481.01,
+   481.27
+  ],
+  [
+   482.01,
+   482.16
+  ],
+  [
+   482.72,
+   483.27
+  ],
+  [
+   483.61,
+   483.92
+  ],
+  [
+   483.93,
+   484.1
+  ],
+  [
+   486.13,
+   486.58
+  ],
+  [
+   487.15,
+   487.7
+  ],
+  [
+   488.16,
+   488.72
+  ],
+  [
+   489.19,
+   489.31
+  ]
+ ]
+}

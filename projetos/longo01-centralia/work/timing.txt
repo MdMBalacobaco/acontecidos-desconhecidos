@@ -1,0 +1,259 @@
+    5-   79    0.16-  2.64s  Essa rua está pegando fogo.
+   79-  108    2.64-  3.60s  Por baixo.
+  108-  142    3.60-  4.72s  Não é vulcão,
+  142-  185    4.72-  6.16s  nem efeito especial.
+  185-  250    6.16-  8.32s  É uma cidade dos Estados Unidos,
+  250-  350    8.32- 11.68s  e o fogo debaixo dela começou em mil novecentos e sessenta e dois.
+  374-  394   12.48- 13.12s  Hoje,
+  394-  439   13.12- 14.64s  ele continua aceso.
+  439-  458   14.64- 15.28s  Nesse tempo,
+  458-  494   15.28- 16.48s  o governo cavou,
+  494-  518   16.48- 17.28s  inundou,
+  518-  552   17.28- 18.40s  abriu valas,
+  552-  583   18.40- 19.44s  gastou milhões…
+  583-  634   19.44- 21.12s  e a cidade teve que ir embora.
+  634-  661   21.12- 22.04s  Quase inteira.
+  661-  738   22.04- 24.60s  Porque algumas pessoas se recusaram a sair.
+  738-  784   24.60- 26.12s  Como é que um fogo começa,
+  784-  875   26.12- 29.16s  e ninguém consegue apagar por mais de sessenta anos?
+  875-  997   29.16- 33.24s  A resposta começa com uma coisa que você joga fora toda semana.
+  997- 1033   33.24- 34.44s  Essa é Centrália,
+ 1033- 1064   34.44- 35.48s  na Pensilvânia.
+ 1064- 1105   35.48- 36.84s  Em mil novecentos e sessenta e dois,
+ 1112- 1175   37.08- 39.16s  umas mil e cem pessoas moravam aqui.
+ 1175- 1208   39.16- 40.28s  Tinha igreja,
+ 1208- 1232   40.28- 41.08s  escola,
+ 1232- 1252   41.08- 41.72s  bar,
+ 1252- 1309   41.72- 43.64s  banco e posto de gasolina.
+ 1309- 1352   43.64- 45.08s  Uma cidadezinha normal…
+ 1352- 1385   45.08- 46.17s  com um detalhe:
+ 1390- 1457   46.33- 48.57s  ela foi construída em cima de carvão.
+ 1457- 1503   48.57- 50.09s  E não qualquer carvão.
+ 1503- 1539   50.09- 51.29s  Antracito:
+ 1539- 1582   51.29- 52.73s  o mais duro de todos,
+ 1582- 1659   52.73- 55.29s  que queima devagar e por muito tempo.
+ 1659- 1692   55.29- 56.41s  Por mais de cem anos,
+ 1692- 1748   56.41- 58.25s  foi ele que pagou as contas da cidade.
+ 1748- 1793   58.25- 59.77s  Os homens desciam nas minas,
+ 1793- 1906   59.77- 63.53s  abriam túneis e tiravam o carvão de debaixo das próprias casas.
+ 1906- 1918   63.53- 63.93s  Só que,
+ 1918- 1956   63.93- 65.21s  quando uma mina fecha,
+ 1956- 1990   65.21- 66.33s  ela não some.
+ 1990- 2030   66.33- 67.66s  Fica lá embaixo:
+ 2032- 2095   67.74- 69.82s  um labirinto de túneis vazios,
+ 2095- 2198   69.82- 73.26s  com ar circulando e paredes de carvão que sobraram.
+ 2198- 2224   73.26- 74.14s  Ou seja:
+ 2224- 2335   74.14- 77.82s  debaixo de Centrália tinha tudo que um fogo precisa.
+ 2335- 2354   77.82- 78.46s  Comida,
+ 2354- 2402   78.46- 80.06s  e ar para respirar.
+ 2402- 2457   80.06- 81.90s  Só faltava a faísca.
+ 2457- 2534   81.90- 84.46s  Ela veio em maio de mil novecentos e sessenta e dois.
+ 2560- 2599   85.34- 86.62s  Na beira da cidade,
+ 2599- 2632   86.62- 87.74s  perto do cemitério,
+ 2632- 2669   87.74- 88.98s  tinha um buraco enorme:
+ 2674- 2732   89.14- 91.06s  uma antiga mina a céu aberto,
+ 2732- 2818   91.06- 93.94s  com uns vinte metros de largura e quinze de fundo.
+ 2818- 2912   93.94- 97.06s  A prefeitura usava esse buraco como depósito de lixo.
+ 2912- 2943   97.06- 98.10s  E naquele mês,
+ 2943- 2986   98.10- 99.54s  o lixo pegou fogo.
+ 2986- 2998   99.54- 99.94s  Como,
+ 2998- 3025   99.94-100.82s  exatamente,
+ 3025- 3075  100.82-102.50s  ninguém sabe com certeza.
+ 3075- 3219  102.50-107.30s  O órgão ambiental da Pensilvânia diz que foi uma queima de lixo feita de propósito,
+ 3219- 3262  107.30-108.74s  para limpar o aterro.
+ 3262- 3356  108.74-111.86s  Outras versões falam em cinza quente jogada ali.
+ 3356- 3473  111.86-115.78s  E tem quem jure que o fogo já estava na mina desde os anos trinta.
+ 3473- 3543  115.78-118.10s  Os registros não sustentam essa última:
+ 3543- 3589  118.10-119.62s  ela é tratada como lenda.
+ 3589- 3641  119.62-121.38s  Mas sobre o que veio depois,
+ 3641- 3685  121.38-122.82s  as fontes concordam.
+ 3689- 3742  122.98-124.74s  Os funcionários jogaram água.
+ 3742- 3795  124.74-126.50s  Cobriram tudo com argila.
+ 3795- 3850  126.50-128.34s  O fogo parecia apagado.
+ 3850- 3877  128.34-129.22s  Não estava.
+ 3877- 3970  129.22-132.34s  As paredes do buraco não tinham proteção nenhuma contra fogo,
+ 3970- 4033  132.34-134.45s  e davam para os túneis antigos.
+ 4033- 4053  134.45-135.09s  Por ali,
+ 4053- 4106  135.09-136.85s  o fogo encontrou o carvão.
+ 4106- 4146  136.85-138.21s  Dois meses depois,
+ 4146- 4247  138.21-141.57s  ele já tinha avançado uns sessenta metros por dentro da terra.
+ 4247- 4350  141.57-145.01s  E começou a soltar gases nas minas que ainda funcionavam ali perto.
+ 4350- 4422  145.01-147.41s  O estado mandou fechar vinte e três minas.
+ 4422- 4511  147.41-150.37s  Cento e quarenta trabalhadores ficaram sem emprego.
+ 4511- 4643  150.37-154.77s  O lixo da cidade tinha acabado de virar um problema do estado.
+ 4643- 4699  154.77-156.62s  E o estado fez as contas.
+ 4701- 4739  156.70-157.98s  A ideia era simples:
+ 4739- 4835  157.98-161.18s  cavar em volta do fogo e tirar o carvão que estava queimando.
+ 4835- 4864  161.18-162.14s  Custo estimado:
+ 4864- 4915  162.14-163.82s  uns trinta mil dólares.
+ 4915- 4948  163.82-164.94s  Trinta mil.
+ 4948- 4989  164.94-166.30s  Guarda esse número.
+ 4989- 5011  166.30-167.02s  Em agosto,
+ 5011- 5063  167.02-168.78s  as escavadeiras começaram.
+ 5063- 5157  168.78-171.90s  Tiraram mais de quarenta mil metros cúbicos de terra.
+ 5157- 5183  171.90-172.78s  Em outubro,
+ 5183- 5207  172.78-173.58s  pararam.
+ 5207- 5263  173.58-175.42s  Quando os técnicos olharam de novo,
+ 5263- 5337  175.42-177.90s  o fogo já tinha passado da área escavada.
+ 5337- 5399  177.90-179.98s  Ele andava mais rápido que as máquinas.
+ 5399- 5424  179.98-180.79s  Plano B:
+ 5428- 5476  180.95-182.55s  entupir os túneis.
+ 5476- 5632  182.55-187.75s  Fizeram oitenta furos no chão e despejaram por eles rejeito fino de carvão misturado com água,
+ 5632- 5678  187.75-189.27s  para tirar o ar do fogo.
+ 5678- 5712  189.27-190.39s  Faltava água,
+ 5712- 5755  190.39-191.83s  o inverno atrapalhava,
+ 5755- 5810  191.83-193.67s  e o dinheiro acabou em março.
+ 5810- 5832  193.67-194.39s  Resultado,
+ 5832- 5892  194.39-196.39s  nas palavras do relatório oficial:
+ 5892- 5947  196.39-198.23s  nenhum controle efetivo.
+ 5947- 5978  198.23-199.27s  Plano C:
+ 5978- 6014  199.27-200.47s  uma vala enorme,
+ 6014- 6070  200.47-202.32s  para cortar o caminho do fogo.
+ 6070- 6110  202.32-203.68s  Antes de a vala ficar pronta,
+ 6110- 6173  203.68-205.76s  o fogo apareceu dos dois lados dela.
+ 6173- 6240  205.76-208.00s  Nos anos seguintes vieram mais furos,
+ 6240- 6266  208.00-208.88s  mais barreiras,
+ 6266- 6300  208.88-210.00s  mais projetos.
+ 6300- 6348  210.00-211.60s  Até mil novecentos e setenta e oito,
+ 6348- 6466  211.60-215.52s  foram oito tentativas e três milhões e trezentos mil dólares.
+ 6466- 6497  215.52-216.56s  E o fogo?
+ 6497- 6542  216.56-218.08s  Continuava lá embaixo.
+ 6542- 6605  218.08-220.16s  Ninguém na cidade via chama nenhuma.
+ 6605- 6672  220.16-222.40s  Só fumaça saindo de um bueiro aqui,
+ 6672- 6714  222.40-223.80s  de uma rachadura ali.
+ 6719- 6743  223.96-224.76s  Por isso,
+ 6743- 6779  224.76-225.96s  durante anos,
+ 6779- 6884  225.96-229.48s  muita gente em Centrália achou que o problema estava longe.
+ 6884- 6916  229.48-230.52s  Não estava.
+ 6916- 6959  230.52-231.96s  Em mil novecentos e sessenta e nove,
+ 6971- 7040  232.36-234.68s  o fogo já passava embaixo das casas.
+ 7040- 7084  234.68-236.12s  Nos furos de medição,
+ 7084- 7180  236.12-239.32s  os termômetros marcaram mais de quatrocentos graus.
+ 7180- 7204  239.32-240.12s  Num porão,
+ 7204- 7292  240.12-243.08s  faltava oxigênio e apareceu monóxido de carbono,
+ 7292- 7355  243.08-245.16s  aquele gás sem cor e sem cheiro.
+ 7355- 7421  245.16-247.38s  Três famílias tiveram que sair de casa.
+ 7421- 7462  247.38-248.74s  Dez anos depois,
+ 7462- 7515  248.74-250.50s  o dono do posto de gasolina,
+ 7515- 7558  250.50-251.94s  que também era o prefeito,
+ 7558- 7628  251.94-254.26s  foi conferir o nível do tanque enterrado.
+ 7628- 7683  254.26-256.10s  A vareta voltou quente.
+ 7683- 7731  256.10-257.70s  Ele baixou um termômetro.
+ 7731- 7825  257.70-260.82s  A gasolina estava a setenta e oito graus.
+ 7825- 7870  260.82-262.34s  Gasolina quente,
+ 7870- 7921  262.34-264.02s  embaixo de um posto,
+ 7921- 7966  264.02-265.54s  no meio da cidade.
+ 7966- 8000  265.54-266.66s  E mesmo assim,
+ 8000- 8136  266.66-271.19s  quem mudou a história de Centrália foi um menino de doze anos.
+ 8138- 8205  271.27-273.51s  Catorze de fevereiro de mil novecentos e oitenta e um.
+ 8212- 8344  273.75-278.15s  Todd Domboski estava no quintal da avó quando viu vapor saindo do chão.
+ 8344- 8388  278.15-279.59s  Chegou perto para olhar.
+ 8388- 8455  279.59-281.83s  E o chão abriu embaixo dos pés dele.
+ 8455- 8532  281.83-284.39s  O buraco tinha pouco mais de um metro de largura.
+ 8532- 8568  284.39-285.59s  E era fundo.
+ 8568- 8596  285.59-286.55s  Muito fundo.
+ 8596- 8680  286.55-289.35s  Todd se agarrou numa raiz de árvore e gritou.
+ 8680- 8704  289.35-290.15s  O primo dele,
+ 8704- 8721  290.15-290.71s  Eric,
+ 8721- 8755  290.71-291.83s  de catorze anos,
+ 8755- 8815  291.83-293.84s  correu e puxou o menino para fora.
+ 8815- 8830  293.84-294.32s  Depois,
+ 8830- 8899  294.32-296.64s  mediram o vapor que saía daquele buraco.
+ 8899- 8983  296.64-299.44s  Tinha monóxido de carbono em nível mortal.
+ 8983- 9070  299.44-302.32s  Se o Todd ficasse ali mais alguns minutos,
+ 9070- 9131  302.32-304.38s  provavelmente não teria saído vivo.
+ 9130- 9221  304.32-307.36s  O fogo de Centrália quase engoliu uma criança.
+ 9221- 9271  307.36-309.04s  A notícia correu o país.
+ 9271- 9367  309.04-312.24s  E a pergunta deixou de ser "como apagar o fogo".
+ 9367- 9394  312.24-313.12s  Virou:
+ 9394- 9445  313.12-314.84s  quanto custa apagar?
+ 9450- 9493  315.00-316.44s  Em mil novecentos e oitenta e três,
+ 9503- 9572  316.76-319.08s  um estudo do governo federal respondeu.
+ 9572- 9640  319.08-321.32s  Lembra dos trinta mil dólares do começo?
+ 9640- 9688  321.32-322.92s  Para apagar o fogo de vez,
+ 9688- 9815  322.92-327.16s  a nova conta era de seiscentos e sessenta e três milhões de dólares.
+ 9815- 9906  327.16-330.20s  Saía muito mais barato tirar a cidade de cima do fogo.
+ 9906- 9947  330.20-331.56s  Em mil novecentos e oitenta e quatro,
+ 9952-10109  331.72-336.98s  o Congresso americano liberou quarenta e dois milhões de dólares para comprar as casas de quem quisesse ir embora.
+10109-10150  336.98-338.34s  E a maioria quis.
+10150-10196  338.34-339.86s  Até mil novecentos e noventa e um,
+10203-10309  340.10-343.62s  o governo comprou quinhentas e quarenta e cinco casas e comércios.
+10309-10366  343.62-345.54s  Mais de mil pessoas se mudaram.
+10366-10429  345.54-347.62s  As casas vazias foram derrubadas,
+10429-10467  347.62-348.90s  uma por uma.
+10467-10527  348.90-350.90s  Mas nem todo mundo aceitou.
+10527-10604  350.90-353.46s  Uns achavam que o perigo estava sendo exagerado.
+10604-10702  353.46-356.74s  Outros simplesmente não queriam deixar a casa de uma vida inteira.
+10702-10741  356.74-358.02s  A cidade rachou:
+10741-10779  358.02-359.30s  quem vendeu de um lado,
+10779-10822  359.30-360.75s  quem ficou do outro.
+10822-10863  360.75-362.11s  Em mil novecentos e noventa e dois,
+10868-10930  362.27-364.35s  o estado desapropriou o que restava.
+10930-10954  364.35-365.15s  No papel,
+10954-11012  365.15-367.07s  as casas passaram a ser do governo,
+11012-11055  367.07-368.51s  com gente morando dentro.
+11055-11137  368.51-371.23s  Os moradores foram à justiça e perderam.
+11137-11168  371.23-372.27s  Em dois mil e dois,
+11168-11242  372.27-374.75s  até o código postal de Centrália foi cancelado.
+11242-11274  374.75-375.79s  Para os Correios,
+11274-11322  375.79-377.39s  a cidade deixou de existir.
+11322-11379  377.39-379.31s  Só que ela ainda tinha moradores.
+11379-11427  379.31-380.91s  E eles continuavam lá.
+11427-11461  380.91-382.03s  Em dois mil e treze,
+11461-11521  382.03-384.03s  depois de mais de vinte anos de briga,
+11521-11558  384.03-385.26s  saiu um acordo.
+11558-11647  385.26-388.22s  Os últimos moradores podiam ficar até o fim da vida.
+11647-11668  388.22-388.94s  Depois,
+11668-11719  388.94-390.62s  cada casa passa para o estado.
+11719-11776  390.62-392.54s  E eles receberam uma indenização.
+11776-11824  392.54-394.14s  No censo de dois mil e vinte,
+11824-11894  394.14-396.46s  Centrália tinha cinco moradores.
+11894-11913  396.46-397.10s  Cinco,
+11913-11968  397.10-398.94s  numa cidade que já teve mais de mil.
+11968-12004  398.94-400.14s  E como ela é hoje?
+12004-12086  400.14-402.86s  Quem chega lá não vê uma cidade em chamas.
+12086-12146  402.86-404.86s  Vê ruas com o asfalto rachado,
+12146-12274  404.86-409.13s  calçadas que levam a lugar nenhum e mato onde antes tinha casa.
+12274-12305  409.13-410.17s  Numa manhã fria,
+12305-12432  410.17-414.41s  sai vapor das rachaduras e dos tubos de medição espetados no chão.
+12432-12538  414.41-417.93s  Um trecho da estrada principal afundou e foi fechado.
+12538-12560  417.93-418.65s  Durante anos,
+12560-12596  418.65-419.85s  virou atração:
+12596-12648  419.85-421.61s  a estrada do grafite,
+12648-12713  421.61-423.77s  coberta de pichação de visitantes.
+12713-12740  423.77-424.65s  Em dois mil e vinte,
+12740-12802  424.65-426.73s  os donos do terreno enterraram tudo.
+12802-12831  426.73-427.69s  E o fogo?
+12831-12891  427.69-429.69s  Continua queimando nos túneis,
+12891-12956  429.69-431.85s  dezenas de metros abaixo do chão.
+12956-12989  431.85-432.97s  Até onde ele vai,
+12989-13017  432.97-433.89s  e por quanto tempo,
+13024-13065  434.13-435.49s  ninguém sabe ao certo.
+13065-13125  435.49-437.49s  Já se falou em mais um século.
+13125-13211  437.49-440.37s  Algumas reportagens falam em duzentos e cinquenta anos.
+13211-13262  440.37-442.05s  Não existe um número confiável.
+13262-13317  442.05-443.89s  O que existe é medição:
+13317-13346  443.89-444.85s  todo ano,
+13346-13415  444.85-447.17s  técnicos do estado voltam lá para conferir.
+13415-13478  447.17-449.25s  E Centrália não é um caso único.
+13478-13514  449.25-450.45s  Só na Pensilvânia,
+13514-13598  450.45-453.25s  existem dezenas de minas abandonadas pegando fogo.
+13598-13643  453.25-454.77s  Ela é só a mais famosa.
+13643-13659  454.77-455.31s  Então,
+13659-13712  455.31-457.07s  voltando à pergunta do começo:
+13712-13782  457.07-459.39s  por que ninguém conseguiu apagar?
+13782-13796  459.39-459.87s  Porque,
+13796-13837  459.87-461.23s  nos primeiros meses,
+13837-13878  461.23-462.59s  o fogo era pequeno,
+13878-13914  462.59-463.79s  e o dinheiro também.
+13914-14022  463.79-467.39s  Cada tentativa chegou atrasada e acabou antes de terminar.
+14022-14077  467.39-469.23s  Quando o fogo alcançou os túneis,
+14077-14158  469.23-471.95s  tinha carvão para décadas e ar de sobra.
+14158-14269  471.95-475.63s  O que em mil novecentos e sessenta e dois custava trinta mil dólares,
+14269-14387  475.63-479.57s  vinte anos depois custava seiscentos e sessenta e três milhões.
+14392-14493  479.73-483.09s  Tudo por causa de uma coisa que você joga fora toda semana.
+14493-14517  483.09-483.89s  E você:
+14517-14594  483.89-486.45s  se o governo quisesse comprar a sua casa,
+14594-14625  486.45-487.49s  você vendia…
+14625-14658  487.49-488.61s  ou ficava,
+14658-14698  488.61-489.93s  em cima do fogo?

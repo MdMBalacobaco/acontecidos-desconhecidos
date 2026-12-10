@@ -1,0 +1,106 @@
+   0.0s  A01   rua      rua rachada fumegando, morador pulando; coluna de fumaça estoura  «Essa rua está pegando fogo.»
+   3.5s  A02   rua      a rua toda fumegando; dois moradores olham  «Não é vulcão,»
+   6.1s  A03   quadro   mapa: Centrália, Pensilvânia, EUA  «É uma cidade dos Estados Unidos,»
+  12.4s  A04   mina     corte do subsolo: os túneis queimando hoje  «Hoje,»
+  15.2s  A05   aterro   cavou: escavadeira  «o governo cavou,»
+  16.4s  A06   mina     inundou: furos despejando lama  «inundou,»
+  17.2s  A07   mina     abriu valas  «abriu valas,»
+  18.3s  A08   escritorio gastou milhões  «gastou milhões…»
+  19.3s  A09   rua      a cidade vai embora (casas sumindo, gente com malas)  «e a cidade teve que ir embora.»
+  21.9s  A10   rua      alguns se recusaram a sair: a vovó na varanda  «Porque algumas pessoas se recusaram a sa»
+  24.5s  A11   mina     o fogo tem cara: ninguém consegue apagar  «Como é que um fogo começa,»
+  29.1s  A12   rua      uma coisa que você joga fora toda semana: o saco de lixo na calçada  «A resposta começa com uma coisa que você»
+  33.1s  B01   rua      placa CENTRALIA (1962, sem fumaça)  «Essa é Centrália,»
+  35.4s  B02   rua      a cidade viva: ~1.100 moradores  «Em mil novecentos e sessenta e dois,»
+  39.1s  B03   rua      igreja no morro, escola, bar  «Tinha igreja,»
+  41.6s  B04   rua      o posto de gasolina  «banco e posto de gasolina.»
+  43.5s  B05   rua      cidadezinha normal… com um detalhe (câmera desce)  «Uma cidadezinha normal…»
+  46.2s  B06   mina     em cima de carvão: a câmera desce das casas para as camadas  «ela foi construída em cima de carvão.»
+  48.5s  B07   mina     antracito: o mais duro, queima devagar  «E não qualquer carvão.»
+  55.2s  B08   mina     mineiros trabalhando: o carvão pagava as contas  «Por mais de cem anos,»
+  58.2s  B09   mina     casas em cima, túneis embaixo  «Os homens desciam nas minas,»
+  63.4s  B10   mina     a mina fecha: os mineiros vão embora, a luz cai  «Só que,»
+  67.6s  B11   mina     labirinto de túneis vazios com ar circulando  «um labirinto de túneis vazios,»
+  73.2s  B12   mina     tudo que um fogo precisa: COMIDA + AR  «Ou seja:»
+  80.0s  B13   aterro   só faltava a faísca  «Só faltava a faísca.»
+  81.8s  C01   quadro   linha do tempo: MAIO DE 1962  «Ela veio em maio de mil novecentos e ses»
+  85.2s  C02   aterro   na beira da cidade, perto do cemitério  «Na beira da cidade,»
+  87.6s  C03   mina     o buraco: ~20 m de largura, ~15 m de fundo  «tinha um buraco enorme:»
+  93.8s  C04   aterro   a prefeitura usava como lixão  «A prefeitura usava esse buraco como depó»
+  97.0s  C05   aterro   o lixo pegou fogo  «E naquele mês,»
+  99.4s  C06   quadro   como começou? três versões  «Como,»
+ 102.4s  C07   aterro   versão oficial: queima de lixo de propósito  «O órgão ambiental da Pensilvânia diz que»
+ 108.6s  C08   aterro   outra versão: cinza quente  «Outras versões falam em cinza quente jog»
+ 111.8s  C09   mina     "o fogo já estava lá desde os anos 30": LENDA  «E tem quem jure que o fogo já estava na »
+ 119.5s  C10   aterro   jogaram água  «Mas sobre o que veio depois,»
+ 124.6s  C11   aterro   cobriram com argila; parecia apagado  «Cobriram tudo com argila.»
+ 128.2s  C12   mina     NÃO ESTAVA: a brasa embaixo do monte  «Não estava.»
+ 129.1s  C13   mina     paredes sem proteção davam para os túneis: o fogo desce  «As paredes do buraco não tinham proteção»
+ 136.8s  C14   mina     dois meses depois: ~60 m  «Dois meses depois,»
+ 141.5s  C15   mina     gases chegam às minas ativas  «E começou a soltar gases nas minas que a»
+ 144.9s  C16   mina     23 minas fechadas, 140 sem emprego  «O estado mandou fechar vinte e três mina»
+ 150.3s  C17   escritorio o lixo virou problema do estado (saco fumegando na mesa)  «O lixo da cidade tinha acabado de virar »
+ 154.7s  D01   escritorio o estado faz as contas: plano simples  «E o estado fez as contas.»
+ 161.1s  D02   quadro   US$ 30 mil  «Custo estimado:»
+ 164.8s  D03   quadro   guarda esse número  «Guarda esse número.»
+ 166.2s  D04   aterro   PLANO A: cavar (escavadeiras, 40 mil m³)  «Em agosto,»
+ 171.8s  D05   aterro   em outubro pararam; os técnicos olham  «Em outubro,»
+ 175.3s  D06   mina     o fogo já tinha passado da escavação: PLANO A ✗  «o fogo já tinha passado da área escavada»
+ 179.9s  D07   mina     PLANO B: 80 furos, despejar rejeito para tirar o ar  «Plano B:»
+ 189.2s  D08   aterro   falta água, inverno, o dinheiro acaba  «Faltava água,»
+ 193.6s  D09   quadro   relatório oficial: "No effective control"  «Resultado,»
+ 198.1s  D10   mina     PLANO C: uma vala enorme  «Plano C:»
+ 202.2s  D11   mina     fogo dos dois lados da vala: PLANO C ✗  «Antes de a vala ficar pronta,»
+ 205.7s  D12   quadro   mais furos, barreiras: 8 tentativas e US$ 3,3 mi até 1978  «Nos anos seguintes vieram mais furos,»
+ 215.4s  D13   mina     e o fogo continuava lá embaixo  «E o fogo?»
+ 218.0s  D14   rua      na rua ninguém via chama: só fumacinha de bueiro e rachadura  «Ninguém na cidade via chama nenhuma.»
+ 223.9s  D15   rua      o problema estava longe (vizinhos dão de ombros)  «Por isso,»
+ 229.4s  D16   mina     NÃO ESTAVA: chamas logo embaixo das casas  «Não estava.»
+ 230.4s  E01   mina     1969: termômetros passam de 400 °C  «Em mil novecentos e sessenta e nove,»
+ 239.2s  E02   rua      porão sem oxigênio, monóxido de carbono: sem cor, sem cheiro  «Num porão,»
+ 245.1s  E03   rua      1969: três famílias saem de casa  «Três famílias tiveram que sair de casa.»
+ 247.3s  E04   rua      1979: o dono do posto (e prefeito) confere o tanque  «Dez anos depois,»
+ 254.2s  E05   rua      a vareta volta quente; ele baixa um termômetro  «A vareta voltou quente.»
+ 257.6s  E06   tanque   corte: tanque enterrado, gasolina a 78 °C, fogo embaixo  «A gasolina estava a setenta e oito graus»
+ 260.7s  E07   rua      gasolina quente, embaixo de um posto, no meio da cidade  «Gasolina quente,»
+ 265.4s  E08   quintal  RE-GANCHO: um menino de doze anos  «E mesmo assim,»
+ 271.2s  E09   quintal  14/02/1981: vapor saindo do chão do quintal  «Catorze de fevereiro de mil novecentos e»
+ 278.0s  E10   quintal  chega perto; o chão abre  «Chegou perto para olhar.»
+ 281.7s  E11   quintal  pouco mais de 1 m de largura. E era fundo. Muito fundo.  «O buraco tinha pouco mais de um metro de»
+ 286.4s  E12   quintal  agarrado na raiz, gritando  «Todd se agarrou numa raiz de árvore e gr»
+ 289.2s  E13   quintal  o primo Eric (14) corre e puxa o menino  «O primo dele,»
+ 293.7s  E14   quintal  mediram o vapor: monóxido em nível mortal  «Depois,»
+ 299.3s  E15   quintal  mais alguns minutos… (calma, respeito): a avó abraça os dois  «Se o Todd ficasse ali mais alguns minuto»
+ 304.2s  E16   quadro   a notícia correu o país  «O fogo de Centrália quase engoliu uma cr»
+ 308.9s  E17   escritorio como apagar? → quanto custa apagar?  «E a pergunta deixou de ser "como apagar »
+ 314.9s  F01   escritorio 1983: o estudo federal (relatório grosso na mesa)  «Em mil novecentos e oitenta e três,»
+ 319.0s  F02   quadro   US$ 30 mil → US$ 663 milhões  «Lembra dos trinta mil dólares do começo?»
+ 327.1s  F03   rua      mais barato tirar a cidade de cima do fogo  «Saía muito mais barato tirar a cidade de»
+ 330.1s  F04   quadro   1984: Congresso, US$ 42 milhões  «Em mil novecentos e oitenta e quatro,»
+ 336.9s  F05   rua      e a maioria quis: placas VENDIDA, aperto de mão  «E a maioria quis.»
+ 338.2s  F06   rua      até 1991: 545 imóveis, mais de mil pessoas  «Até mil novecentos e noventa e um,»
+ 345.4s  F07   rua      casas derrubadas, uma por uma  «As casas vazias foram derrubadas,»
+ 348.8s  F08   rua      nem todo mundo aceitou: a vovó fica  «Mas nem todo mundo aceitou.»
+ 356.6s  F09   rua      a cidade rachou: quem vendeu de um lado, quem ficou do outro  «A cidade rachou:»
+ 360.6s  F10   rua      1992: desapropriação  «Em mil novecentos e noventa e dois,»
+ 368.4s  F11   escritorio foram à justiça e perderam  «Os moradores foram à justiça e perderam.»
+ 371.1s  F12   quadro   2002: CEP 17927 cancelado  «Em dois mil e dois,»
+ 377.3s  F13   rua      mas eles continuavam lá  «Só que ela ainda tinha moradores.»
+ 380.8s  G01   escritorio 2013: acordo (ficar até o fim da vida)  «Em dois mil e treze,»
+ 392.4s  G02   quadro   censo: 1.435 → 5  «No censo de dois mil e vinte,»
+ 398.8s  G03   rua      hoje: manhã fria, rua vazia, um visitante  «E como ela é hoje?»
+ 402.8s  G04   rua      asfalto rachado, calçadas que levam a nada, mato  «Vê ruas com o asfalto rachado,»
+ 409.0s  G05   rua      vapor dos tubos de medição  «Numa manhã fria,»
+ 414.3s  G06   estrada  estrada do grafite  «Um trecho da estrada principal afundou e»
+ 423.7s  G07   estrada  2020: enterraram tudo  «Em dois mil e vinte,»
+ 426.6s  G08   mina     o fogo continua, dezenas de metros abaixo  «E o fogo?»
+ 431.8s  G09   quadro   até quando? 1 século? 250 anos? sem número confiável  «Até onde ele vai,»
+ 442.0s  G10   rua      todo ano os técnicos medem  «O que existe é medição:»
+ 447.1s  G11   quadro   dezenas de minas pegando fogo na Pensilvânia  «E Centrália não é um caso único.»
+ 454.7s  H01   rua      de volta à rua do começo (bookend)  «Então,»
+ 459.3s  H02   aterro   fogo pequeno, dinheiro pequeno  «Porque,»
+ 463.7s  H03   mina     cada tentativa chegou atrasada  «Cada tentativa chegou atrasada e acabou »
+ 467.3s  H04   mina     carvão para décadas e ar de sobra  «Quando o fogo alcançou os túneis,»
+ 471.8s  H05   quadro   30 mil → 663 milhões  «O que em mil novecentos e sessenta e doi»
+ 479.6s  H06   rua      uma coisa que você joga fora toda semana (o saco de lixo, a fumaça atr  «Tudo por causa de uma coisa que você jog»
+ 483.0s  H07   rua      CTA: você vendia… ou ficava, em cima do fogo?  «E você:»
