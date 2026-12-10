@@ -11,3 +11,5 @@ projetos/*/voice/voice_bruta.wav
 config.local.json
 projetos/*/work/render.log
 projetos/*/work/render*.log
+projetos/*/logs/render_h_*.log
+projetos/*/narracao/*/voice/voice_bruta.wav
