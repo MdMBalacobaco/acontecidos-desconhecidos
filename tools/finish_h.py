@@ -4,7 +4,7 @@ Faz, nesta ordem:
   1. legenda completa para o YouTube (out/<slug>.srt): texto do roteiro (work/phrases.json), tempos da voz, números em algarismos;
   2. textos pontuais queimados no vídeo (destaques_h.json → work/destaques.ass): manchete do gancho palavra por palavra,
      capítulos, créditos de fonte, pergunta final e assinatura. Sem legenda permanente palavra por palavra;
-  3. master: um ganho linear até −14 LUFS + limitador; confere true peak ≤ −0,9 dBTP (ebur128) e repete com teto menor se passar;
+  3. master: um ganho linear até −14 LUFS + limitador; master com true peak ≤ −1,5 dBTP (margem para o AAC), confere no MP4 final o teto de −0,9 dBTP;
   4. H.264 1920×1080 30 fps + AAC 192k; 5. QA: preto, congelamento, loudness, true peak, folha 16:9 (1 quadro a cada 10 s)."""
 import sys, os, re, json, glob, subprocess, unicodedata
 import numpy as np
@@ -65,7 +65,7 @@ WrapStyle: 2
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Manchete,Luckiest Guy,104,&H00FFFFFF,&H00FFFFFF,&H00261726,&H64000000,0,0,0,0,100,100,2,0,1,8,3,8,60,60,70,1
 Style: Capitulo,Lilita One,50,&H00FFFFFF,&H00FFFFFF,&H00261726,&H78000000,0,0,0,0,100,100,1,0,1,5,2,1,70,70,64,1
-Style: Fonte,Lilita One,30,&H00F0F0F0,&H00F0F0F0,&H00261726,&H78000000,0,0,0,0,100,100,0,0,1,3,1,3,60,60,40,1
+Style: Fonte,Lilita One,34,&H00FFFFFF,&H00FFFFFF,&H50261726,&H50261726,0,0,0,0,100,100,0,0,3,10,0,9,50,50,46,1
 Style: Pergunta,Luckiest Guy,72,&H00FFFFFF,&H00FFFFFF,&H00261726,&H64000000,0,0,0,0,100,100,1,0,1,7,3,8,80,80,70,1
 Style: Assinatura,Luckiest Guy,56,&H00FFFFFF,&H00FFFFFF,&H00261726,&H64000000,0,0,0,0,100,100,1,0,1,6,2,3,60,60,50,1
 
@@ -114,7 +114,7 @@ I0, _ = medir(MIX); ganho = -14.0 - I0; teto = 0.85
 for it in range(4):
     run(['ffmpeg', '-y', '-hide_banner', '-loglevel', 'error', '-i', MIX, '-af', f'volume={ganho:.2f}dB,alimiter=limit={teto}:attack=5:release=50:level=false', '-ar', '48000', 'work/master.wav'])
     I, tp = medir('work/master.wav'); print(f'master: ganho {ganho:+.2f} dB, teto {teto} → {I:.1f} LUFS, true peak {tp:.1f} dBTP')
-    if tp > -0.9: teto *= 10 ** ((-1.0 - tp) / 20); continue
+    if tp > -1.5: teto *= 10 ** ((-1.6 - tp) / 20); continue   # margem: o AAC sobe o true peak ~0,1–0,5 dB; o teto final é −0,9 dBTP
     if abs(I + 14) > .3: ganho += -14 - I; continue
     break
 

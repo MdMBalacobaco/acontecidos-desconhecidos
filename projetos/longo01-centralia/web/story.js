@@ -173,8 +173,8 @@ const board = (f, t) => {
   else { const st = { x: (f >= P(96) ? 1 : 0) + (f >= P(105) ? 1 : 0) + (f >= P(112) ? 1 : 0), tally: f >= P(116) ? Math.min(8, 3 + Math.floor(k(P(116), P(117) + 30) * 5)) : 0 };
     paper('placar', x, y, w, h, `p|${st.x}|${st.tally}`, (g, W, H) => drawPlacar(g, W, H, st)); }
   [x, y, w, h] = L('custo');
-  const cst = f < P(86) ? { a: 0 } : f < P(116) ? { a: 30000 * easeOut(k(P(86), P(87) + 25)) } : f < P(171) ? { a: 30000, b: 3373203 * easeOut(k(P(117), P(117) + 40)), by: '1962–78', bar: 0.005 }
-    : { a: 30000, b: f < P(173) ? 3373203 : 663e6 * easeOut(k(P(173), P(173) + 50)), by: f < P(173) ? '1962–78' : '1983', bar: f < P(173) ? 0.005 : easeOut(k(P(173), P(173) + 50)) };
+  const cst = f < P(86) ? { a: 0 } : f < P(116) ? { a: 30000 * easeOut(k(P(86), P(87) + 25)) } : f < P(171) ? { a: 30000, b: 3.3e6 * easeOut(k(P(117), P(117) + 40)), by: '1962–78', bar: 0.005 }
+    : { a: 30000, b: f < P(173) ? 3.3e6 : 663e6 * easeOut(k(P(173), P(173) + 50)), by: f < P(173) ? '1962–78' : '1983', bar: f < P(173) ? 0.005 : easeOut(k(P(173), P(173) + 50)) };
   paper('custo', x, y, w, h, `c|${Math.round(cst.a)}|${cst.b === undefined ? '-' : Math.round(cst.b / 1e4)}|${cst.by}|${q(cst.bar ?? 0, 30)}`, (g, W, H) => drawCusto(g, W, H, cst));
   [x, y, w, h] = L('pop'); if (f >= P(208)) paper('pop', x, y, w, h, `po|${q(k(P(208), P(210) + 10), 14)}`, (g, W, H) => drawPop(g, W, H, k(P(208), P(210) + 10)));
   [x, y, w, h] = L('noticia');
