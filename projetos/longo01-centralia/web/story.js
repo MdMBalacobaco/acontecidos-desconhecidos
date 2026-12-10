@@ -320,8 +320,8 @@ const LISTA = [
   // ===== CAP 4: EMBAIXO DAS CASAS =====
   { id: 'E01', de: 127, set: MIN, bores: true, cam: { alvo: [MX + 1, 9.2, -1], d: [8, 7], yaw: [-6, 2], alt: [4, 3], fov: 34 }, dof: 4, nota: '1969: termômetros passam de 400 °C',
     el: (f, t) => { flamesInTunnels(f, t, 1, 1); if (f >= P(129)) { const k = seg(f, P(129), P(130) + 40); fx('th', MX + 2.5, 9.6, -0.5, 1.6, `th|${q(k, 16)}`, (p) => thermoFx(p, k, '400 °C')); } } },
-  { id: 'E02', de: 131, set: RUA, cam: { alvo: [-4.6, 1.2, -4.0], d: [7.2, 6.2], yaw: [8, 0], alt: [6, 5], fov: 34 }, dof: 5, nota: 'porão sem oxigênio, monóxido de carbono: sem cor, sem cheiro',
-    el: (f, t) => { fx('gas', -4.6, 1.2, -3.4, 1.4, `gas|${q(t, 10)}`, (p) => gasFx(p, q(t, 10), '#c8d0d8', 0.6)); if (f >= P(133)) { label('co', -4.6, 2.9, -2.8, 0.7 * popIn(f, P(133)), 'CO: SEM COR, SEM CHEIRO', '#ffffff', 36); } person('m1', K.TOWN(4), -2.8, -3.0, f, 23, { expr: 'nervous', look: -0.4 }); } },
+  { id: 'E02', de: 131, set: RUA, cam: { alvo: [-4.6, 1.2, -4.0], d: [7.2, 6.2], yaw: [-16, -8], alt: [6, 5], fov: 34 }, dof: 5, nota: 'porão sem oxigênio, monóxido de carbono: sem cor, sem cheiro',
+    el: (f, t) => { fx('gas', -4.6, 1.2, -3.4, 1.4, `gas|${q(t, 10)}`, (p) => gasFx(p, q(t, 10), '#c8d0d8', 0.6)); if (f >= P(133)) { label('co', -4.6, 2.25, -2.6, 0.8 * popIn(f, P(133)), 'SEM COR', '#ffffff', 46); if (f >= P(133) + 14) label('co2', -4.6, 1.95, -2.6, 0.8 * popIn(f, P(133) + 14), 'SEM CHEIRO', '#ffffff', 46); } person('m1', K.TOWN(4), -2.8, -3.0, f, 23, { expr: 'nervous', look: -0.4 }); } },
   { id: 'E03', de: 134, set: RUA, cam: { alvo: [0, 1.2, -0.6], d: [9, 7.8], yaw: [-10, -2], alt: [6, 5], fov: 34 }, dof: 4, nota: '1969: três famílias saem de casa',
     el: (f, t) => { for (let i = 0; i < 3; i++) { walking('fa' + i, K.TOWN(2 + i), -4 + i * 2.2, 2 + i * 2.2, 0.4, f, P(134) - 6, P(135) + 30, 30 + i, { expr: 'pained', prop: { kind: 'suitcase', side: 1 } }); walking('fk' + i, i % 2 ? ERIC : TODD, -4.8 + i * 2.2, 1.2 + i * 2.2, 0.9, f, P(134) - 6, P(135) + 30, 33 + i, { expr: 'sheepish' }, { s: 0.8 }); } smokes(t, SMK, 0.6); } },
   { id: 'E04', de: 135, set: RUA, cam: { alvo: [20.2, 1.3, -3.8], d: [7.4, 6.4], yaw: [-16, -8], alt: [6, 5], fov: 34 }, dof: 5, nota: '1979: o dono do posto (e prefeito) confere o tanque',
@@ -393,12 +393,12 @@ const LISTA = [
   { id: 'G04', de: 214, set: RUA, era: 'hoje', luz: 'cold', cam: { alvo: [[-6, 0.5, -3], [4, 0.5, -3]], d: [5, 5], yaw: [14, 14], alt: [10, 10], fov: 34 }, dof: 6, nota: 'asfalto rachado, calçadas que levam a nada, mato', el: (f, t) => smokes(t, [[-0.2, 0.3, 0.5], [2.6, -0.8, 0.4]]) },
   { id: 'G05', de: 216, set: RUA, era: 'hoje', luz: 'cold', cam: { alvo: [4.8, 1.0, -3.4], d: [3.6, 3.0], yaw: [-10, -2], alt: [4, 3], fov: 34 }, dof: 8, nota: 'vapor dos tubos de medição',
     el: (f, t) => { steamAt('s1', 4.8, 1.7, -3.4, 0.6, t); steamAt('s2', -6.5, 1.7, -3.6, 0.6, t + 0.4); smokes(t, [[2.6, -0.8, 0.5]]); } },
-  { id: 'G06', de: 218, set: ES, cam: { alvo: [RX, 0.6, 0], d: [14, 12], yaw: [30, 18], alt: [16, 13], fov: 34 }, dof: 3, nota: 'estrada do grafite',
+  { id: 'G06', de: 218, set: ES, cam: { alvo: [RX, 0.6, 0], d: [14, 12], yaw: [12, 4], alt: [16, 13], fov: 34 }, dof: 3, nota: 'estrada do grafite',
     el: (f, t) => { for (let i = 0; i < 3; i++) person('gv' + i, K.VIEWER(i), RX - 3 + i * 3, 1.2 - i, f, 66 + i, { expr: ['grin', 'laugh', 'smile'][i], look: 0.3, prop: { kind: 'brush', side: 1 }, arms: [{ a: 8, e: 6 }, { a: 60 + 30 * Math.sin(t * 6 + i), e: 30, front: true }] }); } },
   { id: 'G07', de: 223, set: ES, dirt: true, cam: { alvo: [RX, 0.6, 0], d: [16, 14], yaw: [-6, 2], alt: [34, 28], fov: 34 }, dof: 3, nota: '2020: enterraram tudo', el: () => {} },
   { id: 'G08', de: 225, set: MIN, cam: { alvo: [MX + 0.6, 6.2, -1], d: [12, 10.5], yaw: [-3, 3], alt: [2, 2], fov: 34 }, dof: 2, nota: 'o fogo continua, dezenas de metros abaixo',
     el: (f, t) => { flamesInTunnels(f, t, 1, 1); if (f >= P(227)) { const k = seg(f, P(227), P(227) + 30); fx('rul', MX + 6.6, 7.4, -0.6, 4.0, `rul|${q(k, 14)}`, (p) => rulerFx(p, k, 'DEZENAS DE M')); } } },
-  { id: 'G09', de: 228, set: QD, cam: { alvo: [at('noticia')[0], 3.9, -1.34], d: [3.6, 3.0], yaw: [-6, 4], alt: [0, 0], fov: 34 }, dof: 5, nota: 'até quando? 1 século? 250 anos? sem número confiável', el: (f) => teacher(f, BX - 0.8, 'think', true) },
+  { id: 'G09', de: 228, set: QD, cam: { alvo: [at('noticia')[0], 3.75, -1.34], d: [5.2, 4.6], yaw: [-6, 4], alt: [0, 0], fov: 34 }, dof: 5, nota: 'até quando? 1 século? 250 anos? sem número confiável', el: (f) => teacher(f, BX - 0.8, 'think', true) },
   { id: 'G10', de: 234, set: RUA, era: 'hoje', luz: 'cold', cam: { alvo: [4.2, 1.2, -3.2], d: [5.2, 4.4], yaw: [-8, -14], alt: [6, 5], fov: 34 }, dof: 6, nota: 'todo ano os técnicos medem',
     el: (f, t) => { person('tc', K.OFFICIAL, 3.6, -3.0, f, 97, { expr: 'stern', look: -0.5, prop: { kind: 'notepad', side: 1 } }, { flip: true }); steamAt('s1', 4.8, 1.7, -3.4, 0.5, t); fx('mt', 4.2, 1.4, -2.6, 0.35, `mt|${q(0.5 + 0.2 * Math.sin(t), 12)}`, (p) => meterFx(p, 0.5 + 0.2 * Math.sin(t))); } },
   { id: 'G11', de: 237, set: QD, cam: { alvo: [at('mapa')[0], 4.3, -1.34], d: [5.8, 5.2], yaw: [6, -2], alt: [0, 0], fov: 34 }, dof: 4, nota: 'dezenas de minas pegando fogo na Pensilvânia', el: () => {} },
@@ -422,6 +422,7 @@ let worldExc = 0;
 export const build = async () => {
   const D = await TM.carregar('../work'); PH = D.phrases; FRAMES = D.frames;
   SHOTS = TM.montar(LISTA, PH, FRAMES); buildWorld(); window.SHOTS = SHOTS; window.TABELA = TM.tabela(SHOTS, PH);
+  window.__dbg = { WORLD, THREE, scene, camAt: (f) => TM.camera(shotAt(f), f, PH).pos, shotAt: (f) => shotAt(f).id };
 };
 const shotAt = (f) => TM.tomadaEm(SHOTS, f);
 export const shotId = (f) => shotAt(f).id;
