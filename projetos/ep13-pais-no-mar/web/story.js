@@ -200,5 +200,5 @@ const cast = (f, s, t) => {
   if (id === 'Z1') { roy('roy', f, 1.0, 1.6, true, { expr: f >= F.título - 2 ? 'wink' : 'grin', look: 0.3, prop: { kind: 'flagS', side: 1 }, arms: [{ a: 8, e: 6 }, wave(f)] });
     const TT = [[F.se, 'DUQUE?'], [F.nobre, 'BARÃO?'], [F.mentira, 'CONDE?'], [F.qual, 'LORDE?'], [F.título, 'E VOCÊ?']];
     let cur = null; for (const [a, txt] of TT) if (f >= a - 2) cur = [a, txt];
-    if (cur) { const g = spring(seg(f, cur[0] - 2, cur[0] + 6), 8, 4); fx('bal', 1.75, D + 2.75, 1.9, 0.5 * (0.7 + 0.3 * g), `tb|${cur[1]}`, (p) => balloon(p, 1, cur[1], cur[1].length > 6 ? 50 : 58), -0.04); } }
+    if (cur) { const g = spring(seg(f, cur[0] - 2, cur[0] + 6), 8, 4); fx('bal', 1.6, D + 1.8, 1.9, 0.5 * (0.7 + 0.3 * g), `tb|${cur[1]}`, (p) => balloon(p, 1, cur[1], cur[1].length > 6 ? 50 : 58), -0.04); } }
 };
