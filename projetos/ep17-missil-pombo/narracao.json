@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 0.97,
+ "cauda": 0.25,
+ "pausa_max": 0.3,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início: a primeira palavra sai no primeiro instante. Tom de quem conta um segredo de guerra absurdo e verdadeiro. Pergunta inicial provocadora em 'Você confiaria num pombo'. Ironia em 'parecia piada'. Malícia curta em 'Ninguém botou fé no bico'. Suspense em 'aqui vai a virada'. Ironia final em 'tão bons quanto um pombo'. Pergunta final rápida e direta."
+}

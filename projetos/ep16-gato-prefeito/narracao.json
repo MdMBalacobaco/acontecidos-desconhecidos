@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 0.97,
+ "cauda": 0.25,
+ "pausa_max": 0.3,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts com ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início: a primeira palavra sai no primeiro instante. Tom de quem conta um caso engraçado e verdadeiro para um amigo. Pergunta inicial provocadora em 'Você reclama do seu prefeito?'. Espanto em 'um gato no cargo'. Malícia esticando 'na base da pata'. Suspense curto em 'aqui vai o detalhe'. Revelação seca em 'Talkeetna nem tem prefeito'. Ironia em 'o único prefeito da cidade foi um gato'. Pergunta final rápida e direta."
+}

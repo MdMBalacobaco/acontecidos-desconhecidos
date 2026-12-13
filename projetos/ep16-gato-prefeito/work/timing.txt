@@ -1,0 +1,22 @@
+    5-   58    0.16-  1.92s  Você reclama do seu prefeito?
+   58-  139    1.92-  4.64s  Uma cidade do Alasca teve um gato no cargo.
+  139-  182    4.64-  6.08s  E ele ficou por vinte anos.
+  182-  276    6.08-  9.20s  Talkeetna é uma cidadezinha de uns novecentos moradores,
+  276-  310    9.20- 10.32s  no meio das montanhas.
+  310-  408   10.32- 13.60s  O gato se chamava Stubbs e morava na lojinha do centro.
+  408-  485   13.60- 16.16s  Os turistas vinham de longe só pra ver o prefeito.
+  485-  545   16.16- 18.16s  A campanha foi na base da pata.
+  545-  581   18.16- 19.36s  Ele não fazia discurso,
+  581-  653   19.36- 21.76s  não pedia orçamento e não prometia nada.
+  653-  674   21.76- 22.48s  Mesmo assim,
+  674-  732   22.48- 24.41s  ninguém tirava o gato da cadeira.
+  732-  783   24.41- 26.09s  Diz a lenda que ele ganhou no voto.
+  783-  814   26.09- 27.13s  Mas aqui vai o detalhe.
+  814-  872   27.13- 29.05s  Talkeetna nem tem prefeito.
+  872-  912   29.05- 30.41s  O cargo nunca existiu.
+  912-  970   30.41- 32.33s  O título do gato era de honra.
+  970-  984   32.33- 32.81s  Ou seja:
+  984- 1016   32.81- 33.85s  em vinte anos,
+ 1016- 1092   33.85- 36.41s  o único prefeito da cidade foi um gato.
+ 1092- 1152   36.41- 38.41s  Você votaria num gato pra prefeito?
+ 1152- 1188   38.41- 39.61s  Conta nos comentários.

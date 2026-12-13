@@ -1,0 +1,134 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ },
+ "trocas": {
+  "mil novecentos e quarenta e quatro": "1944",
+  "mil novecentos e cinquenta e três": "1953",
+  "b. f.": "B. F."
+ },
+ "destaques": [
+  "pombo#0",
+  "míssil#0",
+  "skinner",
+  "piada",
+  "três",
+  "bicavam",
+  "piscar",
+  "projeto pombo",
+  "1944",
+  "bico",
+  "virada",
+  "marinha",
+  "gaveta",
+  "1953",
+  "computadores",
+  "pombo#4",
+  "bicho"
+ ],
+ "juntar": [
+  "num pombo",
+  "pra guiar",
+  "um míssil",
+  "os estados",
+  "unidos tentaram",
+  "na segunda",
+  "guerra",
+  "b. f. skinner",
+  "uma ideia",
+  "parecia piada",
+  "três pombos",
+  "do nariz",
+  "da bomba",
+  "uma tela",
+  "o navio",
+  "a imagem",
+  "a direção",
+  "nos testes",
+  "em laboratório",
+  "os pombos",
+  "o alvo",
+  "sem piscar",
+  "nome oficial",
+  "projeto pombo",
+  "em 1944",
+  "os generais",
+  "engavetaram tudo",
+  "botou fé",
+  "no bico",
+  "a virada",
+  "anos depois",
+  "a marinha",
+  "da gaveta",
+  "em 1953",
+  "os computadores",
+  "um pombo",
+  "qual bicho",
+  "pra pilotar"
+ ],
+ "selos": [
+  {
+   "texto": "POMBO",
+   "cor": "amarelo",
+   "palavra": "pombo#0",
+   "antes": 0.0,
+   "ate": "os",
+   "y": 300,
+   "tam": 150
+  },
+  {
+   "texto": "NO MÍSSIL",
+   "cor": "branco",
+   "palavra": "míssil#0",
+   "antes": 0.0,
+   "ate": "os",
+   "y": 150,
+   "tam": 110
+  },
+  {
+   "texto": "2ª GUERRA",
+   "cor": "amarelo",
+   "palavra": "segunda",
+   "antes": 0.03,
+   "dur": 1.4,
+   "y": 300,
+   "tam": 110
+  },
+  {
+   "texto": "1944",
+   "cor": "amarelo",
+   "palavra": "quarenta",
+   "antes": 0.03,
+   "dur": 1.4,
+   "y": 300,
+   "tam": 130
+  },
+  {
+   "texto": "1953",
+   "cor": "amarelo",
+   "palavra": "cinquenta",
+   "antes": 0.03,
+   "dur": 1.4,
+   "y": 300,
+   "tam": 130
+  }
+ ]
+}

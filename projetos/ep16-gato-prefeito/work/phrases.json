@@ -1,0 +1,289 @@
+{
+ "phrases": [
+  {
+   "text": "Você reclama do seu prefeito?",
+   "start": 0.16,
+   "end": 1.92,
+   "f0": 5,
+   "f1": 58,
+   "stop": "."
+  },
+  {
+   "text": "Uma cidade do Alasca teve um gato no cargo.",
+   "start": 1.92,
+   "end": 4.64,
+   "f0": 58,
+   "f1": 139,
+   "stop": "."
+  },
+  {
+   "text": "E ele ficou por vinte anos.",
+   "start": 4.64,
+   "end": 6.08,
+   "f0": 139,
+   "f1": 182,
+   "stop": "."
+  },
+  {
+   "text": "Talkeetna é uma cidadezinha de uns novecentos moradores,",
+   "start": 6.08,
+   "end": 9.2,
+   "f0": 182,
+   "f1": 276,
+   "stop": ","
+  },
+  {
+   "text": "no meio das montanhas.",
+   "start": 9.2,
+   "end": 10.32,
+   "f0": 276,
+   "f1": 310,
+   "stop": "."
+  },
+  {
+   "text": "O gato se chamava Stubbs e morava na lojinha do centro.",
+   "start": 10.32,
+   "end": 13.6,
+   "f0": 310,
+   "f1": 408,
+   "stop": "."
+  },
+  {
+   "text": "Os turistas vinham de longe só pra ver o prefeito.",
+   "start": 13.6,
+   "end": 16.16,
+   "f0": 408,
+   "f1": 485,
+   "stop": "."
+  },
+  {
+   "text": "A campanha foi na base da pata.",
+   "start": 16.16,
+   "end": 18.16,
+   "f0": 485,
+   "f1": 545,
+   "stop": "."
+  },
+  {
+   "text": "Ele não fazia discurso,",
+   "start": 18.16,
+   "end": 19.36,
+   "f0": 545,
+   "f1": 581,
+   "stop": ","
+  },
+  {
+   "text": "não pedia orçamento e não prometia nada.",
+   "start": 19.36,
+   "end": 21.76,
+   "f0": 581,
+   "f1": 653,
+   "stop": "."
+  },
+  {
+   "text": "Mesmo assim,",
+   "start": 21.76,
+   "end": 22.48,
+   "f0": 653,
+   "f1": 674,
+   "stop": ","
+  },
+  {
+   "text": "ninguém tirava o gato da cadeira.",
+   "start": 22.48,
+   "end": 24.41,
+   "f0": 674,
+   "f1": 732,
+   "stop": "."
+  },
+  {
+   "text": "Diz a lenda que ele ganhou no voto.",
+   "start": 24.41,
+   "end": 26.09,
+   "f0": 732,
+   "f1": 783,
+   "stop": "."
+  },
+  {
+   "text": "Mas aqui vai o detalhe.",
+   "start": 26.09,
+   "end": 27.13,
+   "f0": 783,
+   "f1": 814,
+   "stop": "."
+  },
+  {
+   "text": "Talkeetna nem tem prefeito.",
+   "start": 27.13,
+   "end": 29.05,
+   "f0": 814,
+   "f1": 872,
+   "stop": "."
+  },
+  {
+   "text": "O cargo nunca existiu.",
+   "start": 29.05,
+   "end": 30.41,
+   "f0": 872,
+   "f1": 912,
+   "stop": "."
+  },
+  {
+   "text": "O título do gato era de honra.",
+   "start": 30.41,
+   "end": 32.33,
+   "f0": 912,
+   "f1": 970,
+   "stop": "."
+  },
+  {
+   "text": "Ou seja:",
+   "start": 32.33,
+   "end": 32.81,
+   "f0": 970,
+   "f1": 984,
+   "stop": ","
+  },
+  {
+   "text": "em vinte anos,",
+   "start": 32.81,
+   "end": 33.85,
+   "f0": 984,
+   "f1": 1016,
+   "stop": ","
+  },
+  {
+   "text": "o único prefeito da cidade foi um gato.",
+   "start": 33.85,
+   "end": 36.41,
+   "f0": 1016,
+   "f1": 1092,
+   "stop": "."
+  },
+  {
+   "text": "Você votaria num gato pra prefeito?",
+   "start": 36.41,
+   "end": 38.41,
+   "f0": 1092,
+   "f1": 1152,
+   "stop": "."
+  },
+  {
+   "text": "Conta nos comentários.",
+   "start": 38.41,
+   "end": 39.612,
+   "f0": 1152,
+   "f1": 1188,
+   "stop": "."
+  }
+ ],
+ "duration": 39.612,
+ "frames": 1188,
+ "method": "asr",
+ "silences": [
+  [
+   1.71,
+   2.01
+  ],
+  [
+   4.27,
+   4.59
+  ],
+  [
+   5.98,
+   6.28
+  ],
+  [
+   9.06,
+   9.21
+  ],
+  [
+   10.15,
+   10.45
+  ],
+  [
+   11.86,
+   12.03
+  ],
+  [
+   13.36,
+   13.67
+  ],
+  [
+   15.93,
+   16.23
+  ],
+  [
+   17.49,
+   17.61
+  ],
+  [
+   17.88,
+   18.18
+  ],
+  [
+   20.35,
+   20.47
+  ],
+  [
+   21.45,
+   21.77
+  ],
+  [
+   22.35,
+   22.49
+  ],
+  [
+   24.16,
+   24.47
+  ],
+  [
+   25.86,
+   26.17
+  ],
+  [
+   27.0,
+   27.3
+  ],
+  [
+   27.82,
+   28.03
+  ],
+  [
+   28.83,
+   29.13
+  ],
+  [
+   30.16,
+   30.47
+  ],
+  [
+   31.99,
+   32.3
+  ],
+  [
+   32.69,
+   32.86
+  ],
+  [
+   33.66,
+   33.82
+  ],
+  [
+   34.47,
+   34.62
+  ],
+  [
+   35.34,
+   35.64
+  ],
+  [
+   36.05,
+   36.45
+  ],
+  [
+   38.04,
+   38.43
+  ]
+ ]
+}

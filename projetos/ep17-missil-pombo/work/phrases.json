@@ -1,0 +1,285 @@
+{
+ "phrases": [
+  {
+   "text": "Você confiaria num pombo pra guiar um míssil?",
+   "start": 0.16,
+   "end": 2.72,
+   "f0": 5,
+   "f1": 82,
+   "stop": "."
+  },
+  {
+   "text": "Os Estados Unidos tentaram.",
+   "start": 2.72,
+   "end": 4.08,
+   "f0": 82,
+   "f1": 122,
+   "stop": "."
+  },
+  {
+   "text": "Na Segunda Guerra,",
+   "start": 4.08,
+   "end": 4.96,
+   "f0": 122,
+   "f1": 149,
+   "stop": ","
+  },
+  {
+   "text": "o psicólogo B.",
+   "start": 4.96,
+   "end": 5.76,
+   "f0": 149,
+   "f1": 173,
+   "stop": "."
+  },
+  {
+   "text": "F.",
+   "start": 5.76,
+   "end": 6.0,
+   "f0": 173,
+   "f1": 180,
+   "stop": "."
+  },
+  {
+   "text": "Skinner teve uma ideia que parecia piada.",
+   "start": 6.0,
+   "end": 8.4,
+   "f0": 180,
+   "f1": 252,
+   "stop": "."
+  },
+  {
+   "text": "Três pombos iam dentro do nariz da bomba,",
+   "start": 8.4,
+   "end": 10.8,
+   "f0": 252,
+   "f1": 324,
+   "stop": ","
+  },
+  {
+   "text": "olhando uma tela.",
+   "start": 10.8,
+   "end": 11.76,
+   "f0": 324,
+   "f1": 353,
+   "stop": "."
+  },
+  {
+   "text": "Quando o navio inimigo aparecia,",
+   "start": 11.76,
+   "end": 13.44,
+   "f0": 353,
+   "f1": 403,
+   "stop": ","
+  },
+  {
+   "text": "eles bicavam a imagem.",
+   "start": 13.44,
+   "end": 14.8,
+   "f0": 403,
+   "f1": 444,
+   "stop": "."
+  },
+  {
+   "text": "E a bomba corrigia a direção.",
+   "start": 14.8,
+   "end": 16.48,
+   "f0": 444,
+   "f1": 494,
+   "stop": "."
+  },
+  {
+   "text": "Nos testes em laboratório,",
+   "start": 16.48,
+   "end": 17.76,
+   "f0": 494,
+   "f1": 533,
+   "stop": ","
+  },
+  {
+   "text": "os pombos seguiam o alvo sem piscar.",
+   "start": 17.76,
+   "end": 19.84,
+   "f0": 533,
+   "f1": 595,
+   "stop": "."
+  },
+  {
+   "text": "O nome oficial era Projeto Pombo.",
+   "start": 19.84,
+   "end": 22.07,
+   "f0": 595,
+   "f1": 662,
+   "stop": "."
+  },
+  {
+   "text": "Em mil novecentos e quarenta e quatro,",
+   "start": 22.07,
+   "end": 23.43,
+   "f0": 662,
+   "f1": 703,
+   "stop": ","
+  },
+  {
+   "text": "os generais engavetaram tudo.",
+   "start": 23.51,
+   "end": 25.35,
+   "f0": 705,
+   "f1": 760,
+   "stop": "."
+  },
+  {
+   "text": "Ninguém botou fé no bico.",
+   "start": 25.35,
+   "end": 26.95,
+   "f0": 760,
+   "f1": 808,
+   "stop": "."
+  },
+  {
+   "text": "Mas aqui vai a virada:",
+   "start": 26.95,
+   "end": 28.23,
+   "f0": 808,
+   "f1": 847,
+   "stop": ","
+  },
+  {
+   "text": "anos depois,",
+   "start": 28.23,
+   "end": 29.03,
+   "f0": 847,
+   "f1": 871,
+   "stop": ","
+  },
+  {
+   "text": "a Marinha tirou o pombo da gaveta.",
+   "start": 29.03,
+   "end": 30.79,
+   "f0": 871,
+   "f1": 924,
+   "stop": "."
+  },
+  {
+   "text": "E só desistiu dele em mil novecentos e cinquenta e três,",
+   "start": 30.79,
+   "end": 33.27,
+   "f0": 924,
+   "f1": 998,
+   "stop": ","
+  },
+  {
+   "text": "quando os computadores finalmente ficaram tão bons quanto um pombo.",
+   "start": 33.83,
+   "end": 37.27,
+   "f0": 1015,
+   "f1": 1118,
+   "stop": "."
+  },
+  {
+   "text": "Qual bicho você colocaria pra pilotar um míssil?",
+   "start": 37.27,
+   "end": 39.67,
+   "f0": 1118,
+   "f1": 1190,
+   "stop": "."
+  },
+  {
+   "text": "Conta nos comentários.",
+   "start": 39.67,
+   "end": 40.864,
+   "f0": 1190,
+   "f1": 1226,
+   "stop": "."
+  }
+ ],
+ "duration": 40.864,
+ "frames": 1226,
+ "method": "asr",
+ "silences": [
+  [
+   2.5,
+   2.8
+  ],
+  [
+   3.84,
+   4.16
+  ],
+  [
+   4.9,
+   5.05
+  ],
+  [
+   8.16,
+   8.48
+  ],
+  [
+   10.69,
+   10.86
+  ],
+  [
+   11.52,
+   11.83
+  ],
+  [
+   13.32,
+   13.57
+  ],
+  [
+   14.63,
+   14.94
+  ],
+  [
+   16.28,
+   16.59
+  ],
+  [
+   19.53,
+   19.83
+  ],
+  [
+   20.69,
+   20.95
+  ],
+  [
+   21.82,
+   22.12
+  ],
+  [
+   23.43,
+   23.65
+  ],
+  [
+   25.12,
+   25.48
+  ],
+  [
+   26.6,
+   26.92
+  ],
+  [
+   27.95,
+   28.27
+  ],
+  [
+   29.05,
+   29.2
+  ],
+  [
+   30.66,
+   30.96
+  ],
+  [
+   33.63,
+   33.93
+  ],
+  [
+   37.05,
+   37.35
+  ],
+  [
+   39.4,
+   39.73
+  ]
+ ]
+}

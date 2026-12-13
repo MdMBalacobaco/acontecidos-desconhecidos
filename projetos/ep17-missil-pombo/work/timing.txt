@@ -1,0 +1,24 @@
+    5-   82    0.16-  2.72s  Você confiaria num pombo pra guiar um míssil?
+   82-  122    2.72-  4.08s  Os Estados Unidos tentaram.
+  122-  149    4.08-  4.96s  Na Segunda Guerra,
+  149-  173    4.96-  5.76s  o psicólogo B.
+  173-  180    5.76-  6.00s  F.
+  180-  252    6.00-  8.40s  Skinner teve uma ideia que parecia piada.
+  252-  324    8.40- 10.80s  Três pombos iam dentro do nariz da bomba,
+  324-  353   10.80- 11.76s  olhando uma tela.
+  353-  403   11.76- 13.44s  Quando o navio inimigo aparecia,
+  403-  444   13.44- 14.80s  eles bicavam a imagem.
+  444-  494   14.80- 16.48s  E a bomba corrigia a direção.
+  494-  533   16.48- 17.76s  Nos testes em laboratório,
+  533-  595   17.76- 19.84s  os pombos seguiam o alvo sem piscar.
+  595-  662   19.84- 22.07s  O nome oficial era Projeto Pombo.
+  662-  703   22.07- 23.43s  Em mil novecentos e quarenta e quatro,
+  705-  760   23.51- 25.35s  os generais engavetaram tudo.
+  760-  808   25.35- 26.95s  Ninguém botou fé no bico.
+  808-  847   26.95- 28.23s  Mas aqui vai a virada:
+  847-  871   28.23- 29.03s  anos depois,
+  871-  924   29.03- 30.79s  a Marinha tirou o pombo da gaveta.
+  924-  998   30.79- 33.27s  E só desistiu dele em mil novecentos e cinquenta e três,
+ 1015- 1118   33.83- 37.27s  quando os computadores finalmente ficaram tão bons quanto um pombo.
+ 1118- 1190   37.27- 39.67s  Qual bicho você colocaria pra pilotar um míssil?
+ 1190- 1226   39.67- 40.86s  Conta nos comentários.
