@@ -14,3 +14,14 @@ Antes de aprovar um roteiro novo (e antes de gerar a voz, para não gastar cota)
 8. Fala da vida ou da conta do espectador, não de você nem de algo abstrato.
 
 Se algum ponto falhar, reescreva o gancho antes do resto. A skill é um guia: a CTA e o formato seguem as regras deste arquivo. Não reedite episódios já publicados.
+
+## Roteiro narrado: regra e lint (dez/2026)
+
+A narração é o que segura o espectador. Antes de aprovar um roteiro novo e **antes de gerar a voz**, siga a skill `roteiro-narrado` (`.claude/skills/roteiro-narrado/`) e as regras em `docs/ROTEIRO_NARRACAO.md`:
+
+- rehook com informação nova entre 5 e 8 s;
+- mapa de recompensas (cada unidade de narração declara `piada`, `virada`, `dado`, `pergunta`, `escalada`, `callback`, `revelação` ou `surpresa`);
+- no máximo 2 frases seguidas só explicando; piada na última palavra;
+- orçamento de palavras do canal; uma CTA em pergunta ligada ao conteúdo.
+
+Rode `python3 tools/lint_roteiro.py <roteiro> --canal acontecidos --timeline`. FAIL = reescrever. O lint ainda **não** está ligado ao `qa` nem ao TTS; é checagem manual do roteirista. As skills `storytelling-hooks`, `retention-audit` e `channel-formula` (MIT, de yaxeen/storytelling-skills) são apoio. Os pontos 2 e 8 do checklist `virality` não bloqueiam roteiro de humor ou de história.
