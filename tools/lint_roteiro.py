@@ -30,7 +30,7 @@ TURN = re.compile(
     r"ficou pior|só que não|spoiler)\b", re.I)
 NUM = re.compile(r"\d|\b(mil|milhão|milhões|bilhão|bilhões|por cento|vezes|dobro|triplo|metade|zero)\b", re.I)
 CTA = re.compile(r"\b(comenta\w*|conta nos coment\w+|marca\w*|manda\w* (pra|pro|para)|segue|siga|salva|compartilha\w*|"
-                 r"deixa seu|diz aí|me diz|responde|vota\w*)\b", re.I)
+                 r"deix[ae] (seu|sua|aqui)|diz aí|me diz|responde|vota\w*)\b", re.I)
 FILLER = re.compile(r"\b(você sabia que|prepare-se|chocante|incrível|inacreditável|vem comigo|fica até o fim|"
                     r"não vai acreditar|olha só|presta atenção|antes de começar|hoje vamos)\b", re.I)
 
