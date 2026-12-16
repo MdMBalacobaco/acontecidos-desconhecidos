@@ -52,3 +52,7 @@ Cada canal mantém seu visual e sua persona; estas regras valem para roteiro, ri
 - Fila por data em `PUBLICADOR/fila/`. Commit e push ao fim de cada etapa.
 - Credenciais só por variáveis de ambiente. Nunca pedir chave no chat, nunca gravar chave em arquivo do repositório.
 - Imagens e testes de tela ficam fora do repositório.
+
+## Roteiro narrado (acrescentado em 15/12/2026)
+
+Regras de rehook, mapa de recompensas, orçamento de palavras e lint de roteiro: ver `ROTEIRO_NARRACAO.md`. Valem para roteiros novos.
