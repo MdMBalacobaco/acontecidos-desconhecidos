@@ -17,7 +17,9 @@
 | 17 | 17 anos depois, a borracha sintética | virada |
 | 19 | 1945: vendeu tudo, prejuízo de ~20 milhões de dólares | dado |
 | 24 | Nenhuma gota virou pneu de um carro da Ford | revelação |
-| 29 | CTA | |
+| 29 | CTA: pergunta sobre o tema | pergunta |
+
+> Texto da CTA: "Você sabia dessa cidade da Ford no meio da Amazônia? Conta nos comentários."
 
 ## Fatos e fontes (conferidos em 15/12/2026)
 | Frase | Fato | Fonte |

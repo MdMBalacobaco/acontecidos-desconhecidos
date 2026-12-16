@@ -16,7 +16,9 @@
 | 18 | 1957: reconhecido como sobrevivente de Nagasaki | dado |
 | 21 | Hiroshima, só em 2009 (64 anos depois) | revelação |
 | 26 | Morreu em 2010, pedindo o fim das armas nucleares | revelação |
-| 31 | CTA | |
+| 31 | CTA: pergunta sobre o tema | pergunta |
+
+> Texto da CTA: "Você já ouviu falar do Tsutomu Yamaguchi? Conta nos comentários."
 
 ## Fatos e fontes (conferidos em 15/12/2026)
 | Frase | Fato | Fonte |
