@@ -59,6 +59,12 @@ export const build = () => {
     for (const dz of [-1.8, 0, 1.8]) { const pc = tbox(0.08, 1.8, 0.08, M('#f4f4f0')); pc.position.set(-s * 2.95, 1.0, dz); H.add(pc); }
     const win = plane(0.9, 0.8, M('#6a8ab0')); win.rotation.y = -s * Math.PI / 2; win.position.set(-s * 2.02, 1.6, 0.8); H.add(win);
     AM.add(H); WORLD.houses.push(H); }
+  // duas casas logo atrás do Ford (sobem do chão no quadro 0)
+  for (const [x, z, col] of [[-3.0, -5.5, '#f4f0e8'], [3.2, -8.5, '#e4ecf0']]) { const H = new THREE.Group(); H.position.set(x, 0, z);
+    const body = tbox(3, 2.6, 3.2, TM(sidingTex(col), [2, 1])); body.position.y = 1.3; H.add(body);
+    const roof = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 2.6, 1.3, 4, 1), M('#8a3a30')); roof.rotation.y = Math.PI / 4; roof.position.y = 3.25; H.add(roof);
+    const dr = plane(0.7, 1.3, M('#5a3a2a')); dr.position.set(0, 0.65, 1.61); H.add(dr); const wn = plane(0.7, 0.6, M('#6a8ab0')); wn.position.set(x < 0 ? 0.9 : -0.9, 1.6, 1.61); H.add(wn);
+    AM.add(H); WORLD.houses.unshift(H); }
   // caixa d'água e chaminé da fábrica
   const WT = new THREE.Group(); WT.position.set(-9, 0, -26);
   for (const [dx, dz] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { const lg = tbox(0.15, 8, 0.15, M('#5a5e64')); lg.position.set(dx, 4, dz); WT.add(lg); }
@@ -84,7 +90,7 @@ export const build = () => {
   room(PG, 8, 8, TM(P.planks('#8a6a48', 5), [3, 3]), TM(sidingTex('#e8e0cc'), [4, 2]), 3.6);
   const cnt = tbox(3.0, 1.1, 0.6, M('#6a4a2a')); cnt.position.set(0, 0.55, -1.6); PG.add(cnt);
   const grille = tbox(3.0, 1.0, 0.05, M('#9a8a50')); grille.position.set(0, 1.7, -1.35); grille.material.transparent = true; grille.material.opacity = 0.35; PG.add(grille);
-  const pl = plane(1.6, 0.4, toon({ map: canvasTex(labelTex('PAGAMENTO', '#e8c45a', '#241726', 72)) })); pl.position.set(0, 2.5, -1.3); PG.add(pl);
+  const pl = plane(1.6, 0.4, toon({ map: canvasTex(labelTex('PAGAMENTO', '#e8c45a', '#241726', 72)) })); pl.position.set(0, 3.0, -1.3); PG.add(pl);
   add(PG); lampAt(200, 3.0, 0.6, 0xfff0d8, 5, 9);
 
   // ================= laboratório (x 300) =================

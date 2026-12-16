@@ -1,0 +1,17 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "assinatura": {"linhas": [["ACONTECIDOS","branco"],["DESCONHECIDOS","amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2},
+ "trocas": {"mil novecentos e vinte e oito": "1928", "mil novecentos e quarenta e cinco": "1945", "trinta e cinco centavos": "35 centavos", "dezessete anos": "17 anos", "vinte milhões": "20 milhões"},
+ "destaques": ["cidade americana", "amazônia#0", "1928", "bebida alcoólica", "árvores", "pragas", "nunca", "35 centavos", "nada", "borracha sintética", "1945", "20 milhões", "nenhuma gota", "pneu"],
+ "juntar": ["henry ford", "uma cidade", "cidade americana", "no meio", "da amazônia", "em 1928", "a cidade", "até bebida", "bebida alcoólica", "só que", "nas árvores", "as seringueiras", "todas coladas", "a defesa", "as pragas", "a produção", "nunca engrenou", "35 centavos", "por dia", "os ingleses", "nada adiantou", "17 anos", "a borracha", "borracha sintética", "a ford", "vendeu tudo", "em 1945", "de uns", "20 milhões", "de dólares", "uma cidade", "cidade inteira", "nenhuma gota", "virou pneu", "um carro", "da ford", "você sabia", "nos comentários"],
+ "selos": [
+  {"texto": "CIDADE AMERICANA", "cor": "branco", "palavra": "cidade", "antes": 0.05, "ate": "foi", "y": 150, "tam": 90},
+  {"texto": "NA AMAZÔNIA", "cor": "amarelo", "palavra": "amazônia", "antes": 0.05, "ate": "foi", "y": 300, "tam": 120},
+  {"texto": "1928", "cor": "amarelo", "palavra": "mil", "antes": 0.03, "dur": 1.4, "y": 300, "tam": 130},
+  {"texto": "1945", "cor": "amarelo", "palavra": "vendeu", "antes": 0.03, "dur": 1.6, "y": 300, "tam": 130}
+ ]
+}
