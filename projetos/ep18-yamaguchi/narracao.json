@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 0.92,
+ "cauda": 0.25,
+ "pausa_max": 0.6,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts de história real, ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início. Tom sério, respeitoso e contido: há vítimas reais, sem dramatização exagerada e sem humor. Espanto contido em 'voltou pra casa… em Nagasaki'. Peso em 'A pior parte não foi a bomba'. Tom grave em 'quando a segunda bomba caiu'. Revelação seca em 'Sessenta e quatro anos depois'. Pergunta final calma e direta."
+}

@@ -1,0 +1,18 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "assinatura": {"linhas": [["ACONTECIDOS","branco"],["DESCONHECIDOS","amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2},
+ "trocas": {"mil novecentos e cinquenta e sete": "1957", "dois mil e nove": "2009", "dois mil e dez": "2010", "noventa e três": "93", "sessenta e quatro": "64", "três dias": "3 dias"},
+ "destaques": ["sobreviveu#0", "hiroshima#0", "nagasaki#0", "pior", "depois#1", "primeira", "abrigo", "segunda", "1957", "2009", "64 anos", "armas nucleares"],
+ "juntar": ["esse engenheiro", "à bomba", "de hiroshima", "3 dias", "pra casa", "em nagasaki", "a pior", "não foi", "a bomba", "tsutomu yamaguchi", "a trabalho", "a primeira", "bomba caiu", "os tímpanos", "a noite", "num abrigo", "ao chefe", "tinha visto", "a segunda", "a nagasaki", "de hiroshima", "em 2009", "64 anos", "em 2010", "aos 93", "o fim", "armas nucleares", "já ouviu", "do tsutomu", "nos comentários"],
+ "selos": [
+  {"texto": "SOBREVIVEU", "cor": "amarelo", "palavra": "sobreviveu", "antes": 0.1, "ate": "três", "y": 300, "tam": 130},
+  {"texto": "HIROSHIMA · 1945", "cor": "branco", "palavra": "hiroshima", "antes": 0.03, "ate": "três", "y": 150, "tam": 80},
+  {"texto": "NAGASAKI", "cor": "amarelo", "palavra": "nagasaki", "antes": 0.03, "dur": 1.2, "y": 300, "tam": 130},
+  {"texto": "6 DE AGOSTO", "cor": "branco", "palavra": "primeira", "antes": 0.05, "dur": 1.6, "y": 300, "tam": 100},
+  {"texto": "9 DE AGOSTO", "cor": "branco", "palavra": "segunda", "antes": 0.05, "dur": 1.6, "y": 300, "tam": 100}
+ ]
+}

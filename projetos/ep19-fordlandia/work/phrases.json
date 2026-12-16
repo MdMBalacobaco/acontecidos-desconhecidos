@@ -1,0 +1,233 @@
+{
+ "phrases": [
+  {
+   "text": "Henry Ford construiu uma cidade americana no meio da Amazônia.",
+   "start": 0.16,
+   "end": 4.24,
+   "f0": 5,
+   "f1": 127,
+   "stop": "."
+  },
+  {
+   "text": "Foi em mil novecentos e vinte e oito,",
+   "start": 4.24,
+   "end": 5.76,
+   "f0": 127,
+   "f1": 173,
+   "stop": ","
+  },
+  {
+   "text": "e a cidade proibia até bebida alcoólica.",
+   "start": 5.76,
+   "end": 8.4,
+   "f0": 173,
+   "f1": 252,
+   "stop": "."
+  },
+  {
+   "text": "Só que ninguém tinha pensado nas árvores.",
+   "start": 8.4,
+   "end": 10.56,
+   "f0": 252,
+   "f1": 317,
+   "stop": "."
+  },
+  {
+   "text": "Plantaram as seringueiras todas coladas,",
+   "start": 10.56,
+   "end": 12.8,
+   "f0": 317,
+   "f1": 384,
+   "stop": ","
+  },
+  {
+   "text": "e elas perderam a defesa natural contra as pragas.",
+   "start": 12.8,
+   "end": 15.6,
+   "f0": 384,
+   "f1": 468,
+   "stop": "."
+  },
+  {
+   "text": "A produção nunca engrenou.",
+   "start": 15.6,
+   "end": 17.44,
+   "f0": 468,
+   "f1": 523,
+   "stop": "."
+  },
+  {
+   "text": "Pagavam trinta e cinco centavos por dia,",
+   "start": 17.44,
+   "end": 19.76,
+   "f0": 523,
+   "f1": 593,
+   "stop": ","
+  },
+  {
+   "text": "mais que os ingleses…",
+   "start": 19.76,
+   "end": 21.04,
+   "f0": 593,
+   "f1": 631,
+   "stop": "."
+  },
+  {
+   "text": "e nada adiantou.",
+   "start": 21.04,
+   "end": 22.2,
+   "f0": 631,
+   "f1": 666,
+   "stop": "."
+  },
+  {
+   "text": "Dezessete anos depois,",
+   "start": 22.36,
+   "end": 23.64,
+   "f0": 671,
+   "f1": 709,
+   "stop": ","
+  },
+  {
+   "text": "veio a borracha sintética.",
+   "start": 23.64,
+   "end": 25.24,
+   "f0": 709,
+   "f1": 757,
+   "stop": "."
+  },
+  {
+   "text": "A Ford vendeu tudo em mil novecentos e quarenta e cinco,",
+   "start": 25.24,
+   "end": 27.8,
+   "f0": 757,
+   "f1": 834,
+   "stop": ","
+  },
+  {
+   "text": "com prejuízo de uns vinte milhões de dólares.",
+   "start": 27.96,
+   "end": 31.0,
+   "f0": 839,
+   "f1": 930,
+   "stop": "."
+  },
+  {
+   "text": "Uma cidade inteira,",
+   "start": 31.0,
+   "end": 32.36,
+   "f0": 930,
+   "f1": 971,
+   "stop": ","
+  },
+  {
+   "text": "e nenhuma gota daquela borracha virou pneu de um carro da Ford.",
+   "start": 32.36,
+   "end": 36.28,
+   "f0": 971,
+   "f1": 1088,
+   "stop": "."
+  },
+  {
+   "text": "Você sabia dessa cidade da Ford no meio da Amazônia?",
+   "start": 36.28,
+   "end": 39.16,
+   "f0": 1088,
+   "f1": 1175,
+   "stop": "."
+  },
+  {
+   "text": "Conta nos comentários.",
+   "start": 39.16,
+   "end": 40.457,
+   "f0": 1175,
+   "f1": 1214,
+   "stop": "."
+  }
+ ],
+ "duration": 40.457,
+ "frames": 1214,
+ "method": "asr",
+ "silences": [
+  [
+   4.04,
+   4.35
+  ],
+  [
+   6.97,
+   7.1
+  ],
+  [
+   8.22,
+   8.53
+  ],
+  [
+   10.45,
+   10.75
+  ],
+  [
+   15.29,
+   15.59
+  ],
+  [
+   17.12,
+   17.42
+  ],
+  [
+   17.76,
+   17.88
+  ],
+  [
+   19.48,
+   19.78
+  ],
+  [
+   20.84,
+   21.15
+  ],
+  [
+   22.0,
+   22.3
+  ],
+  [
+   23.58,
+   23.89
+  ],
+  [
+   25.07,
+   25.37
+  ],
+  [
+   26.07,
+   26.29
+  ],
+  [
+   27.86,
+   28.16
+  ],
+  [
+   30.64,
+   30.95
+  ],
+  [
+   31.74,
+   31.94
+  ],
+  [
+   32.24,
+   32.55
+  ],
+  [
+   34.55,
+   34.67
+  ],
+  [
+   36.05,
+   36.36
+  ],
+  [
+   38.93,
+   39.25
+  ]
+ ]
+}

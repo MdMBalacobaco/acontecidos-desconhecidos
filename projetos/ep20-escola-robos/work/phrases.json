@@ -1,0 +1,493 @@
+{
+ "phrases": [
+  {
+   "text": "Nessa escola,",
+   "start": 0.16,
+   "end": 1.12,
+   "f0": 5,
+   "f1": 34,
+   "stop": ","
+  },
+  {
+   "text": "os professores eram robôs…",
+   "start": 1.12,
+   "end": 2.64,
+   "f0": 34,
+   "f1": 79,
+   "stop": "."
+  },
+  {
+   "text": "e ninguém sabia.",
+   "start": 2.64,
+   "end": 3.76,
+   "f0": 79,
+   "f1": 113,
+   "stop": "."
+  },
+  {
+   "text": "O primeiro sinal:",
+   "start": 3.76,
+   "end": 4.72,
+   "f0": 113,
+   "f1": 142,
+   "stop": ","
+  },
+  {
+   "text": "o professor de história nunca piscava.",
+   "start": 4.72,
+   "end": 6.8,
+   "f0": 142,
+   "f1": 204,
+   "stop": "."
+  },
+  {
+   "text": "E toda noite,",
+   "start": 6.8,
+   "end": 7.68,
+   "f0": 204,
+   "f1": 230,
+   "stop": ","
+  },
+  {
+   "text": "alguém gritava nos corredores.",
+   "start": 7.68,
+   "end": 9.36,
+   "f0": 230,
+   "f1": 281,
+   "stop": "."
+  },
+  {
+   "text": "Perguntei ao professor de matemática quanto é dividir por zero.",
+   "start": 9.36,
+   "end": 12.08,
+   "f0": 281,
+   "f1": 362,
+   "stop": "."
+  },
+  {
+   "text": "Ele travou,",
+   "start": 12.08,
+   "end": 12.88,
+   "f0": 362,
+   "f1": 386,
+   "stop": ","
+  },
+  {
+   "text": "soltou fumaça e disse:",
+   "start": 12.88,
+   "end": 14.56,
+   "f0": 386,
+   "f1": 437,
+   "stop": ","
+  },
+  {
+   "text": "cinco,",
+   "start": 14.56,
+   "end": 15.12,
+   "f0": 437,
+   "f1": 454,
+   "stop": ","
+  },
+  {
+   "text": "obrigado.",
+   "start": 15.12,
+   "end": 15.76,
+   "f0": 454,
+   "f1": 473,
+   "stop": "."
+  },
+  {
+   "text": "Um dia,",
+   "start": 15.76,
+   "end": 16.32,
+   "f0": 473,
+   "f1": 490,
+   "stop": ","
+  },
+  {
+   "text": "segui os gritos até um corredor que acabava numa parede.",
+   "start": 16.32,
+   "end": 19.04,
+   "f0": 490,
+   "f1": 571,
+   "stop": "."
+  },
+  {
+   "text": "Na parede,",
+   "start": 19.04,
+   "end": 19.76,
+   "f0": 571,
+   "f1": 593,
+   "stop": ","
+  },
+  {
+   "text": "uma porta fora da planta,",
+   "start": 19.76,
+   "end": 21.2,
+   "f0": 593,
+   "f1": 636,
+   "stop": ","
+  },
+  {
+   "text": "um depósito vazio.",
+   "start": 21.2,
+   "end": 22.48,
+   "f0": 636,
+   "f1": 674,
+   "stop": "."
+  },
+  {
+   "text": "Respirei aliviado,",
+   "start": 22.48,
+   "end": 23.59,
+   "f0": 674,
+   "f1": 708,
+   "stop": ","
+  },
+  {
+   "text": "até os gritos recomeçarem,",
+   "start": 23.59,
+   "end": 25.19,
+   "f0": 708,
+   "f1": 756,
+   "stop": ","
+  },
+  {
+   "text": "do chão.",
+   "start": 25.19,
+   "end": 25.75,
+   "f0": 756,
+   "f1": 772,
+   "stop": "."
+  },
+  {
+   "text": "Levantei uma tampa e vi os professores de verdade,",
+   "start": 25.75,
+   "end": 28.63,
+   "f0": 772,
+   "f1": 859,
+   "stop": ","
+  },
+  {
+   "text": "presos e vivos.",
+   "start": 28.63,
+   "end": 29.83,
+   "f0": 859,
+   "f1": 895,
+   "stop": "."
+  },
+  {
+   "text": "Um deles sussurrou:",
+   "start": 29.83,
+   "end": 31.11,
+   "f0": 895,
+   "f1": 933,
+   "stop": ","
+  },
+  {
+   "text": "corre,",
+   "start": 31.11,
+   "end": 31.59,
+   "f0": 933,
+   "f1": 948,
+   "stop": ","
+  },
+  {
+   "text": "ela sabe que você está aqui.",
+   "start": 31.59,
+   "end": 33.03,
+   "f0": 948,
+   "f1": 991,
+   "stop": "."
+  },
+  {
+   "text": "Corri até o disjuntor e o desliguei.",
+   "start": 33.03,
+   "end": 35.11,
+   "f0": 991,
+   "f1": 1053,
+   "stop": "."
+  },
+  {
+   "text": "Os robôs se apagaram,",
+   "start": 35.11,
+   "end": 36.31,
+   "f0": 1053,
+   "f1": 1089,
+   "stop": ","
+  },
+  {
+   "text": "um por um.",
+   "start": 36.31,
+   "end": 36.95,
+   "f0": 1089,
+   "f1": 1108,
+   "stop": "."
+  },
+  {
+   "text": "Só a diretora não.",
+   "start": 36.95,
+   "end": 38.15,
+   "f0": 1108,
+   "f1": 1144,
+   "stop": "."
+  },
+  {
+   "text": "Ela sorriu:",
+   "start": 38.15,
+   "end": 38.95,
+   "f0": 1144,
+   "f1": 1168,
+   "stop": ","
+  },
+  {
+   "text": "eu sabia que você conseguiria.",
+   "start": 38.95,
+   "end": 40.87,
+   "f0": 1168,
+   "f1": 1226,
+   "stop": "."
+  },
+  {
+   "text": "Olhei para o lado,",
+   "start": 40.87,
+   "end": 41.75,
+   "f0": 1226,
+   "f1": 1252,
+   "stop": ","
+  },
+  {
+   "text": "havia um espelho,",
+   "start": 41.75,
+   "end": 42.63,
+   "f0": 1252,
+   "f1": 1279,
+   "stop": ","
+  },
+  {
+   "text": "e percebi:",
+   "start": 42.63,
+   "end": 43.43,
+   "f0": 1279,
+   "f1": 1303,
+   "stop": ","
+  },
+  {
+   "text": "eu também não piscava.",
+   "start": 43.43,
+   "end": 44.79,
+   "f0": 1303,
+   "f1": 1344,
+   "stop": "."
+  },
+  {
+   "text": "Ideia de um seguidor:",
+   "start": 44.79,
+   "end": 45.83,
+   "f0": 1344,
+   "f1": 1375,
+   "stop": ","
+  },
+  {
+   "text": "a sua pode ser a próxima.",
+   "start": 45.83,
+   "end": 47.03,
+   "f0": 1375,
+   "f1": 1411,
+   "stop": "."
+  },
+  {
+   "text": "Qual história você quer ver?",
+   "start": 47.03,
+   "end": 48.18,
+   "f0": 1411,
+   "f1": 1445,
+   "stop": "."
+  },
+  {
+   "text": "Conta nos comentários.",
+   "start": 48.18,
+   "end": 49.368,
+   "f0": 1445,
+   "f1": 1481,
+   "stop": "."
+  }
+ ],
+ "duration": 49.368,
+ "frames": 1481,
+ "method": "asr",
+ "silences": [
+  [
+   0.98,
+   1.22
+  ],
+  [
+   2.48,
+   2.78
+  ],
+  [
+   3.54,
+   3.84
+  ],
+  [
+   4.5,
+   4.79
+  ],
+  [
+   6.59,
+   6.88
+  ],
+  [
+   6.92,
+   7.04
+  ],
+  [
+   7.6,
+   7.9
+  ],
+  [
+   9.23,
+   9.53
+  ],
+  [
+   11.87,
+   12.17
+  ],
+  [
+   12.69,
+   12.97
+  ],
+  [
+   13.75,
+   14.0
+  ],
+  [
+   14.33,
+   14.62
+  ],
+  [
+   14.96,
+   15.19
+  ],
+  [
+   15.56,
+   15.83
+  ],
+  [
+   16.24,
+   16.54
+  ],
+  [
+   18.82,
+   19.12
+  ],
+  [
+   19.57,
+   19.87
+  ],
+  [
+   21.03,
+   21.32
+  ],
+  [
+   22.28,
+   22.55
+  ],
+  [
+   23.39,
+   23.69
+  ],
+  [
+   24.94,
+   25.22
+  ],
+  [
+   25.62,
+   25.89
+  ],
+  [
+   26.67,
+   26.96
+  ],
+  [
+   28.34,
+   28.64
+  ],
+  [
+   29.05,
+   29.25
+  ],
+  [
+   29.72,
+   30.02
+  ],
+  [
+   30.77,
+   31.07
+  ],
+  [
+   31.34,
+   31.64
+  ],
+  [
+   32.9,
+   33.19
+  ],
+  [
+   34.19,
+   34.48
+  ],
+  [
+   34.99,
+   35.29
+  ],
+  [
+   36.08,
+   36.36
+  ],
+  [
+   36.78,
+   37.07
+  ],
+  [
+   37.98,
+   38.25
+  ],
+  [
+   38.68,
+   38.97
+  ],
+  [
+   40.68,
+   40.97
+  ],
+  [
+   41.54,
+   41.83
+  ],
+  [
+   42.44,
+   42.72
+  ],
+  [
+   43.13,
+   43.42
+  ],
+  [
+   44.53,
+   44.83
+  ],
+  [
+   45.67,
+   45.97
+  ],
+  [
+   46.89,
+   47.18
+  ],
+  [
+   48.0,
+   48.29
+  ]
+ ]
+}

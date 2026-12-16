@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 1.08,
+ "cauda": 0.25,
+ "pausa_max": 0.3,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts de mistério, voz grave e controlada, ritmo firme, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início. Tom de quem conta um segredo de escola. Voz baixa e próxima do microfone em 'E toda noite, alguém gritava nos corredores', em 'Levantei uma tampa e vi os professores de verdade, presos e vivos' e em 'Só a diretora não'. Em 'corre, ela sabe que você está aqui', quase um sussurro, como o personagem. Tom seco e sério em 'Ele travou, soltou fumaça e disse: cinco, obrigado'. Em 'eu também não piscava', baixe a voz quase a um sussurro, devagar, como quem acabou de entender. Volte à voz firme e próxima no crédito ao seguidor e na pergunta final."
+}

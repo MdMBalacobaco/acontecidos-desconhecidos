@@ -1,5 +1,5 @@
-Em mil novecentos e vinte e oito, Henry Ford construiu uma cidade americana na Amazônia. {surpresa}
-Ela proibia até bebida alcoólica. {dado}
+Henry Ford construiu uma cidade americana no meio da Amazônia. {surpresa}
+Foi em mil novecentos e vinte e oito, e a cidade proibia até bebida alcoólica. {dado}
 Só que ninguém tinha pensado nas árvores. {rehook, virada}
 Plantaram as seringueiras todas coladas, e elas perderam a defesa natural contra as pragas. {dado}
 A produção nunca engrenou. {virada}

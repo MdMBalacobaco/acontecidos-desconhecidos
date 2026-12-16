@@ -1,0 +1,253 @@
+{
+ "phrases": [
+  {
+   "text": "Esse engenheiro japonês sobreviveu à bomba de Hiroshima.",
+   "start": 0.16,
+   "end": 3.92,
+   "f0": 5,
+   "f1": 118,
+   "stop": "."
+  },
+  {
+   "text": "Três dias depois,",
+   "start": 3.92,
+   "end": 5.2,
+   "f0": 118,
+   "f1": 156,
+   "stop": ","
+  },
+  {
+   "text": "voltou pra casa…",
+   "start": 5.2,
+   "end": 6.48,
+   "f0": 156,
+   "f1": 194,
+   "stop": "."
+  },
+  {
+   "text": "em Nagasaki.",
+   "start": 6.48,
+   "end": 7.68,
+   "f0": 194,
+   "f1": 230,
+   "stop": "."
+  },
+  {
+   "text": "A pior parte não foi a bomba.",
+   "start": 7.68,
+   "end": 9.6,
+   "f0": 230,
+   "f1": 288,
+   "stop": "."
+  },
+  {
+   "text": "Foi o que veio depois.",
+   "start": 9.6,
+   "end": 11.04,
+   "f0": 288,
+   "f1": 331,
+   "stop": "."
+  },
+  {
+   "text": "Tsutomu Yamaguchi estava lá a trabalho quando a primeira bomba caiu.",
+   "start": 11.04,
+   "end": 14.96,
+   "f0": 331,
+   "f1": 449,
+   "stop": "."
+  },
+  {
+   "text": "Queimado,",
+   "start": 14.96,
+   "end": 15.68,
+   "f0": 449,
+   "f1": 470,
+   "stop": ","
+  },
+  {
+   "text": "com os tímpanos rompidos,",
+   "start": 15.68,
+   "end": 17.36,
+   "f0": 470,
+   "f1": 521,
+   "stop": ","
+  },
+  {
+   "text": "passou a noite num abrigo.",
+   "start": 17.36,
+   "end": 18.96,
+   "f0": 521,
+   "f1": 569,
+   "stop": "."
+  },
+  {
+   "text": "Ele contava ao chefe o que tinha visto quando a segunda bomba caiu.",
+   "start": 18.96,
+   "end": 22.71,
+   "f0": 569,
+   "f1": 681,
+   "stop": "."
+  },
+  {
+   "text": "Em mil novecentos e cinquenta e sete,",
+   "start": 22.87,
+   "end": 24.23,
+   "f0": 686,
+   "f1": 727,
+   "stop": ","
+  },
+  {
+   "text": "reconheceram que ele sobreviveu a Nagasaki.",
+   "start": 24.55,
+   "end": 27.03,
+   "f0": 736,
+   "f1": 811,
+   "stop": "."
+  },
+  {
+   "text": "De Hiroshima,",
+   "start": 27.03,
+   "end": 28.23,
+   "f0": 811,
+   "f1": 847,
+   "stop": ","
+  },
+  {
+   "text": "só em dois mil e nove.",
+   "start": 28.23,
+   "end": 29.655,
+   "f0": 847,
+   "f1": 890,
+   "stop": "."
+  },
+  {
+   "text": "Sessenta e quatro anos depois.",
+   "start": 29.655,
+   "end": 31.83,
+   "f0": 890,
+   "f1": 955,
+   "stop": "."
+  },
+  {
+   "text": "Morreu em dois mil e dez,",
+   "start": 31.83,
+   "end": 33.19,
+   "f0": 955,
+   "f1": 996,
+   "stop": ","
+  },
+  {
+   "text": "aos noventa e três,",
+   "start": 33.19,
+   "end": 34.55,
+   "f0": 996,
+   "f1": 1036,
+   "stop": ","
+  },
+  {
+   "text": "pedindo o fim das armas nucleares.",
+   "start": 34.55,
+   "end": 36.79,
+   "f0": 1036,
+   "f1": 1104,
+   "stop": "."
+  },
+  {
+   "text": "Você já ouviu falar do Tsutomu Yamaguchi?",
+   "start": 36.79,
+   "end": 39.35,
+   "f0": 1104,
+   "f1": 1180,
+   "stop": "."
+  },
+  {
+   "text": "Conta nos comentários.",
+   "start": 39.35,
+   "end": 40.652,
+   "f0": 1180,
+   "f1": 1220,
+   "stop": "."
+  }
+ ],
+ "duration": 40.652,
+ "frames": 1220,
+ "method": "asr",
+ "silences": [
+  [
+   3.41,
+   4.0
+  ],
+  [
+   5.06,
+   5.27
+  ],
+  [
+   6.07,
+   6.67
+  ],
+  [
+   7.28,
+   7.88
+  ],
+  [
+   9.21,
+   9.8
+  ],
+  [
+   10.77,
+   11.35
+  ],
+  [
+   13.27,
+   13.53
+  ],
+  [
+   14.48,
+   15.08
+  ],
+  [
+   15.64,
+   15.92
+  ],
+  [
+   17.16,
+   17.49
+  ],
+  [
+   18.55,
+   19.15
+  ],
+  [
+   22.37,
+   22.97
+  ],
+  [
+   26.63,
+   27.2
+  ],
+  [
+   27.9,
+   28.25
+  ],
+  [
+   29.28,
+   29.87
+  ],
+  [
+   31.43,
+   32.03
+  ],
+  [
+   34.22,
+   34.68
+  ],
+  [
+   36.4,
+   36.99
+  ],
+  [
+   38.93,
+   39.52
+  ]
+ ]
+}

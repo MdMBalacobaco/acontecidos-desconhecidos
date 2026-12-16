@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 0.94,
+ "cauda": 0.25,
+ "pausa_max": 0.3,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts de história real, ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início. Tom de quem conta um caso irônico e verdadeiro para um amigo. Espanto em 'uma cidade americana no meio da Amazônia'. Ironia leve em 'proibia até bebida alcoólica'. Virada em 'Só que ninguém tinha pensado nas árvores'. Ironia seca em 'e nada adiantou' e em 'nenhuma gota daquela borracha virou pneu de um carro da Ford'. Pergunta final rápida e direta."
+}

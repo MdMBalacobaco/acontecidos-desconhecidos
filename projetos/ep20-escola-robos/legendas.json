@@ -1,0 +1,16 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "assinatura": {"linhas": [["ACONTECIDOS","branco"],["DESCONHECIDOS","amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2},
+ "trocas": {"cinco": "5"},
+ "destaques": ["robôs#0", "piscava#0", "gritava", "zero", "5", "parede", "porta", "chão", "vivos", "corre", "desliguei", "diretora", "espelho", "piscava#1", "seguidor", "comentários"],
+ "juntar": ["nessa escola", "os professores", "eram robôs", "ninguém sabia", "o primeiro", "de história", "nunca piscava", "toda noite", "nos corredores", "de matemática", "por zero", "soltou fumaça", "5, obrigado", "um dia", "os gritos", "um corredor", "numa parede", "na parede", "uma porta", "da planta", "um depósito", "respirei aliviado", "do chão", "uma tampa", "de verdade", "e vivos", "um deles", "ela sabe", "está aqui", "o disjuntor", "o desliguei", "os robôs", "se apagaram", "a diretora", "eu sabia", "o lado", "um espelho", "também não", "não piscava", "de um", "um seguidor", "a sua", "a próxima", "qual história", "você quer", "nos comentários"],
+ "selos": [
+  {"texto": "PROFESSORES", "cor": "branco", "palavra": "professores", "antes": 0.0, "ate": "ninguém", "y": 150, "tam": 110},
+  {"texto": "ROBÔS", "cor": "amarelo", "palavra": "robôs", "antes": 0.03, "ate": "primeiro", "y": 300, "tam": 160},
+  {"texto": "IDEIA DE UM SEGUIDOR · FICÇÃO", "cor": "branco", "palavra": "ideia", "antes": 0.0, "dur": 1.6, "y": 300, "tam": 60}
+ ]
+}
