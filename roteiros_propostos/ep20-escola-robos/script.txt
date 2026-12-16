@@ -1,10 +1,11 @@
 Nessa escola, os professores eram robôs… e ninguém sabia. {surpresa}
-Eu sempre estranhei os gritos nos corredores, de noite. {dado}
-Uma noite, segui o barulho e achei uma porta que não existia na planta. {rehook}
-Lá embaixo, os professores de verdade, presos em cadeiras, pedindo socorro. {revelação}
+Toda noite, eu ouvia gritos nos corredores. {dado}
+Uma noite, segui o som e achei uma porta que não existia na planta. {rehook}
+Lá embaixo, os professores de verdade. Presos. Ainda vivos. {revelação}
 Quem dava aula era cópia, havia dois anos. {virada}
-Pra provar, perguntei ao robô de matemática quanto é dividir por zero. {escalada}
+Perguntei ao robô de matemática quanto é dividir por zero. {escalada}
 Ele travou, soltou fumaça e respondeu: cinco, obrigado. {piada}
-No outro dia, a escola viu os robôs desligarem e os professores voltarem. {virada}
-E a diretora? Foi a primeira trocada. Ninguém achou o original. {revelação}
-Ideia de um seguidor. Deixe sua ideia nos comentários: ela pode ser o próximo vídeo! {callback}
+No dia seguinte, a escola viu os robôs se desligarem, um por um. {virada}
+Só a diretora não. Foi a primeira trocada, e ninguém achou a verdadeira. {revelação}
+Ideia de um seguidor: a sua pode ser a próxima. {callback}
+Que escola você inventaria? Conta nos comentários.
