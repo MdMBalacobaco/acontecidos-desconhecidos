@@ -226,11 +226,12 @@ def lint(rows, total, a):
             add("R6b fecho", "WARN", "a frase antes da CTA não é virada/piada: o vídeo termina em explicação")
         elif before is not None:
             add("R6b fecho", "PASS", "a CTA vem depois de uma virada/piada")
-    # R8 orçamento de palavras (único indicador medido que se associou à retenção em 10 s: rho -0,55, n=16)
+    # R8 densidade: palavras por segundo da duração-alvo (único indicador medido que se associou à retenção em 10 s: rho -0,55, n=16)
     nw = sum(r["words"] for r in rows)
-    if nw > 125: add("R8 densidade", "WARN", f"{nw} palavras (>125): narração densa. Nos 16 Shorts medidos, mais palavras = menos público aos 10 s")
-    elif nw > 110: add("R8 densidade", "WARN", f"{nw} palavras (>110): perto do limite")
-    else: add("R8 densidade", "PASS", f"{nw} palavras (<=110)")
+    budget = 2.8 * a.dur_alvo
+    if nw > 1.15 * budget: add("R8 densidade", "WARN", f"{nw} palavras para ~{a.dur_alvo:.0f} s ({nw/a.dur_alvo:.2f}/s; limite {budget:.0f}): narração densa")
+    elif nw > budget: add("R8 densidade", "WARN", f"{nw} palavras para ~{a.dur_alvo:.0f} s ({nw/a.dur_alvo:.2f}/s): pouco acima do limite de {budget:.0f}")
+    else: add("R8 densidade", "PASS", f"{nw} palavras para ~{a.dur_alvo:.0f} s ({nw/a.dur_alvo:.2f}/s, limite {budget:.0f})")
     # R7 duração
     if total < a.min or total > a.max: add("R7 duração", "WARN", f"~{total:.0f} s estimados (alvo {a.min}-{a.max} s)")
     else: add("R7 duração", "PASS", f"~{total:.0f} s estimados")
@@ -242,6 +243,7 @@ def main():
     ap.add_argument("roteiro")
     ap.add_argument("--canal", choices=list(PRESET), help="define wps medido no canal")
     ap.add_argument("--wps", type=float, default=None, help="palavras por segundo da voz (sobrepõe --canal)")
+    ap.add_argument("--dur-alvo", dest="dur_alvo", type=float, default=40, help="duração-alvo em s; define o orçamento de palavras (2,8 palavras/s)")
     ap.add_argument("--min", type=float, default=34)
     ap.add_argument("--max", type=float, default=48)
     ap.add_argument("--json", action="store_true")

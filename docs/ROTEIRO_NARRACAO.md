@@ -18,7 +18,7 @@ Foram lidas 17 curvas de retenção do YouTube Studio dos 4 canais (4 do Escolha
 3. **Mapa de recompensas.** Toda unidade de narração declara o tipo de recompensa que entrega: `piada`, `virada`, `dado`, `pergunta`, `escalada`, `callback`, `revelação` ou `surpresa`. Intervalo máximo sem recompensa: 7 s (aviso) e 9,5 s (bloqueia).
 4. **No máximo 2 frases seguidas só explicando.** Toda explicação termina em recompensa. Se a explicação é necessária, quebre em duas falas com uma pergunta ou número no meio.
 5. **Humor na última palavra.** Preparação na frase anterior, desfecho no fim da fala (nunca a piada no meio, nem explicada depois). Mecanismos válidos: surpresa, incongruência, exagero, quebra de expectativa, callback. A fala precisa ser engraçada **sem** a imagem; a imagem só amplia.
-6. **Orçamento de palavras** (até 125) para 36–44 s. Medido: acontecidos fala a ~3.4 palavras/s no canal.
+6. **Orçamento de palavras** (até 125) para 36–44 s. Medido: acontecidos fala a ~3.4 palavras/s no canal. Em vídeos mais longos, o orçamento escala com a duração-alvo (≈2,8 palavras por segundo); rode o lint com `--dur-alvo` e `--min/--max` da duração pretendida. A densidade (palavras por segundo) é o que mais pesou nos dados, não o tamanho do vídeo.
 7. **Uma CTA só**, em pergunta ligada ao conteúdo, depois de uma virada/piada. Nada de "marca um amigo" genérico como fecho.
 8. **Quebra de ritmo.** Alterne frases longas (15+ palavras) com curtas (≤7). Frases todas do mesmo tamanho soam leitura.
 
