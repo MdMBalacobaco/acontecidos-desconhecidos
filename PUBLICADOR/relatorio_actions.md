@@ -1,15 +1,13 @@
 # Publicador Acontecidos Desconhecidos
 
-2026-12-17 16:37 (Brasília) · evento: schedule · execução: 50140173995
+2026-12-17 16:57 (Brasília) · evento: schedule · execução: 50144149611
 
 ```
 acontecidos/instagram: segredo AD_IG_TOKEN não existe; usando AD_IG_ACCESS_TOKEN
 Publicador · hoje 2026-12-17 (Brasília) · 20 item(ns) na fila
-acontecidos/youtube: publicando 2026-12-17_acontecidos_ep20-escola-robos.json…
-::add-mask::***
 acontecidos/instagram: publicando 2026-12-02_acontecidos_ep04-guerra-emus.json…
 
 Resumo:
-  acontecidos/youtube: OK 2026-12-17_acontecidos_ep20-escola-robos.json -> https://youtube.com/shorts/k7ySnK_fSjU
-  acontecidos/instagram: ERRO em 2026-12-02_acontecidos_ep04-guerra-emus.json: GET https://graph.facebook.com/v24.0/me -> HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (instagram_business_account)","type":"OAuthException","code":100,"fbtrace_id":"AfwMbcK6Hvh9NYn4hhm0w8x"}}
+  acontecidos/youtube: já publicou hoje (limite de 1 por dia)
+  acontecidos/instagram: ERRO em 2026-12-02_acontecidos_ep04-guerra-emus.json: GET https://graph.facebook.com/v24.0/me -> HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (instagram_business_account)","type":"OAuthException","code":100,"fbtrace_id":"Ao0LG5RgUkjQ99JkR9m4_MP"}}
 ```
