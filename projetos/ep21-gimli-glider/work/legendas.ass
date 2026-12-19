@@ -119,7 +119,7 @@ Dialogue: 1,0:00:38.69,0:00:40.87,Cap,,0,0,0,,{\an5\pos(540,373)\fs70\1c&H004AD8
 Dialogue: 2,0:00:00.99,0:00:04.94,Cap,,0,0,0,,{\an5\pos(540,290)\fs120\frz0\1c&H00FFFFFF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}SEM
 Dialogue: 2,0:00:01.23,0:00:04.94,Cap,,0,0,0,,{\an5\pos(540,420)\fs120\frz0\1c&H003A37C9&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}COMBUSTÍVEL
 Dialogue: 2,0:00:05.01,0:00:06.71,Cap,,0,0,0,,{\an5\pos(540,330)\fs220\frz0\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}61
-Dialogue: 2,0:00:08.69,0:00:09.89,Cap,,0,0,0,,{\an5\pos(540,330)\fs110\frz0\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}1 kg ≠ 1 lb
+Dialogue: 2,0:00:08.69,0:00:09.89,Cap,,0,0,0,,{\an5\pos(540,330)\fs110\frz0\1c&H004AD8FF&\fscx135\fscy135\t(0,140,\fscx100\fscy100)}1 lb = 0,45 kg
 Dialogue: 3,0:00:00.00,0:00:00.07,Cap,,0,0,0,,{\an7\pos(290,140)\bord5\shad0\3c&H000000&\1c&H1f1b1b&\1a&H40&\p1}m 0 0 l 500 0 500 44 0 44{\p0}
 Dialogue: 4,0:00:00.00,0:00:00.07,Cap,,0,0,0,,{\an7\pos(290,140)\bord0\shad0\3c&H000000&\1c&H247cf5&\1a&H00&\p1}m 0 0 l 140 0 140 44 0 44{\p0}
 Dialogue: 3,0:00:00.07,0:00:00.13,Cap,,0,0,0,,{\an7\pos(290,140)\bord5\shad0\3c&H000000&\1c&H1f1b1b&\1a&H40&\p1}m 0 0 l 500 0 500 44 0 44{\p0}
