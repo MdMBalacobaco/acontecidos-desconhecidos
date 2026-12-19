@@ -181,13 +181,14 @@ const inkMat = new THREE.ShaderMaterial({
     }`,
 });
 const dofMat = new THREE.ShaderMaterial({
-  uniforms: { tI: { value: rtInk.texture }, tND: { value: rtND.texture }, res: { value: new THREE.Vector2(W, H) }, focus: { value: 5 }, cInf: { value: 0 } },
+  uniforms: { tI: { value: rtInk.texture }, tND: { value: rtND.texture }, res: { value: new THREE.Vector2(W, H) }, focus: { value: 5 }, cInf: { value: 0 }, lin: { value: 0 } },
   vertexShader: VQ,
-  fragmentShader: `uniform sampler2D tI, tND; uniform vec2 res; uniform float focus, cInf; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tI, tND; uniform vec2 res; uniform float focus, cInf, lin; varying vec2 vUv;
+    vec4 outC(vec3 c){ return lin > 0.5 ? vec4(c, 1.) : linearToOutputTexel(vec4(c, 1.)); }
     float coc(float z){ return cInf * abs(1. - focus / max(z, 0.05)); }
     void main(){
       vec3 c0 = texture2D(tI, vUv).rgb;
-      if (cInf < 0.3) { gl_FragColor = linearToOutputTexel(vec4(c0, 1.)); return; }
+      if (cInf < 0.3) { gl_FragColor = outC(c0); return; }
       float z0 = texture2D(tND, vUv).a, r0 = min(coc(z0), cInf * 1.6);
       vec3 acc = c0; float wsum = 1.;
       float R = cInf * 1.6;
@@ -200,7 +201,7 @@ const dofMat = new THREE.ShaderMaterial({
         if (zs > z0 + 0.3) w *= smoothstep(rr - 1.5, rr + 0.5, r0);  // background can't bleed onto a sharp foreground
         acc += texture2D(tI, uv).rgb * w; wsum += w;
       }
-      gl_FragColor = linearToOutputTexel(vec4(acc / wsum, 1.));
+      gl_FragColor = outC(acc / wsum);
     }`,
 });
 
@@ -218,7 +219,7 @@ const swapForNd = () => {
   return () => { for (const [o, m, v] of saved) { o.material = m; o.visible = v; } };
 };
 
-export const renderFrameCore = () => {
+export const renderFrameCore = (target = null, linear = false) => {
   const s = SCALE;
   sky.position.copy(camera.position);
   renderer.setRenderTarget(rtColor); renderer.render(scene, camera);
@@ -231,6 +232,26 @@ export const renderFrameCore = () => {
   u.ink.value.copy(post.ink); u.rN.value = post.inkNear * 0.5 * s; u.rF.value = post.inkFar * 0.5 * s; u.sat.value = post.sat; u.gain.value = post.gain;
   u.lift.value.copy(post.lift); u.vig.value = post.vignette; u.flash.value = post.flash; u.fogC.value.copy(post.fogCol); u.expo.value = post.exposure; u.warm.value = post.warm;
   quad.material = inkMat; renderer.setRenderTarget(rtInk); renderer.render(quadScene, quadCam);
-  dofMat.uniforms.focus.value = post.focus; dofMat.uniforms.cInf.value = post.cInf * s;
-  quad.material = dofMat; renderer.setRenderTarget(null); renderer.render(quadScene, quadCam);
+  dofMat.uniforms.focus.value = post.focus; dofMat.uniforms.cInf.value = post.cInf * s; dofMat.uniforms.lin.value = linear ? 1 : 0;
+  quad.material = dofMat; renderer.setRenderTarget(target); renderer.render(quadScene, quadCam);
+};
+
+// ---------- motion blur por subquadros (opt-in) ----------
+// renderMotionBlur(draw, n): chama draw(k) n vezes (cada uma posiciona a cena num instante do obturador),
+// renderiza cada subquadro em linear e tira a média; a conversão para sRGB acontece uma vez, no fim.
+let rtSub = null, rtAcc = null;
+const accMat = new THREE.ShaderMaterial({ uniforms: { t: { value: null }, w: { value: 1 } }, vertexShader: VQ,
+  fragmentShader: `uniform sampler2D t; uniform float w; varying vec2 vUv; void main(){ gl_FragColor = vec4(texture2D(t, vUv).rgb * w, 1.); }`,
+  blending: THREE.CustomBlending, blendEquation: THREE.AddEquation, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, depthTest: false, depthWrite: false, transparent: true });
+const outMat = new THREE.ShaderMaterial({ uniforms: { t: { value: null } }, vertexShader: VQ,
+  fragmentShader: `uniform sampler2D t; varying vec2 vUv; void main(){ gl_FragColor = linearToOutputTexel(vec4(texture2D(t, vUv).rgb, 1.)); }` });
+export const renderMotionBlur = (draw, n) => {
+  if (!rtSub) { rtSub = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType }); rtAcc = new THREE.WebGLRenderTarget(W, H, { type: THREE.FloatType }); }
+  renderer.setRenderTarget(rtAcc); renderer.setClearColor(0x000000, 1); renderer.clear();
+  for (let k = 0; k < n; k++) {
+    draw(k); renderFrameCore(rtSub, true);
+    accMat.uniforms.t.value = rtSub.texture; accMat.uniforms.w.value = 1 / n;
+    quad.material = accMat; renderer.setRenderTarget(rtAcc); renderer.autoClear = false; renderer.render(quadScene, quadCam); renderer.autoClear = true;
+  }
+  outMat.uniforms.t.value = rtAcc.texture; quad.material = outMat; renderer.setRenderTarget(null); renderer.render(quadScene, quadCam);
 };
