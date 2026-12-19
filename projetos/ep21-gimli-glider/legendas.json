@@ -1,0 +1,18 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "hud_ass": "work/hud.ass",
+ "assinatura": {"linhas": [["ACONTECIDOS","branco"],["DESCONHECIDOS","amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2},
+ "trocas": {"doze mil metros": "12 mil metros", "sessenta e uma": "61", "dezessete minutos": "17 minutos"},
+ "destaques": ["uma conta", "61", "libra", "quebrado", "metade", "pararam", "planador", "17 minutos", "circuito", "travou", "ninguém morreu", "sem motor", "erro de conta"],
+ "juntar": ["um avião", "sem combustível", "12 mil metros", "uma conta", "61 pessoas", "a bordo", "a conta", "por libra", "o medidor", "estava quebrado", "o tanque", "da metade", "do necessário", "os dois", "dois motores", "o manual", "de emergência", "não previa", "só que", "o piloto", "voava planador", "17 minutos", "de planeio", "a pista", "um circuito", "de carros", "de bicicleta", "o trem", "de pouso", "da frente", "não travou", "a frear", "ninguém morreu", "o avião", "na corrida", "sem motor", "erro de conta", "nos comentários"],
+ "selos": [
+  {"texto": "SEM", "cor": "branco", "palavra": "sem", "antes": 0.05, "ate": "sessenta", "y": 290, "tam": 120},
+  {"texto": "COMBUSTÍVEL", "cor": "vermelho", "palavra": "combustível", "antes": 0.05, "ate": "sessenta", "y": 420, "tam": 120},
+  {"texto": "61", "cor": "amarelo", "palavra": "sessenta", "antes": 0.03, "dur": 1.7, "y": 330, "tam": 220},
+  {"texto": "1 lb = 0,45 kg", "cor": "amarelo", "palavra": "libra", "antes": 0.03, "dur": 1.2, "y": 330, "tam": 110}
+ ]
+}

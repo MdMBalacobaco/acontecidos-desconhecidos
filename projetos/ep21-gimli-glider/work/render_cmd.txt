@@ -1,0 +1,1 @@
+node ../../kit/tools/render.mjs frames 0-1204 --workers 4

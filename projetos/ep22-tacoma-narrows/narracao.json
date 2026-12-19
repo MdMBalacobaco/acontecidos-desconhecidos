@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 0.92,
+ "cauda": 0.25,
+ "pausa_max": 0.5,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts de história real, ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início. Tom de quem conta um caso real e irônico para um amigo. Espanto em 'durou cento e vinte e nove dias'. Leveza em 'Gertie Galopante'. Tensão crescente em 'torceu' e 'Um lado descia, o outro subia'. Tom sério e humano, sem ironia, em 'Um motorista tentou salvar o cachorro' até 'foi a única morte'. Ironia seca em 'o corretor tinha embolsado o dinheiro' e tom maroto, com pausinha antes, em 'Esse seguro, zero'. Pergunta final rápida e direta."
+}

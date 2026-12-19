@@ -6,7 +6,7 @@ Uso: python3 tools/legendas.py work/words.json legendas.json work/legendas.ass
 legendas.json do episódio: {"destaques": ["sangue quente", ...], "trocas": {"mil quinhentos e dezoito": "1518"},
                             "fonte": "Luckiest Guy", "tamanho": 92, "altura": 1400}
 """
-import sys, json, re, unicodedata
+import sys, json, re, unicodedata, os
 
 words_p, cfg_p, out_p = sys.argv[1:4]
 W = json.load(open(words_p)); cfg = json.load(open(cfg_p)) if cfg_p != '-' else {}
@@ -121,6 +121,11 @@ for sl in cfg.get('selos', []):
     sz = sl.get('tam', 80); rot = sl.get('rot', 0)
     ev.append(f'Dialogue: 2,{ts(a)},{ts(b)},Cap,,0,0,0,,{{\\an5\\pos({sl.get("x", 540)},{sl.get("y", 300)})\\fs{sz}\\frz{rot}\\1c{CORES.get(sl.get("cor"), WHITE)}'
               f'\\fscx135\\fscy135\\t(0,140,\\fscx100\\fscy100)}}{sl["texto"]}')
+# HUD opcional do episódio (placar, contadores, barras): arquivo de eventos ASS gerado pelo hud.py do projeto.
+# Episódios sem "hud_ass" no legendas.json não mudam.
+if cfg.get('hud_ass'):
+    hp = os.path.join(os.path.dirname(os.path.abspath(cfg_p)), cfg['hud_ass'])
+    ev += [l.rstrip('\n') for l in open(hp, encoding='utf-8') if l.startswith('Dialogue:')]
 open(out_p, 'w').write(head + '\n'.join(ev) + '\n')
 print(f'{out_p}: {len(chunks)} blocos, {len(ev)} eventos, {sum(1 for t in toks if t.get("key"))} palavras em destaque')
 for ch in chunks: print(f"  {ch[0]['s']:6.2f}s  " + ' '.join(('*' + w['vis'] + '*') if w.get('key') else w['vis'] for w in ch))

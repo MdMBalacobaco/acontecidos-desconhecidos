@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 0.9,
+ "cauda": 0.25,
+ "pausa_max": 0.55,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts de história real, ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início. Tom de quem conta um caso real e tenso para um amigo, com ironia leve. Espanto contido em 'sem combustível a doze mil metros'. Tensão crescente em 'Os dois motores pararam' e 'o manual de emergência não previa isso'. Virada esperta em 'Só que o piloto também voava planador'. Alívio em 'Ninguém morreu', e tom maroto, com pausinha antes, em 'sem motor'. Pergunta final rápida e direta."
+}

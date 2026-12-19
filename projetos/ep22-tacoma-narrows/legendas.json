@@ -1,0 +1,20 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "hud_ass": "work/hud.ass",
+ "assinatura": {"linhas": [["ACONTECIDOS","branco"],["DESCONHECIDOS","amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2},
+ "trocas": {"cento e vinte e nove dias": "129 dias", "sessenta quilômetros por hora": "60 km/h", "doze metros": "12 metros", "dois quilômetros": "2 quilômetros", "quatrocentos metros": "400 metros"},
+ "destaques": ["gertie galopante", "60 km/h", "estreita", "torceu", "subia", "jogado", "400 metros", "embolsado", "129 dias", "zero", "balança"],
+ "juntar": ["uma ponte", "ponte nova", "129 dias", "os operários", "a chamavam", "gertie galopante", "um vento", "de uns", "60 km/h", "12 metros", "de largura", "2 quilômetros", "de comprimento", "o vento", "não balançou", "a pista", "numa bandeira", "um lado", "o outro", "um motorista", "o cachorro", "foi jogado", "no chão", "400 metros", "a margem", "a única", "única morte", "o corretor", "tinha embolsado", "o dinheiro", "dos seguros", "a ponte", "esse seguro", "uma ponte", "que balança", "nos comentários"],
+ "selos": [
+  {"texto": "129 DIAS", "cor": "amarelo", "palavra": "durou", "antes": 0.05, "ate": "os", "y": 330, "tam": 150},
+  {"texto": "RASGA EM 3", "cor": "vermelho", "palavra": "um#1", "antes": 0.03, "ate": "descia", "y": 330, "tam": 100},
+  {"texto": "RASGA EM 2", "cor": "vermelho", "palavra": "descia", "antes": 0.03, "ate": "outro", "y": 330, "tam": 100},
+  {"texto": "RASGA EM 1", "cor": "vermelho", "palavra": "outro", "antes": 0.03, "dur": 0.8, "y": 330, "tam": 100},
+  {"texto": "129 DIAS", "cor": "amarelo", "palavra": "durou#1", "antes": 0.05, "ate": "esse", "y": 330, "tam": 150},
+  {"texto": "ZERO", "cor": "vermelho", "palavra": "zero", "antes": 0.03, "ate": "você", "y": 330, "tam": 230}
+ ]
+}

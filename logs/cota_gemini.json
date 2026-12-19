@@ -1,8 +1,4 @@
 {
- "2026-11-27": {
-  "tts:gemini-3.8-flash-tts": 2,
-  "transcricao:gemini-3.5-transcribe": 1
- },
  "2026-11-28": {
   "tts:gemini-3.8-flash-tts": 2
  },
@@ -34,6 +30,10 @@
  },
  "2026-12-15": {
   "tts:gemini-3.8-flash-tts": 3,
+  "transcricao:gemini-3.5-transcribe": 1
+ },
+ "2026-12-18": {
+  "tts:gemini-3.8-flash-tts": 2,
   "transcricao:gemini-3.5-transcribe": 1
  }
 }

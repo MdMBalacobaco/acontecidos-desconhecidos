@@ -1,0 +1,281 @@
+{
+ "phrases": [
+  {
+   "text": "Uma ponte nova durou cento e vinte e nove dias.",
+   "start": 0.16,
+   "end": 3.04,
+   "f0": 5,
+   "f1": 91,
+   "stop": "."
+  },
+  {
+   "text": "Os operários a chamavam de Gertie Galopante.",
+   "start": 3.04,
+   "end": 6.08,
+   "f0": 91,
+   "f1": 182,
+   "stop": "."
+  },
+  {
+   "text": "Caiu com um vento de uns sessenta quilômetros por hora.",
+   "start": 6.08,
+   "end": 9.12,
+   "f0": 182,
+   "f1": 274,
+   "stop": "."
+  },
+  {
+   "text": "Estreita:",
+   "start": 9.12,
+   "end": 10.0,
+   "f0": 274,
+   "f1": 300,
+   "stop": ","
+  },
+  {
+   "text": "doze metros de largura,",
+   "start": 10.0,
+   "end": 11.52,
+   "f0": 300,
+   "f1": 346,
+   "stop": ","
+  },
+  {
+   "text": "quase dois quilômetros de comprimento.",
+   "start": 11.52,
+   "end": 13.68,
+   "f0": 346,
+   "f1": 410,
+   "stop": "."
+  },
+  {
+   "text": "O vento não balançou a pista:",
+   "start": 13.68,
+   "end": 15.68,
+   "f0": 410,
+   "f1": 470,
+   "stop": ","
+  },
+  {
+   "text": "torceu,",
+   "start": 15.68,
+   "end": 16.64,
+   "f0": 470,
+   "f1": 499,
+   "stop": ","
+  },
+  {
+   "text": "como numa bandeira.",
+   "start": 16.64,
+   "end": 18.0,
+   "f0": 499,
+   "f1": 540,
+   "stop": "."
+  },
+  {
+   "text": "Um lado descia,",
+   "start": 18.0,
+   "end": 19.12,
+   "f0": 540,
+   "f1": 574,
+   "stop": ","
+  },
+  {
+   "text": "o outro subia.",
+   "start": 19.12,
+   "end": 20.08,
+   "f0": 574,
+   "f1": 602,
+   "stop": "."
+  },
+  {
+   "text": "Um motorista tentou salvar o cachorro e foi jogado no chão.",
+   "start": 20.08,
+   "end": 23.2,
+   "f0": 602,
+   "f1": 696,
+   "stop": "."
+  },
+  {
+   "text": "Rastejou mais de quatrocentos metros até a margem.",
+   "start": 23.2,
+   "end": 26.0,
+   "f0": 696,
+   "f1": 780,
+   "stop": "."
+  },
+  {
+   "text": "O cachorro,",
+   "start": 26.0,
+   "end": 26.96,
+   "f0": 780,
+   "f1": 809,
+   "stop": ","
+  },
+  {
+   "text": "Tubby,",
+   "start": 26.96,
+   "end": 27.6,
+   "f0": 809,
+   "f1": 828,
+   "stop": ","
+  },
+  {
+   "text": "foi a única morte.",
+   "start": 27.6,
+   "end": 29.04,
+   "f0": 828,
+   "f1": 871,
+   "stop": "."
+  },
+  {
+   "text": "Pior:",
+   "start": 29.04,
+   "end": 29.68,
+   "f0": 871,
+   "f1": 890,
+   "stop": ","
+  },
+  {
+   "text": "o corretor tinha embolsado o dinheiro de um dos seguros.",
+   "start": 29.68,
+   "end": 32.72,
+   "f0": 890,
+   "f1": 982,
+   "stop": "."
+  },
+  {
+   "text": "A ponte durou cento e vinte e nove dias.",
+   "start": 32.72,
+   "end": 34.88,
+   "f0": 982,
+   "f1": 1046,
+   "stop": "."
+  },
+  {
+   "text": "Esse seguro,",
+   "start": 34.88,
+   "end": 36.08,
+   "f0": 1046,
+   "f1": 1082,
+   "stop": ","
+  },
+  {
+   "text": "zero.",
+   "start": 36.08,
+   "end": 36.8,
+   "f0": 1082,
+   "f1": 1104,
+   "stop": "."
+  },
+  {
+   "text": "Você atravessaria uma ponte que balança?",
+   "start": 36.8,
+   "end": 39.12,
+   "f0": 1104,
+   "f1": 1174,
+   "stop": "."
+  },
+  {
+   "text": "Conta nos comentários.",
+   "start": 39.12,
+   "end": 40.35,
+   "f0": 1174,
+   "f1": 1210,
+   "stop": "."
+  }
+ ],
+ "duration": 40.35,
+ "frames": 1211,
+ "method": "asr",
+ "silences": [
+  [
+   2.72,
+   3.22
+  ],
+  [
+   5.21,
+   5.33
+  ],
+  [
+   5.66,
+   6.16
+  ],
+  [
+   8.59,
+   9.09
+  ],
+  [
+   9.79,
+   10.02
+  ],
+  [
+   11.31,
+   11.62
+  ],
+  [
+   13.39,
+   13.89
+  ],
+  [
+   15.23,
+   15.73
+  ],
+  [
+   16.26,
+   16.71
+  ],
+  [
+   17.63,
+   18.13
+  ],
+  [
+   19.78,
+   20.24
+  ],
+  [
+   22.83,
+   23.33
+  ],
+  [
+   25.68,
+   26.18
+  ],
+  [
+   26.81,
+   27.02
+  ],
+  [
+   27.3,
+   27.67
+  ],
+  [
+   28.62,
+   29.12
+  ],
+  [
+   29.39,
+   29.85
+  ],
+  [
+   32.4,
+   32.9
+  ],
+  [
+   34.57,
+   34.96
+  ],
+  [
+   35.61,
+   36.11
+  ],
+  [
+   36.51,
+   37.01
+  ],
+  [
+   38.74,
+   39.24
+  ]
+ ]
+}

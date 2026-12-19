@@ -1,0 +1,20 @@
+    2-  151    0.08-  5.04s  Um avião ficou sem combustível a doze mil metros por causa de uma conta.
+  151-  214    5.04-  7.12s  Sessenta e uma pessoas a bordo.
+  214-  235    7.12-  7.84s  A conta:
+  235-  281    7.84-  9.36s  quilo por libra,
+  281-  336    9.36- 11.20s  e o medidor estava quebrado.
+  336-  430   11.20- 14.32s  O tanque saiu com menos da metade do necessário.
+  430-  478   14.32- 15.92s  Os dois motores pararam,
+  478-  557   15.92- 18.56s  e o manual de emergência não previa isso.
+  557-  637   18.56- 21.24s  Só que o piloto também voava planador.
+  644-  704   21.48- 23.48s  Dezessete minutos de planeio,
+  704-  764   23.48- 25.48s  e a pista era um circuito:
+  764-  805   25.48- 26.84s  corrida de carros,
+  805-  851   26.84- 28.36s  garotos de bicicleta.
+  851-  916   28.36- 30.52s  O trem de pouso da frente não travou,
+  916-  966   30.52- 32.20s  e isso ajudou a frear.
+  966-  995   32.20- 33.16s  Ninguém morreu,
+  995- 1057   33.16- 35.24s  e o avião entrou na corrida…
+ 1057- 1096   35.24- 36.52s  sem motor.
+ 1096- 1163   36.52- 38.76s  Qual foi o seu pior erro de conta?
+ 1163- 1205   38.76- 40.17s  Conta nos comentários.
