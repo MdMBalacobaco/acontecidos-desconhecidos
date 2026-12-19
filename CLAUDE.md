@@ -25,3 +25,7 @@ A narração é o que segura o espectador. Antes de aprovar um roteiro novo e **
 - orçamento de palavras do canal; uma CTA em pergunta ligada ao conteúdo.
 
 Rode `python3 tools/lint_roteiro.py <roteiro> --canal acontecidos --timeline`. FAIL = reescrever. O lint ainda **não** está ligado ao `qa` nem ao TTS; é checagem manual do roteirista. As skills `storytelling-hooks`, `retention-audit` e `channel-formula` (MIT, de yaxeen/storytelling-skills) são apoio. Os pontos 2 e 8 do checklist `virality` não bloqueiam roteiro de humor ou de história.
+
+## Direção visual: checklist de retenção (dez/2026)
+
+No storyboard de cada vídeo novo, consulte `docs/CHECKLIST_VISUAL_RETENCAO.md` (técnicas medidas em um Short de referência; análise em `docs/ANALISE_REFERENCIA_FERROVIA.md`). Escolha 2 a 4 técnicas que sirvam à história e anote no plano de tomadas. É apoio, não regra: não muda 40–50 s, CTA única nem `pop_check`.
