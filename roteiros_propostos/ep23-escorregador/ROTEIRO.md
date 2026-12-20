@@ -1,11 +1,14 @@
 # EP23 (proposto): o escorregador vermelho (história de um inscrito)
 
 **Status:** RASCUNHO, AGUARDANDO APROVAÇÃO. Texto em `script.txt` (com tags) e `script_voz.txt` (para a voz). O texto original do inscrito está em `original_inscrito.txt`. Sem voz, sem render, fora da fila.
-**Duração alvo:** 40–50 s (109 palavras; o lint estima ~32 s a 3,4 palavras/s, mas a voz real do canal sai a ~2,7 palavras/s: EP19 teve 109 palavras em 40,5 s).
+**Duração alvo:** 40–50 s (121 palavras; o lint estima ~32 s a 3,4 palavras/s, mas a voz real do canal sai a ~2,7 palavras/s: EP19 teve 109 palavras em 40,5 s).
 **Formato:** ficção em primeira pessoa, com crédito ao inscrito. Pessoa real: nenhuma. A graça vem de um fio só, a piada do narrador, que abre a história (ele "nunca mais riu") e fecha no fim ("essa é velha").
 **Premissa e resposta:** promessa = "o que acontece com quem desce no escorregador vermelho?"; resposta surpreendente = o vermelho leva a quem controla as marionetes do prefeito, e o narrador decide soltar os fios.
 
-## O que mudei no texto do inscrito
+## v3 (20/12): texto reescrito pelo inscrito + cortes meus
+O inscrito mandou uma versão nova (`v2_inscrito.txt`, 178 palavras, ~63 s na voz real: acima do teto de 50 s; lint: 5 avisos). Mantive os ganchos dele ("voltou sorrindo… nunca mais riu", a tesoura da mochila, "Boa escolha", "essa é velha", "Finalmente, ele tinha voltado", a piada do poste/grávida/bambu) e cortei para 121 palavras (~43 s). Cortes: "Podia controlar todo mundo", "E soltei todos", "após minha denúncia", o crédito falado (vira texto na tela) e a frase longa da revelação dos fios. Erros de português corrigidos: "cai" → "caí" (e a frase saiu), "denuncia" → "denúncia".
+
+## O que mudei no texto do inscrito (v1)
 | Original | Problema | Versão nova |
 |---|---|---|
 | Abre com "neste mundo, ao completar 12 anos…" | Primeira palavra não é o assunto; a regra (escolher um escorregador) só aparece depois | Abre com o assunto e o paradoxo: "Escorregador amarelo: realiza um desejo. Vermelho: ninguém voltou." |

@@ -3,12 +3,12 @@ Joshua Norton tentou dominar o arroz e quebrou. {dado}
 Em 1859, escreveu ao jornal: sou o imperador. {rehook, escalada}
 O jornal publicou de brincadeira. {dado}
 A cidade entrou no jogo. {virada}
-Imprimiu o próprio dinheiro, e alguns restaurantes aceitavam. {dado, surpresa}
+Vendia títulos imperiais aos turistas, com juros de sete por cento. {dado, surpresa}
 Aboliu o Congresso. {escalada}
 O Congresso nem ligou. {piada}
-Em 1867, um policial o prendeu por loucura. {escalada}
+Em 1867, um guarda o prendeu por loucura. {escalada}
 A cidade protestou e a polícia o soltou. {virada}
-O imperador perdoou o policial. {piada, callback}
+O imperador perdoou o guarda. {piada, callback}
 Pediu uma ponte até Oakland. {escalada}
 Não saiu do papel. {dado}
 Morreu pobre, com uns cinco dólares no bolso. {virada}

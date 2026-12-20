@@ -1,17 +1,16 @@
-Escorregador amarelo: realiza um desejo. Vermelho: ninguém voltou. {surpresa}
+Escorregador amarelo: realiza um desejo. Vermelho: ninguém nunca voltou. {surpresa}
 Nesta cidade, todo mundo escolhe aos doze anos. {dado}
-Meu melhor amigo desceu no amarelo e voltou diferente. {rehook, pergunta}
-Nunca mais riu das minhas piadas. {escalada}
-De madrugada, vi fios brilhando nas costas dele. {revelação}
+Meu melhor amigo desceu pelo amarelo e voltou sorrindo. {rehook, pergunta}
+Mas nunca mais riu das minhas piadas. {escalada}
+Vi fios brilhando nas costas dele. {revelação}
 Todo amarelo era marionete do prefeito. {revelação}
-O desejo era a isca. {piada}
-Aos doze anos, escolhi o vermelho. {virada}
-O filho do prefeito me entregou os fios: sua vez de comandar. {virada}
-Eu tinha a cidade inteira na mão. {escalada}
-Soltei. {virada}
-Todo mundo acordou. {dado}
-O prefeito foi expulso do país, e preso. {virada}
-Contei a piada de novo. {escalada}
+O desejo era só a isca. {piada}
+Na minha vez, escolhi o vermelho. {virada}
+O filho do prefeito me deu os fios: sua vez de comandar. {virada}
+Eu tinha a cidade inteira nas mãos. {escalada}
+Puxei uma tesoura da mochila e cortei os fios. {virada}
+A cidade acordou. O prefeito foi preso. {dado}
+Contei a piada do poste, da grávida e do bambu. {escalada}
 Ele revirou os olhos: essa é velha. {piada}
-Voltou ao normal. {callback, piada}
-Em qual escorregador você desceria? Conta nos comentários. {pergunta}
+Finalmente, ele tinha voltado. {callback}
+Desceria no amarelo ou no vermelho? Conta nos comentários. {pergunta}
