@@ -1,0 +1,17 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "hud_ass": "work/hud.ass",
+ "assinatura": {"linhas": [["ACONTECIDOS","branco"],["DESCONHECIDOS","amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2},
+ "trocas": {"doze anos": "12 anos"},
+ "destaques": ["desejo", "nunca voltou", "12 anos", "sorrindo", "riu", "fios", "marionete", "isca", "vermelho", "comandar", "nas mãos", "tesoura", "acordou", "preso", "bambu", "velha", "voltado", "vermelho?"],
+ "juntar": ["escorregador amarelo", "um desejo", "nunca voltou", "nesta cidade", "todo mundo", "12 anos", "meu melhor", "melhor amigo", "pelo amarelo", "voltou sorrindo", "nunca mais", "das minhas", "minhas piadas", "vi fios", "nas costas", "costas dele", "todo amarelo", "do prefeito", "o desejo", "a isca", "na minha", "minha vez", "o vermelho", "o filho", "os fios", "sua vez", "de comandar", "a cidade", "cidade inteira", "nas mãos", "uma tesoura", "da mochila", "os fios", "foi preso", "a piada", "do poste", "da grávida", "do bambu", "os olhos", "é velha", "ele tinha", "tinha voltado", "no amarelo", "no vermelho?", "nos comentários"],
+ "selos": [
+  {"texto": "AMARELO = DESEJO", "cor": "amarelo", "t0": 1.25, "ate": "vermelho", "y": 330, "tam": 92},
+  {"texto": "VERMELHO = ?", "cor": "vermelho", "palavra": "vermelho", "antes": 0.03, "ate": "nesta", "y": 330, "tam": 110},
+  {"texto": "IDEIA DE UM INSCRITO", "cor": "branco", "palavra": "desceria", "antes": 0.05, "dur": 3.5, "y": 560, "tam": 64}
+ ]
+}

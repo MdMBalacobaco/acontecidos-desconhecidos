@@ -256,6 +256,7 @@ const lidOf = (b                              ) => (b === true ? 1 : Number(b) |
 const eye = (p     , kind      , x        , ey        , u        , side        , look        , skin        ) => {
   const lx = x + look * 3 * u, lw = 3.8 * u;
   switch (kind) {
+    case "up": p.ell(x, ey, 9 * u, 9 * u, WHITE, 2.4 * u); p.dot(x + side * 0.8 * u, ey - 5 * u, 3 * u); break;
     case "dot": p.ell(lx, ey, 3.8 * u, 5.5 * u, INK, 0); break;
     case "small": p.ell(lx, ey, 3 * u, 4.4 * u, INK, 0); break;
     case "lid": p.ell(lx, ey - u, 7 * u, 6 * u, INK, 0, 0, 180); p.stroke([[x - 9 * u, ey - u], [x + 9 * u, ey - u]], lw); break;
@@ -930,6 +931,7 @@ Object.assign(FACE, {
   sheepish: { eye: ["happy", "happy"], brow: [-3, 3], mouth: "wave" },
   suspicious: { eye: ["slit", "lid"], brow: [5, -4], mouth: "dash" },
   deadpan: { eye: ["lid", "lid"], brow: [1, 1], mouth: "dash" },
+  eyeroll: { eye: ["up", "up"], brow: [-6, -6], mouth: "dash" },
   hopeful: { eye: ["dot", "dot"], brow: [-5, 2], mouth: "smile" },
   malicia: { eye: ["lid", "lid"], brow: [-8, 4], mouth: "smirk" },
   embarrassed: { eye: ["small", "small"], brow: [-4, 3], mouth: "wave" },
