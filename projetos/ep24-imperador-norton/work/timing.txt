@@ -1,0 +1,24 @@
+    5-  101    0.16-  3.36s  Um falido se declarou imperador dos Estados Unidos.
+  101-  211    3.36-  7.04s  Joshua Norton tentou dominar o arroz e quebrou.
+  211-  254    7.04-  8.48s  Em mil oitocentos e cinquenta e nove,
+  259-  300    8.64- 10.00s  escreveu ao jornal:
+  300-  348   10.00- 11.60s  sou o imperador.
+  348-  413   11.60- 13.76s  O jornal publicou de brincadeira.
+  413-  463   13.76- 15.44s  A cidade entrou no jogo.
+  463-  538   15.44- 17.92s  Vendia títulos imperiais aos turistas,
+  538-  595   17.92- 19.84s  com juros de sete por cento.
+  595-  639   19.84- 21.29s  Aboliu o Congresso.
+  644-  692   21.45- 23.05s  O Congresso nem ligou.
+  692-  735   23.05- 24.49s  Em mil oitocentos e sessenta e sete,
+  740-  800   24.65- 26.65s  um guarda o prendeu por loucura.
+  800-  884   26.65- 29.45s  A cidade protestou e a polícia o soltou.
+  884-  953   29.45- 31.77s  O imperador perdoou o guarda.
+  953- 1013   31.77- 33.77s  Pediu uma ponte até Oakland.
+ 1013- 1052   33.77- 35.05s  Não saiu do papel.
+ 1052- 1083   35.05- 36.09s  Morreu pobre,
+ 1083- 1150   36.09- 38.33s  com uns cinco dólares no bolso.
+ 1150- 1212   38.33- 40.41s  Dez mil pessoas foram ver o corpo.
+ 1212- 1256   40.41- 41.85s  Em mil novecentos e trinta e seis,
+ 1265- 1323   42.17- 44.11s  abriram a ponte que ele pediu.
+ 1328- 1390   44.27- 46.35s  Você teria obedecido ao imperador?
+ 1390- 1429   46.35- 47.64s  Conta nos comentários.

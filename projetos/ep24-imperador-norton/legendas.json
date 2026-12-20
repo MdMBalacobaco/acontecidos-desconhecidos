@@ -1,0 +1,15 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "hud_ass": "work/hud.ass",
+ "assinatura": {"linhas": [["ACONTECIDOS","branco"],["DESCONHECIDOS","amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2},
+ "trocas": {"mil oitocentos e cinquenta e nove": "1859", "mil oitocentos e sessenta e sete": "1867", "mil novecentos e trinta e seis": "1936", "sete por cento": "7%", "dez mil": "10.000", "cinco dólares": "US$ 5"},
+ "destaques": ["falido", "imperador", "quebrou", "1859", "brincadeira", "7%", "aboliu", "ligou", "1867", "loucura", "perdoou", "ponte", "papel", "pobre", "US$ 5", "10.000", "1936", "obedecido"],
+ "juntar": ["um falido", "dos estados", "estados unidos", "joshua norton", "o arroz", "ao jornal", "o imperador", "o jornal", "de brincadeira", "a cidade", "no jogo", "títulos imperiais", "aos turistas", "com juros", "de 7%", "o congresso", "nem ligou", "um guarda", "o prendeu", "por loucura", "a polícia", "o soltou", "o guarda", "uma ponte", "até oakland", "não saiu", "do papel", "com uns", "no bolso", "foram ver", "o corpo", "a ponte", "que ele", "você teria", "nos comentários"],
+ "selos": [
+  {"texto": "IMPERADOR DOS EUA", "cor": "amarelo", "t0": 1.25, "ate": "joshua", "y": 330, "tam": 96}
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 0.92,
+ "cauda": 0.25,
+ "pausa_max": 0.5,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts de história real, ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início. Tom de quem conta um caso real e divertido para um amigo. Espanto em 'imperador dos Estados Unidos'. Leveza em 'a cidade entrou no jogo'. Ironia seca em 'O Congresso nem ligou' e tom maroto, com pausinha antes, em 'O imperador perdoou o guarda'. Tom sério e humano, sem ironia, em 'Morreu pobre' até 'foram ver o corpo'. Surpresa tranquila em 'Em mil novecentos e trinta e seis, abriram a ponte que ele pediu'. Pergunta final rápida e direta."
+}
