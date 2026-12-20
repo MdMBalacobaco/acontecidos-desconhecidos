@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 0.92,
+ "cauda": 0.25,
+ "pausa_max": 0.5,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts de mistério com humor, ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início. Tom de quem conta um caso estranho para um amigo. Tensão contida em 'ninguém nunca voltou' e em 'Vi fios brilhando nas costas dele'. Ironia seca em 'O desejo era só a isca'. Decidido em 'Na minha vez, escolhi o vermelho'. Alívio e leveza em 'Ele revirou os olhos: essa é velha' e 'Finalmente, ele tinha voltado'. Pergunta final rápida e direta."
+}
