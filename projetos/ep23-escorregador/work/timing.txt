@@ -1,0 +1,27 @@
+    5-   50    0.16-  1.68s  Escorregador amarelo:
+   50-   94    1.68-  3.12s  realiza um desejo.
+   94-  120    3.12-  4.00s  Vermelho:
+  120-  166    4.00-  5.52s  ninguém nunca voltou.
+  166-  190    5.52-  6.32s  Nesta cidade,
+  190-  250    6.32-  8.32s  todo mundo escolhe aos doze anos.
+  250-  343    8.32- 11.44s  Meu melhor amigo desceu pelo amarelo e voltou sorrindo.
+  343-  408   11.44- 13.60s  Mas nunca mais riu das minhas piadas.
+  408-  473   13.60- 15.76s  Vi fios brilhando nas costas dele.
+  473-  550   15.76- 18.32s  Todo amarelo era marionete do prefeito.
+  550-  598   18.32- 19.92s  O desejo era só a isca.
+  598-  619   19.92- 20.64s  Na minha vez,
+  619-  655   20.64- 21.84s  escolhi o vermelho.
+  655-  716   21.84- 23.88s  O filho do prefeito me deu os fios:
+  716-  760   23.88- 25.32s  sua vez de comandar.
+  760-  822   25.32- 27.40s  Eu tinha a cidade inteira nas mãos.
+  822-  906   27.40- 30.20s  Puxei uma tesoura da mochila e cortei os fios.
+  906-  949   30.20- 31.64s  A cidade acordou.
+  949-  990   31.64- 33.00s  O prefeito foi preso.
+  990- 1036   33.00- 34.52s  Contei a piada do poste,
+ 1036- 1081   34.52- 36.04s  da grávida e do bambu.
+ 1081- 1127   36.04- 37.56s  Ele revirou os olhos:
+ 1127- 1165   37.56- 38.84s  essa é velha.
+ 1165- 1184   38.84- 39.48s  Finalmente,
+ 1184- 1220   39.48- 40.68s  ele tinha voltado.
+ 1220- 1283   40.68- 42.76s  Desceria no amarelo ou no vermelho?
+ 1283- 1326   42.76- 44.19s  Conta nos comentários.
