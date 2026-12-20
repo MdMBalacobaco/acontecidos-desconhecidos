@@ -1,0 +1,17 @@
+Um falido se declarou imperador dos Estados Unidos. {surpresa}
+Joshua Norton tentou dominar o arroz e quebrou. {dado}
+Em 1859, escreveu ao jornal: sou o imperador. {rehook, escalada}
+O jornal publicou de brincadeira. {dado}
+A cidade entrou no jogo. {virada}
+Imprimiu o próprio dinheiro, e alguns restaurantes aceitavam. {dado, surpresa}
+Aboliu o Congresso. {escalada}
+O Congresso nem ligou. {piada}
+Em 1867, um policial o prendeu por loucura. {escalada}
+A cidade protestou e a polícia o soltou. {virada}
+O imperador perdoou o policial. {piada, callback}
+Pediu uma ponte até Oakland. {escalada}
+Não saiu do papel. {dado}
+Morreu pobre, com uns cinco dólares no bolso. {virada}
+Dez mil pessoas foram ver o corpo. {surpresa}
+Em 1936, abriram a ponte que ele pediu. {callback, revelação}
+Você teria obedecido ao imperador? Conta nos comentários. {pergunta}
