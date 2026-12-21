@@ -14,6 +14,10 @@ import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import canal as C  # noqa: E402
 
+
+def _ler_json(p):
+    with open(p, encoding='utf-8') as f: return json.load(f)
+
 MIN_JUST = 25  # caracteres mínimos de uma justificativa
 ROTEIRO = ['ideia_interessante', 'gancho_imediato', 'compreensivel', 'pergunta_mantem', 'narrativa_evolui',
            'recompensas', 'momento_memoravel', 'humor_ou_informacao', 'final_entrega', 'compartilhamento',
@@ -96,7 +100,7 @@ def main(argv):
     raiz = C.raiz_repo(os.getcwd()); cfg = C.carregar(os.path.join(raiz, 'canal.json'))
     if argv[0] == 'modelo':
         print(json.dumps(modelo(argv[1], cfg), ensure_ascii=False, indent=1)); return 0
-    av = json.load(open(argv[1], encoding='utf-8'))
+    av = _ler_json(argv[1])
     if argv[0] == 'ideia':
         erros, avisos, totais = checar_ideia(av, cfg)
         for n, s in sorted(totais.items(), key=lambda x: -x[1]):

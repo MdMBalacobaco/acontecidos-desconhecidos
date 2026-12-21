@@ -1,19 +1,24 @@
 # Gerado a partir de MdMBalacobaco/sfx-central (modelos/workflows/metricas.yml). Não edite aqui: edite na fonte.
 # Coleta diária de métricas do YouTube (só leitura), resumo de comentários e relatório por formato.
-# Usa as mesmas credenciais do publicador. Sem o escopo de leitura, termina sem erro e avisa o que falta
-# (ver nucleo/AUTORIZAR_GOOGLE.md). Nunca publica, edita nem apaga nada no YouTube.
+# Usa as mesmas credenciais do publicador e nunca publica, edita nem apaga nada no YouTube.
+#
+# Sem o escopo de leitura (nucleo/AUTORIZAR_GOOGLE.md): não gera relatório e não faz commit; só avisa.
+# Sem Analytics ou com vídeos sem par: o relatório sai marcado como PARCIAL (não é resultado).
+# Só faz commit quando há número novo (mudança só de data/horário de coleta não conta).
+# Grupo de concorrência próprio: nunca entra na fila do publicador (que poderia cancelar uma execução pendente dele).
+# Os dois só gravam em pastas diferentes (este só em metricas/) e ambos fazem pull --rebase antes do push.
 name: Métricas
 
 on:
   schedule:
-    - cron: '17 11 * * *'
+    - cron: '17 11 * * *'   # 08:17 de Brasília, longe das 16:00 do publicador
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: publicador
+  group: metricas
   cancel-in-progress: false
 
 jobs:
@@ -24,25 +29,40 @@ jobs:
       - uses: actions/checkout@v5
 
       - name: Coletar métricas do YouTube
+        id: coleta
         env:
           SEGREDOS: ${{ toJSON(secrets) }}
         run: python3 nucleo/tools/coletar_youtube.py
 
+      - name: Sem leitura do YouTube (nada a gravar)
+        if: steps.coleta.outputs.estado == 'sem_leitura'
+        run: |
+          echo "::warning::Coleta sem o escopo youtube.readonly: nenhum relatório gerado e nenhum commit. Veja nucleo/AUTORIZAR_GOOGLE.md."
+          echo "### Métricas: sem leitura do YouTube" >> "$GITHUB_STEP_SUMMARY"
+          echo "Nenhum número coletado; reautorize o canal (nucleo/AUTORIZAR_GOOGLE.md)." >> "$GITHUB_STEP_SUMMARY"
+
       - name: Resumir comentários
+        if: steps.coleta.outputs.estado != 'sem_leitura'
         run: python3 nucleo/tools/comentarios.py
 
       - name: Relatório por formato e progresso no YPP (só YouTube)
-        run: python3 nucleo/tools/relatorio.py
+        if: steps.coleta.outputs.estado != 'sem_leitura'
+        run: |
+          python3 nucleo/tools/relatorio.py
+          sed -n '1,12p' metricas/RELATORIO.md >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Gravar no repositório
+      - name: Gravar no repositório (só se houver número novo)
+        if: steps.coleta.outputs.estado != 'sem_leitura'
         run: |
           git config user.name "metricas-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add metricas
-          if git diff --cached --quiet; then echo "sem mudanças"; exit 0; fi
+          novo=$(git diff --cached -U0 | grep -E '^[+-][^+-]' | grep -v -E 'coletado_em|gerado_em|Gerado em|^[+-]Coleta: ' || true)
+          if [ -z "$novo" ]; then echo "sem número novo: nada a gravar"; git reset -q; exit 0; fi
           git commit -q -m "métricas: coleta de $(date -u +%F)"
           for i in 1 2 3 4; do
             git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git rebase --abort 2>/dev/null || true
             sleep $((i * 5))
           done
           echo "::error::não consegui enviar as métricas"; exit 1

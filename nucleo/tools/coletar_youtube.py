@@ -10,6 +10,8 @@ O que cada escopo libera (o token diz quais tem; nada é pedido além do que já
   youtube.readonly          inscritos do canal, views/curtidas/comentários por vídeo, texto dos comentários
   yt-analytics.readonly     retenção média, tempo assistido, inscritos ganhos por vídeo, views de Shorts em 90 dias
 Sem um escopo, a parte correspondente fica marcada como "indisponível" e a execução termina sem erro.
+Sem youtube.readonly nada é gravado (estado=sem_leitura). Em repositório público (canal.json "publico": true) o Analytics
+não é coletado nem gravado, e comentários ficam só como contagens.
 
 Vídeos publicados à mão sem ID: metricas/youtube_ids.json = {"id interno": "id do YouTube"} tem prioridade.
 
@@ -21,6 +23,10 @@ import argparse, datetime as dt, hashlib, json, os, re, sys, unicodedata, urllib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import canal as C  # noqa: E402
 import publicacao as P  # noqa: E402
+
+
+def _ler_json(p):
+    with open(p, encoding='utf-8') as f: return json.load(f)
 
 URL = {'token': os.environ.get('NUCLEO_GOOGLE_TOKEN', 'https://oauth2.googleapis.com/token'),
        'tokeninfo': os.environ.get('NUCLEO_GOOGLE_TOKENINFO', 'https://oauth2.googleapis.com/tokeninfo'),
@@ -180,12 +186,16 @@ def analytics(tok, hoje):
 
 def coletar(raiz, cfg, saida, com_comentarios=True, hoje=None):
     hoje = hoje or dt.date.today(); agora = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
-    os.makedirs(os.path.join(saida, 'comentarios'), exist_ok=True)
     tok = token_de_acesso(credenciais(cfg, raiz)); esc = escopos(tok)
     status = {'coletado_em': agora, 'escopos': sorted(esc), 'leitura': bool(esc & ESC_LEITURA), 'analytics': bool(esc & ESC_ANALYTICS), 'avisos': []}
     if not status['leitura']:
+        # nada é gravado: sem leitura não há dado novo, e um arquivo só com o aviso viraria commit diário inútil
         status['avisos'].append('o token não tem youtube.readonly: reautorize o canal (nucleo/AUTORIZAR_GOOGLE.md)')
-        _grava(os.path.join(saida, 'canal.json'), {'status': status}); return status
+        return status
+    if cfg.get('publico') and status['analytics']:
+        # repositório público: retenção, tempo assistido e inscritos por vídeo são dados privados do canal
+        status['analytics'] = False; status['analytics_omitido_publico'] = True
+    os.makedirs(os.path.join(saida, 'comentarios'), exist_ok=True)
     can = dados_canal(tok); ids = lista_uploads(tok, can.pop('uploads')); vids = detalhes(tok, ids)
     internos = P.videos(cfg, raiz); por_id = {v['youtube_id']: v['id'] for v in internos if v.get('youtube_id')}
     por_titulo = {_norm(v['titulo']): v['id'] for v in internos if v.get('titulo')}
@@ -194,6 +204,7 @@ def coletar(raiz, cfg, saida, com_comentarios=True, hoje=None):
         v['video'] = manual.get(yid) or por_id.get(yid) or por_titulo.get(_norm(v['titulo']))
         v['mapeado_por'] = 'manual' if yid in manual else 'id' if yid in por_id else ('titulo' if v['video'] else None)
     sem = sorted({v['id'] for v in internos if v['publicado_youtube']} - {v['video'] for v in vids.values() if v['video']})
+    status['sem_par'] = sem
     if sem: status['avisos'].append(f'{len(sem)} vídeo(s) publicado(s) sem correspondência no YouTube: {", ".join(sem[:8])}'
                                     ' (preencha metricas/youtube_ids.json: {"id interno": "id do YouTube"})')
     if status['analytics']:
@@ -202,6 +213,8 @@ def coletar(raiz, cfg, saida, com_comentarios=True, hoje=None):
             if yid in vids: vids[yid]['analytics'] = {k: v for k, v in r.items() if k != 'video'}
         can['analytics'] = an
         status['avisos'] += an['erros']
+    elif status.get('analytics_omitido_publico'):
+        can['analytics'] = {'disponivel': False, 'motivo': 'repositório público'}
     else:
         can['analytics'] = {'disponivel': False}
         status['avisos'].append('sem yt-analytics.readonly: retenção e inscritos por vídeo indisponíveis (nucleo/AUTORIZAR_GOOGLE.md)')
@@ -214,18 +227,24 @@ def coletar(raiz, cfg, saida, com_comentarios=True, hoje=None):
                        dict(youtube_id=yid, video=v['video'], coletado_em=agora, **comentarios(tok, yid, cfg.get('publico', False))))
     _grava(os.path.join(saida, 'canal.json'), {'status': status, 'canal': can})
     _grava(os.path.join(saida, 'videos.json'), {'coletado_em': agora, 'videos': vids})
-    with open(os.path.join(saida, 'historico.jsonl'), 'a', encoding='utf-8') as f:
+    hist_p = os.path.join(saida, 'historico.jsonl'); ultimo = {}
+    if os.path.exists(hist_p):
+        with open(hist_p, encoding='utf-8') as f:
+            for l in f:
+                if l.strip(): r = json.loads(l); ultimo[r['youtube_id']] = {k: v for k, v in r.items() if k not in ('data', 'youtube_id')}
+    with open(hist_p, 'a', encoding='utf-8') as f:
         for yid, v in vids.items():
             an = v.get('analytics') or {}
-            f.write(json.dumps({'data': hoje.isoformat(), 'youtube_id': yid, 'views': v['views'], 'curtidas': v['curtidas'],
-                                'comentarios': v['comentarios'], 'inscritos_ganhos': an.get('subscribersGained'),
-                                'pct_media': an.get('averageViewPercentage')}, ensure_ascii=False) + '\n')
+            linha = {'views': v['views'], 'curtidas': v['curtidas'], 'comentarios': v['comentarios'],
+                     'inscritos_ganhos': an.get('subscribersGained'), 'pct_media': an.get('averageViewPercentage')}
+            if ultimo.get(yid) == linha: continue  # sem mudança desde a última linha: não repete
+            f.write(json.dumps(dict({'data': hoje.isoformat(), 'youtube_id': yid}, **linha), ensure_ascii=False) + '\n')
     status.update(videos=len(vids), mapeados=sum(1 for v in vids.values() if v['video']), inscritos=can['inscritos'])
     return status
 
 
 def _le(p):
-    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    return _ler_json(p) if os.path.exists(p) else {}
 
 
 def _grava(p, d):
@@ -243,6 +262,10 @@ def main(argv):
     except ErroColeta as e:
         print(f'::error::{e}' if os.environ.get('GITHUB_ACTIONS') else f'erro: {e}'); return 1
     for x in st['avisos']: print(f'::warning::{x}' if os.environ.get('GITHUB_ACTIONS') else f'aviso: {x}')
+    estado = 'sem_leitura' if not st['leitura'] else ('completo' if st['analytics'] and not st.get('sem_par') else 'parcial')
+    if os.environ.get('GITHUB_OUTPUT'):
+        with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f: f.write(f'estado={estado}\n')
+    print(f'estado da coleta: {estado}')
     print(f'escopos: leitura={st["leitura"]} analytics={st["analytics"]} · vídeos: {st.get("videos", 0)} '
           f'(mapeados: {st.get("mapeados", 0)}) · inscritos: {st.get("inscritos")}')
     return 0

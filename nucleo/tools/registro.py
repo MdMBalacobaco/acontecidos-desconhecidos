@@ -17,6 +17,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import canal as C  # noqa: E402
 import publicacao as P  # noqa: E402
 
+
+def _ler_json(p):
+    with open(p, encoding='utf-8') as f: return json.load(f)
+
 CONFIANCAS = ('anedotica', 'muito_baixa', 'baixa', 'moderada', 'razoavel')
 
 
@@ -27,7 +31,7 @@ def caminho(raiz):
 def ler(raiz):
     p = caminho(raiz)
     if not os.path.exists(p): return {'videos': {}, 'experimentos': {}}
-    d = json.load(open(p, encoding='utf-8')); d.setdefault('videos', {}); d.setdefault('experimentos', {})
+    d = _ler_json(p); d.setdefault('videos', {}); d.setdefault('experimentos', {})
     return d
 
 

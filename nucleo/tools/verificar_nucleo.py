@@ -9,8 +9,16 @@ APRENDIZADOS.md e nos documentos da própria fábrica, nunca dentro de nucleo/.
 """
 import hashlib, json, os, sys
 
+
+def _ler_json(p):
+    with open(p, encoding='utf-8') as f: return json.load(f)
+
 AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # .../nucleo
 IGNORAR = {'MANIFEST.json'}
+
+
+def _sha(p):
+    with open(p, 'rb') as f: return hashlib.sha256(f.read()).hexdigest()
 
 
 def hashes(raiz):
@@ -20,7 +28,7 @@ def hashes(raiz):
         for f in sorted(fs):
             if f in IGNORAR or f.endswith('.pyc'): continue
             p = os.path.join(d, f)
-            out[os.path.relpath(p, raiz).replace(os.sep, '/')] = hashlib.sha256(open(p, 'rb').read()).hexdigest()
+            out[os.path.relpath(p, raiz).replace(os.sep, '/')] = _sha(p)
     return out
 
 
@@ -31,13 +39,13 @@ def diferencas(esperado, atual):
 
 
 def main(argv):
-    m = json.load(open(os.path.join(AQUI, 'MANIFEST.json'), encoding='utf-8'))
+    m = _ler_json(os.path.join(AQUI, 'MANIFEST.json'))
     dif = diferencas(m['arquivos'], hashes(AQUI))
     raiz = os.path.dirname(AQUI)
     for n, h in sorted((m.get('workflows') or {}).items()):
         p = os.path.join(raiz, '.github', 'workflows', n)
         if not os.path.exists(p): dif.append(f'workflow faltando: .github/workflows/{n}')
-        elif hashlib.sha256(open(p, 'rb').read()).hexdigest() != h: dif.append(f'workflow alterado: .github/workflows/{n}')
+        elif _sha(p) != h: dif.append(f'workflow alterado: .github/workflows/{n}')
     if '--contra' in argv:
         fonte = argv[argv.index('--contra') + 1]
         d2 = diferencas(hashes(fonte), m['arquivos'])

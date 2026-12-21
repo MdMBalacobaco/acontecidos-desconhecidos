@@ -36,7 +36,9 @@ O que é deste canal fica em `canal.json` (formatos, critérios extras, identida
 6. **Experimentos:** uma variável por vez, registrada antes (`python3 nucleo/tools/registro.py experimento ...`).
    5 vídeos por variante = leitura inicial, não conclusão.
 
-Repositório **público**: a coleta guarda só contagens de comentários (nunca o texto de terceiros).
+Repositório **público**: a coleta grava só o que o YouTube já mostra publicamente (views, curtidas, nº de comentários,
+inscritos) e contagens de comentários por categoria. Nunca grava Analytics (retenção, inscritos por vídeo), texto de
+comentário nem quem comentou. Por isso o relatório deste canal fica sempre PARCIAL (`nucleo/DADOS_E_CONFIANCA.md`).
 
 
 ## Roteiro narrado: regra e lint (dez/2026)

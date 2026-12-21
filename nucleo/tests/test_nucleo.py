@@ -16,7 +16,12 @@ import registro as R  # noqa: E402
 import relatorio as RE  # noqa: E402
 import verificar_nucleo as V  # noqa: E402
 
-CFG = json.load(open(os.path.join(AQUI, 'dados', 'canal_teste.json'), encoding='utf-8'))
+
+def _ler_json(p):
+    with open(p, encoding='utf-8') as f: return json.load(f)
+
+
+CFG = _ler_json(os.path.join(AQUI, 'dados', 'canal_teste.json'))
 
 
 def gravar(p, obj):
@@ -196,21 +201,42 @@ class Coleta(unittest.TestCase):
             return 404, {}
         Y.http = http
 
-    def test_sem_escopo_de_leitura_nao_quebra(self):
+    def test_sem_escopo_de_leitura_nao_quebra_nem_grava(self):
         self.falso(['https://www.googleapis.com/auth/youtube.upload'])
         st = Y.coletar(self.d, CFG, self.saida)
         self.assertFalse(st['leitura']); self.assertTrue(any('readonly' in a for a in st['avisos']))
+        arquivos = [f for _, _, fs in os.walk(self.saida) for f in fs]
+        self.assertEqual(arquivos, [])  # nada gravado = nada para commitar
+
+    def test_historico_nao_repete_linha_sem_mudanca(self):
+        self.falso(sorted(Y.ESC_LEITURA)[:1])
+        def linhas():
+            with open(os.path.join(self.saida, 'historico.jsonl'), encoding='utf-8') as f: return len([l for l in f if l.strip()])
+        Y.coletar(self.d, CFG, self.saida); n1 = linhas()
+        Y.coletar(self.d, CFG, self.saida)
+        self.assertGreater(n1, 0); self.assertEqual(linhas(), n1)  # segunda coleta sem mudança não acrescenta nada
+
+    def test_repositorio_publico_nao_grava_analytics(self):
+        self.falso(sorted(Y.ESC_LEITURA)[:1] + sorted(Y.ESC_ANALYTICS))
+        st = Y.coletar(self.d, dict(CFG, publico=True), self.saida)
+        self.assertFalse(st['analytics']); self.assertTrue(st['analytics_omitido_publico'])
+        tudo = ''
+        for d, _, fs in os.walk(self.saida):
+            for f in fs:
+                with open(os.path.join(d, f), encoding='utf-8') as h: tudo += h.read()
+        for proibido in ('subscribersGained', 'averageViewPercentage', 'shorts_views_90d', 'estimatedMinutesWatched', 'textos', 'autor'):
+            self.assertNotIn(proibido, tudo)
 
     def test_coleta_completa_mapeia_e_grava(self):
         self.falso(sorted(Y.ESC_LEITURA)[:1] + sorted(Y.ESC_ANALYTICS))
         st = Y.coletar(self.d, CFG, self.saida)
         self.assertTrue(st['analytics']); self.assertEqual(st['inscritos'], 42); self.assertEqual(st['mapeados'], 2)
-        vids = json.load(open(os.path.join(self.saida, 'videos.json')))['videos']
+        vids = _ler_json(os.path.join(self.saida, 'videos.json'))['videos']
         self.assertEqual(vids['AAAAAAAAAA1']['video'], 'ep01'); self.assertEqual(vids['AAAAAAAAAA2']['video'], 'ep02')
         self.assertEqual(vids['AAAAAAAAAA1']['analytics']['subscribersGained'], 4)
-        can = json.load(open(os.path.join(self.saida, 'canal.json')))['canal']
+        can = _ler_json(os.path.join(self.saida, 'canal.json'))['canal']
         self.assertEqual(can['analytics']['shorts_views_90d'], 5000)
-        com = json.load(open(os.path.join(self.saida, 'comentarios', 'AAAAAAAAAA1.json')))
+        com = _ler_json(os.path.join(self.saida, 'comentarios', 'AAAAAAAAAA1.json'))
         self.assertIn('textos', com); self.assertNotIn('UCx', json.dumps(com))
 
     def test_mapeamento_manual_tem_prioridade_e_falta_vira_aviso(self):
@@ -218,14 +244,14 @@ class Coleta(unittest.TestCase):
         gravar(os.path.join(self.d, 'metricas', 'youtube_ids.json'), {'_LEIA': 'x', 'ep03': 'AAAAAAAAAA2'})
         self.falso(sorted(Y.ESC_LEITURA)[:1])
         st = Y.coletar(self.d, CFG, self.saida)
-        vids = json.load(open(os.path.join(self.saida, 'videos.json')))['videos']
+        vids = _ler_json(os.path.join(self.saida, 'videos.json'))['videos']
         self.assertEqual((vids['AAAAAAAAAA2']['video'], vids['AAAAAAAAAA2']['mapeado_por']), ('ep03', 'manual'))
         self.assertTrue(any('sem correspondência' in a and 'ep02' in a for a in st['avisos']))
 
     def test_repositorio_publico_guarda_so_contagens(self):
         self.falso(sorted(Y.ESC_LEITURA)[:1])
         Y.coletar(self.d, dict(CFG, publico=True), self.saida)
-        com = json.load(open(os.path.join(self.saida, 'comentarios', 'AAAAAAAAAA1.json')))
+        com = _ler_json(os.path.join(self.saida, 'comentarios', 'AAAAAAAAAA1.json'))
         self.assertNotIn('textos', com); self.assertEqual(com['contagens'].get('sugestao'), 1)
 
     def test_token_invalido_e_erro(self):
@@ -262,6 +288,16 @@ class Relatorio(unittest.TestCase):
         self.assertIn('APROXIMAÇÃO', y['fonte_shorts_views'])
         self.assertIsNone(y['horas_longos_12m'])
         self.assertIn('Distância do YPP', RE.markdown(r))
+
+    def test_relatorio_parcial_e_sem_conferencia_nao_vira_resultado(self):
+        r = RE.montar(self.d, CFG); md = RE.markdown(r)
+        self.assertEqual(r['completude']['estado'], 'parcial'); self.assertIn('RELATÓRIO PARCIAL', md)
+        self.assertIn('não conferida com o YouTube Studio', md); self.assertEqual(r['candidatos_a_aprendizado'], [])
+
+    def test_relatorio_sem_leitura(self):
+        gravar(os.path.join(self.d, 'metricas', 'youtube', 'canal.json'), {'status': {'leitura': False}})
+        r = RE.montar(self.d, CFG)
+        self.assertEqual(r['completude']['estado'], 'sem_dados'); self.assertIn('SEM DADOS', RE.markdown(r))
 
     def test_niveis_de_confianca(self):
         self.assertEqual([RE.confianca(n) for n in (1, 3, 5, 10, 20)], ['anedotica', 'muito_baixa', 'baixa', 'moderada', 'razoavel'])

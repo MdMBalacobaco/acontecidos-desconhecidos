@@ -30,3 +30,12 @@
 Cada linha: data · aprendizado · evidência (vídeos, n, métrica) · nível de confiança · o que muda na prática.
 Só entra o que alguém revisou a partir de `metricas/RELATORIO.md` (seção "Candidatos a aprendizado").
 Aprendizado com confiança baixa ou menor fica marcado como provisório e é revisto a cada novo lote de dados.
+
+## Repositório público (`"publico": true` no canal.json)
+O que é gravado em `metricas/` num repositório público é visível para qualquer pessoa. Por isso:
+- **Gravado:** só o que o próprio YouTube já mostra publicamente: título, data, duração, views, curtidas, número de
+  comentários de cada vídeo e inscritos do canal; e a contagem de comentários por categoria (sugestão, pergunta...).
+- **Nunca gravado:** dados do YouTube Analytics (retenção, % assistida, tempo assistido, inscritos ganhos por vídeo,
+  views de Shorts em 90 dias), texto de comentários, nome, canal ou qualquer identificador (nem embaralhado) de quem comentou.
+- Sem o Analytics, o relatório de um repositório público fica sempre **parcial**. A análise completa desse canal exige
+  guardar os dados num lugar privado (ex.: o `sfx-central`), o que depende de autorização do dono.

@@ -15,6 +15,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import canal as C  # noqa: E402
 import registro as R  # noqa: E402
 
+
+def _ler_json(p):
+    with open(p, encoding='utf-8') as f: return json.load(f)
+
 NIVEIS = [(20, 'razoavel'), (10, 'moderada'), (5, 'baixa'), (3, 'muito_baixa'), (0, 'anedotica')]
 ROTULO = {'razoavel': 'razoável (ainda não é prova)', 'moderada': 'moderada', 'baixa': 'baixa (leitura inicial)',
           'muito_baixa': 'muito baixa', 'anedotica': 'anedótica (não concluir)'}
@@ -26,7 +30,7 @@ def confianca(n):
 
 
 def _le(p):
-    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    return _ler_json(p) if os.path.exists(p) else {}
 
 
 def _mediana(xs):
@@ -81,6 +85,24 @@ def ypp(canal_y, vids, regras, hoje):
     return {'dados': dados, 'niveis': niveis, 'conferido_em': regras.get('conferido_em')}
 
 
+def completude(raiz, cfg, st):
+    """Diz se o relatório pode ser lido como resultado: completo, parcial ou sem dados; e se a coleta já foi conferida no Studio."""
+    faltando = []
+    if not st or not st.get('leitura'):
+        faltando.append('leitura do YouTube (escopo youtube.readonly): nenhum número coletado')
+        estado = 'sem_dados'
+    else:
+        if st.get('analytics_omitido_publico'):
+            faltando.append('YouTube Analytics (retenção, inscritos por vídeo, views de Shorts em 90 dias): não coletado em repositório público')
+        elif not st.get('analytics'):
+            faltando.append('YouTube Analytics (escopo yt-analytics.readonly): retenção, inscritos por vídeo e views de Shorts em 90 dias')
+        if st.get('sem_par'):
+            faltando.append(f'{len(st["sem_par"])} vídeo(s) publicado(s) sem par no YouTube ({", ".join(st["sem_par"][:6])}): preencher metricas/youtube_ids.json')
+        estado = 'parcial' if faltando else 'completo'
+    val = _le(os.path.join(raiz, 'metricas', 'validacao_coleta.json'))
+    return {'estado': estado, 'faltando': faltando, 'conferido_com_studio': val.get('conferido_em')}
+
+
 def montar(raiz, cfg, maturidade=3, hoje=None):
     hoje = hoje or dt.date.today()
     m = os.path.join(raiz, 'metricas'); y = os.path.join(m, 'youtube')
@@ -104,9 +126,10 @@ def montar(raiz, cfg, maturidade=3, hoje=None):
         exps[eid] = dict(ex, grupos={var: grupo([v for v in maduros.values() if v['experimento'] == eid and v['variante'] == var], base_q)
                                      for var in ex['variantes']})
         exps[eid]['pronto'] = all(g['n'] >= ex.get('min_por_variante', 5) for g in exps[eid]['grupos'].values())
-    candidatos = [f'formato {k}: {g["sinal"]} (n={g["n"]}, confiança {ROTULO[g["confianca"]]})'
+    comp = completude(raiz, cfg, canal_y.get('status', {}))
+    candidatos = [] if comp['estado'] != 'completo' or not comp['conferido_com_studio'] else [f'formato {k}: {g["sinal"]} (n={g["n"]}, confiança {ROTULO[g["confianca"]]})'
                   for k, g in formatos.items() if k not in ('legado', 'nao_registrado') and g['n'] >= 5 and g['sinal'] in ('acima da faixa do canal', 'abaixo da faixa do canal')]
-    return {'gerado_em': hoje.isoformat(), 'canal': cfg['nome'], 'status_coleta': canal_y.get('status', {}),
+    return {'gerado_em': hoje.isoformat(), 'canal': cfg['nome'], 'status_coleta': canal_y.get('status', {}), 'completude': comp,
             'canal_geral': canal_g, 'faixa_views_canal': base_q, 'formatos': formatos, 'experimentos': exps,
             'videos_em_maturacao': len(novos), 'ypp': ypp(canal_y, vids, regras, hoje) if canal_y.get('canal') else None,
             'comentarios': com, 'candidatos_a_aprendizado': candidatos}
@@ -120,6 +143,14 @@ def _f(x, casas=1, pct=False):
 def markdown(r):
     L = [f'# Relatório de desempenho: {r["canal"]}', '', f'Gerado em {r["gerado_em"]}. Só dados do YouTube. '
          'Leia junto com `nucleo/DADOS_E_CONFIANCA.md`: n pequeno não é conclusão.', '']
+    c = r.get('completude') or {}
+    if c.get('estado') == 'sem_dados':
+        L += ['> ⚠️ **SEM DADOS: este relatório não é resultado.** ' + '; '.join(c['faltando']) + '.', '']
+    elif c.get('estado') == 'parcial':
+        L += ['> ⚠️ **RELATÓRIO PARCIAL: não use para decidir formato nem estratégia.** Falta: ' + '; '.join(c['faltando']) + '.', '']
+    if c.get('estado') != 'sem_dados' and not c.get('conferido_com_studio'):
+        L += ['> ⚠️ **Coleta ainda não conferida com o YouTube Studio** (`nucleo/VALIDAR_COLETA.md`): todos os números são provisórios '
+              'e nenhum candidato a aprendizado é listado até a conferência.', '']
     st = r['status_coleta']
     if not st: L += ['**Ainda não há coleta.** Rode o workflow "Métricas" (ou `nucleo/tools/coletar_youtube.py`).', '']
     else:

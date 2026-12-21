@@ -1,7 +1,9 @@
 {
- "_LEIA": "Vídeos publicados à mão, sem ID do YouTube registrado pelo publicador. Preencha \"id interno\": \"id do YouTube\" (o trecho depois de /shorts/). Vazio = a coleta tenta casar pelo título.",
- "ep01v3-praga-danca": "",
- "ep02-gatos-pelusio": "",
- "ep03-microondas": "",
+ "_LEIA": "Vídeos publicados à mão, sem ID do YouTube no estado do publicador. \"id interno\": \"id do YouTube\" (o trecho depois de /shorts/). Vazio = a coleta tenta pelo título e, sem par, o relatório fica PARCIAL. Ver nucleo/VALIDAR_COLETA.md.",
+ "_fonte": "Preenchido em 2026-12-21 comparando título, descrição e data com a lista pública de uploads do canal (API pública do YouTube). Confira no Studio na validação.",
+ "_ep12": "\"Tanques de borracha enganaram os nazistas\" não aparece entre os 21 uploads públicos do canal (privado, removido ou só no Instagram?). Preencha se existir no Studio; se não existir no YouTube, troque o status na fila.",
+ "ep01v3-praga-danca": "oW_bOgTbqyE",
+ "ep02-gatos-pelusio": "IzDpnWumVNI",
+ "ep03-microondas": "RNvDVqXAFq8",
  "ep12-exercito-fantasma": ""
 }

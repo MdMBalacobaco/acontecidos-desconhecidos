@@ -22,3 +22,7 @@ Vídeo publicado à mão, sem ID do YouTube no estado da fábrica: anote em `met
 
 Os comandos rodam a partir da raiz da fábrica: `python3 nucleo/tools/<ferramenta>.py ...`.
 Estratégia: [ESTRATEGIA.md](ESTRATEGIA.md). Permissões do Google: [AUTORIZAR_GOOGLE.md](AUTORIZAR_GOOGLE.md).
+Validar a coleta com o YouTube Studio (obrigatório antes de usar os números): [VALIDAR_COLETA.md](VALIDAR_COLETA.md).
+
+Estados do relatório: **sem dados** (sem leitura: o workflow nem grava), **parcial** (falta Analytics ou há vídeo sem par:
+não decide nada) e **completo**. Mesmo completo, só vale como resultado depois da conferência com o Studio.

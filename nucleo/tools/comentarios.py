@@ -9,6 +9,10 @@ só contagens; este resumo então traz apenas números.
 """
 import collections, glob, json, os, re, sys, unicodedata
 
+
+def _ler_json(p):
+    with open(p, encoding='utf-8') as f: return json.load(f)
+
 REGRAS = {
     'sugestao': r'\b(faz(e)?|faça|fazer|faria)\b.{0,25}\b(video|episodio|sobre|um de|uma de)\b|proximo video|parte 2|continuac|'
                 r'\bideia\b|podia(m)? fazer|poderia(m)? fazer|fala(r)? sobre|conta(r)? (a|o) (historia|caso)',
@@ -40,7 +44,7 @@ def classificar(texto):
 def resumir(pasta):
     tot = collections.Counter(); por_video = {}; sugestoes = []; autores = collections.Counter()
     for f in sorted(glob.glob(os.path.join(pasta, 'comentarios', '*.json'))):
-        d = json.load(open(f, encoding='utf-8')); vid = d.get('youtube_id') or os.path.basename(f)[:-5]
+        d = _ler_json(f); vid = d.get('youtube_id') or os.path.basename(f)[:-5]
         c = collections.Counter()
         if 'textos' in d:
             for x in d['textos']:

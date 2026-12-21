@@ -14,6 +14,10 @@ import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import canal as C  # noqa: E402
 
+
+def _ler_json(p):
+    with open(p, encoding='utf-8') as f: return json.load(f)
+
 RE_ID = re.compile(r'(?:shorts/|v=|youtu\.be/)([A-Za-z0-9_-]{11})')
 
 
@@ -27,7 +31,7 @@ def videos(cfg, raiz):
     pub = cfg['publicacao']; out = {}
     if pub['tipo'] == 'estado_json':
         est_p = os.path.join(raiz, pub['caminho'])
-        est = json.load(open(est_p, encoding='utf-8')) if os.path.exists(est_p) else {}
+        est = _ler_json(est_p) if os.path.exists(est_p) else {}
         lista = pub.get('lista', {})
         ids = []
         if lista.get('tipo') == 'dir':
@@ -35,19 +39,19 @@ def videos(cfg, raiz):
             if os.path.isdir(base):
                 ids = sorted(d for d in os.listdir(base) if os.path.isfile(os.path.join(base, d, lista.get('arquivo', ''))))
         elif lista.get('tipo') == 'config':
-            ids = list(json.load(open(os.path.join(raiz, lista['caminho']), encoding='utf-8')).get(lista['chave'], []))
+            ids = list(_ler_json(os.path.join(raiz, lista['caminho'])).get(lista['chave'], []))
         for v in ids + [k for k in est if k not in ids]:
             yt = (est.get(v) or {}).get('youtube') or {}
             feito = bool(yt.get('id') or yt.get('url') or yt.get('manual') or str(yt.get('status') or '').startswith(('publicado', 'ok')))
             ep = os.path.join(raiz, lista['caminho'], v, lista.get('arquivo', '')) if lista.get('tipo') == 'dir' else ''
-            meta = json.load(open(ep, encoding='utf-8')) if ep and os.path.isfile(ep) else {}
+            meta = _ler_json(ep) if ep and os.path.isfile(ep) else {}
             out[v] = dict(id=v, titulo=meta.get('titulo') or meta.get('title'), publicado_youtube=feito,
                           youtube_id=yt.get('id') or _id_de(yt.get('url')), data=(yt.get('quando') or '')[:10] or None,
                           formato=meta.get(lista['campo_formato']) if lista.get('campo_formato') else None,
                           variante=meta.get(lista['campo_variante']) if lista.get('campo_variante') else None)
     else:
         for f in sorted(glob.glob(os.path.join(raiz, pub['caminho'], '*.json'))):
-            it = json.load(open(f, encoding='utf-8'))
+            it = _ler_json(f)
             v = it.get('origem') or os.path.splitext(os.path.basename(f))[0]
             yt = (it.get('publicado') or {}).get('youtube') or {}
             out[v] = dict(id=v, titulo=it.get('titulo'), publicado_youtube=yt.get('status') == 'ok',
