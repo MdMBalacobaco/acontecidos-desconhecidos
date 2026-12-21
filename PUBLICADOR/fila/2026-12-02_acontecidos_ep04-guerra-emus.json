@@ -23,9 +23,9 @@
   },
   "instagram": {
    "status": "erro",
-   "tentativas": 64,
-   "ultimo_erro": "GET https://graph.facebook.com/v24.0/me -> HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (instagram_business_account)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfrTAIHnWa9trWFrh48VO1H\"}}",
-   "em": "2026-12-20T20:23:10+00:00"
+   "tentativas": 65,
+   "ultimo_erro": "GET https://graph.facebook.com/v24.0/me -> HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (instagram_business_account)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ATAUTl7d4gQqcRqwXoT6qMX\"}}",
+   "em": "2026-12-21T19:39:04+00:00"
   }
  }
 }
