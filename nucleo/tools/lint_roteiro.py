@@ -227,7 +227,7 @@ def lint(rows, total, a):
         elif before is not None:
             add("R6b fecho", "PASS", "a CTA vem depois de uma virada/piada")
     # R8 densidade: INDICADOR DE DIAGNÓSTICO, nunca bloqueio. Nos 16 Shorts medidos (dez/2026) foi o único fator
-    # associado à retenção em 10 s (rho -0,55), mas a amostra é pequena e mistura canais: confiança baixa (ver nucleo/DADOS_E_CONFIANCA.md).
+    # associado à retenção em 10 s (correlação negativa moderada), mas a amostra é pequena e mistura canais: confiança baixa (ver nucleo/DADOS_E_CONFIANCA.md).
     nw = sum(r["words"] for r in rows)
     budget = 2.8 * a.dur_alvo
     if nw > 1.15 * budget: add("R8 densidade (diagnóstico)", "WARN", f"{nw} palavras para ~{a.dur_alvo:.0f} s ({nw/a.dur_alvo:.2f}/s; referência {budget:.0f}): narração densa")

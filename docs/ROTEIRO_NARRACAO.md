@@ -4,12 +4,12 @@ Canal: **Acontecidos Desconhecidos**. A narração é o que segura o espectador.
 
 ## Por que essas regras (dados de dezembro/2026)
 
-Foram lidas 17 curvas de retenção do YouTube Studio dos 4 canais (4 do Escolha, 4 do Física, 5 do Valdo, 4 do Acontecidos) e as tabelas de 48 Shorts e 44 Reels.
+Foram lidas curvas de retenção do YouTube Studio dos 4 canais e as tabelas de Shorts e Reels. Os números ficam só no repositório privado do núcleo (`sfx-central`); aqui, por ser um repositório público, ficam apenas as conclusões.
 
-- **A abertura funciona.** Aos 3% do vídeo (≈1–2 s) ainda assistem 95% do público (faixa 93–98%).
-- **A perda grande está depois da premissa.** Entre 5 s e 10 s, vários Shorts caem de ~0,85 para ~0,50 do público inicial (Sombra do Valdo 0,88→0,50; Dois impérios 0,85→0,51; Teletransporte 0,87→0,59). Mediana aos 25%: 0,58. Aos 50%: 0,46. No fim: 0,23.
-- **Mais palavras, menos público aos 10 s.** Correlação de Spearman −0,55 entre palavras do roteiro e a retenção aos 10 s (n=16); dentro do Física e do Valdo o sinal tem o mesmo sentido. Por canal: Física (fala mais lenta, ≈2,3 palavras/s) tem a melhor retenção média aos 10 s (0,72); Acontecidos (≈3,4 palavras/s, 149–161 palavras) a pior (0,58). Canal e tema estão misturados com a densidade, então isto é um sinal, não uma prova.
-- **O resto não é provado.** O lint de marcadores (virada, pergunta, número) que testei nos 17 roteiros publicados **não** previu a retenção (correlações +0,23 e −0,37, n=16). Por isso a regra do rehook e do mapa de recompensas é uma **hipótese de roteiro a testar** (ver "Teste"), e não uma lei.
+- **A abertura funciona.** Nos primeiros 1–2 s quase todo o público continua assistindo.
+- **A perda grande está depois da premissa.** A maior queda costuma acontecer entre ~5 s e ~10 s, logo depois que a premissa é apresentada, e a perda continua ao longo do vídeo.
+- **Mais palavras, menos público aos 10 s.** Roteiros com mais palavras por segundo tenderam a reter menos aos 10 s, nos canais medidos. Canal e tema estão misturados com a densidade, a amostra é pequena e a confiança é baixa: é um sinal para diagnóstico, não uma prova nem um limite.
+- **O resto não é provado.** O lint de marcadores (virada, pergunta, número) **não** previu a retenção nos roteiros publicados. Por isso a regra do rehook e do mapa de recompensas é uma **hipótese de roteiro a testar** (ver "Teste"), e não uma lei.
 
 ## As regras
 
@@ -36,7 +36,7 @@ Os pontos 2 e 8 do checklist `virality` do CLAUDE.md (reconhecível na hora; fal
 
 - **Um protagonista, uma pergunta, uma consequência.** Gancho = o fato mais absurdo da história inteira, em até 15 palavras ("Ele sobreviveu à bomba de Hiroshima. Três dias depois, voltou pra casa… em Nagasaki.").
 - **Rehook aos 5–8 s = a aposta sobe** ("A pior parte não foi a bomba. Foi o que veio depois."). Nunca recomeçar a história pelo contexto; o contexto entra diluído nas frases seguintes.
-- **Tentativas que escalam e falham** (ou revelações em degraus), sem 3 frases seguidas só de explicação. Os 4 Shorts do canal com curva de retenção (emus, fedor, porco, louça) tinham 149–161 palavras e caíram a 51–62% aos 10 s; menos palavras por segundo é a primeira correção.
+- **Tentativas que escalam e falham** (ou revelações em degraus), sem 3 frases seguidas só de explicação. Nos Shorts do canal medidos, os roteiros eram longos e densos e perderam boa parte do público até os 10 s; menos palavras por segundo é a primeira correção a testar.
 - **Todo número tem fonte** na seção de fatos, e o que não for confirmado fica com `[a confirmar]` e bloqueia a voz.
 - **Humor só onde não há vítima.** Em histórias de guerra, doença ou morte, a graça vem da ironia dos fatos, não de piada sobre pessoas.
 - **Fecho com payoff** (o fato que fecha o paradoxo) e uma CTA em pergunta ligada ao tema.
@@ -58,6 +58,6 @@ python3 tools/lint_roteiro.py CAMINHO_DO_ROTEIRO --canal acontecidos --timeline
 ## Teste (como saber se melhorou)
 
 - 5 Shorts por variante no mesmo canal: **A** (roteiro no padrão atual) e **B** (com rehook entre 5–8 s + mapa de recompensas + orçamento de palavras). Alternar A/B em dias seguidos, mesma faixa de duração, uma variável de cada vez. Registre o teste antes (`python3 nucleo/tools/registro.py experimento ...`). Cinco por variante é **leitura inicial** (confiança baixa), não conclusão: continue acumulando.
-- Métrica principal: retenção aos 10 s (`r(10 s) ÷ r(0)` da curva do Studio). Hoje: mediana ≈ 0,64 (0,50–0,78). Alvo de teste: ≥ 0,70. Secundárias: porcentagem visualizada média, "continuaram assistindo", inscritos por mil views.
-- **Repetir** a regra se B ≥ A em 4 de 5 pares e a mediana de B melhora ≥ 0,05. **Modificar** se melhora só em parte. **Abandonar** se B ≤ A em 3 de 5.
-- Views isoladas são ruído (medianas de 1.200–1.450, com raros escapes): não decida por views.
+- Métrica principal: retenção aos 10 s (`r(10 s) ÷ r(0)` da curva do Studio), comparada com a linha de base do próprio canal (guardada só no ambiente privado). Secundárias: porcentagem visualizada média, "continuaram assistindo", inscritos por mil views.
+- **Repetir** a regra se B ≥ A em 4 de 5 pares e a mediana de B melhora de forma clara em relação a A. **Modificar** se melhora só em parte. **Abandonar** se B ≤ A em 3 de 5.
+- Views isoladas são ruído (há raros escapes muito acima do normal): não decida por views.

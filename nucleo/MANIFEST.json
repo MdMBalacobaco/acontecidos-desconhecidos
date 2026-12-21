@@ -1,31 +1,32 @@
 {
  "origem": "MdMBalacobaco/sfx-central",
- "versao": "1.0.0",
- "commit": "869b252a55ad3d5312799daa87e6b9939f6d9070",
+ "versao": "1.1.0",
+ "commit": "54192dc408bf4d9c5a08a9b569e02b28e4af8048",
  "arquivos": {
   "AUTORIZAR_GOOGLE.md": "9dc080f8ad4b8a7897c82fb7af78dcf6804501f11f30c09f0c97359c0a898ce6",
   "AVALIACAO_IDEIA.md": "9419c62fe5bb23474707e96be77474ecd2114bf005d43f8cf89b0e2b4f8001c2",
   "AVALIACAO_ROTEIRO.md": "bea62c9ed192a4ddc6fb4edcd7552b30a2addd3dcb9ea9090f683540b265dc1f",
-  "DADOS_E_CONFIANCA.md": "486d000dc8f352434cc2355eceee50786465ee992b24a83c3c3d6e5e0c460f2f",
+  "DADOS_E_CONFIANCA.md": "77d78efe7d5f4e32e67408166c755e5e758968e13a0a6ec1ce9f7f80dd65ec19",
   "ESTRATEGIA.md": "abe21e419b9c10019a1d83b897974b983b6c5a331cdefc0589ed589cd9ce75f3",
   "LEIA-ME.md": "7b1043fd4825ef926b0f333c1e5277a05bfd5f06ef6e9e59a74cf824369ba4c2",
   "VALIDAR_COLETA.md": "d283e4c24d7c37cd303b80c6bff819a829ae6dc1264bcf8d95b2b50fae8223b2",
-  "VERSAO": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+  "VERSAO": "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8",
   "ypp.json": "f2bf3c67e6c8d5b2b8cac86fe8d1406c195795d046841b3b51281cb2cbac4ad5",
-  "tests/test_nucleo.py": "56bbc753d84f93bf4527f24463a311556042d147a6b6cc95820a36f0a47b93ab",
+  "tests/test_nucleo.py": "9245404e335f4dd79c9540211a6d54e1811798a0935b84ed473b320bd5fa80bc",
   "tests/dados/canal_teste.json": "9c6699ee1c9128ae122c82d46ddf4a1364ff0f45a9829f44cc1bf83502e864a2",
   "tools/avaliacao.py": "0df56fe23cc43312a4470c0d25dc1103ad7abfc198cb6e753ed29cde6700a6d5",
   "tools/canal.py": "f298e0e26e1ab147fc1e622175729b087af86c22fc1587af94fad6c6ad51ab62",
   "tools/coletar_youtube.py": "61ca030879862a16e23b32441bd7865a09ed14b61b816ece98b0f18e53ff764c",
   "tools/comentarios.py": "dc4388adc14b7019423cec336b23acdc6a4eb955d1bd8b0d36af6564ea858d99",
-  "tools/lint_roteiro.py": "201673ddd395fdb0b71a947c714480f1b6615c67df90c9f3d0adf69d510ffab9",
+  "tools/lint_roteiro.py": "e31e898f8e1acbaece686907fd4df0238350a0ef3ced4dd24c48245f81752b97",
   "tools/publicacao.py": "cc9670f1d7bdd3a329b814da347dbe04026035e742ed6e5a096303eb21150f26",
   "tools/registro.py": "4305c37c8e7e4c814a67e120fbab4c2f4600d2fff8de05aec15ac1401aebaf70",
-  "tools/relatorio.py": "3f27962019f05056a9463512d1d11a7251755cd58a15e3162d8b9861491afd5b",
-  "tools/verificar_nucleo.py": "4c14563c61b79bbb51b00b34a25c860befd7a628c6fdd4d88c56886682409473"
+  "tools/relatorio.py": "d1210a6e9fc91aa188693261a0f4164fac40938c68b633a272d28f2866dd17f5",
+  "tools/verificar_nucleo.py": "4c14563c61b79bbb51b00b34a25c860befd7a628c6fdd4d88c56886682409473",
+  "tools/verificar_publico.py": "3ccf3088a7d063853f68e4f86637aafeed693e67152ef6bf147f4cd48a64fb81"
  },
  "workflows": {
   "metricas.yml": "8db276d28d5c304f7ac96e9d538b3cbb8503a60b7dd58e288d6237988bbe27c9",
-  "nucleo.yml": "1196307d8f069210bef2d6ee7f7f8d8713766844c77649da6bf7c4f4a864b686"
+  "nucleo.yml": "815f181143a6578b59b0903cc1535ce0265e46a04246f1a99b0537089c9988cf"
  }
 }

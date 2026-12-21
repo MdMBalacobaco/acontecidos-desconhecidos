@@ -4,7 +4,7 @@ name: Núcleo
 
 on:
   push:
-    paths: ['nucleo/**', 'canal.json', 'ESTRATEGIA_CANAL.md', 'metricas/registro.json', '.github/workflows/nucleo.yml']
+    paths: ['nucleo/**', 'canal.json', 'ESTRATEGIA_CANAL.md', 'metricas/**', '.github/workflows/nucleo.yml']
   pull_request:
   workflow_dispatch:
 
@@ -27,3 +27,5 @@ jobs:
         run: python3 nucleo/tools/canal.py doc --verificar
       - name: Registro de formatos coerente com a fila
         run: python3 nucleo/tools/registro.py verificar
+      - name: Privacidade (repositório público não guarda Analytics, texto nem autor de comentário)
+        run: python3 nucleo/tools/verificar_publico.py

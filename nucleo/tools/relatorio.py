@@ -72,7 +72,9 @@ def ypp(canal_y, vids, regras, hoje):
         sv = sum(v['views'] for v in recentes if (v.get('duracao_s') or 0) <= SHORT_MAX_S)
         fonte_sv = 'APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período)'
     horas = an.get('horas_longos_12m')
-    dados = {'inscritos': can.get('inscritos'), 'shorts_views_90d': sv, 'fonte_shorts_views': fonte_sv,
+    # sem Analytics o número é aproximação feita só com views públicas: nome próprio, para nunca ser confundido com o dado do Analytics
+    chave_sv = 'shorts_views_90d' if an.get('shorts_views_90d') is not None else 'shorts_views_90d_aprox'
+    dados = {'inscritos': can.get('inscritos'), chave_sv: sv, 'fonte_shorts_views': fonte_sv,
              'horas_longos_12m': horas, 'uploads_publicos_90d': len(recentes)}
     niveis = {}
     for nome, lim in regras.get('niveis', {}).items():
@@ -160,7 +162,7 @@ def markdown(r):
     if y:
         d = y['dados']
         L += ['## Distância do YPP (só YouTube)', '', f'Limiares conferidos em {y["conferido_em"]}; confirme no Studio.', '',
-              f'- Inscritos: **{_f(d["inscritos"], 0)}**', f'- Views de Shorts em 90 dias: **{_f(d["shorts_views_90d"], 0)}** ({d["fonte_shorts_views"]})',
+              f'- Inscritos: **{_f(d["inscritos"], 0)}**', f'- Views de Shorts em 90 dias: **{_f(d.get("shorts_views_90d", d.get("shorts_views_90d_aprox")), 0)}** ({d["fonte_shorts_views"]})',
               f'- Horas de vídeos longos em 12 meses: **{_f(d["horas_longos_12m"])}**', f'- Uploads públicos em 90 dias: {d["uploads_publicos_90d"]}', '',
               '| Nível | Inscritos | Rota Shorts | Rota longos | Uploads |', '|---|---|---|---|---|']
         for n, v in y['niveis'].items():

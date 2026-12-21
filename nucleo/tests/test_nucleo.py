@@ -289,6 +289,16 @@ class Relatorio(unittest.TestCase):
         self.assertIsNone(y['horas_longos_12m'])
         self.assertIn('Distância do YPP', RE.markdown(r))
 
+    def test_trava_de_privacidade_do_repositorio_publico(self):
+        import verificar_publico as VP
+        self.assertEqual(VP.verificar(self.d), [])  # relatório sem analytics nem textos
+        RE_md = RE.montar(self.d, dict(CFG, publico=True))
+        gravar(os.path.join(self.d, 'metricas', 'relatorio.json'), RE_md)
+        self.assertEqual(VP.verificar(self.d), [])
+        gravar(os.path.join(self.d, 'metricas', 'youtube', 'videos.json'),
+               {'videos': {'X': {'views': 1, 'analytics': {'averageViewPercentage': 70}}}})
+        self.assertTrue(any('averageViewPercentage' in e for e in VP.verificar(self.d)))
+
     def test_relatorio_parcial_e_sem_conferencia_nao_vira_resultado(self):
         r = RE.montar(self.d, CFG); md = RE.markdown(r)
         self.assertEqual(r['completude']['estado'], 'parcial'); self.assertIn('RELATÓRIO PARCIAL', md)

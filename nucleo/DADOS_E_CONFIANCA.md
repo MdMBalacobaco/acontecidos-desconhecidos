@@ -19,8 +19,11 @@
 | Observação | n | Confiança | Uso |
 |---|---|---|---|
 | A maior perda de público fica entre ~5 e ~25 s, não na abertura | 17 Shorts, 4 canais | baixa | orienta rehook; testar |
-| Mais palavras por segundo ↔ menor retenção aos 10 s (rho −0,55) | 16 Shorts, canais misturados | baixa | o lint avisa; nunca bloqueia |
+| Mais palavras por segundo ↔ menor retenção aos 10 s (correlação negativa moderada) | 16 Shorts, canais misturados | baixa | o lint avisa; nunca bloqueia |
 | Marcadores heurísticos do lint não previram retenção | 17 | baixa | o lint só bloqueia com tags |
+
+Os valores exatos (coeficientes, curvas, medianas de retenção por canal) ficam só no `sfx-central`, em `analises/`,
+porque o núcleo também é copiado para um repositório público.
 
 ## Separação de fontes
 - Progresso no YPP: **só YouTube**, por canal. Inscritos e views do Instagram nunca entram nessa conta.
@@ -37,5 +40,8 @@ O que é gravado em `metricas/` num repositório público é visível para qualq
   comentários de cada vídeo e inscritos do canal; e a contagem de comentários por categoria (sugestão, pergunta...).
 - **Nunca gravado:** dados do YouTube Analytics (retenção, % assistida, tempo assistido, inscritos ganhos por vídeo,
   views de Shorts em 90 dias), texto de comentários, nome, canal ou qualquer identificador (nem embaralhado) de quem comentou.
-- Sem o Analytics, o relatório de um repositório público fica sempre **parcial**. A análise completa desse canal exige
-  guardar os dados num lugar privado (ex.: o `sfx-central`), o que depende de autorização do dono.
+- Sem o Analytics, o relatório de um repositório público fica sempre **parcial**. **Regra do dono (21/12/2026):** dados de
+  Analytics de qualquer canal nunca ficam em repositório público. Se o Analytics for habilitado para um canal de
+  repositório público, os dados vão exclusivamente para um ambiente privado (ex.: o `sfx-central`), nunca para o repositório do canal.
+- Documentos de repositório público trazem só conclusões qualitativas, sem números de retenção, % assistida ou
+  inscritos por vídeo de nenhum canal.
