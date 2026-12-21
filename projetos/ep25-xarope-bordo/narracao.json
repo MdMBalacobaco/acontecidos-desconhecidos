@@ -1,0 +1,8 @@
+{
+ "voz": "Orus",
+ "modelos": ["gemini-3.8-flash-tts"],
+ "tempo": 0.92,
+ "cauda": 0.25,
+ "pausa_max": 0.5,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts de história real, ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início. Tom de quem conta um caso de crime real e divertido para um amigo. Espanto em 'três mil toneladas'. Tom de segredo em 'enchiam de água'. Tom maroto e seco, com pausinha antes, em 'Xarope diet'. Suspense crescente em 'subiu num barril e quase caiu', e revelação curta em 'Estava vazio'. Espanto em 'dezoito milhões'. Tom maroto em 'Doce vitória pra polícia'. Pergunta final rápida e direta."
+}

@@ -1,0 +1,237 @@
+{
+ "phrases": [
+  {
+   "text": "Roubaram três mil toneladas de xarope de bordo.",
+   "start": 0.16,
+   "end": 3.6,
+   "f0": 5,
+   "f1": 108,
+   "stop": "."
+  },
+  {
+   "text": "Era a reserva estratégica de Quebec.",
+   "start": 3.6,
+   "end": 5.76,
+   "f0": 108,
+   "f1": 173,
+   "stop": "."
+  },
+  {
+   "text": "Ficava num galpão sem câmera e sem alarme.",
+   "start": 5.76,
+   "end": 8.64,
+   "f0": 173,
+   "f1": 259,
+   "stop": "."
+  },
+  {
+   "text": "Os ladrões levavam os barris,",
+   "start": 8.64,
+   "end": 10.72,
+   "f0": 259,
+   "f1": 322,
+   "stop": ","
+  },
+  {
+   "text": "tiravam o xarope e enchiam de água.",
+   "start": 10.72,
+   "end": 13.28,
+   "f0": 322,
+   "f1": 398,
+   "stop": "."
+  },
+  {
+   "text": "Xarope diet.",
+   "start": 13.28,
+   "end": 14.48,
+   "f0": 398,
+   "f1": 434,
+   "stop": "."
+  },
+  {
+   "text": "Aí devolviam tudo ao galpão,",
+   "start": 14.48,
+   "end": 16.32,
+   "f0": 434,
+   "f1": 490,
+   "stop": ","
+  },
+  {
+   "text": "onde só se conferia uma vez por ano.",
+   "start": 16.32,
+   "end": 18.48,
+   "f0": 490,
+   "f1": 554,
+   "stop": "."
+  },
+  {
+   "text": "Em julho de dois mil e doze,",
+   "start": 18.48,
+   "end": 20.08,
+   "f0": 554,
+   "f1": 602,
+   "stop": ","
+  },
+  {
+   "text": "um inspetor subiu num barril e quase caiu.",
+   "start": 20.08,
+   "end": 23.31,
+   "f0": 602,
+   "f1": 699,
+   "stop": "."
+  },
+  {
+   "text": "Estava vazio.",
+   "start": 23.31,
+   "end": 24.35,
+   "f0": 699,
+   "f1": 730,
+   "stop": "."
+  },
+  {
+   "text": "Faltavam quase dez mil barris.",
+   "start": 24.35,
+   "end": 26.91,
+   "f0": 730,
+   "f1": 807,
+   "stop": "."
+  },
+  {
+   "text": "Dezoito milhões de dólares canadenses.",
+   "start": 26.91,
+   "end": 29.71,
+   "f0": 807,
+   "f1": 891,
+   "stop": "."
+  },
+  {
+   "text": "A polícia prendeu dezessete pessoas.",
+   "start": 29.71,
+   "end": 31.95,
+   "f0": 891,
+   "f1": 958,
+   "stop": "."
+  },
+  {
+   "text": "O chefe pegou oito anos de cadeia e uma multa de milhões.",
+   "start": 31.95,
+   "end": 35.55,
+   "f0": 958,
+   "f1": 1066,
+   "stop": "."
+  },
+  {
+   "text": "Doce vitória pra polícia.",
+   "start": 35.55,
+   "end": 37.55,
+   "f0": 1066,
+   "f1": 1126,
+   "stop": "."
+  },
+  {
+   "text": "Você notaria um barril vazio?",
+   "start": 37.55,
+   "end": 39.39,
+   "f0": 1126,
+   "f1": 1182,
+   "stop": "."
+  },
+  {
+   "text": "Conta nos comentários.",
+   "start": 39.39,
+   "end": 40.684,
+   "f0": 1182,
+   "f1": 1221,
+   "stop": "."
+  }
+ ],
+ "duration": 40.684,
+ "frames": 1221,
+ "method": "asr",
+ "silences": [
+  [
+   0.77,
+   0.95
+  ],
+  [
+   3.28,
+   3.66
+  ],
+  [
+   5.43,
+   5.93
+  ],
+  [
+   8.29,
+   8.78
+  ],
+  [
+   10.51,
+   10.77
+  ],
+  [
+   11.82,
+   12.2
+  ],
+  [
+   13.13,
+   13.46
+  ],
+  [
+   14.19,
+   14.67
+  ],
+  [
+   16.15,
+   16.35
+  ],
+  [
+   18.08,
+   18.58
+  ],
+  [
+   19.97,
+   20.18
+  ],
+  [
+   21.97,
+   22.18
+  ],
+  [
+   22.84,
+   23.34
+  ],
+  [
+   23.99,
+   24.49
+  ],
+  [
+   26.59,
+   26.89
+  ],
+  [
+   29.38,
+   29.88
+  ],
+  [
+   31.68,
+   32.12
+  ],
+  [
+   35.08,
+   35.58
+  ],
+  [
+   36.29,
+   36.42
+  ],
+  [
+   37.29,
+   37.79
+  ],
+  [
+   38.96,
+   39.46
+  ]
+ ]
+}
