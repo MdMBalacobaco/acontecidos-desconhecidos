@@ -1,0 +1,10 @@
+{
+ "_leia": "Limiares do Programa de Parcerias do YouTube usados só para medir distância. NÃO são permanentes: confira no YouTube Studio (aba Ganhar dinheiro) e atualize 'conferido_em'. Fonte da conferência: guias de terceiros (vidIQ, Tella) e a página oficial support.google.com/youtube/answer/72851. Um guia cita mudança em 01/02/2027 (8 mil horas ou 20 milhões de views de Shorts), não confirmada.",
+ "conferido_em": "2026-12-21",
+ "niveis": {
+  "inicial": {"descricao": "acesso antecipado (fan funding e Shopping)", "inscritos": 500, "uploads_publicos_90d": 3,
+              "alternativas": {"shorts_views_90d": 3000000, "horas_longos_12m": 3000}},
+  "completo": {"descricao": "receita de anúncios", "inscritos": 1000,
+               "alternativas": {"shorts_views_90d": 10000000, "horas_longos_12m": 4000}}
+ }
+}

@@ -1,0 +1,31 @@
+# Gerado a partir de MdMBalacobaco/sfx-central (modelos/workflows/nucleo.yml). Não edite aqui: edite na fonte.
+# Verifica o núcleo de crescimento: testes, cópia idêntica à fonte, canal.json, estratégia gerada e registro de formatos.
+name: Núcleo
+
+on:
+  push:
+    paths: ['nucleo/**', 'canal.json', 'ESTRATEGIA_CANAL.md', 'metricas/**', '.github/workflows/nucleo.yml']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Testes do núcleo
+        run: python3 -m unittest discover -s nucleo/tests -v
+      - name: Cópia do núcleo idêntica à fonte (MANIFEST.json)
+        run: python3 nucleo/tools/verificar_nucleo.py
+      - name: canal.json válido
+        run: python3 nucleo/tools/canal.py validar
+      - name: ESTRATEGIA_CANAL.md em dia com o canal.json
+        run: python3 nucleo/tools/canal.py doc --verificar
+      - name: Registro de formatos coerente com a fila
+        run: python3 nucleo/tools/registro.py verificar
+      - name: Privacidade (repositório público não guarda Analytics, texto nem autor de comentário)
+        run: python3 nucleo/tools/verificar_publico.py
