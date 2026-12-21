@@ -1,0 +1,48 @@
+# Gerado a partir de MdMBalacobaco/sfx-central (modelos/workflows/metricas.yml). Não edite aqui: edite na fonte.
+# Coleta diária de métricas do YouTube (só leitura), resumo de comentários e relatório por formato.
+# Usa as mesmas credenciais do publicador. Sem o escopo de leitura, termina sem erro e avisa o que falta
+# (ver nucleo/AUTORIZAR_GOOGLE.md). Nunca publica, edita nem apaga nada no YouTube.
+name: Métricas
+
+on:
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicador
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Coletar métricas do YouTube
+        env:
+          SEGREDOS: ${{ toJSON(secrets) }}
+        run: python3 nucleo/tools/coletar_youtube.py
+
+      - name: Resumir comentários
+        run: python3 nucleo/tools/comentarios.py
+
+      - name: Relatório por formato e progresso no YPP (só YouTube)
+        run: python3 nucleo/tools/relatorio.py
+
+      - name: Gravar no repositório
+        run: |
+          git config user.name "metricas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metricas
+          if git diff --cached --quiet; then echo "sem mudanças"; exit 0; fi
+          git commit -q -m "métricas: coleta de $(date -u +%F)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 5))
+          done
+          echo "::error::não consegui enviar as métricas"; exit 1

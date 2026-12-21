@@ -1,0 +1,30 @@
+{
+ "origem": "MdMBalacobaco/sfx-central",
+ "versao": "1.0.0",
+ "commit": "3d5bd668eafc9eb9ca2efce0a550b7d07e3c22f8",
+ "arquivos": {
+  "AUTORIZAR_GOOGLE.md": "9dc080f8ad4b8a7897c82fb7af78dcf6804501f11f30c09f0c97359c0a898ce6",
+  "AVALIACAO_IDEIA.md": "9419c62fe5bb23474707e96be77474ecd2114bf005d43f8cf89b0e2b4f8001c2",
+  "AVALIACAO_ROTEIRO.md": "bea62c9ed192a4ddc6fb4edcd7552b30a2addd3dcb9ea9090f683540b265dc1f",
+  "DADOS_E_CONFIANCA.md": "248a0df15a235a2d597e596ca67d90370dc7c7dc6dad6e0462be5cda9c21e815",
+  "ESTRATEGIA.md": "abe21e419b9c10019a1d83b897974b983b6c5a331cdefc0589ed589cd9ce75f3",
+  "LEIA-ME.md": "8ec2c02c946cfe1bdc0c62da12562afad5627249fe1a37e340f0a8705faae178",
+  "VERSAO": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+  "ypp.json": "f2bf3c67e6c8d5b2b8cac86fe8d1406c195795d046841b3b51281cb2cbac4ad5",
+  "tests/test_nucleo.py": "45af711c6091b32416bbed69248de857a2e48240d6fad699fc2c1c608b7ec004",
+  "tests/dados/canal_teste.json": "9c6699ee1c9128ae122c82d46ddf4a1364ff0f45a9829f44cc1bf83502e864a2",
+  "tools/avaliacao.py": "f5e6f6dd3de5582098fbdb5b2d8570730c3feff8b3a98e0aca708c2a273af917",
+  "tools/canal.py": "f298e0e26e1ab147fc1e622175729b087af86c22fc1587af94fad6c6ad51ab62",
+  "tools/coletar_youtube.py": "e023fdc3fcc3d9aea154f4fec9e0981093667bdc7ff01888e261a41652b1d93f",
+  "tools/comentarios.py": "eaffbb3e40162c68bd445e821a9a7b9fe47264b95727145a43c3f9adde496ee5",
+  "tools/lint_roteiro.py": "201673ddd395fdb0b71a947c714480f1b6615c67df90c9f3d0adf69d510ffab9",
+  "tools/publicacao.py": "43bda350126e0b4be7fdce35398a12fd3e82807e62b8d5bee2a03c8033bc6ad1",
+  "tools/registro.py": "9ba4428fa8e91a4ef2c0b429db250f9f8e659a9a480f33996a2773021fb0367a",
+  "tools/relatorio.py": "95f618ed587ad6fafd52608f98618e2c67f50df1550c99ee891cf15b51e728c5",
+  "tools/verificar_nucleo.py": "6942bc446ef4e2865a7b5f5acaab381a66149e84e1981bcdad2c369d1ef0639b"
+ },
+ "workflows": {
+  "metricas.yml": "9241dbbb5f76f53faef9ff47dc07b5935dd3529df840fecabbcaaab7fdc95f1b",
+  "nucleo.yml": "1196307d8f069210bef2d6ee7f7f8d8713766844c77649da6bf7c4f4a864b686"
+ }
+}

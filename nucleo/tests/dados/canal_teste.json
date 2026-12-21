@@ -1,0 +1,13 @@
+{
+ "canal": "teste", "nome": "Canal de Teste", "reacao_principal": "posicionamento", "publico": false,
+ "lint": {"canal": "escolha", "dur_alvo": 40},
+ "youtube": {"prefixo_env": "TST_", "dicas": ["TST"]},
+ "publicacao": {"tipo": "estado_json", "caminho": "pub/estado.json", "lista": {"tipo": "dir", "caminho": "eps", "arquivo": "episode.json"}},
+ "formatos": {
+  "principal_a": {"papel": "principal", "proporcao_inicial": 0.7, "descricao": "formato principal", "estrutura": ["1", "2"]},
+  "exp_b": {"papel": "experimental", "proporcao_inicial": 0.3, "descricao": "formato experimental", "estrutura": ["1"]},
+  "legado": {"papel": "legado", "descricao": "anteriores ao núcleo"}
+ },
+ "formatos_proibidos": {"duas_ruins": "não voltar a dilemas de duas opções ruins"},
+ "criterios_extras": [{"id": "equilibrio", "pergunta": "As opções se equilibram?", "alerta_abaixo_de": 5, "alerta": "reformular o dilema"}]
+}

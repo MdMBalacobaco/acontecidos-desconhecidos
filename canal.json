@@ -1,0 +1,109 @@
+{
+ "canal": "acontecidos",
+ "nome": "Acontecidos Desconhecidos",
+ "publico": true,
+ "reacao_principal": "surpresa, curiosidade e vontade de contar a alguém: 'como isso aconteceu?'",
+ "lint": {
+  "canal": "acontecidos",
+  "dur_alvo": 45
+ },
+ "youtube": {
+  "dicas": [
+   "AD",
+   "ACONTECIDOS"
+  ],
+  "segredo_refresh_token": "AD_YT_REFRESH_TOKEN",
+  "segredos": {
+   "client_id": "YT_CLIENT_ID",
+   "client_secret": "YT_CLIENT_SECRET",
+   "refresh_token": "AD_YT_REFRESH_TOKEN"
+  }
+ },
+ "publicacao": {
+  "tipo": "fila_dir",
+  "caminho": "PUBLICADOR/fila"
+ },
+ "identidade": [
+  "Acontecimentos reais, históricos, curiosos e bizarros.",
+  "Estética 2D toon (cabeça de feijão) preservada."
+ ],
+ "regras": [
+  "Só acontecimentos reais, pesquisados e verificados em fontes confiáveis.",
+  "Não inventar fatos para melhorar a narrativa.",
+  "Diferenciar fatos documentados, versões históricas e controvérsias; lenda nunca como fato.",
+  "Ficção (caso de seguidor) sempre marcada no vídeo e nos metadados.",
+  "Ritmo narrativo sem sacrificar a precisão; preferir casos pouco conhecidos.",
+  "Construir séries temáticas quando houver potencial."
+ ],
+ "visual": [
+  "Revelações progressivas com imagem.",
+  "Tensão por trilha e voz, sem violência explícita."
+ ],
+ "cta": [
+  "A CTA convida a contar a descoberta a alguém, sugerir o próximo caso ou dar a própria explicação.",
+  "Repositório público: comentários são coletados só como contagens (sem textos de terceiros)."
+ ],
+ "formatos": {
+  "caso_real": {
+   "papel": "principal",
+   "proporcao_inicial": 0.8,
+   "descricao": "Um acontecimento real com revelação progressiva.",
+   "estrutura": [
+    "Acontecimento surpreendente.",
+    "Pergunta ou mistério.",
+    "Contexto.",
+    "Revelações progressivas.",
+    "A descoberta mais interessante.",
+    "Consequência, reflexão ou informação inesperada."
+   ]
+  },
+  "serie_tematica": {
+   "papel": "experimental",
+   "proporcao_inicial": 0.1,
+   "descricao": "Episódios ligados por tema (guerras absurdas, cidades estranhas) com referência ao anterior.",
+   "estrutura": [
+    "Mesma estrutura do caso real.",
+    "Gancho de série no fim (próximo caso)."
+   ]
+  },
+  "caso_seguidor_ficcao": {
+   "papel": "experimental",
+   "proporcao_inicial": 0.1,
+   "descricao": "Ficção a partir de ideia de seguidor, marcada como ficção (no máximo 1 a cada 5 vídeos).",
+   "estrutura": [
+    "Selo de ficção desde o primeiro quadro.",
+    "História com reviravolta.",
+    "Crédito ao seguidor sem @ sem autorização.",
+    "Pergunta ligada ao conteúdo."
+   ]
+  },
+  "legado": {
+   "papel": "legado",
+   "descricao": "Vídeos anteriores ao núcleo (até dez/2026). Linha de base do canal; fora da comparação entre formatos."
+  }
+ },
+ "criterios_extras": [
+  {
+   "id": "verificabilidade",
+   "pergunta": "Os fatos centrais têm fontes confiáveis?",
+   "alerta_abaixo_de": 7,
+   "alerta": "fontes insuficientes: pesquisar antes de roteirizar"
+  },
+  {
+   "id": "pouco_conhecido",
+   "pergunta": "O caso é pouco conhecido do público brasileiro?"
+  },
+  {
+   "id": "revelacao_progressiva",
+   "pergunta": "Há revelações em camadas até a descoberta principal?"
+  },
+  {
+   "id": "vontade_de_contar",
+   "pergunta": "O espectador vai querer contar isso para alguém?"
+  }
+ ],
+ "hipoteses_de_teste": [
+  "Casos pouco conhecidos vs famosos (Torre Eiffel, Centralia): views e compartilhamentos.",
+  "Séries temáticas vs episódios avulsos: espectadores recorrentes e inscritos por mil (depende do Analytics)."
+ ]
+}

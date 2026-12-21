@@ -7,6 +7,7 @@ o item mais antigo de `fila/` com data ≤ hoje ainda pendente nela. O resultado
 ## Segredos (Settings → Secrets and variables → Actions; nunca no repositório nem no chat)
 - YouTube: o client ID, o client secret e o refresh token do canal. Os nomes são achados sozinhos
   (`.github/scripts/segredos_yt.py`): CLIENT_ID / CLIENT_SECRET / REFRESH, preferindo os que têm AD ou ACONTECIDOS no nome.
+  O refresh token deve ter os escopos `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly` (os 3 escopos: publicar, ler métricas e ler retenção; passo a passo em `nucleo/AUTORIZAR_GOOGLE.md`).
 - Instagram (desligado por enquanto em `canais.json`): `AD_IG_TOKEN`.
 
 ## Modos
