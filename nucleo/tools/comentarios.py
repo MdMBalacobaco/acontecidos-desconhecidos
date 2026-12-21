@@ -45,6 +45,7 @@ def resumir(pasta):
     tot = collections.Counter(); por_video = {}; sugestoes = []; autores = collections.Counter()
     for f in sorted(glob.glob(os.path.join(pasta, 'comentarios', '*.json'))):
         d = _ler_json(f); vid = d.get('youtube_id') or os.path.basename(f)[:-5]
+        if 'erro' in d: continue  # coleta que falhou não é "zero comentários"
         c = collections.Counter()
         if 'textos' in d:
             for x in d['textos']:

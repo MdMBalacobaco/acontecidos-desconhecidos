@@ -248,6 +248,24 @@ class Coleta(unittest.TestCase):
         self.assertEqual((vids['AAAAAAAAAA2']['video'], vids['AAAAAAAAAA2']['mapeado_por']), ('ep03', 'manual'))
         self.assertTrue(any('sem correspondência' in a and 'ep02' in a for a in st['avisos']))
 
+    def test_erro_de_comentarios_nao_vira_zero_comentarios(self):
+        self.falso(sorted(Y.ESC_LEITURA)[:1])
+        ok = Y.http
+        def http(metodo, url, params=None, form=None, token=None):
+            if url.endswith('/commentThreads'): return 403, {'error': {'errors': [{'reason': 'insufficientPermissions'}]}}
+            return ok(metodo, url, params, form, token)
+        Y.http = http
+        st = Y.coletar(self.d, CFG, self.saida)
+        self.assertEqual(st['comentarios_indisponiveis']['videos'], 3)
+        self.assertIn('HTTP 403 (insufficientPermissions)', st['comentarios_indisponiveis']['motivo'])
+        self.assertTrue(any('INDISPONÍVEIS' in a for a in st['avisos']))
+        self.assertEqual(os.listdir(os.path.join(self.saida, 'comentarios')), [])  # nenhum arquivo "vazio" que pareça sem comentários
+        gravar(os.path.join(self.saida, 'comentarios', 'AAAAAAAAAA1.json'), {'youtube_id': 'AAAAAAAAAA1', 'erro': 'HTTP 403'})  # resto de versão antiga
+        self.assertEqual(K.resumir(self.saida)['por_video'], {})  # arquivo de erro não conta como "sem comentários"
+        Y.http = ok  # na coleta seguinte, com permissão, tenta de novo e grava
+        Y.coletar(self.d, CFG, self.saida)
+        self.assertEqual(len(os.listdir(os.path.join(self.saida, 'comentarios'))), 3)
+
     def test_repositorio_publico_guarda_so_contagens(self):
         self.falso(sorted(Y.ESC_LEITURA)[:1])
         Y.coletar(self.d, dict(CFG, publico=True), self.saida)
@@ -303,6 +321,13 @@ class Relatorio(unittest.TestCase):
         r = RE.montar(self.d, CFG); md = RE.markdown(r)
         self.assertEqual(r['completude']['estado'], 'parcial'); self.assertIn('RELATÓRIO PARCIAL', md)
         self.assertIn('não conferida com o YouTube Studio', md); self.assertEqual(r['candidatos_a_aprendizado'], [])
+
+    def test_relatorio_mostra_comentarios_indisponiveis(self):
+        gravar(os.path.join(self.d, 'metricas', 'youtube', 'canal.json'),
+               {'status': {'leitura': True, 'analytics': True, 'comentarios_indisponiveis': {'videos': 5, 'motivo': 'HTTP 403'}}, 'canal': {'inscritos': 1}})
+        gravar(os.path.join(self.d, 'metricas', 'youtube', 'comentarios_resumo.json'), {'total_por_categoria': {}, 'por_video': {}, 'sugestoes': []})
+        md = RE.markdown(RE.montar(self.d, CFG))
+        self.assertIn('INDISPONÍVEIS em 5 vídeo(s)', md); self.assertIn('não** ausência de comentários', md); self.assertNotIn('Por categoria: nenhum\n', md)
 
     def test_relatorio_sem_leitura(self):
         gravar(os.path.join(self.d, 'metricas', 'youtube', 'canal.json'), {'status': {'leitura': False}})

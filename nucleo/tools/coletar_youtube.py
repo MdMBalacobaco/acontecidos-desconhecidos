@@ -139,7 +139,10 @@ def detalhes(tok, ids):
 def comentarios(tok, vid, publico):
     st, r = http('GET', URL['data'] + '/commentThreads', token=tok,
                  params={'part': 'snippet', 'videoId': vid, 'maxResults': 100, 'order': 'relevance', 'textFormat': 'plainText'})
-    if st != 200: return {'erro': f'HTTP {st}'}
+    if st != 200:
+        e = (r.get('error') or {}) if isinstance(r, dict) else {}
+        motivo = ((e.get('errors') or [{}])[0].get('reason') or e.get('status') or '')
+        return {'erro': f'HTTP {st}' + (f' ({motivo})' if motivo else '')}
     textos = []
     for x in r.get('items', []):
         s = x['snippet']['topLevelComment']['snippet']
@@ -219,12 +222,21 @@ def coletar(raiz, cfg, saida, com_comentarios=True, hoje=None):
         can['analytics'] = {'disponivel': False}
         status['avisos'].append('sem yt-analytics.readonly: retenção e inscritos por vídeo indisponíveis (nucleo/AUTORIZAR_GOOGLE.md)')
     if com_comentarios:
-        ant = _le(os.path.join(saida, 'videos.json')).get('videos', {})
+        ant = _le(os.path.join(saida, 'videos.json')).get('videos', {}); falhas = {}
         for yid, v in vids.items():
             novo = (v['comentarios'] or 0) != (ant.get(yid, {}).get('comentarios') or 0)
-            if (v['comentarios'] or 0) > 0 and (novo or not os.path.exists(os.path.join(saida, 'comentarios', f'{yid}.json'))):
-                _grava(os.path.join(saida, 'comentarios', f'{yid}.json'),
-                       dict(youtube_id=yid, video=v['video'], coletado_em=agora, **comentarios(tok, yid, cfg.get('publico', False))))
+            arq = os.path.join(saida, 'comentarios', f'{yid}.json')
+            if os.path.exists(arq) and 'erro' in _le(arq): os.remove(arq)  # arquivo de erro de versão antiga: refazer
+            if (v['comentarios'] or 0) > 0 and (novo or not os.path.exists(arq)):
+                c = comentarios(tok, yid, cfg.get('publico', False))
+                if 'erro' in c:  # erro não vira arquivo (senão pareceria "sem comentários") e é tentado de novo na próxima coleta
+                    falhas[yid] = c['erro']; continue
+                _grava(os.path.join(saida, 'comentarios', f'{yid}.json'), dict(youtube_id=yid, video=v['video'], coletado_em=agora, **c))
+        if falhas:
+            motivos = sorted(set(falhas.values()))
+            status['comentarios_indisponiveis'] = {'videos': len(falhas), 'motivo': ', '.join(motivos)}
+            status['avisos'].append(f'comentários INDISPONÍVEIS em {len(falhas)} vídeo(s): {", ".join(motivos)}. '
+                                    'O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md).')
     _grava(os.path.join(saida, 'canal.json'), {'status': status, 'canal': can})
     _grava(os.path.join(saida, 'videos.json'), {'coletado_em': agora, 'videos': vids})
     hist_p = os.path.join(saida, 'historico.jsonl'); ultimo = {}

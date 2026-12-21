@@ -36,3 +36,11 @@ upload, senão a publicação diária para.
 
 Cuidados: nunca cole o token em conversa, arquivo ou issue. Se a tela de consentimento do app estiver em modo
 "Teste", tokens vencem em 7 dias; o publicador atual já funciona por mais tempo, então o app deve estar em produção.
+
+## Comentários: por que podem aparecer como "indisponíveis"
+Listar o texto dos comentários pela API exige, ao que tudo indica, um escopo mais amplo que `youtube.readonly`
+(`youtube.force-ssl`, que também permite editar e apagar vídeos e comentários). O núcleo **não pede** esse escopo.
+Sem ele, a coleta registra "comentários INDISPONÍVEIS (HTTP 403)" no relatório e no aviso do workflow, em vez de
+mostrar "nenhum". O número de comentários por vídeo continua sendo coletado (vem do `readonly`).
+Alternativa sem ampliar o token: uma chave de API só de leitura da YouTube Data API (comentários de vídeos públicos
+não precisam de OAuth). Isso depende de decisão do dono.
