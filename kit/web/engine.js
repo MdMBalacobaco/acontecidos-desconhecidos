@@ -102,7 +102,7 @@ export const placeCard = (a) => {
   c.m.material.color.copy(cardTint);
   if (c.m.material.map !== t) { c.m.material.map = t; c.m.material.needsUpdate = true; c.m.customDepthMaterial.map = t; c.m.customDepthMaterial.needsUpdate = true; }
   const s = a.s || 1, y = a.y || 0;
-  c.m.position.set(a.x, y, a.z); c.m.scale.set(s * (a.flip ? -1 : 1), s, s);
+  c.m.position.set(a.x, y, a.z); c.m.scale.set(s * (a.flip ? -1 : 1) * (a.sx ?? 1), s * (a.sy ?? 1), s);
   const dx = camera.position.x - a.x, dz = camera.position.z - a.z;
   c.m.rotation.set(0, Math.atan2(dx, dz) + (a.yawOff || 0), a.roll || 0, 'YXZ');
   c.b.visible = a.blob !== false && y < 0.6; c.b.position.set(a.x, 0.02, a.z + 0.02); const bs = (0.85 - Math.min(0.5, y)) * s; c.b.scale.set(bs, 1, bs * 0.7);
@@ -141,6 +141,7 @@ const VQ = `varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position
 export const post = {
   ink: new THREE.Color('#050406'), inkNear: 5.1, inkFar: 3.3, sat: 1.08, gain: 1.0, lift: new THREE.Color(0, 0, 0), vignette: 0.22, flash: 0,
   fogCol: new THREE.Color('#b8d0ec'), focus: 5, cInf: 0, exposure: 1.0, warm: 0,
+  passe: null, // luz.js: (rtInk, rtND) => alvo já iluminado. null = quadro igual ao de sempre
 };
 const inkMat = new THREE.ShaderMaterial({
   uniforms: { tC: { value: rtColor.texture }, tND: { value: rtND.texture }, res: { value: new THREE.Vector2(W, H) }, ink: { value: post.ink },
@@ -232,6 +233,7 @@ export const renderFrameCore = (target = null, linear = false) => {
   u.ink.value.copy(post.ink); u.rN.value = post.inkNear * 0.5 * s; u.rF.value = post.inkFar * 0.5 * s; u.sat.value = post.sat; u.gain.value = post.gain;
   u.lift.value.copy(post.lift); u.vig.value = post.vignette; u.flash.value = post.flash; u.fogC.value.copy(post.fogCol); u.expo.value = post.exposure; u.warm.value = post.warm;
   quad.material = inkMat; renderer.setRenderTarget(rtInk); renderer.render(quadScene, quadCam);
+  dofMat.uniforms.tI.value = (post.passe ? post.passe(rtInk, rtND) : rtInk).texture;
   dofMat.uniforms.focus.value = post.focus; dofMat.uniforms.cInf.value = post.cInf * s; dofMat.uniforms.lin.value = linear ? 1 : 0;
   quad.material = dofMat; renderer.setRenderTarget(target); renderer.render(quadScene, quadCam);
 };

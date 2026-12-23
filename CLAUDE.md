@@ -54,4 +54,5 @@ Rode `python3 tools/lint_roteiro.py <roteiro> --canal acontecidos --timeline`. F
 
 ## Direção visual: checklist de retenção (dez/2026)
 
+Atuação, câmera e luz dos vídeos novos: `docs/DIRECAO_CINEMA.md` (opt-in; não muda o traço nem os episódios prontos).
 No storyboard de cada vídeo novo, consulte `docs/CHECKLIST_VISUAL_RETENCAO.md` (técnicas medidas em um Short de referência; análise em `docs/ANALISE_REFERENCIA_FERROVIA.md`). Escolha 2 a 4 técnicas que sirvam à história e anote no plano de tomadas. É apoio, não regra: não muda 40–50 s, CTA única nem `pop_check`.

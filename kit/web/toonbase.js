@@ -247,11 +247,17 @@ const FACE                                                                      
   smile: { eye: ["dot", "dot"], brow: [0, -1], mouth: "smirk" },
   smile_closed: { eye: ["happy", "happy"], brow: [0, -1], mouth: "smile" },
   lick: { eye: ["dot", "dot"], brow: [0, -1], mouth: "lick" },
+  wink: { eye: ["happy", "dot"], brow: [-2, -5], mouth: "smirk" },
+  sad: { eye: ["lid", "lid"], brow: [-3, 3], mouth: "frown" },
 };
 const halfLid = (k      )       => (k === "dot" || k === "small" ? "lid" : k === "lid" ? "slit" : k === "shock" ? "shockHalf" : k);
 const eyeKind = (k      , lid        )       =>
   lid >= 1 && k !== "happy" && k !== "squeeze" && k !== "spiral" ? "dash" : lid > 0 ? halfLid(k) : k;
-const lidOf = (b                              ) => (b === true ? 1 : Number(b) || 0);
+const lidOf = (b                              ) => (Array.isArray(b) ? b : b === true ? 1 : Number(b) || 0);
+/** `expr` pode ser o nome de sempre ou um objeto { eye, brow, mouth, k (largura da boca), lid, suor } montado por atuacao.js */
+const faceOf = (expr) => (typeof expr === "string" ? FACE[expr] : expr);
+const lidDe = (lid, i) => (Array.isArray(lid) ? lid[i] : lid);
+export const ROSTOS = FACE;
 
 const eye = (p     , kind      , x        , ey        , u        , side        , look        , skin        ) => {
   const lx = x + look * 3 * u, lw = 3.8 * u;
@@ -308,35 +314,35 @@ const mouth = (p     , kind        , mx        , my        , u        , k = 1) =
  *  down, everything slid toward the facing side. No blush, no catchlights. */
 const faceFront = (p     , cx        , cy        , W        , expr      , facing        , look        , lid        , brim         ,
   skin        , moustache         , stout = false) => {
-  const u = W / 100, F = FACE[expr], fx = cx + 7 * u * facing;
+  const u = W / 100, F = faceOf(expr), fx = cx + 7 * u * facing;
   const ex = (F.eye[0] === "shock" ? 12 : 13) * u, ey = cy;
   for (const side of [-1, 1]) {
     const x = fx + side * ex;
-    const kind = eyeKind(F.eye[(facing ? side === facing : side > 0) ? 1 : 0], lid);
+    const ie = (facing ? side === facing : side > 0) ? 1 : 0, kind = eyeKind(F.eye[ie], Math.max(lidDe(lid, ie), F.lid || 0));
     eye(p, kind, x, ey, u, side, look, skin);
     const [dI, dO] = F.brow, by = ey - (brim ? 17 : 20) * u;
     if (kind === "shock" || kind === "shockHalf") p.arc(x, by - 6 * u, 9 * u, 3 * u, 200, 340, 4 * u);
     else if (!globalThis.__noBrows) taper(p, [x - side * 8.5 * u, by + dI * u], [x + side * 8.5 * u, by + dO * u], 5 * u, 2.5 * u); // sem sobrancelhas: opts.noBrows
   }
   const mx = cx + 8 * u * facing, my = cy + 20 * u;
-  mouth(p, F.mouth, mx, my, u);
+  mouth(p, F.mouth, mx, my, u, F.k ?? 1);
   if (moustache) for (const s of [-1, 1])
     taper(p, [mx + s * 1.5 * u, cy + 12.5 * u], [mx + s * (stout ? 19 : 15) * u, cy + (stout ? 10.5 : 15) * u], stout ? 5.5 * u : 4.5 * u, 1.6 * u, moustache);
-  if (expr === "nervous") p.ell(cx + 40 * u * (facing || 1), cy - 22 * u, 3 * u, 5 * u, "#9fd4ff", 2 * u);
+  if (expr === "nervous" || F.suor) p.ell(cx + 40 * u * (facing || 1), cy - 22 * u, 3 * u, 5 * u, "#9fd4ff", 2 * u);
 };
 
 /** profile face (facing screen-right): one eye, brow, nose tick, mouth near the front edge; no skin bump nose, no ear */
 const faceSide = (p     , hx        , hy        , W        , expr      , lid        , brim         , skin        , moustache         , stout = false) => {
-  const u = W / 100, F = FACE[expr], ex = hx + 27 * u, ey = hy;
-  const kind = eyeKind(F.eye[1], lid);
+  const u = W / 100, F = faceOf(expr), ex = hx + 27 * u, ey = hy;
+  const kind = eyeKind(F.eye[1], Math.max(lidDe(lid, 1), F.lid || 0));
   eye(p, kind, ex, ey, u, 1, 0.6, skin);
   const by = ey - (brim ? 17 : 20) * u, [dI, dO] = F.brow;
   if (kind === "shock" || kind === "shockHalf") p.arc(ex, by - 6 * u, 9 * u, 3 * u, 200, 340, 4 * u);
   else taper(p, [ex + 8 * u, by + dI * u], [ex - 7 * u, by - u + dO * u], 5 * u, 2.5 * u);
   p.stroke([[hx + 44 * u, hy + 4 * u], [hx + 47.5 * u, hy + 9 * u], [hx + 43 * u, hy + 10 * u]], 3 * u);
-  mouth(p, F.mouth, hx + 33 * u, hy + 21 * u, u, 0.62);
+  mouth(p, F.mouth, hx + 33 * u, hy + 21 * u, u, 0.62 * (F.k ?? 1));
   if (moustache) taper(p, [hx + 41 * u, hy + 13.5 * u], [hx + 25 * u, hy + (stout ? 11.5 : 16) * u], stout ? 5.5 * u : 4.5 * u, 1.6 * u, moustache);
-  if (expr === "nervous") p.ell(hx - 30 * u, hy - 24 * u, 3 * u, 5 * u, "#9fd4ff", 2 * u);
+  if (expr === "nervous" || F.suor) p.ell(hx - 30 * u, hy - 24 * u, 3 * u, 5 * u, "#9fd4ff", 2 * u);
 };
 
 // ---------------- hats ----------------
