@@ -65,17 +65,21 @@ export const setShadowCenter = (x, z, half = 26) => { sun.target.position.set(x,
 // ---------- cards ----------
 // Character card: plane 600x1000 design units, soles at y=975 → 1 unit = CARD_H/1000 m. Origin at the soles.
 export const CARD_H = 2.25;
-const texCache = new Map(); let texTick = 0;
+// O cache tem teto de memória (não de quantidade) e nunca descarta uma figura do quadro atual.
+const texCache = new Map(), TETO_PX = 60e6; let texTick = 0, texPx = 0, texQuadro = 0;
 export const drawCanvas = (key, w, h, draw) => { // shared, cached canvas textures (identical key = identical drawing)
   let e = texCache.get(key);
   if (!e) {
     const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d');
     g.save(); g.scale(w / 600, h / 1000); draw(g); g.restore();
     const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.generateMipmaps = true;
-    e = { t, used: 0 }; texCache.set(key, e);
-    if (texCache.size > 180) { const old = [...texCache.entries()].sort((a, b) => a[1].used - b[1].used).slice(0, 60); for (const [k, v] of old) { v.t.dispose(); texCache.delete(k); } }
+    e = { t, cv, px: w * h, used: ++texTick, q: texQuadro }; texCache.set(key, e); texPx += e.px;
+    if (texPx > TETO_PX) for (const [k, v] of [...texCache.entries()].sort((a, b) => a[1].used - b[1].used)) {
+      if (texPx < TETO_PX * 0.7) break; if (v.q === texQuadro) continue;
+      v.t.dispose(); texCache.delete(k); texPx -= v.px; v.cv.width = v.cv.height = 0;
+    }
   }
-  e.used = ++texTick; return e.t;
+  e.used = ++texTick; e.q = texQuadro; return e.t;
 };
 const cardGeo = new THREE.PlaneGeometry(CARD_H * 0.6, CARD_H); cardGeo.translate(0, CARD_H * 0.5 - CARD_H * 0.025, 0);
 export const cardTint = new THREE.Color(1, 1, 1);
@@ -109,7 +113,7 @@ export const placeCard = (a) => {
   c.b.material.opacity = 1 - Math.min(1, y * 1.5);
   c.m.visible = true; c.seen = true;
 };
-export const beginCards = () => { for (const c of cards.values()) c.seen = false; };
+export const beginCards = () => { texQuadro++; for (const c of cards.values()) c.seen = false; };
 export const endCards = () => { for (const c of cards.values()) if (!c.seen) { c.m.visible = false; c.b.visible = false; } };
 
 // ---------- render targets / post ----------
