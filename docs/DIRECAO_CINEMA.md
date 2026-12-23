@@ -23,7 +23,7 @@ Depois de `cast()` e `endCards()`, com a câmera já posicionada:
 luzCinema(f, { sol: L.sun, clima: 'dia', nuvens: 0.6 });                                         // externa
 luzCinema(f, { sol: L.sun, clima: 'interior', janela: { centro: [SX, 1.4, -1], tam: [3, 2.6] } }); // interna
 ```
-Climas: `dia`, `tarde`, `interior`, `noite`, `suspense`, `luto` (mortes: sóbrio, sem raios fortes). Sol **atrás** do elenco (z negativo) dá contraluz e sombras vindo para a lente. `semLuz()` para mapa e documento.
+Climas: `dia`, `tarde`, `interior`, `noite`, `suspense`, `luto` (mortes: sóbrio, sem raios fortes). Sol **atrás** do elenco (z negativo) dá contraluz e sombras vindo para a lente. Pano e bandeira em contraluz escurecem: some `emissive` da própria cor (~0,42) para manter a cor original. `semLuz()` para mapa e documento.
 
 ## Regras
 - Uma reação por acontecimento, em cadeia: quem está perto reage primeiro, a tropa 3 a 9 quadros depois.

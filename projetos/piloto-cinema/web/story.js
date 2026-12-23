@@ -120,6 +120,9 @@ export const frame = (f) => {
   if (id === 'B') { const up = smooth(seg(f, F.tradição, F.lev2)); st.wellBucket = [PX, lerp(0.35, 1.35, up), -1.2]; st.wellBucketOn = f < F.lev2 + 2; }
   worldAt(f, st);
   let L = LIGHTS[LIGHT[id]];
+  // pano contra o sol deixa a luz passar: a bandeira mantém a cor original mesmo em contraluz
+  for (const k of ['flagB', 'flagM']) { const m = WORLD[k].userData.fl.material; m.emissive.copy(m.color); m.emissiveIntensity = PIL.has(id) ? 0.42 : 0; }
+  WORLD.flagM.position.x = PIL.has(id) ? (id === 'M2' ? 2.2 : 0.62) : 1.6; WORLD.flagM.position.z = id === 'M' ? -8.9 : -8.2; WORLD.flagM.scale.setScalar(id === 'M' ? 0.92 : 1.2);
   if (PIL.has(id)) L = { ...L, ...(id[0] === 'M' ? { sun: [-26, 24, -16] } : { sun: [24, 26, -20] }), sunI: 2.5, sunCol: '#ffe6b8', hs: '#f4f3f0', hI: 1.45, gain: L.gain * 1.06, sat: L.sat * 1.05 };
   applyLight(L, CENTER[id]);
   const c = camFor(f, s);
@@ -168,7 +171,7 @@ const cast = (f, s, t) => {
       const C = corpo([[0, 'parado'], [F.mo1 + [6, 3, 0, 4, 8][v], v === 2 ? 'peito' : 'parado', 12], [at0, v === 1 ? 'rir' : 'comemorar', 12]], f), pulo = com ? Math.max(0, Math.sin(Math.PI * ((f - at0) % 14) / 14)) : 0;
       const pousa = com ? amassar((f - at0) % 14, 0, v === 1 ? 0.03 : 0.09, 8) : { sx: 1, sy: 1 };
       card('m' + v, SOLM(v), x, -7.8 - (v % 2) * 0.35, alive(f, 40 + v, { ...C, arms: com && v !== 1 ? C.arms.map((a, i) => ({ ...a, a: a.a + (i ? -10 : 10) * sw })) : C.arms, tilt: C.tilt + (v === 1 && com ? 3 * Math.sin(t * 14) : 0),
-        expr: rosto([[0, v === 2 ? 'orgulho' : v % 2 ? 'desconfianca' : 'neutro'], [F.mo1 + v * 2, v === 2 ? 'deboche' : 'orgulho'], [at0, v === 1 ? 'riso' : 'felicidade', 5]], f), blink: com ? 0 : piscar(f, 70 + v), look: 0.2 }),
+        expr: rosto([[0, v === 2 ? 'orgulho' : v % 2 ? 'desconfianca' : 'neutro'], [F.mo1 + v * 2, v === 2 ? 'deboche' : 'orgulho'], [at0, v === 1 ? 'riso' : 'felicidade', 5]], f), blink: com ? 0 : piscar(f, 70 + v), look: 0.2, prop: spear }),
         { res: id === 'M2' ? 'hi' : 'mid', y: 1.85 + (v === 1 ? 0.02 : 0.14) * pulo, ...pousa }); } }
   // ---------- W: Modena ganhou (comemora; Bolonha corre em primeiro plano) ----------
   if (id === 'W') { const won = f >= F.ganhou - 2;
