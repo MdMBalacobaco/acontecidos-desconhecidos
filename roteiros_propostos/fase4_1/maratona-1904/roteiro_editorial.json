@@ -1,0 +1,532 @@
+{
+ "canal": "acontecidos",
+ "id": "maratona-1904",
+ "biblia": "17ffee5301",
+ "titulo": "A pior maratona da história olímpica",
+ "formato": "caso_real",
+ "tema": "maratona olímpica de 1904",
+ "promessa": "Você vai conhecer três jeitos de terminar uma maratona sem correr direito.",
+ "objetivo": "comentario",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "maratona olimpica no calor",
+  "elemento": "carro veneno e maca",
+  "mecanismo": "competicao-em-que-todos-erram",
+  "consequencia": "cada corredor pior que o outro",
+  "payoff": "o quarto lugar dormiu no caminho",
+  "estrutura": "placar-de-tres"
+ },
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Linha de chegada de 1904. Um homem cruza carregado, mexendo os pés no ar.",
+  "pergunta": "Quem ganhou, afinal?",
+  "respondida_em": 8,
+  "alternativas": [
+   {
+    "texto": "Um maratonista tomou veneno e ganhou o ouro.",
+    "mecanismo": "afirmacao_surpreendente",
+    "por_que_nao": "Verdadeira, mas gasta o melhor corredor."
+   },
+   {
+    "texto": "O primeiro a chegar na maratona tinha vindo de carro.",
+    "mecanismo": "consequencia_inesperada",
+    "por_que_nao": "Quase escolhida; virou a segunda metade do gancho."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "O campeão olímpico cruzou a linha carregado. O que chegou antes dele tinha pegado uma carona.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "recompensa": "surpresa",
+   "emocao": "cara séria",
+   "visual": "Corredor no ar, mexendo os pés",
+   "contribui": [
+    "expectativa"
+   ]
+  },
+  {
+   "fala": "Estados Unidos, mil novecentos e quatro. Trinta e dois graus, estrada de terra e quase nenhuma água no caminho.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "dado",
+   "emocao": "seco",
+   "visual": "Poeira; um poço; fila de línguas de fora",
+   "rehook": true,
+   "contribui": [
+    "informacao",
+    "contexto"
+   ]
+  },
+  {
+   "fala": "O primeiro teve cãibra, subiu num carro e acenou pros outros corredores. Uns dezesseis quilômetros depois, desceu e voltou a correr.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "surpresa",
+   "emocao": "cara de pau",
+   "visual": "Carro antigo; ele acena como miss",
+   "contribui": [
+    "progressao",
+    "informacao"
+   ]
+  },
+  {
+   "fala": "Foi aplaudido como campeão. Até descobrirem a carona. Ele disse que era brincadeira.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "virada",
+   "emocao": "flagrante",
+   "visual": "Coroa a um palmo da cabeça; para no ar",
+   "reacao": "sorriso amarelo",
+   "contribui": [
+    "humor",
+    "progressao"
+   ]
+  },
+  {
+   "fala": "Então o ouro foi pro segundo, que vinha vendo coisas.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "surpresa",
+   "emocao": "preocupado",
+   "visual": "Corredor cumprimenta uma árvore",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ]
+  },
+  {
+   "fala": "Pra ele aguentar, deram clara de ovo, conhaque e estricnina. Que é veneno de rato.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2,
+    5
+   ],
+   "recompensa": "dado",
+   "emocao": "incrédulo",
+   "visual": "Bandeja com três copos; um rato recusa",
+   "contribui": [
+    "humor",
+    "progressao"
+   ]
+  },
+  {
+   "fala": "Os treinadores carregaram ele até o fim, com os pés mexendo no ar.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "escalada",
+   "emocao": "solene",
+   "visual": "Mesma imagem do começo, por outro ângulo",
+   "contribui": [
+    "progressao",
+    "informacao"
+   ]
+  },
+  {
+   "fala": "Valeu. Ouro.",
+   "funcao": "reacao",
+   "liga": "entao",
+   "depende_de": [
+    7
+   ],
+   "recompensa": "piada",
+   "emocao": "carimbo",
+   "visual": "Medalha balança",
+   "reacao": "os treinadores se cumprimentam",
+   "contribui": [
+    "humor",
+    "personagem"
+   ]
+  },
+  {
+   "fala": "Mas o meu preferido é o quarto: um carteiro cubano que correu de calça e sapato.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "virada",
+   "emocao": "carinho",
+   "visual": "Calça cortada no joelho, boina",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ]
+  },
+  {
+   "fala": "Contam que ele parou num pomar, comeu maçã estragada, passou mal, deitou e dormiu.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    9
+   ],
+   "recompensa": "escalada",
+   "emocao": "cada vez mais calmo",
+   "visual": "Soneca debaixo da árvore; corredores passam",
+   "contribui": [
+    "progressao",
+    "informacao"
+   ]
+  },
+  {
+   "fala": "Acordou, voltou a correr e chegou em quarto. Da Olimpíada.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    9,
+    10
+   ],
+   "recompensa": "revelação",
+   "emocao": "admiração",
+   "visual": "Ele cruza a linha sozinho, com os próprios pés",
+   "contribui": [
+    "humor",
+    "payoff"
+   ]
+  },
+  {
+   "fala": "Carro, conhaque ou soneca: qual era a sua estratégia?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    3,
+    6,
+    10
+   ],
+   "recompensa": "pergunta",
+   "emocao": "provocação",
+   "visual": "Pódio com um carro, um copo e um travesseiro",
+   "contribui": [
+    "expectativa"
+   ]
+  }
+ ],
+ "payoff": "Quem dormiu no meio da maratona olímpica ainda ficou em quarto.",
+ "cta": {
+  "forma": "pergunta",
+  "tipo": "decisao",
+  "por_que": "Três estratégias mostradas no vídeo; a resposta é uma palavra."
+ },
+ "humor": [
+  {
+   "linha": 4,
+   "mecanismo": "personalidade",
+   "esperava": "um pedido de desculpas",
+   "recebeu": "\"era brincadeira\""
+  },
+  {
+   "linha": 6,
+   "mecanismo": "contraste",
+   "esperava": "água",
+   "recebeu": "um rato recusa"
+  },
+  {
+   "linha": 8,
+   "mecanismo": "subestimacao",
+   "esperava": "polêmica",
+   "recebeu": "\"Valeu. Ouro.\""
+  },
+  {
+   "linha": 11,
+   "mecanismo": "reversao",
+   "esperava": "último lugar",
+   "recebeu": "quarto na Olimpíada"
+  }
+ ],
+ "visual_novo": [
+  "estrada de terra de 1904",
+  "carro antigo",
+  "pódio"
+ ],
+ "ponto_mais_fraco": "A soneca aparece na Smithsonian e não na Olympedia, que só cita as maçãs; por isso o \"contam que\".",
+ "revisao_humana": "pendente",
+ "fatos": [
+  {
+   "afirmacao": "Hicks foi carregado pela equipe na chegada",
+   "linhas": [
+    1,
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Maratona de 1904",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "his support team carried him over the line, holding him in the air while he shuffled his feet"
+     }
+    }
+   ],
+   "incerteza": "A Olympedia não menciona que foi carregado.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "St. Louis, 1904, 32 °C, estrada de terra, pouquíssima água",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Olympedia: Marathon, Men, 1904",
+     "url": "https://www.olympedia.org/results/56131",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "held on a 90° F (32° C) day"
+     }
+    },
+    {
+     "tipo": "academica",
+     "ref": "Olympedia: Marathon, Men, 1904",
+     "url": "https://www.olympedia.org/results/56131",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "There was also only one water stop on the course"
+     }
+    }
+   ],
+   "incerteza": "A Wikipedia cita um segundo ponto, uma torre d'água.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Lorz parou na milha 9, foi de carro e voltou a correr na milha 19 (~16 km)",
+   "linhas": [
+    1,
+    3
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Maratona de 1904",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "waving at spectators and runners alike during the ride"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Maratona de 1904",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "broke down at the 19th mile, he re-entered the race"
+     }
+    },
+    {
+     "tipo": "academica",
+     "ref": "Olympedia: Marathon, Men, 1904",
+     "url": "https://www.olympedia.org/results/56131",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "dropped out at nine miles"
+     }
+    }
+   ],
+   "incerteza": "A Olympedia diz \"a maior parte da corrida\" de carro.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Lorz foi aplaudido como vencedor e depois desclassificado; disse que era brincadeira",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Maratona de 1904",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "he had his photograph taken with Alice Roosevelt"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Maratona de 1904",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Lorz was greeted as the apparent winner, but was later disqualified"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Hicks alucinava; recebeu estricnina, clara de ovo e conhaque",
+   "linhas": [
+    5,
+    6
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Olympedia: Marathon, Men, 1904",
+     "url": "https://www.olympedia.org/results/56131",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "administering strychnine sulfate in an egg white, giving him water, and sponging him down"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Maratona de 1904",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "near collapse and hallucinating by the end of the race"
+     }
+    }
+   ],
+   "incerteza": "A Olympedia registra que também deram água.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Carvajal, carteiro cubano, correu de roupa de rua e chegou em quarto",
+   "linhas": [
+    9,
+    11
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Olympedia: Marathon, Men, 1904",
+     "url": "https://www.olympedia.org/results/56131",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "wearing heavy street shoes, long trousers"
+     }
+    },
+    {
+     "tipo": "academica",
+     "ref": "Olympedia: Marathon, Men, 1904",
+     "url": "https://www.olympedia.org/results/56131",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Still, he finished fourth"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Maratona de 1904",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Cuban postman"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Comeu maçãs estragadas e dormiu no caminho",
+   "linhas": [
+    10
+   ],
+   "classe": "divergente",
+   "confianca": "baixa",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Maratona de 1904",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "he had to lie down and take a nap"
+     }
+    }
+   ],
+   "incerteza": "A Olympedia fala em maçãs verdes e cólica, sem soneca; por isso o \"contam que\".",
+   "uso": ""
+  }
+ ],
+ "payoff_tipo": "revelacao",
+ "alterado_na_4_1": true,
+ "motivo_da_alteracao": "Três afirmações não batiam com as fontes: \"perto do estádio\" (faltavam uns oito quilômetros), \"em vez de água\" (uma fonte diz que deram água) e \"um único ponto de água\" (uma fonte cita dois).",
+ "versao": "4.1",
+ "critica": [
+  {
+   "passada": "estrutura",
+   "problema": "Contava a corrida em ordem.",
+   "mudou": "Três corredores, três estratégias."
+  },
+  {
+   "passada": "clareza",
+   "problema": "Nomes próprios confundiam.",
+   "mudou": "Só primeiro, segundo e quarto."
+  },
+  {
+   "passada": "causalidade",
+   "problema": "O calor sumia depois do contexto.",
+   "mudou": "A falta de água leva ao conhaque."
+  },
+  {
+   "passada": "humor",
+   "problema": "\"O carro quebrou\" era ótimo, mas só achei na Wikipédia.",
+   "mudou": "Cortado; ficou o aceno, da Smithsonian."
+  },
+  {
+   "passada": "naturalidade",
+   "problema": "Ok.",
+   "mudou": ""
+  },
+  {
+   "passada": "fecho",
+   "problema": "Terminava no ouro.",
+   "mudou": "O quarto é o mais querido."
+  },
+  {
+   "passada": "refinamento 4.1",
+   "problema": "Três afirmações não batiam com as fontes: \"perto do estádio\" (faltavam uns oito quilômetros), \"em vez de água\" (uma fonte diz que deram água) e \"um único ponto de água\" (uma fonte cita dois).",
+   "mudou": "Ver falas."
+  }
+ ]
+}

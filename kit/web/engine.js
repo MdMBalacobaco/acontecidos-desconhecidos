@@ -65,17 +65,21 @@ export const setShadowCenter = (x, z, half = 26) => { sun.target.position.set(x,
 // ---------- cards ----------
 // Character card: plane 600x1000 design units, soles at y=975 → 1 unit = CARD_H/1000 m. Origin at the soles.
 export const CARD_H = 2.25;
-const texCache = new Map(); let texTick = 0;
+// O cache tem teto de memória (não de quantidade) e nunca descarta uma figura do quadro atual.
+const texCache = new Map(), TETO_PX = 60e6; let texTick = 0, texPx = 0, texQuadro = 0;
 export const drawCanvas = (key, w, h, draw) => { // shared, cached canvas textures (identical key = identical drawing)
   let e = texCache.get(key);
   if (!e) {
     const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d');
     g.save(); g.scale(w / 600, h / 1000); draw(g); g.restore();
     const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.generateMipmaps = true;
-    e = { t, used: 0 }; texCache.set(key, e);
-    if (texCache.size > 180) { const old = [...texCache.entries()].sort((a, b) => a[1].used - b[1].used).slice(0, 60); for (const [k, v] of old) { v.t.dispose(); texCache.delete(k); } }
+    e = { t, cv, px: w * h, used: ++texTick, q: texQuadro }; texCache.set(key, e); texPx += e.px;
+    if (texPx > TETO_PX) for (const [k, v] of [...texCache.entries()].sort((a, b) => a[1].used - b[1].used)) {
+      if (texPx < TETO_PX * 0.7) break; if (v.q === texQuadro) continue;
+      v.t.dispose(); texCache.delete(k); texPx -= v.px; v.cv.width = v.cv.height = 0;
+    }
   }
-  e.used = ++texTick; return e.t;
+  e.used = ++texTick; e.q = texQuadro; return e.t;
 };
 const cardGeo = new THREE.PlaneGeometry(CARD_H * 0.6, CARD_H); cardGeo.translate(0, CARD_H * 0.5 - CARD_H * 0.025, 0);
 export const cardTint = new THREE.Color(1, 1, 1);
@@ -90,6 +94,7 @@ const blobGeo = new THREE.PlaneGeometry(1, 1); blobGeo.rotateX(-Math.PI / 2);
 export const cards = new Map();
 /** a: {id, x, y?, z, s? (scale), key, w?, h? (canvas px), draw(g), yawOff?, blob?:bool, tilt?} */
 export const placeCard = (a) => {
+  if (post.congela) { const g = post.congela.get(a.id); if (g) a = { ...a, key: g.key, draw: g.draw, w: g.w, h: g.h }; }   // acabamento.js: um desenho só por quadro
   let c = cards.get(a.id);
   if (!c) {
     const m = new THREE.Mesh(cardGeo, cardMat()); m.userData.nd = 'card'; m.castShadow = true; m.receiveShadow = false;
@@ -101,15 +106,15 @@ export const placeCard = (a) => {
   const t = drawCanvas(a.key, a.w || 600, a.h || 1000, a.draw);
   c.m.material.color.copy(cardTint);
   if (c.m.material.map !== t) { c.m.material.map = t; c.m.material.needsUpdate = true; c.m.customDepthMaterial.map = t; c.m.customDepthMaterial.needsUpdate = true; }
-  const s = a.s || 1, y = a.y || 0;
-  c.m.position.set(a.x, y, a.z); c.m.scale.set(s * (a.flip ? -1 : 1), s, s);
+  c.pedido = a; const s = a.s || 1, y = a.y || 0;
+  c.m.position.set(a.x, y, a.z); c.m.scale.set(s * (a.flip ? -1 : 1) * (a.sx ?? 1), s * (a.sy ?? 1), s);
   const dx = camera.position.x - a.x, dz = camera.position.z - a.z;
   c.m.rotation.set(0, Math.atan2(dx, dz) + (a.yawOff || 0), a.roll || 0, 'YXZ');
   c.b.visible = a.blob !== false && y < 0.6; c.b.position.set(a.x, 0.02, a.z + 0.02); const bs = (0.85 - Math.min(0.5, y)) * s; c.b.scale.set(bs, 1, bs * 0.7);
   c.b.material.opacity = 1 - Math.min(1, y * 1.5);
   c.m.visible = true; c.seen = true;
 };
-export const beginCards = () => { for (const c of cards.values()) c.seen = false; };
+export const beginCards = () => { texQuadro++; for (const c of cards.values()) c.seen = false; };
 export const endCards = () => { for (const c of cards.values()) if (!c.seen) { c.m.visible = false; c.b.visible = false; } };
 
 // ---------- render targets / post ----------
@@ -141,6 +146,8 @@ const VQ = `varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position
 export const post = {
   ink: new THREE.Color('#050406'), inkNear: 5.1, inkFar: 3.3, sat: 1.08, gain: 1.0, lift: new THREE.Color(0, 0, 0), vignette: 0.22, flash: 0,
   fogCol: new THREE.Color('#b8d0ec'), focus: 5, cInf: 0, exposure: 1.0, warm: 0,
+  congela: null, // acabamento.js: Map(id → desenho do quadro) enquanto o obturador está aberto
+  passe: null, // luz.js: (rtInk, rtND) => alvo já iluminado. null = quadro igual ao de sempre
 };
 const inkMat = new THREE.ShaderMaterial({
   uniforms: { tC: { value: rtColor.texture }, tND: { value: rtND.texture }, res: { value: new THREE.Vector2(W, H) }, ink: { value: post.ink },
@@ -232,6 +239,7 @@ export const renderFrameCore = (target = null, linear = false) => {
   u.ink.value.copy(post.ink); u.rN.value = post.inkNear * 0.5 * s; u.rF.value = post.inkFar * 0.5 * s; u.sat.value = post.sat; u.gain.value = post.gain;
   u.lift.value.copy(post.lift); u.vig.value = post.vignette; u.flash.value = post.flash; u.fogC.value.copy(post.fogCol); u.expo.value = post.exposure; u.warm.value = post.warm;
   quad.material = inkMat; renderer.setRenderTarget(rtInk); renderer.render(quadScene, quadCam);
+  dofMat.uniforms.tI.value = (post.passe ? post.passe(rtInk, rtND) : rtInk).texture;
   dofMat.uniforms.focus.value = post.focus; dofMat.uniforms.cInf.value = post.cInf * s; dofMat.uniforms.lin.value = linear ? 1 : 0;
   quad.material = dofMat; renderer.setRenderTarget(target); renderer.render(quadScene, quadCam);
 };

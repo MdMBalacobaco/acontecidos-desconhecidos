@@ -1,0 +1,18 @@
+{
+ "versao": 1,
+ "canal": "acontecidos",
+ "modo": "legado",
+ "direcao": "Contador de histórias: o som diz onde e em que matéria a cena acontece (barril cheio, barril oco, cascalho, tribunal). Suspense contido, humor discreto, som de agora nunca se passa por registro da época. Nada de trailer.",
+ "nivel_db": {"essential": -6, "support": -12, "ornament": -17},
+ "ambiente_db": -23,
+ "familias": {"footstep/gravel": ["contato.passos"], "footstep/stone": ["contato.passos"], "handle/metal": ["rubberduck_100_cc0_sfx_2/sfx100v2_metal_05", "rubberduck_metal_madeira/tools_04"], "impact/sheet_metal": ["rubberduck_metal_madeira/metal_sheet_03", "rubberduck_metal_madeira/metal_sheet_06"]},
+ "ambientes": {
+  "noite": {"camadas": [{"asset_id": "proprio/amb_noite", "db": 0}], "reverb": null},
+  "galpao": {"camadas": [{"asset_id": "proprio/amb_galpao", "db": 0}], "reverb": {"dur": 1.4, "brilho": 2600, "db": 6}},
+  "cabana": {"camadas": [{"asset_id": "proprio/amb_madeira", "db": 0}], "reverb": {"dur": 0.3, "brilho": 3500}},
+  "tribunal": {"camadas": [{"asset_id": "proprio/amb_sala", "db": 1}], "reverb": {"dur": 1.0, "brilho": 3600, "db": 4}},
+  "lanchonete": {"camadas": [{"asset_id": "proprio/amb_geladeira", "db": -1}], "reverb": {"dur": 0.3, "brilho": 4200}},
+  "rua": {"camadas": [{"asset_id": "proprio/amb_brisa", "db": 0}], "reverb": null}
+ },
+ "proibidos": ["humor.plateia", "musica"]
+}

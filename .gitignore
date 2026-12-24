@@ -13,3 +13,18 @@ projetos/*/work/render.log
 projetos/*/work/render*.log
 projetos/*/logs/render_h_*.log
 projetos/*/narracao/*/voice/voice_bruta.wav
+projetos/piloto-*/vendor/
+projetos/_cache_voz/
+logs/cota_voz.json
+projetos/piloto-voz/work/quadros/
+logs/voz_parada.json
+projetos/*/work/quadros/
+projetos/*/work/som/
+projetos/*/work/*.wav
+
+# legenda e letreiro gerados do piloto de som
+projetos/piloto-som/work/*.ass
+projetos/piloto-som/work/*.log
+
+# estado da esteira: cache, histórico e votos de vídeo (copiar à parte)
+.esteira/

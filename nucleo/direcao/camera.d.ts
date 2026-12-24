@@ -1,0 +1,11 @@
+export type P3 = [number, number, number];
+export type Caixa = { min: P3; max: P3 } | { c: P3; r: number | P3 };
+export type Ancora = number | string | [string, number?, number?];
+export type Palavra = { w: string; t0: number; t1: number };
+export type PlanoCam = { id: string; de: Ancora; tipo: string; intent: string; foco?: string[]; contexto?: string[]; motivo?: string; porque: string; [k: string]: unknown };
+export type Pose = { pos: P3; alvo: P3; fov: number; rolagem: number; plano: PlanoCam & { t0: number; t1: number; f0: number; f1: number; id: string }; i: number; u: number; d: number };
+export type Aviso = { plano: string; nivel: "erro" | "aviso"; regra: string; recado: string };
+export type Camera = { em: (t: number) => Pose; cortes: number[]; planos: (PlanoCam & { t0: number; t1: number })[]; conferir: () => { avisos: Aviso[]; edl: Record<string, unknown>[]; estado: string }; dur: number; fps: number };
+export type Contexto = { palavras: Palavra[]; fps?: number; dur: number; aspecto?: number; sujeitos: Record<string, (t: number) => Caixa | null>; solidos?: string[]; donos?: Record<string, string[]>; eventos?: { id: string; t: number; essencial?: boolean }[]; limites?: { min: (number | null)[]; max: (number | null)[] } };
+declare const CAMERA: { versao: string; compilar: (plano: { shots: PlanoCam[]; perfil?: Record<string, unknown> }, ctx: Contexto) => Camera; janelasDeCorte: (c: object) => { t: number; tipo: string; nota: number; porque: string }[]; [k: string]: unknown };
+export default CAMERA;

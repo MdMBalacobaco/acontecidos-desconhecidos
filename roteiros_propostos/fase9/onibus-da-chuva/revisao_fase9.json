@@ -1,0 +1,104 @@
+{
+ "candidate_id": "onibus-da-chuva",
+ "schema_version": 1,
+ "rubric_version": "9.1",
+ "scores": {
+  "premissa": 4,
+  "gancho": 4,
+  "progressao": 4,
+  "payoff": 5,
+  "originalidade": 3,
+  "falavel": 5,
+  "identidade": 3,
+  "integracao": 4,
+  "viabilidade": 4,
+  "valor_canal": 4
+ },
+ "scores_especiais": {
+  "fontes": 3,
+  "veracidade_da_promessa": 4,
+  "causalidade": 4,
+  "contexto": 4,
+  "desfecho": 5,
+  "ritmo_documental": 4,
+  "identidade": 3
+ },
+ "hard_failures": [],
+ "reviewer_findings": [
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R4 explicação seguida: 2 frases seguidas só explicando",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  }
+ ],
+ "evidence": {
+  "palavras": 107,
+  "duracao_estimada_s": [
+   33.0,
+   45.0
+  ],
+  "pausas_s": 0,
+  "vizinhos": [
+   {
+    "id": "ep08-chuva-carne",
+    "sinal": "atencao",
+    "texto": 0.05,
+    "trechos": 0.0,
+    "eixos": [
+     "elemento"
+    ],
+    "motivo": "mesmo objeto, motor diferente"
+   },
+   {
+    "id": "pegadas-do-avesso",
+    "sinal": "livre",
+    "texto": 0.08,
+    "trechos": 0.0,
+    "eixos": [
+     "estrutura"
+    ],
+    "motivo": ""
+   },
+   {
+    "id": "cachorro-da-ponte",
+    "sinal": "livre",
+    "texto": 0.1,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep01v3-praga-danca",
+    "sinal": "livre",
+    "texto": 0.08,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep16-gato-prefeito",
+    "sinal": "livre",
+    "texto": 0.08,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   }
+  ],
+  "causalidade": 1.0,
+  "densidade": 4.19
+ },
+ "repair_actions": [],
+ "pass_count": 2,
+ "decision": "auto_check_passed",
+ "comparability_notes": "notas dadas pelo mesmo modelo que escreveu; não é avaliação independente",
+ "source_access": {
+  "fontes": 0,
+  "lidas": 0,
+  "abertas": []
+ },
+ "human_feedback": null,
+ "roteiro": "roteiros_propostos/fase9/onibus-da-chuva/roteiro_editorial.json"
+}

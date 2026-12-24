@@ -25,7 +25,7 @@ o sistema aumenta as chances com decisões fundamentadas, testes e aprendizado.
 
 ## 4. Provocar
 - A reação nasce do conteúdo: escolher, prever, discordar, defender, compartilhar, marcar, sugerir o próximo.
-- Uma só CTA, coerente com o vídeo. Nada de pedir inscrição em todo vídeo nem de "marque um amigo" artificial:
+- CTA é opcional e no máximo uma: explícita, implícita, pergunta do próprio tema ou nenhuma, quando o final já encerra. Nada de pedir inscrição em todo vídeo nem de "marque um amigo" artificial:
   a identificação vem antes da CTA, dentro da história.
 
 ## 5. Fidelizar

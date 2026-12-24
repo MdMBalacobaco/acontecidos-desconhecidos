@@ -185,9 +185,13 @@ def markdown(r):
             for var, gg in ex['grupos'].items():
                 L.append(f'- {var}: n={gg["n"]}, mediana {_f(gg["mediana_views"], 0)}, {ROTULO[gg["confianca"]]}, {gg["sinal"]}')
             L.append('')
-    c = r['comentarios']
+    c = r['comentarios']; ind = (r.get('status_coleta') or {}).get('comentarios_indisponiveis')
+    if ind:
+        L += ['## Comentários', '', f'> ⚠️ **INDISPONÍVEIS em {ind["videos"]} vídeo(s)** ({ind["motivo"]}). Isto é uma falha de permissão da coleta, '
+              '**não** ausência de comentários: nada abaixo sobre comentários vale como resultado.', '']
     if c:
-        L += ['## Comentários', '', 'Por categoria: ' + (', '.join(f'{k} {v}' for k, v in c.get('total_por_categoria', {}).items()) or 'nenhum'),
+        if not ind: L += ['## Comentários', '']
+        L += ['Por categoria: ' + (', '.join(f'{k} {v}' for k, v in c.get('total_por_categoria', {}).items()) or ('nenhum coletado' if ind else 'nenhum')),
               f'Comentaristas recorrentes (2+ vídeos): {c.get("comentaristas_recorrentes", 0)} de {c.get("comentaristas_unicos", 0)}', '']
         if c.get('sugestoes'):
             L += ['Sugestões de pauta (mais curtidas primeiro):', ''] + [f'- "{s["texto"]}" ({s["curtidas"]} curtidas)' for s in c['sugestoes'][:10]] + ['']

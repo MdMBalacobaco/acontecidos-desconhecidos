@@ -1,0 +1,276 @@
+{
+ "_LEIA": "Etapas da esteira nesta fábrica. Cada comando é o que a fábrica já usava. Guia: nucleo/ESTEIRA.md. Envio real: desligado.",
+ "versao": 1,
+ "canal": "acontecidos",
+ "modulos_python": [
+  "PIL",
+  "numpy",
+  "scipy",
+  "sherpa_onnx",
+  "soundfile"
+ ],
+ "disco_min_mb": 1500,
+ "trabalhadores": 3,
+ "ttl_s": 30,
+ "espera_recurso_s": 0,
+ "quadros": {
+  "de": "{projeto}/voice/relogio.json",
+  "campo": "duracao"
+ },
+ "destinos": {
+  "youtube": {
+   "conta": "A CONFIRMAR"
+  }
+ },
+ "agenda": {
+  "horas": [
+   "16:00"
+  ],
+  "por_dia": 1
+ },
+ "publicacao": {
+  "ao_vivo": false,
+  "motivo": "o publicador atual da fábrica continua sendo o único que publica"
+ },
+ "etapas": [
+  {
+   "id": "voz",
+   "estado": "VOICE",
+   "gasta_cota": true,
+   "tempo_max_s": 600,
+   "entradas": [
+    "{voz_plano}",
+    "editorial/voz.json#perfis",
+    "?editorial/lexico.json",
+    "nucleo/voz/*.py",
+    "!nucleo/voz/motores.py"
+   ],
+   "comandos": [
+    [
+     "{py}",
+     "{nucleo}/esteira/passos.py",
+     "voz",
+     "{raiz}/{voz_plano}",
+     "{raiz}/{projeto}/voice"
+    ]
+   ],
+   "saidas": {
+    "voz": "{projeto}/voice/voz.wav",
+    "relogio": "{projeto}/voice/relogio.json"
+   },
+   "portoes": [
+    "voz"
+   ]
+  },
+  {
+   "id": "tempo",
+   "estado": "TIMELINE",
+   "entradas": [
+    "{projeto}/voice/relogio.json",
+    "tools/relogio_para_timing.py"
+   ],
+   "comandos": [
+    [
+     "{py}",
+     "tools/relogio_para_timing.py",
+     "{projeto}",
+     "{projeto}/voice/relogio.json"
+    ]
+   ],
+   "saidas": {
+    "palavras": "{projeto}/work/words.json",
+    "frases": "{projeto}/work/phrases.json"
+   }
+  },
+  {
+   "id": "acontecimentos",
+   "estado": "TIMELINE",
+   "pasta": "{projeto}",
+   "entradas": [
+    "{projeto}/web/**",
+    "kit/tools/render.mjs",
+    "?kit/visual.json",
+    "{projeto}/work/words.json",
+    "{projeto}/work/phrases.json",
+    "kit/tools/eventos_som.mjs"
+   ],
+   "comandos": [
+    [
+     "node",
+     "../../kit/tools/eventos_som.mjs"
+    ]
+   ],
+   "saidas": {
+    "tomadas": "{projeto}/work/shots.json",
+    "eventos": "{projeto}/work/eventos.json"
+   }
+  },
+  {
+   "id": "quadros",
+   "estado": "RENDER",
+   "recurso": "render",
+   "pasta": "{projeto}",
+   "usa_total": true,
+   "tempo_max_s": 28800,
+   "entradas": [
+    "{projeto}/web/**",
+    "kit/tools/render.mjs",
+    "?kit/visual.json",
+    "{projeto}/work/words.json",
+    "{projeto}/work/phrases.json"
+   ],
+   "comandos": [
+    [
+     "{py}",
+     "{nucleo}/esteira/passos.py",
+     "quadros",
+     "work/quadros",
+     "{trab}/quadros.json",
+     "{total}",
+     "--",
+     "node",
+     "../../kit/tools/render.mjs",
+     "work/quadros",
+     "0-{ultimo}",
+     "--scale",
+     "{escala}",
+     "--workers",
+     "{trabalhadores}"
+    ]
+   ],
+   "saidas": {
+    "quadros": "{trab}/quadros.json"
+   }
+  },
+  {
+   "id": "som",
+   "estado": "MIX",
+   "pasta": "{projeto}",
+   "entradas": [
+    "{projeto}/voice/voz.wav",
+    "{projeto}/work/words.json",
+    "{projeto}/work/phrases.json",
+    "{projeto}/work/shots.json",
+    "{projeto}/audio.py",
+    "tools/mix.py",
+    "tools/synth.py"
+   ],
+   "comandos": [
+    [
+     "{py}",
+     "audio.py"
+    ],
+    [
+     "{py}",
+     "../../tools/mix.py",
+     "voice/voz.wav",
+     "work/music.wav",
+     "work/sfx.wav",
+     "--out",
+     "work/mix.wav"
+    ]
+   ],
+   "saidas": {
+    "mix": "{projeto}/work/mix.wav"
+   }
+  },
+  {
+   "id": "legendas",
+   "estado": "CAPTIONS",
+   "fonte": "{projeto}/work/legendas.ass",
+   "entradas": [
+    "{projeto}/work/words.json",
+    "?{projeto}/legendas.json",
+    "?{projeto}/hud.py",
+    "{projeto}/work/shots.json",
+    "tools/legendas.py",
+    "nucleo/tools/legendas.py"
+   ],
+   "comandos": [
+    [
+     "{py}",
+     "../../tools/legendas.py",
+     "work/words.json",
+     "{legendas_cfg}",
+     "work/legendas.ass"
+    ],
+    [
+     "{py}",
+     "{nucleo}/esteira/passos.py",
+     "hud",
+     "work/legendas.ass",
+     "work/tudo.ass"
+    ],
+    [
+     "{py}",
+     "{nucleo}/tools/legendas.py",
+     "exportar",
+     "work/legendas.ass",
+     "{trab}/legenda.srt"
+    ]
+   ],
+   "saidas": {
+    "srt": "{trab}/legenda.srt",
+    "legenda": "{projeto}/work/legendas.ass",
+    "tela": "{projeto}/work/tudo.ass"
+   },
+   "portoes": [
+    "legendas"
+   ],
+   "pasta": "{projeto}"
+  },
+  {
+   "id": "imagem",
+   "estado": "CAPTIONS",
+   "pasta": "{projeto}",
+   "entradas": [
+    "{projeto}/work/quadros/f*.jpg",
+    "{projeto}/work/tudo.ass",
+    "kit/fonts/**",
+    "nucleo/esteira/passos.py"
+   ],
+   "comandos": [
+    [
+     "{py}",
+     "{nucleo}/esteira/passos.py",
+     "queimar",
+     "work/quadros",
+     "work/tudo.ass",
+     "../../kit/fonts",
+     "{trab}/mudo.mp4"
+    ]
+   ],
+   "saidas": {
+    "imagem": "{trab}/mudo.mp4"
+   },
+   "tempo_max_s": 1800,
+   "portoes": [
+    "imagem"
+   ]
+  },
+  {
+   "id": "master",
+   "estado": "MASTER",
+   "entradas": [
+    "{trab}/mudo.mp4",
+    "{projeto}/work/mix.wav",
+    "nucleo/esteira/passos.py"
+   ],
+   "comandos": [
+    [
+     "{py}",
+     "{nucleo}/esteira/passos.py",
+     "master",
+     "{trab}/mudo.mp4",
+     "{raiz}/{projeto}/work/mix.wav",
+     "{trab}/final.mp4",
+     "ganho"
+    ]
+   ],
+   "saidas": {
+    "master": "{trab}/final.mp4"
+   },
+   "tempo_max_s": 600
+  }
+ ]
+}

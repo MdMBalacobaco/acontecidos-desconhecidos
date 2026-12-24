@@ -1,0 +1,500 @@
+{
+ "canal": "acontecidos",
+ "id": "navio-ilha",
+ "biblia": "17ffee5301",
+ "titulo": "O navio que se disfarçou de ilha",
+ "formato": "caso_real",
+ "tema": "navio disfarçado de ilha",
+ "promessa": "Você vai ver como se esconde um navio de guerra sem ter onde esconder.",
+ "objetivo": "comentario",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "fuga de um navio lento",
+  "elemento": "floresta no conves",
+  "mecanismo": "disfarce-com-defeito-logico",
+  "consequencia": "ilha nao pode andar",
+  "payoff": "escapou por ultimo e virou museu",
+  "estrutura": "plano-com-um-furo"
+ },
+ "gancho": {
+  "mecanismo": "afirmacao_surpreendente",
+  "imagem": "Uma ilha pequena, cheia de árvores, no mar calmo. Um marinheiro sai de trás de um arbusto e varre o chão.",
+  "pergunta": "Como isso funcionou?",
+  "respondida_em": 9,
+  "alternativas": [
+   {
+    "texto": "Só tem um problema: ilha não anda.",
+    "mecanismo": "contradicao",
+    "por_que_nao": "É a melhor frase; precisa da ilha antes."
+   },
+   {
+    "texto": "A tripulação regava o navio.",
+    "mecanismo": "curiosidade",
+    "por_que_nao": "Engraçada, mas não achei fonte para regar."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Um navio de guerra escapou da marinha japonesa fingindo que era uma ilha.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "recompensa": "surpresa",
+   "emocao": "cara séria",
+   "visual": "Ilha com um marinheiro varrendo",
+   "contribui": [
+    "expectativa"
+   ]
+  },
+  {
+   "fala": "Java, mil novecentos e quarenta e dois. Um navio holandês, lento e quase sem defesa.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "dado",
+   "emocao": "encurralado",
+   "visual": "Navio pequeno; céu cheio de pontinhos",
+   "contribui": [
+    "informacao",
+    "contexto"
+   ]
+  },
+  {
+   "fala": "O plano era fugir em quatro navios. Ele acabou indo sozinho.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "virada",
+   "emocao": "sozinho",
+   "visual": "Quatro silhuetas; três somem",
+   "rehook": true,
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ]
+  },
+  {
+   "fala": "Sem ter onde se esconder, a tripulação levou o esconderijo junto: cortou árvores e montou uma floresta no convés.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    2,
+    3
+   ],
+   "recompensa": "virada",
+   "emocao": "ideia ruim com orgulho",
+   "visual": "Marinheiros carregam palmeiras pela rampa",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ]
+  },
+  {
+   "fala": "Pintou o casco pra parecer pedra. Ficou lindo.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "surpresa",
+   "emocao": "satisfeito",
+   "visual": "Capitão dá um passo atrás para admirar",
+   "reacao": "marinheiro vira arbusto",
+   "contribui": [
+    "humor",
+    "progressao"
+   ]
+  },
+  {
+   "fala": "Faltava combinar com a geografia: ilha não anda.",
+   "funcao": "piada",
+   "liga": "mas",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "piada",
+   "emocao": "pausa",
+   "visual": "A ilha, com uma chaminé fumando",
+   "contribui": [
+    "humor"
+   ]
+  },
+  {
+   "fala": "Então, de dia, eles paravam perto da costa e ninguém mexia uma folha. De noite, a ilha navegava.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "escalada",
+   "emocao": "sussurro",
+   "visual": "Sol: todos imóveis. Lua: a ilha desliza",
+   "contribui": [
+    "progressao",
+    "informacao"
+   ]
+  },
+  {
+   "fala": "E folha cortada murcha. Ilha morta chama atenção. Tinha que replantar o navio.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    4,
+    7
+   ],
+   "recompensa": "surpresa",
+   "emocao": "jardineiro aflito",
+   "visual": "Marinheiro troca folhas de madrugada",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ]
+  },
+  {
+   "fala": "Se algum piloto reparou numa ilha que não estava ali ontem, não avisou ninguém.",
+   "funcao": "piada",
+   "liga": "entao",
+   "depende_de": [
+    7
+   ],
+   "recompensa": "piada",
+   "emocao": "de lado",
+   "visual": "Piloto confere o mapa, confere o mar, dá de ombros",
+   "contribui": [
+    "humor"
+   ]
+  },
+  {
+   "fala": "Em março, a ilha chegou na Austrália. Foi o último navio a escapar de Java.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    7,
+    8
+   ],
+   "recompensa": "dado",
+   "emocao": "alívio",
+   "visual": "Porto; uma ilha pede para atracar",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ]
+  },
+  {
+   "fala": "Hoje ele é museu, na Holanda. Sem uma folha. Bem mais fácil de achar.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    4,
+    10
+   ],
+   "recompensa": "callback",
+   "emocao": "orgulhoso",
+   "visual": "Navio limpo no cais, com placa e fila",
+   "contribui": [
+    "humor",
+    "payoff"
+   ]
+  },
+  {
+   "fala": "Qual foi o melhor esconderijo da sua infância?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "pergunta",
+   "emocao": "nostálgico",
+   "visual": "Criança atrás de uma cortina, com os pés de fora",
+   "contribui": [
+    "expectativa"
+   ]
+  }
+ ],
+ "payoff": "O navio que sobreviveu por não ser visto agora vive de ser visto.",
+ "cta": {
+  "forma": "pergunta",
+  "tipo": "identificacao",
+  "por_que": "Todo mundo tem um esconderijo ruim para contar, e o vídeo é sobre um bom."
+ },
+ "humor": [
+  {
+   "linha": 5,
+   "mecanismo": "subestimacao",
+   "esperava": "medo",
+   "recebeu": "\"ficou lindo\""
+  },
+  {
+   "linha": 6,
+   "mecanismo": "quebra_de_expectativa",
+   "esperava": "plano perfeito",
+   "recebeu": "ilha não anda"
+  },
+  {
+   "linha": 11,
+   "mecanismo": "reversao",
+   "esperava": "um disfarce guardado",
+   "recebeu": "fácil de achar"
+  }
+ ],
+ "visual_novo": [
+  "navio-floresta",
+  "mar com ilhas"
+ ],
+ "ponto_mais_fraco": "A data e o porto de chegada variam entre fontes; a fala usa só \"em março, na Austrália\".",
+ "revisao_humana": "pendente",
+ "fatos": [
+  {
+   "afirmacao": "Camuflado de ilha, o navio escapou das forças japonesas",
+   "linhas": [
+    1
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Australian War Memorial: Crijnssen",
+     "url": "https://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "covered with jungle foliage"
+     }
+    },
+    {
+     "tipo": "museu",
+     "ref": "Australian War Memorial: Crijnssen",
+     "url": "https://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "the vessel blended into the islands among which she was travelling, and managed to escape notice"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Java, março de 1942; caça-minas holandês com defesa fraca, 15 nós",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Australian War Memorial: Crijnssen",
+     "url": "https://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "in early March 1942 was ordered to make its way to Australia"
+     }
+    },
+    {
+     "tipo": "museu",
+     "ref": "Australian War Memorial: Crijnssen",
+     "url": "https://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "meagre defences"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Deveria navegar com outros três navios e seguiu só",
+   "linhas": [
+    3
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: HNLMS Abraham Crijnssen",
+     "url": "https://en.wikipedia.org/wiki/HNLMS_Abraham_Crijnssen_(1936)",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "was meant to sail with three other warships, but found herself proceeding alone"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Cortaram árvores e pintaram o casco de pedra",
+   "linhas": [
+    4,
+    5
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: HNLMS Abraham Crijnssen",
+     "url": "https://en.wikipedia.org/wiki/HNLMS_Abraham_Crijnssen_(1936)",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Any hull still exposed was painted to resemble rocks and cliffs"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: HNLMS Abraham Crijnssen",
+     "url": "https://en.wikipedia.org/wiki/HNLMS_Abraham_Crijnssen_(1936)",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Personnel cut down trees and branches from nearby islands"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Parado de dia, navegava à noite; folhagem trocada com frequência",
+   "linhas": [
+    7,
+    8
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Australian War Memorial: Crijnssen",
+     "url": "https://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "By lying up during most of the day, and regularly replenishing the protective foliage"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: HNLMS Abraham Crijnssen",
+     "url": "https://en.wikipedia.org/wiki/HNLMS_Abraham_Crijnssen_(1936)",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "anchored and immobile during daylight, and only sail at night"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Chegou à Austrália em março; último navio a escapar de Java",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: HNLMS Abraham Crijnssen",
+     "url": "https://en.wikipedia.org/wiki/HNLMS_Abraham_Crijnssen_(1936)",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "was the last vessel to successfully escape Java"
+     }
+    },
+    {
+     "tipo": "museu",
+     "ref": "Australian War Memorial: Crijnssen",
+     "url": "https://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "On 15 March, Abraham Crijnssen arrived at Geraldton"
+     }
+    }
+   ],
+   "incerteza": "Dia 15 em Geraldton, dia 20 em Fremantle: por isso só o mês.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Hoje é navio-museu na Holanda",
+   "linhas": [
+    11
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: HNLMS Abraham Crijnssen",
+     "url": "https://en.wikipedia.org/wiki/HNLMS_Abraham_Crijnssen_(1936)",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Preserved as museum ship"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  }
+ ],
+ "payoff_tipo": "consequencia_final",
+ "alterado_na_4_1": true,
+ "motivo_da_alteracao": "\"Sobrou ele\" sugeria que os outros três afundaram, o que a fonte não diz. Saíram \"Só que\" e \"Só tem um problema\".",
+ "versao": "4.1",
+ "critica": [
+  {
+   "passada": "estrutura",
+   "problema": "O disfarce era o clímax.",
+   "mudou": "Virou o começo: o problema é a ilha se mexer."
+  },
+  {
+   "passada": "clareza",
+   "problema": "O nome do navio não ajuda.",
+   "mudou": "Fica na tela."
+  },
+  {
+   "passada": "causalidade",
+   "problema": "A folha murcha era curiosidade.",
+   "mudou": "Agora ameaça o plano."
+  },
+  {
+   "passada": "humor",
+   "problema": "\"Regavam o navio\" não tinha fonte.",
+   "mudou": "A fonte diz que as folhas eram repostas."
+  },
+  {
+   "passada": "naturalidade",
+   "problema": "Ok.",
+   "mudou": ""
+  },
+  {
+   "passada": "fecho",
+   "problema": "Acabava na chegada.",
+   "mudou": "O museu inverte o esconderijo."
+  },
+  {
+   "passada": "refinamento 4.1",
+   "problema": "\"Sobrou ele\" sugeria que os outros três afundaram, o que a fonte não diz. Saíram \"Só que\" e \"Só tem um problema\".",
+   "mudou": "Ver falas."
+  }
+ ]
+}

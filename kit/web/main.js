@@ -3,9 +3,11 @@ import { renderFrameCore, renderMotionBlur, cards } from './engine.js';
 import * as S from './story.js';
 await S.build();
 window.FRAMES = S.FRAMES;
+const perfil = new URLSearchParams(location.search).get('perfil'), AC = perfil ? await import('./acabamento.js') : null; if (AC) AC.instalar(perfil);   // acabamento da Fase 2 (opt-in)
 // Motion blur opcional: a história exporta MB(f) → nº de subquadros (1 = desligado, comportamento antigo idêntico).
 // Os subquadros cobrem o obturador (SHUTTER da história, padrão 0,5 quadro) e nunca atravessam um corte.
 window.renderFrame = (f) => {
+  if (AC) { AC.quadro(S, f); return true; }
   const n = S.MB ? Math.max(1, Math.round(S.MB(f))) : 1;
   if (n <= 1) { S.frame(f); renderFrameCore(); return true; }
   const sh = S.SHUTTER ?? 0.5, id = S.shotId ? S.shotId(f) : null;

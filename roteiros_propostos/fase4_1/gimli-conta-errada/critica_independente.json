@@ -1,0 +1,138 @@
+{
+ "versao": "C",
+ "versoes": {
+  "A": "original publicado ou anterior",
+  "B": "Fase 4",
+  "C": "Fase 4.1"
+ },
+ "aviso": "Críticos são do mesmo modelo que o autor, sem acesso às justificativas nem à origem. As notas não foram alteradas. Depois da rodada 2 houve ajustes de clareza não reavaliados (ver \"critica\" no roteiro).",
+ "votos": [
+  {
+   "critico": "tres",
+   "versao": "B",
+   "motivo": "A contagem de sortes e azares organiza um caso complicado, e os dois meninos de bicicleta dão rosto ao perigo. A L8 é mais enxuta, mas trocou essa cena por uma multidão genérica.",
+   "melhor_piada": "S8: Azar número um: a base tinha virado pista de corrida. E era dia de corrida."
+  },
+  {
+   "critico": "quatro",
+   "versao": "C",
+   "motivo": "A última frase é uma piada feita só com o fato e responde ao começo; a F8 tem mais apuração, mas morre num pedido de compartilhamento.",
+   "melhor_piada": "R7: Foi o único da pista a chegar sem motor."
+  }
+ ],
+ "medias": {
+  "A": 2.5,
+  "B": 4.11,
+  "C": 4.11
+ },
+ "notas": {
+  "B": {
+   "tres": {
+    "clareza": 4,
+    "densidade": 4,
+    "humor": 4,
+    "originalidade": 4,
+    "hook": 5,
+    "payoff": 4,
+    "identidade": 4,
+    "fundamentacao": 4,
+    "visual": 5
+   },
+   "quatro": {
+    "clareza": 4,
+    "densidade": 4,
+    "humor": 5,
+    "originalidade": 4,
+    "hook": 4,
+    "payoff": 3,
+    "identidade": 4,
+    "fundamentacao": 4,
+    "visual": 4
+   }
+  },
+  "A": {
+   "tres": {
+    "clareza": 2,
+    "densidade": 3,
+    "humor": 2,
+    "originalidade": 2,
+    "hook": 4,
+    "payoff": 2,
+    "identidade": 2,
+    "fundamentacao": 2,
+    "visual": 3
+   },
+   "quatro": {
+    "clareza": 3,
+    "densidade": 3,
+    "humor": 2,
+    "originalidade": 3,
+    "hook": 3,
+    "payoff": 2,
+    "identidade": 3,
+    "fundamentacao": 2,
+    "visual": 2
+   }
+  },
+  "C": {
+   "tres": {
+    "clareza": 3,
+    "densidade": 4,
+    "humor": 4,
+    "originalidade": 4,
+    "hook": 5,
+    "payoff": 4,
+    "identidade": 4,
+    "fundamentacao": 4,
+    "visual": 4
+   },
+   "quatro": {
+    "clareza": 3,
+    "densidade": 5,
+    "humor": 4,
+    "originalidade": 4,
+    "hook": 4,
+    "payoff": 5,
+    "identidade": 5,
+    "fundamentacao": 4,
+    "visual": 4
+   }
+  }
+ },
+ "problemas": {
+  "B": {
+   "tres": "O clímax passa e o texto continua: roda, feridos, conserto, apelido e recado são quatro falas de epílogo, e 'Manda pra quem faz conta de cabeça' é o fim mais fraco (e eles fizeram a conta no papel, não de cabeça). Suspeita: a doze mil metros começaram os alarmes; o segundo motor parou já na descida, mais baixo.",
+   "quatro": "Depois do pouso ainda faltam três falas, e a última é 'Manda pra quem faz conta de cabeça', sendo que ninguém fez de cabeça. 'Planador de Gimli' aparece sem ninguém ter dito o que é Gimli. Fato: a 12 mil metros veio o alarme; pelo que lembro, o segundo motor parou mais baixo, por volta de 10,7 mil. 'Descobriram olhando pra trás' é detalhe suspeito."
+  },
+  "A": {
+   "tres": "Erro factual: eram sessenta e um passageiros, mas sessenta e nove pessoas a bordo. 'A conta: quilo por libra, e o medidor estava quebrado' não explica nada a quem não conhece o caso. A fala 7 empilha planeio, circuito, carros e garotos numa linha e queima a melhor cena. 'O tanque saiu' é esquisito.",
+   "quatro": "Erro de fato: eram 61 passageiros e 69 pessoas a bordo, não 'sessenta e uma pessoas a bordo'. A explicação central, 'quilo por libra, e o medidor estava quebrado', é um telegrama: não se entende o erro. Na 7, planeio, pista, corrida e bicicletas caem de uma vez, sem cena."
+  },
+  "C": {
+   "tres": "A causa ficou telegráfica: 'a aviação do Canadá trocava libra por quilo' soa como se confundisse, não como mudança de sistema, e 'fizeram a conta na mão. Em libra' não conclui o erro. 'Correu piloto, correu plateia' é genérico e com cheiro de enfeite. O fecho é bom, mas força: o avião tinha motor, parado.",
+   "quatro": "A fala 2 é o miolo do caso e vem picada: 'Medidor quebrado, fizeram a conta na mão. Em libra.' Quem piscou não sabe qual foi o erro. 'Correu piloto, correu plateia' é suspeito: o registro conhecido é de dia de clube com a corrida já encerrada e meninos de bicicleta na pista. Esse detalhe real, melhor, ficou de fora."
+  }
+ },
+ "rodada_1": {
+  "nota": "Leitura da primeira tentativa da versão C, reescrita depois disso.",
+  "votos": [
+   {
+    "critico": "um",
+    "versao": "C",
+    "motivo": "Nenhuma fala sobra, e a corrida plantada no meio paga no fim: \"Foi o único da pista a chegar sem motor\" encerra sem moral. Da P9 eu traria a troca de libra por quilo no país.",
+    "melhor_piada": "D9: Foi o único da pista a chegar sem motor."
+   },
+   {
+    "critico": "dois",
+    "versao": "C",
+    "motivo": "Enxuta, cada azar responde a uma sorte, e a última frase é piada tirada do fato, sem pedir nada ao público.",
+    "melhor_piada": "D8: Foi o único da pista a chegar sem motor."
+   }
+  ],
+  "medias": {
+   "A": 2.56,
+   "B": 3.89,
+   "C": 4.39
+  }
+ }
+}

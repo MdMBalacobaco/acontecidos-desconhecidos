@@ -12,7 +12,11 @@ IDEIA → AVALIAÇÃO → ROTEIRO → PRODUÇÃO → PUBLICAÇÃO → MÉTRICAS 
 |---|---|---|
 | Antes de escolher a pauta | ler `APRENDIZADOS.md` e `metricas/RELATORIO.md` | — |
 | Ideia | comparar 2+ ideias nos 12 critérios + transmissão social ([AVALIACAO_IDEIA.md](AVALIACAO_IDEIA.md)) | `tools/avaliacao.py ideia <arquivo>` |
+| Criação (ativa) | bíblia, ideias, originalidade, causalidade, fatos ([EDITORIAL.md](EDITORIAL.md)) | `tools/editorial.py briefing`, `conferir` |
 | Roteiro | lint + checklist de 13 pontos ([AVALIACAO_ROTEIRO.md](AVALIACAO_ROTEIRO.md)); falha grave volta para o roteiro | `tools/lint_roteiro.py`, `tools/avaliacao.py roteiro <arquivo>` |
+| Direção (experimental) | plano por beat: intenção, ação, olhar, reação, câmera ([DIRECAO.md](DIRECAO.md)) | `node nucleo/tools/direcao.cjs rascunho`, `conferir` |
+| Câmera e montagem (opcional por episódio) | plano de câmera com motivo para cada corte, conferência sem render, legendas ([CAMERA.md](CAMERA.md)) | `node nucleo/tools/montagem.cjs`, `tools/legendas.py auditar` |
+| Voz (experimental) | plano de voz, fala × cena, geração com cota e relógio do áudio real ([VOZ.md](VOZ.md)) | `tools/voz.py modo`, `mostrar`, `simular` |
 | Fila | registrar o formato (e a variante, se for teste) antes de publicar. Valdo e Acontecidos: `PUBLICADOR/enfileirar.py ... --formato F [--experimento X --variante V]` já registra. Escolha e Física: `registro.py formato` | `tools/registro.py formato <video> <formato>` |
 | Métricas | coleta diária automática (workflow "Métricas") | `tools/coletar_youtube.py`, `tools/comentarios.py`, `tools/relatorio.py` |
 | Aprendizado | promover candidatos do relatório para `APRENDIZADOS.md`, com nível de confiança | [DADOS_E_CONFIANCA.md](DADOS_E_CONFIANCA.md) |

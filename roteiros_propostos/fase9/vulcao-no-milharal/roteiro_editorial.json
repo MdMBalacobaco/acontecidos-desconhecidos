@@ -1,0 +1,669 @@
+{
+ "canal": "acontecidos",
+ "id": "vulcao-no-milharal",
+ "biblia": "17ffee5301",
+ "ideia": "vulcao-no-milharal",
+ "titulo": "O homem que viu nascer um vulcão",
+ "formato": "caso_real",
+ "tema": "nascimento do vulcão Parícutin",
+ "promessa": "Você vai ver um vulcão desde o primeiro minuto de vida.",
+ "objetivo": "compartilhamento",
+ "dur_alvo": 50,
+ "conceito": {
+  "situacao": "roça mexicana",
+  "elemento": "vulcao nascendo",
+  "mecanismo": "fenomeno-gigante-no-quintal-de-alguem",
+  "consequencia": "vilarejo coberto",
+  "payoff": "placa de vende se",
+  "estrutura": "nascimento-e-crescimento"
+ },
+ "content_type": "factual_documentary",
+ "gancho": {
+  "mecanismo": "acao_em_andamento",
+  "imagem": "Agricultor de chapéu de palha parado diante de uma rachadura, enquanto a terra sobe como massa de pão no meio do milho.",
+  "pergunta": "O que ele fez com um vulcão no próprio terreno?",
+  "respondida_em": 10,
+  "entrega": "deixou uma placa na roça",
+  "alternativas": [
+   {
+    "texto": "Em mil novecentos e quarenta e três nasceu um vulcão no México.",
+    "mecanismo": "curiosidade",
+    "por_que_nao": "Abre com data e lugar; a pessoa só aparece depois."
+   },
+   {
+    "texto": "O que você faria se o chão da sua roça começasse a subir?",
+    "mecanismo": "pergunta_impossivel",
+    "por_que_nao": "Pede imaginação antes de mostrar o que houve."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Um homem saiu pra trabalhar na própria roça e viu nascer um vulcão.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "espanto baixo",
+   "visual": "Agricultor de chapéu diante de uma rachadura no milharal; a terra sobe como pão",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "ambiente campo",
+     "cone do vulcão"
+    ],
+    "complexidade": "media",
+    "essencial": "chão inchando na frente dele",
+    "som": "estalo grave"
+   }
+  },
+  {
+   "fala": "México, mil novecentos e quarenta e três. Fazia semanas que a vila ouvia trovão com o céu limpo.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "contexto",
+    "expectativa"
+   ],
+   "emocao": "confidência",
+   "visual": "Moradores olham para cima; nenhuma nuvem",
+   "rehook": true,
+   "producao": {
+    "assets": [
+     "pessoa",
+     "ambiente vila"
+    ],
+    "complexidade": "baixa",
+    "essencial": "céu limpo e gente olhando",
+    "som": "trovão distante"
+   }
+  },
+  {
+   "fala": "Dionisio Pulido achou uma rachadura rasa no terreno. E voltou pro serviço.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "piada",
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "natural",
+   "visual": "Ele olha, dá de ombros e junta galhos",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "ambiente campo"
+    ],
+    "complexidade": "baixa",
+    "essencial": "dar de ombros"
+   }
+  },
+  {
+   "fala": "Aí a terra subiu mais de dois metros, assobiou e soltou fumaça.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "acelerando",
+   "visual": "Montinho cresce atrás dele; fumaça cinza",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "cone do vulcão"
+    ],
+    "complexidade": "media",
+    "essencial": "terra subindo e fumaça",
+    "som": "assobio de vapor"
+   }
+  },
+  {
+   "fala": "Ele contou depois que procurou a mulher, o filho e os bois, e não achou ninguém.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "escalada",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "fôlego curto",
+   "visual": "Milharal vazio, galope, poeira",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "ambiente campo",
+     "égua"
+    ],
+    "complexidade": "media",
+    "essencial": "galope pela fumaça",
+    "plano_b": "só o rastro de poeira e o chapéu"
+   }
+  },
+  {
+   "fala": "Galopou até a vila. Estavam todos lá, achando que o morto era ele.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    5
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "humor"
+   ],
+   "emocao": "alívio",
+   "visual": "Família na porta; todos param quando ele chega",
+   "depois_em_silencio": {
+    "segundos": 0.8,
+    "ve": "a mulher tira o chapéu dele e olha"
+   },
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "senhora",
+     "menino",
+     "ambiente vila"
+    ],
+    "complexidade": "baixa",
+    "essencial": "família vendo ele chegar"
+   }
+  },
+  {
+   "fala": "No dia seguinte, o buraco era um morro de cinquenta metros. Em uma semana, cem.",
+   "funcao": "dado",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "dado",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "medindo",
+   "visual": "Cone cresce ao lado de uma árvore que não cresce",
+   "producao": {
+    "assets": [
+     "cone do vulcão",
+     "árvores"
+    ],
+    "complexidade": "media",
+    "essencial": "cone passando a árvore"
+   }
+  },
+  {
+   "fala": "Foram nove anos de erupção. A lava enterrou duas vilas e deixou de pé as torres de uma igreja.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    7
+   ],
+   "recompensa": "escalada",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "grave",
+   "visual": "Rocha preta e torre de pé",
+   "producao": {
+    "assets": [
+     "cone do vulcão",
+     "ambiente campo"
+    ],
+    "complexidade": "media",
+    "essencial": "torre no meio da rocha",
+    "plano_b": "rocha preta em silhueta e torre recortada"
+   }
+  },
+  {
+   "fala": "Deu tempo de fugir da lava. Mas três pessoas morreram, atingidas por raios da erupção.",
+   "funcao": "dado",
+   "liga": "mas",
+   "depende_de": [
+    8
+   ],
+   "recompensa": "dado",
+   "contribui": [
+    "informacao"
+   ],
+   "emocao": "respeito",
+   "visual": "Clarão distante; três chapéus pousados num muro",
+   "producao": {
+    "assets": [
+     "cone do vulcão",
+     "luz da noite"
+    ],
+    "complexidade": "baixa",
+    "essencial": "clarão longe, sem pessoas",
+    "som": "silêncio depois do trovão"
+   }
+  },
+  {
+   "fala": "E contam que o Dionisio deixou uma placa na roça: esse vulcão tem dono.",
+   "funcao": "payoff",
+   "liga": "mas",
+   "depende_de": [
+    3,
+    8
+   ],
+   "recompensa": "callback",
+   "contribui": [
+    "payoff",
+    "humor"
+   ],
+   "emocao": "meio sorriso",
+   "visual": "Placa torta fincada na cinza, com o cone atrás",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "cone do vulcão",
+     "placa"
+    ],
+    "complexidade": "baixa",
+    "essencial": "placa na cinza"
+   }
+  }
+ ],
+ "payoff": "Ele perde a terra e ainda assim avisa que é dele.",
+ "payoff_tipo": "gesto_humano",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "Há mortes na história; um pedido logo depois da placa soaria leve demais."
+ },
+ "humor": [
+  {
+   "linha": 3,
+   "mecanismo": "subestimacao",
+   "esperava": "ele se assusta com a rachadura",
+   "recebeu": "volta pro serviço"
+  },
+  {
+   "linha": 6,
+   "mecanismo": "reversao",
+   "esperava": "a família sumiu",
+   "recebeu": "o sumido era ele"
+  },
+  {
+   "linha": 10,
+   "mecanismo": "ironia",
+   "esperava": "o vulcão tomou a roça",
+   "recebeu": "a roça continua com dono"
+  }
+ ],
+ "visual_novo": [
+  "cone do vulcão",
+  "égua",
+  "placa"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Começou com a explicação do campo vulcânico.",
+   "problema": "Geologia antes de gente.",
+   "mudou": "O homem abre e fecha."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "",
+   "problema": "Duas vilas, dois nomes difíceis.",
+   "mudou": "Ficaram \"duas vilas\" e \"uma igreja\"."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "A ciência aparecia no meio da fuga.",
+   "mudou": "Foi para a legenda."
+  },
+  {
+   "passada": "humor",
+   "trecho": "Placa: vende-se vulcão.",
+   "problema": "Cada fonte dá um texto diferente.",
+   "mudou": "Só o que as duas dizem: tinha dono."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "",
+   "problema": "\"Cone de escória\".",
+   "mudou": "\"Morro\"."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "E você, venderia?",
+   "problema": "Leve demais depois das mortes.",
+   "mudou": "Termina na placa."
+  }
+ ],
+ "ponto_mais_fraco": "L8 e L9 trazem muita informação seguida; pedem calma na voz.",
+ "ciclos": 2,
+ "rubrica": {
+  "premissa": {
+   "nota": 5,
+   "por_que": "L1 é verdadeira, simples e inédita para quase todo mundo: alguém viu um vulcão nascer."
+  },
+  "gancho": {
+   "nota": 5,
+   "por_que": "L1 junta uma pessoa comum e um acontecimento enorme na mesma frase, e o quadro mostra os dois."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L4 desmente L3, L5 procura, L6 devolve, L7 e L8 aumentam."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L10 volta ao homem de L1 e L3."
+  },
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L1: o canal ainda não teve geologia vista por uma pessoa."
+  },
+  "falavel": {
+   "nota": 4,
+   "por_que": "L5 é cortada em três frases curtas."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L3 e L10 são a graça que nasce do fato."
+  },
+  "integracao": {
+   "nota": 4,
+   "por_que": "L6 pede silêncio e um gesto."
+  },
+  "viabilidade": {
+   "nota": 3,
+   "por_que": "L4, L7 e L8 pedem o cone em três tamanhos."
+  },
+  "valor_canal": {
+   "nota": 4,
+   "por_que": "L7 dá o tamanho de uma coisa que ninguém costuma ver no começo."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L1 a L9 apoiam-se em página universitária de geologia; L10 em duas fontes que divergem."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L1 é o que a fonte narra."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L4 a L8."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 prepara sem adiantar."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L8 a L10."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L6 e L9 seguram o passo."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L3."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "O que você faz quando nasce um vulcão na sua roça?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "Ele viu a rachadura e voltou pro serviço",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "O homem que viu nascer um vulcão",
+    "enfoque": "situacao"
+   }
+  ],
+  "escolhido": "O homem que viu nascer um vulcão",
+  "por_que": "É o fato inteiro em sete palavras.",
+  "primeiro_quadro": {
+   "quem": "Agricultor",
+   "acao": "olha a terra subir no milharal",
+   "foco": "rachadura com fumaça",
+   "texto": "México, 1943"
+  },
+  "legenda": "Vulcão Parícutin, 1943 a 1952: o primeiro que a ciência acompanhou do nascimento ao fim. O nascimento é contado pelo próprio Dionisio Pulido; o texto exato da placa muda conforme a fonte.",
+  "tags": [
+   "historia",
+   "vulcao",
+   "mexico",
+   "acontecidos"
+  ]
+ },
+ "revisao_humana": "pendente",
+ "versao": "9",
+ "tem_vitima": true,
+ "fatos": [
+  {
+   "afirmacao": "Dionisio Pulido trabalhava na terra e viu a rachadura crescer",
+   "linhas": [
+    1,
+    3
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "San Diego State University: The eruption of Paricutin",
+     "url": "https://volcanoes.sdsu.edu/Paricutin.html",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "I noticed that a crack, which was situated on one of the knolls of my farm, had opened"
+     }
+    }
+   ],
+   "incerteza": "Os relatos variam no que ele fazia na hora: queimar galhos, limpar ou arar.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Semanas de ruído como trovão com céu limpo",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "San Diego State University: The eruption of Paricutin",
+     "url": "https://volcanoes.sdsu.edu/Paricutin.html",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "heard the rumbling noises that resembled thunder, yet they were confused because the skies were clear of clouds"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "O chão subiu 2 a 2,5 m, com assobio e cheiro de enxofre",
+   "linhas": [
+    4
+   ],
+   "classe": "testemunho",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "San Diego State University: The eruption of Paricutin",
+     "url": "https://volcanoes.sdsu.edu/Paricutin.html",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "the ground swelled and raised itself 2 or 2.5 meters high"
+     }
+    }
+   ],
+   "incerteza": "É o relato do próprio Pulido.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Não achou a família nem os bois e galopou até a vila, onde pensavam que ele tinha morrido",
+   "linhas": [
+    5
+   ],
+   "classe": "testemunho",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "San Diego State University: The eruption of Paricutin",
+     "url": "https://volcanoes.sdsu.edu/Paricutin.html",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "They were afraid that I was dead and that they would never see me again"
+     }
+    }
+   ],
+   "incerteza": "Relato dele, contado depois. L6 continua a frase aberta em L5 (\"ele contou\").",
+   "uso": ""
+  },
+  {
+   "afirmacao": "50 m em 24 horas e 100 m em uma semana",
+   "linhas": [
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "San Diego State University: The eruption of Paricutin",
+     "url": "https://volcanoes.sdsu.edu/Paricutin.html",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Within 24 hours the eruption had generated a 50-m-high scoria cone."
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Durou até 1952; duas vilas cobertas; sobraram as torres da igreja de San Juan",
+   "linhas": [
+    8
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "San Diego State University: The eruption of Paricutin",
+     "url": "https://volcanoes.sdsu.edu/Paricutin.html",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "All that remained of San Juan were two church towers that stood above a sea of rugged lava"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Três mortes por raios gerados pela erupção, nenhuma pela lava",
+   "linhas": [
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "San Diego State University: The eruption of Paricutin",
+     "url": "https://volcanoes.sdsu.edu/Paricutin.html",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "three people died after being struck by lightning generated by the pyroclastic eruptions"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Parícutin",
+     "url": "https://en.wikipedia.org/wiki/Par%C3%ADcutin",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "three people were killed when they were struck by lightning generated by pyroclastic eruptions"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "causa": "fonte"
+  },
+  {
+   "afirmacao": "A placa dizendo que o vulcão era dele",
+   "linhas": [
+    10
+   ],
+   "classe": "divergente",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Parícutin",
+     "url": "https://en.wikipedia.org/wiki/Par%C3%ADcutin",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "\"This volcano is owned and operated by Dionisio Pulido.\""
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Atlas Obscura: What it was like to see a volcano being born",
+     "url": "https://www.atlasobscura.com/articles/what-it-was-like-to-see-a-volcano-being-born",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Volcano for sale. Dionisio Pulido, proprietor."
+     }
+    }
+   ],
+   "incerteza": "Duas versões do texto da placa. As duas dizem que ele era o dono; a fala fica só com isso e com \"contam\".",
+   "uso": ""
+  }
+ ],
+ "limites": [
+  "O relato do nascimento é do próprio Pulido.",
+  "Não afirmar o texto literal da placa."
+ ],
+ "excecoes": {
+  "fato": "L6 continua o relato que L5 abre com \"ele contou\"; está coberta pelo mesmo registro."
+ }
+}

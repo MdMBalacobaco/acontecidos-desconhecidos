@@ -1,0 +1,496 @@
+{
+ "canal": "acontecidos",
+ "id": "fordlandia-panelas",
+ "biblia": "17ffee5301",
+ "titulo": "A cidade da Ford que perdeu para o almoço",
+ "formato": "caso_real",
+ "tema": "Fordlândia e a revolta das panelas",
+ "promessa": "Você vai entender como uma fila de almoço derrubou o plano de um bilionário.",
+ "objetivo": "retencao",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "cidade americana na amazonia",
+  "elemento": "bandejao",
+  "mecanismo": "controle-total-perde-pro-detalhe",
+  "consequencia": "revolta e praga",
+  "payoff": "nenhuma gota chegou ao carro",
+  "estrutura": "plano-perfeito-e-domino"
+ },
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Rua de casinhas americanas cercada de floresta; um garçom com cardápio enorme",
+  "pergunta": "O que deu errado numa cidade que veio com cardápio?",
+  "respondida_em": 8,
+  "alternativas": [
+   {
+    "texto": "Henry Ford proibiu cerveja no meio da Amazônia.",
+    "mecanismo": "afirmacao_surpreendente",
+    "por_que_nao": "Verdadeira e boa, mas é um detalhe da história."
+   },
+   {
+    "texto": "Uma revolta na selva começou por causa de um bandejão.",
+    "mecanismo": "consequencia_inesperada",
+    "por_que_nao": "Forte; perde o nome que todos conhecem."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Henry Ford construiu uma cidade americana no meio da Amazônia. E ela veio até com cardápio.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "recompensa": "surpresa",
+   "contribui": [
+    "expectativa"
+   ],
+   "emocao": "curioso",
+   "visual": "Rua de casinhas americanas cercada de floresta; um garçom com cardápio enorme"
+  },
+  {
+   "fala": "Era pra dar borracha pros pneus dele. Álcool, nem em casa. No prato: aveia, pão integral e pêssego em lata.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "enumeração seca",
+   "visual": "Fiscal cheira um copo; lata de pêssego sobre folha de bananeira",
+   "rehook": true
+  },
+  {
+   "fala": "Em mil novecentos e trinta, trocaram o garçom por fila de bandejão. Quebraram o refeitório inteiro.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "sobe",
+   "visual": "Fila, silêncio, uma bandeja no chão; corte para panelas voando"
+  },
+  {
+   "fala": "Os chefes americanos esperaram dentro dos barcos. A revolta ganhou nome: Quebra-Panelas.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "dado",
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "seco",
+   "visual": "Barco no meio do rio, chefes de chapéu; uma panela boia ao lado"
+  },
+  {
+   "fala": "E a borracha? Segundo uma reportagem, nenhuma gota chegou a um carro da Ford.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "revelação",
+   "contribui": [
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "sentença",
+   "visual": "Pneu de Ford T; uma gota que não cai"
+  },
+  {
+   "fala": "Depois da guerra, com a borracha da Ásia de volta e a sintética na praça, a Ford vendeu tudo. Custou vinte milhões de dólares, saiu por duzentos e cinquenta mil.",
+   "funcao": "dado",
+   "liga": "entao",
+   "depende_de": [
+    5
+   ],
+   "recompensa": "dado",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "fechando a conta",
+   "visual": "Placa \"vende-se\"; recibo pequeno preso em pilha enorme de notas"
+  },
+  {
+   "fala": "Parte do motivo estava nas árvores: plantadas coladinhas, viraram bufê de fungo, lagarta e saúva.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    5
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "olha de perto",
+   "visual": "Fileira de seringueiras; insetos com guardanapo no pescoço"
+  },
+  {
+   "fala": "Foram os únicos que gostaram do cardápio.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    7
+   ],
+   "recompensa": "callback",
+   "contribui": [
+    "payoff",
+    "humor"
+   ],
+   "emocao": "pausa",
+   "visual": "Lagarta satisfeita"
+  }
+ ],
+ "payoff": "Os únicos que gostaram do cardápio da cidade foram os bichos que comeram as seringueiras.",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "O cardápio abre e fecha o vídeo; qualquer pergunta depois dele quebra o laço."
+ },
+ "humor": [
+  {
+   "linha": 2,
+   "mecanismo": "contraste",
+   "esperava": "regras de trabalho",
+   "recebeu": "pêssego em lata na Amazônia"
+  },
+  {
+   "linha": 8,
+   "mecanismo": "callback",
+   "esperava": "mais um prejuízo",
+   "recebeu": "os bichos aprovaram a comida"
+  }
+ ],
+ "visual_novo": [
+  "cidade branca na floresta",
+  "refeitório",
+  "lagartas de bandeja"
+ ],
+ "ponto_mais_fraco": "A frase da \"nenhuma gota\" vem de uma reportagem da NPR que não consegui abrir; li a citação na Wikipedia.",
+ "revisao_humana": "pendente",
+ "fatos": [
+  {
+   "afirmacao": "Cidade americana de Henry Ford na Amazônia, 1928, para produzir borracha",
+   "linhas": [
+    1,
+    2
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford: Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "From 1928-1945, the Ford Motor Company built the Fordlandia and Belterra plantations"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "established by American industrialist Henry Ford in the Amazon"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Álcool proibido, inclusive dentro das casas; dieta imposta com pão integral e pêssego em lata",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Alcohol, tobacco and prostitution were forbidden within the town, including inside the workers' own homes"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "He tried to impose brown rice and whole-wheat bread and canned peaches and oatmeal"
+     }
+    },
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford: Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "eating a Midwestern-style diet provided to them free by Ford"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "1930: insatisfação com a comida e troca do serviço de mesa por autosserviço; destruíram o refeitório",
+   "linhas": [
+    3
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford: Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "self-serve food line instead of being waited on at tables as they were accustomed to"
+     }
+    },
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford: Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "destroyed the cafeteria"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "In 1930, the native workers grew tired of Ford's imposed diet in addition to a change with how the food was distributed"
+     }
+    }
+   ],
+   "incerteza": "O museu destaca a fila; a Wikipedia, a dieta mais a fila. O texto usa os dois.",
+   "uso": "",
+   "causa": "fonte"
+  },
+  {
+   "afirmacao": "Americanos esperaram nos barcos; revolta chamada Quebra-Panelas",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford: Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "the North American employees waited in their boats for the riot to end"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Quebra-Panelas"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Seringueiras plantadas juntas, atacadas por fungo, saúva e lagarta",
+   "linhas": [
+    7,
+    8
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford: Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "a deadly leaf fungus and pests such as sauva ants, lace bugs, red spiders, and leaf caterpillars"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "the trees were planted close together in plantations, easy prey for tree blight"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "causa": "fonte"
+  },
+  {
+   "afirmacao": "Fim da guerra, reabertura das plantações asiáticas, borracha sintética; venda por US$ 250 mil após US$ 20 milhões",
+   "linhas": [
+    6
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford: Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "By the time the war ended and the Far Eastern rubber plantations were opened again, Ford did not see the need to keep the Brazilian plantations open"
+     }
+    },
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford: Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "For a mere $250,000, Ford gave up its rubber interests"
+     }
+    },
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford: Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "the total investment had been 20 million dollars"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "By 1945, synthetic rubber had been developed"
+     }
+    }
+   ],
+   "incerteza": "O valor vale para Fordlândia e Belterra juntas.",
+   "uso": "",
+   "causa": "fonte"
+  },
+  {
+   "afirmacao": "Nenhuma gota de látex de Fordlândia chegou a um carro da Ford",
+   "linhas": [
+    5
+   ],
+   "classe": "testemunho",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Not one drop of latex from Fordlândia ever made it into a Ford car"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "NPR, 2009 (original)",
+     "url": "https://www.npr.org/2009/06/06/105068620/fordlandia-the-failure-of-fords-jungle-utopia",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "inacessivel",
+      "trecho": ""
+     }
+    }
+   ],
+   "incerteza": "Frase de reportagem da NPR lida só como citação; a página respondeu 403.",
+   "uso": ""
+  }
+ ],
+ "reescreve": "ep19-fordlandia",
+ "payoff_tipo": "callback",
+ "versao": "4.1",
+ "excecao_duracao": "Dez palavras a mais que o original pagam a revolta do refeitório, que o original não contava.",
+ "critica": [
+  {
+   "passada": "estrutura",
+   "problema": "Doze falas para o tempo de dez.",
+   "mudou": "Oito falas."
+  },
+  {
+   "passada": "clareza",
+   "problema": "Quatro regras seguidas no contexto da B.",
+   "mudou": "Só as que voltam depois: bebida e comida."
+  },
+  {
+   "passada": "causalidade",
+   "problema": "O gancho dizia que Ford \"perdeu a cidade pra uma fila de almoço\". Falso: as fontes citam praga, solo, mão de obra, fim da guerra e borracha sintética.",
+   "mudou": "Gancho novo; a revolta aparece como revolta, e a venda com os motivos que as fontes dão."
+  },
+  {
+   "passada": "humor",
+   "problema": "O bufê ficava longe do cardápio.",
+   "mudou": "O cardápio abre o vídeo e volta na L6."
+  },
+  {
+   "passada": "naturalidade",
+   "problema": "Conferida na leitura em voz alta.",
+   "mudou": ""
+  },
+  {
+   "passada": "fecho",
+   "problema": "A borracha sintética da original tinha sumido.",
+   "mudou": "Voltou na L7."
+  },
+  {
+   "passada": "crítica separada (rodada 1)",
+   "problema": "Os dois críticos: três fatos por fala, e o vídeo terminava murcho depois de gastar a piada do cardápio.",
+   "mudou": "O cardápio, que abre o vídeo, agora também fecha. O gancho falso da Fase 4 continua fora."
+  }
+ ]
+}

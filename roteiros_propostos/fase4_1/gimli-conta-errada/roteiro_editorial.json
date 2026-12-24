@@ -1,0 +1,474 @@
+{
+ "canal": "acontecidos",
+ "id": "gimli-conta-errada",
+ "biblia": "17ffee5301",
+ "titulo": "O avião que ficou sem combustível no ar",
+ "formato": "caso_real",
+ "tema": "Gimli Glider",
+ "promessa": "Você vai descobrir como uma conta errada parou um avião e o que o salvou.",
+ "objetivo": "compartilhamento",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "voo de passageiros",
+  "elemento": "combustivel medido errado",
+  "mecanismo": "erro-pequeno-e-sorte-acumulada",
+  "consequencia": "planeia ate uma pista de corrida",
+  "payoff": "o que quebrou ajudou a parar",
+  "estrutura": "problema-dentro-do-problema"
+ },
+ "gancho": {
+  "mecanismo": "problema_urgente",
+  "imagem": "Avião enorme no céu, de noitinha. As duas turbinas param. O som some.",
+  "pergunta": "Como se pousa isso?",
+  "respondida_em": 7,
+  "alternativas": [
+   {
+    "texto": "Um avião pousou no meio de uma corrida.",
+    "mecanismo": "consequencia_inesperada",
+    "por_que_nao": "É a melhor surpresa do meio."
+   },
+   {
+    "texto": "Trocaram libra por quilo e o avião caiu do céu.",
+    "mecanismo": "afirmacao_surpreendente",
+    "por_que_nao": "Falso: ele não caiu."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "A mais de dez mil metros, os dois motores de um avião pararam. Faltava combustível. Sobrava conta errada.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "recompensa": "surpresa",
+   "contribui": [
+    "expectativa"
+   ],
+   "emocao": "tenso",
+   "visual": "Avião em silêncio sobre as nuvens; painel apaga"
+  },
+  {
+   "fala": "Em mil novecentos e oitenta e três, a aviação do Canadá estava trocando a libra pelo quilo. Medidor quebrado, conta na mão: usaram a libra.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "explicação rápida",
+   "visual": "Vareta sob a asa; prancheta com \"lb\" riscado no lugar de \"kg\"",
+   "rehook": true
+  },
+  {
+   "fala": "Decolou com menos da metade do necessário.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "seco",
+   "visual": "Tanque em corte, nível baixo"
+  },
+  {
+   "fala": "Sorte: o comandante pilotava planador, e o copiloto conhecia uma base desativada ali perto.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    1,
+    3
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "alívio",
+   "visual": "Comandante sonha com planador; copiloto aponta o mapa"
+  },
+  {
+   "fala": "Azar: a base tinha virado pista de corrida. Em dia de corrida.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "humor"
+   ],
+   "emocao": "pior hora",
+   "visual": "Karts alinhados; churrasco na lateral"
+  },
+  {
+   "fala": "Avião sem motor não avisa que está chegando. Correu piloto, correu plateia.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    5
+   ],
+   "recompensa": "tensão",
+   "contribui": [
+    "humor",
+    "expectativa"
+   ],
+   "emocao": "sussurro",
+   "visual": "Sombra enorme cobre a pista; karts e churrasqueira abandonados"
+  },
+  {
+   "fala": "A roda da frente não travou, o nariz raspou no chão e ajudou a frear.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "impacto",
+   "visual": "Faíscas; o nariz desenha uma linha no asfalto"
+  },
+  {
+   "fala": "Sessenta e nove a bordo, nenhum ferido grave.",
+   "funcao": "dado",
+   "liga": "entao",
+   "depende_de": [
+    7
+   ],
+   "recompensa": "alívio",
+   "contribui": [
+    "informacao",
+    "expectativa"
+   ],
+   "emocao": "calma",
+   "visual": "Portas abrem; gente desce pelos escorregadores"
+  },
+  {
+   "fala": "Foi o único da pista a chegar sem motor.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    6,
+    8
+   ],
+   "recompensa": "callback",
+   "contribui": [
+    "payoff",
+    "humor"
+   ],
+   "emocao": "orgulho seco",
+   "visual": "Avião parado na linha de chegada, bandeira quadriculada"
+  }
+ ],
+ "payoff": "O avião termina a corrida como o único sem motor.",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "\"Chegar sem motor\" é a melhor frase da versão original; nada depois dela melhora o fim."
+ },
+ "humor": [
+  {
+   "linha": 1,
+   "mecanismo": "contraste",
+   "esperava": "uma falha mecânica",
+   "recebeu": "uma conta errada"
+  },
+  {
+   "linha": 5,
+   "mecanismo": "ironia",
+   "esperava": "o fim do perigo",
+   "recebeu": "dia de corrida"
+  },
+  {
+   "linha": 9,
+   "mecanismo": "ironia",
+   "esperava": "um acidente",
+   "recebeu": "uma chegada na corrida"
+  }
+ ],
+ "visual_novo": [
+  "pista de corrida",
+  "cabine"
+ ],
+ "ponto_mais_fraco": "\"Único a chegar sem motor\" é piada do narrador, não registro da corrida.",
+ "revisao_humana": "pendente",
+ "fatos": [
+  {
+   "afirmacao": "Os dois motores pararam por falta de combustível; o segundo, a 10.700 m, já em descida",
+   "linhas": [
+    1
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "the pilots had been descending through 35,000 feet (10,700 m) when the second engine shut down"
+     }
+    },
+    {
+     "tipo": "orgao_publico",
+     "ref": "Relatório da comissão de inquérito (Lockwood), cópia da FAA",
+     "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "left both Montreal and Ottawa with insufficient fuel"
+     }
+    }
+   ],
+   "incerteza": "O primeiro alarme foi a 12.500 m; os motores pararam um depois do outro.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "23/7/1983: medidor inoperante, medição manual com varetas, fator de libras (1,77) usado como se fosse quilo",
+   "linhas": [
+    1,
+    2
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "orgao_publico",
+     "ref": "Relatório da comissão de inquérito (Lockwood), cópia da FAA",
+     "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "was confirmed by the use of the fuel measuring sticks located under the wings of the aircraft"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "CBC Archives: Gimli Glider",
+     "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "1.77 pounds/litre, not the all-metric 0.8 kg/litre"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Canada's aviation sector was converting from imperial to metric units"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "causa": "fonte"
+  },
+  {
+   "afirmacao": "Menos da metade do combustível necessário (45%)",
+   "linhas": [
+    3
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "This was less than half of the amount required to reach their destination"
+     }
+    }
+   ],
+   "incerteza": "A CBC arredonda para metade.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Comandante experiente em planador; copiloto conhecia a base desativada de Gimli",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "orgao_publico",
+     "ref": "Relatório da comissão de inquérito (Lockwood), cópia da FAA",
+     "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "He proved his skill as a glider pilot by using gliding techniques to fly the large aircraft to a safe landing"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "CBC Archives: Gimli Glider",
+     "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "was an experienced glider pilot"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Pista usada para corrida naquele dia",
+   "linhas": [
+    5,
+    6,
+    9
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CBC Archives: Gimli Glider",
+     "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "was being used for go-cart races. Spectators and racers had to scatter as the giant plane touched down"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "A roda da frente não travou; o nariz raspou e isso ajudou",
+   "linhas": [
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "Two factors helped avert disaster, namely the failure of the front landing gear to lock into position"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "CBC Archives: Gimli Glider",
+     "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "the nose of the 767 slammed into the ground, shooting out sparks as it dragged along the tarmac"
+     }
+    }
+   ],
+   "incerteza": "A outra ajuda foi a mureta da pista.",
+   "uso": "",
+   "causa": "fonte"
+  },
+  {
+   "afirmacao": "69 a bordo: 61 passageiros, 2 pilotos e 6 comissários; sem ferimentos graves",
+   "linhas": [
+    8
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "orgao_publico",
+     "ref": "Relatório da comissão de inquérito (Lockwood), cópia da FAA",
+     "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "There were 6 cabin crew and 61 passengers"
+     }
+    },
+    {
+     "tipo": "orgao_publico",
+     "ref": "Relatório da comissão de inquérito (Lockwood), cópia da FAA",
+     "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "nor were there any significant physical injuries"
+     }
+    }
+   ],
+   "incerteza": "Houve ferimentos leves na saída pelos escorregadores.",
+   "uso": ""
+  }
+ ],
+ "reescreve": "ep21-gimli-glider",
+ "payoff_tipo": "callback",
+ "versao": "4.1",
+ "excecao_duracao": "Três segundos a mais que o original explicam por que alguém usaria libra: o original deixava isso sem resposta.",
+ "critica": [
+  {
+   "passada": "estrutura",
+   "problema": "Doze falas; sorte um, sorte dois e azar um gastavam três rótulos.",
+   "mudou": "Um par: sorte e azar."
+  },
+  {
+   "passada": "clareza",
+   "problema": "\"Usaram o número das libras\" era confuso.",
+   "mudou": "\"Libra no lugar de quilo\"."
+  },
+  {
+   "passada": "causalidade",
+   "problema": "Os meninos de bicicleta têm marca de \"verificação falhou\" na Wikipedia e não aparecem na matéria da CBC.",
+   "mudou": "Cortados."
+  },
+  {
+   "passada": "humor",
+   "problema": "A B tinha perdido \"entrou na corrida sem motor\", da original.",
+   "mudou": "Voltou como payoff."
+  },
+  {
+   "passada": "naturalidade",
+   "problema": "A original dizia sessenta e uma pessoas a bordo.",
+   "mudou": "Sessenta e nove: 61 passageiros e 8 tripulantes."
+  },
+  {
+   "passada": "fecho",
+   "problema": "O apelido e os vinte e cinco anos de voo esticavam o fim.",
+   "mudou": "Saíram."
+  },
+  {
+   "passada": "crítica separada (rodada 1)",
+   "problema": "Os dois preferiram esta versão. Faltava dizer por que alguém usaria libra, e o que houve com quem estava na pista.",
+   "mudou": "A troca de medidas e a correria entraram, sem passar do tempo."
+  },
+  {
+   "passada": "crítica separada (rodada 2)",
+   "problema": "A causa estava telegráfica.",
+   "mudou": "a fala 2 explica melhor a troca de medidas."
+  }
+ ]
+}

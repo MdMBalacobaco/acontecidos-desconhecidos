@@ -29,7 +29,7 @@ TURN = re.compile(
     r"até hoje|ninguém sabe|nunca|jamais|o motivo|a razão|por causa|e o pior|piorou|mudou tudo|"
     r"ficou pior|só que não|spoiler)\b", re.I)
 NUM = re.compile(r"\d|\b(mil|milhão|milhões|bilhão|bilhões|por cento|vezes|dobro|triplo|metade|zero)\b", re.I)
-CTA = re.compile(r"\b(comenta\w*|conta nos coment\w+|marca\w*|manda\w* (pra|pro|para)|segue|siga|salva|compartilha\w*|"
+CTA = re.compile(r"\b(comenta\w*|conta nos coment\w+|marca(?!dor|ç)\w*|marque\w*|mand[ae]\w* (pra|pro|para)|mand[ae] (isso|essa|esse|este|esta)|(segue|siga)(?=\s+(o canal|a p[aá]gina|a gente|pra|para|por aqui|que)\b|\s*[.!,?]|\s*$)|salva|compartilha\w*|"
                  r"deix[ae] (seu|sua|aqui)|diz aí|me diz|responde|vota\w*)\b", re.I)
 FILLER = re.compile(r"\b(você sabia que|prepare-se|chocante|incrível|inacreditável|vem comigo|fica até o fim|"
                     r"não vai acreditar|olha só|presta atenção|antes de começar|hoje vamos)\b", re.I)
@@ -208,7 +208,7 @@ def lint(rows, total, a):
         else: blocks.append([i])
     if blocks and blocks[-1][0] > 0 and rows[blocks[-1][0] - 1]["text"].rstrip().endswith("?"):
         blocks[-1].insert(0, blocks[-1][0] - 1)  # a pergunta que antecede o "Comenta." faz parte da CTA
-    if not blocks: add("R6 CTA", "FAIL", "nenhum pedido de ação")
+    if not blocks: add("R6 CTA", "WARN", "termina sem pedido: certo se o payoff fecha o vídeo; registre a escolha")
     elif len(blocks) > 1: add("R6 CTA", "FAIL", f"{len(blocks)} pedidos de ação separados (só 1)")
     else:
         idx = blocks[0][0]; c = rows[idx]

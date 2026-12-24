@@ -35,6 +35,7 @@
 | `caso_real` | principal | 80% | Um acontecimento real com revelação progressiva. |
 | `serie_tematica` | experimental | 10% | Episódios ligados por tema (guerras absurdas, cidades estranhas) com referência ao anterior. |
 | `caso_seguidor_ficcao` | experimental | 10% | Ficção a partir de ideia de seguidor, marcada como ficção (no máximo 1 a cada 5 vídeos). |
+| `conto_brasileiro` | experimental | 0% | Lenda popular ou conto de ficção da série "Histórias que os antigos contam". Desligado: só entra na fila com o voto do dono (editorial/perfil.json, series.historias_dos_antigos.ativa). |
 | `legado` | legado | — | Vídeos anteriores ao núcleo (até dez/2026). Linha de base do canal; fora da comparação entre formatos. |
 
 As proporções são hipótese inicial, ajustadas pelos dados (nucleo/DADOS_E_CONFIANCA.md), não regra fixa.
@@ -59,6 +60,14 @@ As proporções são hipótese inicial, ajustadas pelos dados (nucleo/DADOS_E_CO
 2. História com reviravolta.
 3. Crédito ao seguidor sem @ sem autorização.
 4. Pergunta ligada ao conteúdo.
+
+### Estrutura: `conto_brasileiro`
+
+1. Rótulo discreto no vídeo e na descrição (lenda popular, conto fictício ou inspirado no folclore).
+2. Rotina e detalhe estranho.
+3. Pista que ainda tem explicação simples.
+4. Contradição e decisão.
+5. Revelação que relê o começo e desfecho.
 
 ## Critérios extras na avaliação de ideias
 

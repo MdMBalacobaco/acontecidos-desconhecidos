@@ -1,0 +1,74 @@
+{
+ "ideia": "vendedora-de-hora",
+ "formato": "caso_real",
+ "promessa": "Você vai entender como alguém vendia uma coisa que todo mundo tem.",
+ "premissa": "Uma mulher viveu quase cinquenta anos vendendo a hora certa de porta em porta, em Londres, com um relógio na bolsa.",
+ "angulo": "O produto era confiança, não a hora.",
+ "tom": "Documental, com ironia seca.",
+ "atalhos_proibidos": [
+  "vilão de desenho"
+ ],
+ "sabe_antes": "A hora certa é de graça.",
+ "sabe_depois": "Ela já foi mercadoria, e vendida por uma mulher com um relógio chamado Arnold.",
+ "aberturas": [
+  {
+   "tipo": "acao",
+   "texto": "Essa mulher passou quase cinquenta anos vendendo a hora certa, de porta em porta.",
+   "imagem": "relógio e moeda"
+  },
+  {
+   "tipo": "pergunta",
+   "texto": "Quanto você pagaria para saber as horas?",
+   "imagem": "relojoeiro na porta"
+  },
+  {
+   "tipo": "resultado_parcial",
+   "texto": "Ele tentou humilhar a Ruth, e ela ganhou clientes.",
+   "imagem": "discurso"
+  }
+ ],
+ "abertura_escolhida": 1,
+ "por_que_esta_abertura": "Verdade literal que parece impossível.",
+ "estruturas": [
+  {
+   "id": "A",
+   "como": "Fato estranho, contexto, ataque, consequência."
+  },
+  {
+   "id": "C",
+   "como": "Esperava-se que o telégrafo acabasse com ela; não acabou."
+  }
+ ],
+ "estrutura_escolhida": "A",
+ "por_que_esta_estrutura": "O ofício precisa ser entendido antes da ameaça.",
+ "cadeia": [
+  "Relógio certo é raro",
+  "Ela busca a hora toda semana",
+  "Clientes pagam",
+  "O concorrente ataca",
+  "O ataque traz clientes",
+  "Rádio e telefone chegam e ela continua",
+  "A guerra a faz parar"
+ ],
+ "revelacao": "O concorrente fez propaganda dela.",
+ "payoff": "Um concorrente tentou humilhá-la em público, e a lista de clientes dela cresceu.",
+ "cta": "silencio",
+ "duracao_s": [
+  44,
+  58
+ ],
+ "evidencias": [
+  "Royal Museums Greenwich: Who was the Greenwich Time Lady?"
+ ],
+ "nao_inventar": [
+  "pensamentos da Ruth",
+  "frase do discurso em português entre aspas"
+ ],
+ "reuso": [
+  "senhora",
+  "ambiente cidade"
+ ],
+ "limites_de_producao": [
+  "uma senhora e um relógio"
+ ]
+}

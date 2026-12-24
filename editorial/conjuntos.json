@@ -1,0 +1,107 @@
+{
+ "_LEIA": "O que já está pronto nesta fábrica para montar cena nova. Conferir: node nucleo/tools/cena.cjs conjuntos. O que não está aqui entra no rascunho como caixa cinza e precisa ser feito antes do vídeo.",
+ "versao": 1,
+ "conjuntos": {
+  "campo": {
+   "arquivo": "kit/web/paisagem.js",
+   "funcao": "montarAmbiente",
+   "para": "colinas, árvores e mato"
+  },
+  "toscana": {
+   "arquivo": "kit/web/paisagem.js",
+   "funcao": "montarAmbiente",
+   "para": "campo com ciprestes e cidade ao longe"
+  },
+  "medieval": {
+   "arquivo": "kit/web/paisagem.js",
+   "funcao": "montarAmbiente",
+   "para": "colinas com duas cidades muradas"
+  },
+  "vila": {
+   "arquivo": "kit/web/paisagem.js",
+   "funcao": "montarAmbiente",
+   "para": "casario antigo"
+  },
+  "cidade": {
+   "arquivo": "kit/web/paisagem.js",
+   "funcao": "montarAmbiente",
+   "para": "casario moderno"
+  },
+  "neve": {
+   "arquivo": "kit/web/paisagem.js",
+   "funcao": "montarAmbiente",
+   "para": "colinas brancas e pinheiros"
+  },
+  "deserto": {
+   "arquivo": "kit/web/paisagem.js",
+   "funcao": "montarAmbiente",
+   "para": "dunas e moitas"
+  }
+ },
+ "objetos": {
+  "balde": {
+   "arquivo": "kit/web/aderecos.js",
+   "funcao": "balde",
+   "para": "balde de madeira"
+  },
+  "carimbo": {
+   "arquivo": "kit/web/placa.js",
+   "funcao": "carimbo",
+   "para": "carimbo de documento, medido para caber"
+  },
+  "placa_vende": {
+   "arquivo": "kit/web/cast.js",
+   "funcao": "forSale",
+   "para": "placa de venda"
+  },
+  "telefone_antigo": {
+   "arquivo": "kit/web/cast.js",
+   "funcao": "phone1925",
+   "para": "telefone de 1925"
+  },
+  "contrato": {
+   "arquivo": "kit/web/cast.js",
+   "funcao": "contract",
+   "para": "contrato"
+  },
+  "papel_oficial": {
+   "arquivo": "kit/web/cast.js",
+   "funcao": "govPaper",
+   "para": "papel timbrado"
+  },
+  "cavalo": {
+   "arquivo": "kit/web/cast.js",
+   "funcao": "horse",
+   "para": "cavalo"
+  },
+  "porco": {
+   "arquivo": "kit/web/cast.js",
+   "funcao": "pig",
+   "para": "porco"
+  },
+  "galinha": {
+   "arquivo": "kit/web/cast.js",
+   "funcao": "chicken",
+   "para": "galinha"
+  },
+  "ovelha": {
+   "arquivo": "kit/web/cast.js",
+   "funcao": "sheep",
+   "para": "ovelha"
+  },
+  "emu": {
+   "arquivo": "kit/web/cast.js",
+   "funcao": "emu",
+   "para": "emu"
+  },
+  "gato": {
+   "arquivo": "kit/web/cast.js",
+   "funcao": "cat",
+   "para": "gato"
+  }
+ },
+ "elenco": {
+  "gente": "kit/web/cast.js · person(roupa, chapéu, barba, corpo)",
+  "_nota": "trinta e poucos figurinos prontos no mesmo arquivo (camponês, juiz, marinheiro, médico, estudante...)"
+ }
+}

@@ -175,7 +175,13 @@ const hat1518 = (p, o, hp, H, cx, hc, light, seed, facing) => {
   } else if (o.hat === "helmet") { // capacete de 1944
     const yb = crown + 0.32 * HH, col = o.hatCol || "#5d6a3a";
     const dome = R([...ellPts(cx, yb, 1.12 * H.a, 0.52 * HH, 180, 360), [cx + 1.2 * H.a, yb + 0.04 * HH], [cx - 1.2 * H.a, yb + 0.04 * HH]]);
-    p.shadedFill(dome, col, shade(col, 0.68), light, H.a, 0.4); p.poly(dome, null, ow);
+    p.shadedFill(dome, col, shade(col, 0.68), light, H.a, 0.4);
+    if (o.elmo) p.clip(dome, () => { const L = Math.sign(light || 1) * -1;   // elmo de aço: reflexo desenhado, faixa da borda e rebites
+      p.poly(R(ellPts(cx - L * 0.50 * H.a, yb - 0.02 * HH, 0.86 * H.a, 0.62 * HH, 0, 360)), shade(col, 0.80), 0);
+      p.poly(R(ellPts(cx + L * 0.16 * H.a, yb - 0.02 * HH, 0.92 * H.a, 0.46 * HH, 0, 360)), col, 0);
+      p.poly(R([...ellPts(cx + L * 0.40 * H.a, yb - 0.10 * HH, 0.46 * H.a, 0.33 * HH, 0, 360)]), "#c6d2dc", 0); p.poly(R(ellPts(cx + L * 0.50 * H.a, yb - 0.27 * HH, 0.17 * H.a, 0.10 * HH, 0, 360)), "#ffffff", 0);
+      p.poly(R([[cx - 1.3 * H.a, yb - 0.09 * HH], [cx + 1.3 * H.a, yb - 0.09 * HH], [cx + 1.3 * H.a, yb + 0.05 * HH], [cx - 1.3 * H.a, yb + 0.05 * HH]]), shade(col, 0.72), 0); for (let i = -3; i <= 3; i++) if (Math.abs(i) > 1) p.ell(...R([[cx + i * 0.32 * H.a, yb - 0.02 * HH]])[0], 2.6 * u, 2.6 * u, "#dfe6ea", 0); });
+    p.poly(dome, null, ow);
     for (const sx of [-1, 1]) p.stroke(R([[cx + sx * 1.0 * H.a, yb + 0.04 * HH], [cx + sx * 0.85 * H.a, hc + 0.8 * H.b]]), 2.2 * u, "#4a3a26");
   } else if (o.hat === "nurse") { // touca de enfermeira com cruz vermelha
     cap(0.3, o.hair || "#7a4b2a", 1.04, true);
@@ -411,6 +417,7 @@ export const person = (p, o, opts = {}) => {
   globalThis.__noBrows = false;
   if (o.glasses) for (const sx of [-1, 1]) { p.ell(300 + 7 * u * facing + sx * 13 * u, hc, 11 * u, 9 * u, null, 2.6 * u); if (sx > 0) p.stroke([[300 + 7 * u * facing - 2 * u, hc - 2 * u], [300 + 7 * u * facing + 2 * u, hc - 2 * u]], 2.2 * u); }
   if (opts.tear) p.ell(300 + 22 * u, hc + 12 * u + (opts.tear % 1) * 14 * u, 3 * u, 4.4 * u, "#9fd4ff", 1.8 * u);
+  if (opts.sobre) { const r0 = p.rot; p.rot = A ? [rad(A), 300, hipY] : null; for (const a of armList) if (opts.sobre.includes(a.side)) drawArm(a.pts); p.rot = r0; }   // mão que chega ao rosto passa na frente dele (direcao.js)
   if (opts.pin) noseClip(p, 300 + 7 * u * facing, hc + 9 * u, u, opts.pin);
   if (opts.hanky) { // mão com lenço apertando o nariz (desenhada por cima do rosto)
     const hk = opts.hanky, side = hk.side ?? 1, k = hk.k ?? 1, nose = [300 + 7 * u * facing + side * 4 * u, hc + (12 + 30 * (1 - k)) * u + 0.5 * HH * (1 - k)];
@@ -421,7 +428,7 @@ export const person = (p, o, opts = {}) => {
     p.ell(x, y, 3.2 * u, 4.6 * u, "#9fd4ff", 2 * u);
   }
   p.rot = null;
-  return { hc, chin, hipY, u, HH, W };
+  return { hc, chin, hipY, u, HH, W, ombros: [shoulder(-1), shoulder(1)], Lu, Lf };   // ombros e braço: medida para o IK de direcao.js
 };
 
 /** pose de dança procedural (determinística por quadro): devolve opts parciais para person() + pulo vertical (m) */

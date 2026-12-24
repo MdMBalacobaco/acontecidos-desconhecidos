@@ -1,0 +1,1864 @@
+{
+ "schema_version": 1,
+ "projeto": "acontecidos/piloto-som",
+ "cenas": [
+  {
+   "id": "H1",
+   "ini": 0,
+   "fim": 2.9,
+   "ambiente": "noite"
+  },
+  {
+   "id": "R",
+   "ini": 2.9,
+   "fim": 4.9667,
+   "ambiente": "noite"
+  },
+  {
+   "id": "G",
+   "ini": 4.9667,
+   "fim": 7.7667,
+   "ambiente": "galpao"
+  },
+  {
+   "id": "W",
+   "ini": 7.7667,
+   "fim": 11.9333,
+   "ambiente": "cabana"
+  },
+  {
+   "id": "D",
+   "ini": 11.9333,
+   "fim": 13.5333,
+   "ambiente": "cabana"
+  },
+  {
+   "id": "Bk",
+   "ini": 13.5333,
+   "fim": 17.3,
+   "ambiente": "galpao"
+  },
+  {
+   "id": "I",
+   "ini": 17.3,
+   "fim": 21.6333,
+   "ambiente": "galpao"
+  },
+  {
+   "id": "V",
+   "ini": 21.6333,
+   "fim": 23.0667,
+   "ambiente": "galpao",
+   "silencio": [
+    {
+     "ini": 22.8,
+     "fim": 23.0333,
+     "motivo": "o barril soou oco: a cena respira antes da conta do prejuízo"
+    }
+   ]
+  },
+  {
+   "id": "N",
+   "ini": 23.0667,
+   "fim": 28.5,
+   "ambiente": "galpao"
+  },
+  {
+   "id": "Pc",
+   "ini": 28.5,
+   "fim": 30.8,
+   "ambiente": "noite"
+  },
+  {
+   "id": "J",
+   "ini": 30.8,
+   "fim": 34.7667,
+   "ambiente": "tribunal"
+  },
+  {
+   "id": "Dv",
+   "ini": 34.7667,
+   "fim": 37,
+   "ambiente": "lanchonete"
+  },
+  {
+   "id": "Z",
+   "ini": 37,
+   "fim": 40.9333,
+   "ambiente": "galpao"
+  }
+ ],
+ "eventos": [
+  {
+   "event_id": "barril_rola",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 0,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "roll",
+   "material": "metal",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "duration_s": 2.9,
+   "gain_db": 3,
+   "position_world": [
+    -0.25,
+    0.4,
+    0.3
+   ],
+   "screen_position": {
+    "x": 0.308,
+    "y": 0.66
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_gravel_01",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 0,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_0_0",
+   "position_world": [
+    -0.8,
+    0,
+    -0.15
+   ],
+   "screen_position": {
+    "x": 0.052,
+    "y": 0.773
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "caminhao_arranca",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 10,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "engine",
+   "material": "metal",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "duration_s": 4.6333,
+   "perspective": "far",
+   "position_world": [
+    -3.5,
+    1,
+    -6.5
+   ],
+   "screen_position": {
+    "x": 0,
+    "y": 0.492
+   }
+  },
+  {
+   "event_id": "footstep_gravel_02",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 11.78,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_0_0",
+   "position_world": [
+    -0.73,
+    0,
+    -0.15
+   ],
+   "screen_position": {
+    "x": 0.059,
+    "y": 0.778
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_gravel_03",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 23.56,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_0_0",
+   "position_world": [
+    -0.66,
+    0,
+    -0.15
+   ],
+   "screen_position": {
+    "x": 0.007,
+    "y": 0.792
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "tres_mil_toneladas",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 30,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "impact",
+   "material": "sheet_metal",
+   "role": "destaque",
+   "priority": "essential",
+   "intensity": 3,
+   "confidence": "high",
+   "object_id": "carimbo",
+   "position_world": [
+    0.55,
+    1.45,
+    1
+   ],
+   "screen_position": {
+    "x": 0.714,
+    "y": 0.295
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_gravel_04",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 35.34,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_0_0",
+   "position_world": [
+    -0.6,
+    0,
+    -0.15
+   ],
+   "screen_position": {
+    "x": 0.003,
+    "y": 0.794
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_gravel_05",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 47.12,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_0_0",
+   "position_world": [
+    -0.53,
+    0,
+    -0.15
+   ],
+   "screen_position": {
+    "x": 0.031,
+    "y": 0.8
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_gravel_06",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 58.9,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_0_0",
+   "position_world": [
+    -0.46,
+    0,
+    -0.15
+   ],
+   "screen_position": {
+    "x": 0.018,
+    "y": 0.809
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_gravel_07",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 70.69,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_0_0",
+   "position_world": [
+    -0.39,
+    0,
+    -0.15
+   ],
+   "screen_position": {
+    "x": 0.01,
+    "y": 0.817
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_gravel_08",
+   "scene_id": "H1",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 82.47,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_0_0",
+   "position_world": [
+    -0.33,
+    0,
+    -0.15
+   ],
+   "screen_position": {
+    "x": 0.027,
+    "y": 0.819
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_stone_01",
+   "scene_id": "G",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 161.57,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "passos_153_0",
+   "position_world": [
+    293.85,
+    0,
+    -3.6
+   ],
+   "screen_position": {
+    "x": 0,
+    "y": 0.849
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_stone_02",
+   "scene_id": "G",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 175.03,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "passos_153_0",
+   "position_world": [
+    294.33,
+    0,
+    -3.6
+   ],
+   "screen_position": {
+    "x": 0.006,
+    "y": 0.952
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_stone_03",
+   "scene_id": "G",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 188.5,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "passos_153_0",
+   "position_world": [
+    294.81,
+    0,
+    -3.6
+   ],
+   "screen_position": {
+    "x": 0.249,
+    "y": 1
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "sem_camera",
+   "scene_id": "G",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 193,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "click",
+   "material": "switch",
+   "role": "destaque",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "perspective": "mid",
+   "position_world": [
+    294,
+    4.4,
+    -17.2
+   ],
+   "screen_position": {
+    "x": 0.451,
+    "y": 0.46
+   }
+  },
+  {
+   "event_id": "footstep_stone_04",
+   "scene_id": "G",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 201.96,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "passos_153_0",
+   "position_world": [
+    295.29,
+    0,
+    -3.6
+   ],
+   "screen_position": {
+    "x": 0.445,
+    "y": 1
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_stone_05",
+   "scene_id": "G",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 215.42,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "passos_153_0",
+   "position_world": [
+    295.77,
+    0,
+    -3.6
+   ],
+   "screen_position": {
+    "x": 0.559,
+    "y": 1
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "sem_alarme",
+   "scene_id": "G",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 217,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "click",
+   "material": "switch",
+   "role": "destaque",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "perspective": "mid",
+   "position_world": [
+    297.4,
+    4.4,
+    -17.2
+   ],
+   "screen_position": {
+    "x": 0.65,
+    "y": 0.457
+   }
+  },
+  {
+   "event_id": "footstep_stone_06",
+   "scene_id": "G",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 228.89,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "passos_153_0",
+   "position_world": [
+    296.25,
+    0,
+    -3.6
+   ],
+   "screen_position": {
+    "x": 0.697,
+    "y": 1
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "barril_cheio",
+   "scene_id": "W",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 282,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_full",
+   "role": "foley",
+   "priority": "essential",
+   "intensity": 2,
+   "confidence": "medium",
+   "object_id": "barril",
+   "position_world": [
+    499.9,
+    0.8,
+    -0.3
+   ],
+   "screen_position": {
+    "x": 0.464,
+    "y": 0.574
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "xarope_sai",
+   "scene_id": "W",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 284,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "pour",
+   "material": "syrup",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 3,
+   "confidence": "high",
+   "duration_s": 1.2,
+   "gain_db": 5,
+   "object_id": "xarope",
+   "position_world": [
+    499.75,
+    0.75,
+    -0.15
+   ],
+   "screen_position": {
+    "x": 0.369,
+    "y": 0.599
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "agua_entra",
+   "scene_id": "W",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 320,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "pour",
+   "material": "water",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "duration_s": 1.2,
+   "gain_db": 3,
+   "object_id": "agua",
+   "position_world": [
+    500.35,
+    1.45,
+    -0.3
+   ],
+   "screen_position": {
+    "x": 0.789,
+    "y": 0.351
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "etiqueta_diet",
+   "scene_id": "D",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 380,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_full",
+   "role": "destaque",
+   "priority": "essential",
+   "intensity": 2,
+   "confidence": "high",
+   "object_id": "diet",
+   "position_world": [
+    500.35,
+    0.95,
+    -0.25
+   ],
+   "screen_position": {
+    "x": 0,
+    "y": 0.828
+   },
+   "perspective": "near"
+  },
+  {
+   "event_id": "barris_voltam",
+   "scene_id": "Bk",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 407,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "roll",
+   "material": "metal",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "duration_s": 2.4,
+   "gain_db": 2,
+   "position_world": [
+    294.2,
+    0.6,
+    -2.6
+   ],
+   "screen_position": {
+    "x": 0.523,
+    "y": 0.571
+   },
+   "perspective": "far"
+  },
+  {
+   "event_id": "footstep_stone_07",
+   "scene_id": "Bk",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 412.33,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_410_0",
+   "position_world": [
+    295,
+    0,
+    -2.6
+   ],
+   "screen_position": {
+    "x": 0.708,
+    "y": 0.648
+   },
+   "perspective": "far"
+  },
+  {
+   "event_id": "footstep_stone_08",
+   "scene_id": "Bk",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 424.12,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_410_0",
+   "position_world": [
+    295,
+    0,
+    -2.6
+   ],
+   "screen_position": {
+    "x": 0.692,
+    "y": 0.651
+   },
+   "perspective": "far"
+  },
+  {
+   "event_id": "footstep_stone_09",
+   "scene_id": "Bk",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 435.9,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_410_0",
+   "position_world": [
+    295,
+    0,
+    -2.6
+   ],
+   "screen_position": {
+    "x": 0.646,
+    "y": 0.657
+   },
+   "perspective": "far"
+  },
+  {
+   "event_id": "footstep_stone_10",
+   "scene_id": "Bk",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 447.68,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_410_0",
+   "position_world": [
+    295,
+    0,
+    -2.6
+   ],
+   "screen_position": {
+    "x": 0.561,
+    "y": 0.668
+   },
+   "perspective": "far"
+  },
+  {
+   "event_id": "footstep_stone_11",
+   "scene_id": "Bk",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 459.46,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_410_0",
+   "position_world": [
+    295,
+    0,
+    -2.6
+   ],
+   "screen_position": {
+    "x": 0.454,
+    "y": 0.682
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_stone_12",
+   "scene_id": "Bk",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 471.24,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "stone",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "passos_410_0",
+   "position_world": [
+    295,
+    0,
+    -2.6
+   ],
+   "screen_position": {
+    "x": 0.319,
+    "y": 0.699
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "calendario",
+   "scene_id": "Bk",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 494,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "handle",
+   "material": "paper",
+   "role": "destaque",
+   "priority": "support",
+   "intensity": 3,
+   "confidence": "high",
+   "position_world": [
+    296.4,
+    2.4,
+    -1
+   ],
+   "screen_position": {
+    "x": 0.644,
+    "y": 0.275
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "sobe_1",
+   "scene_id": "I",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 596.9,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_full",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "sobe",
+   "object_id": "degrau_1",
+   "position_world": [
+    300,
+    1.5,
+    -1.25
+   ],
+   "screen_position": {
+    "x": 0.495,
+    "y": 0.719
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "sobe_2",
+   "scene_id": "I",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 612.61,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_full",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "sobe",
+   "object_id": "degrau_2",
+   "position_world": [
+    300,
+    2,
+    -1.25
+   ],
+   "screen_position": {
+    "x": 0.494,
+    "y": 0.664
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "pilha_balanca",
+   "scene_id": "I",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 621,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "handle",
+   "material": "metal",
+   "role": "foley",
+   "priority": "essential",
+   "intensity": 2,
+   "confidence": "high",
+   "object_id": "pilha",
+   "position_world": [
+    300,
+    3.4,
+    -1.25
+   ],
+   "screen_position": {
+    "x": 0.497,
+    "y": 0.463
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "pilha_bate_1",
+   "scene_id": "I",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 624,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_full",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "pilha_bate",
+   "position_world": [
+    299.7,
+    3.2,
+    -1.25
+   ],
+   "screen_position": {
+    "x": 0.395,
+    "y": 0.517
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "pilha_bate_2",
+   "scene_id": "I",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 630,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_full",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "pilha_bate",
+   "position_world": [
+    300.3,
+    3.2,
+    -1.25
+   ],
+   "screen_position": {
+    "x": 0.599,
+    "y": 0.559
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "pilha_bate_3",
+   "scene_id": "I",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 636,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_full",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "pilha_bate",
+   "position_world": [
+    299.7,
+    3.2,
+    -1.25
+   ],
+   "screen_position": {
+    "x": 0.385,
+    "y": 0.591
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "pilha_bate_4",
+   "scene_id": "I",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 642,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_full",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "group": "pilha_bate",
+   "position_world": [
+    300.3,
+    3.2,
+    -1.25
+   ],
+   "screen_position": {
+    "x": 0.597,
+    "y": 0.614
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "toc_1",
+   "scene_id": "V",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 653,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "essential",
+   "intensity": 2,
+   "confidence": "high",
+   "object_id": "toc",
+   "position_world": [
+    300.1,
+    3.6,
+    -1.1
+   ],
+   "screen_position": {
+    "x": 0.544,
+    "y": 0.638
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "toc_2",
+   "scene_id": "V",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 661,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "essential",
+   "intensity": 3,
+   "confidence": "high",
+   "object_id": "toc",
+   "position_world": [
+    300.1,
+    3.6,
+    -1.1
+   ],
+   "screen_position": {
+    "x": 0.544,
+    "y": 0.656
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "vazio_ecoa",
+   "scene_id": "V",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 680,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "essential",
+   "intensity": 3,
+   "confidence": "high",
+   "gain_db": 2,
+   "object_id": "toc",
+   "position_world": [
+    300.1,
+    3.6,
+    -1.1
+   ],
+   "screen_position": {
+    "x": 0.537,
+    "y": 0.8
+   },
+   "perspective": "near"
+  },
+  {
+   "event_id": "fileira_1",
+   "scene_id": "N",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 696,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "perspective": "far",
+   "group": "fileiras",
+   "position_world": [
+    294,
+    0,
+    -11
+   ],
+   "screen_position": {
+    "x": 0.321,
+    "y": 0.487
+   }
+  },
+  {
+   "event_id": "fileira_2",
+   "scene_id": "N",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 713,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "perspective": "far",
+   "group": "fileiras",
+   "position_world": [
+    300,
+    0,
+    -11
+   ],
+   "screen_position": {
+    "x": 0.689,
+    "y": 0.515
+   }
+  },
+  {
+   "event_id": "fileira_3",
+   "scene_id": "N",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 721,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "perspective": "far",
+   "group": "fileiras",
+   "position_world": [
+    294,
+    0,
+    -11
+   ],
+   "screen_position": {
+    "x": 0.312,
+    "y": 0.483
+   }
+  },
+  {
+   "event_id": "fileira_4",
+   "scene_id": "N",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 742,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "perspective": "far",
+   "group": "fileiras",
+   "position_world": [
+    300,
+    0,
+    -11
+   ],
+   "screen_position": {
+    "x": 0.718,
+    "y": 0.523
+   }
+  },
+  {
+   "event_id": "nota_1",
+   "scene_id": "N",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 817,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "handle",
+   "material": "paper",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "notas",
+   "position_world": [
+    291,
+    6,
+    -11
+   ],
+   "screen_position": {
+    "x": 0,
+    "y": 0.194
+   },
+   "perspective": "far"
+  },
+  {
+   "event_id": "nota_2",
+   "scene_id": "N",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 825,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "handle",
+   "material": "paper",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "notas",
+   "position_world": [
+    294.6,
+    6,
+    -11
+   ],
+   "screen_position": {
+    "x": 0.248,
+    "y": 0.225
+   },
+   "perspective": "far"
+  },
+  {
+   "event_id": "nota_3",
+   "scene_id": "N",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 833,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "handle",
+   "material": "paper",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "notas",
+   "position_world": [
+    298.2,
+    6,
+    -11
+   ],
+   "screen_position": {
+    "x": 0.665,
+    "y": 0.271
+   },
+   "perspective": "far"
+  },
+  {
+   "event_id": "nota_4",
+   "scene_id": "N",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 841,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "handle",
+   "material": "paper",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "notas",
+   "position_world": [
+    301.8,
+    6,
+    -11
+   ],
+   "screen_position": {
+    "x": 1,
+    "y": 0.331
+   },
+   "perspective": "far"
+  },
+  {
+   "event_id": "viatura",
+   "scene_id": "Pc",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 856,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "siren",
+   "material": null,
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "high",
+   "duration_s": 2.2333,
+   "perspective": "far",
+   "gain_db": 2,
+   "position_world": [
+    3.4,
+    1.6,
+    -2.2
+   ],
+   "screen_position": {
+    "x": 0.976,
+    "y": 0.458
+   }
+  },
+  {
+   "event_id": "footstep_gravel_09",
+   "scene_id": "Pc",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 863.94,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "passos_858_0",
+   "position_world": [
+    -0.8,
+    0,
+    -0.4
+   ],
+   "screen_position": {
+    "x": 0.397,
+    "y": 0.699
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_gravel_10",
+   "scene_id": "Pc",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 879.65,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "passos_858_0",
+   "position_world": [
+    -0.8,
+    0,
+    -0.4
+   ],
+   "screen_position": {
+    "x": 0.325,
+    "y": 0.721
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_gravel_11",
+   "scene_id": "Pc",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 895.35,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "passos_858_0",
+   "position_world": [
+    -0.8,
+    0,
+    -0.4
+   ],
+   "screen_position": {
+    "x": 0.176,
+    "y": 0.763
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "footstep_gravel_12",
+   "scene_id": "Pc",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 911.06,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "footstep",
+   "material": "gravel",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "group": "passos_858_0",
+   "position_world": [
+    -0.8,
+    0,
+    -0.4
+   ],
+   "screen_position": {
+    "x": 0.028,
+    "y": 0.802
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "martelo_1",
+   "scene_id": "J",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 952,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "hammer",
+   "material": "wood",
+   "role": "foley",
+   "priority": "essential",
+   "intensity": 3,
+   "confidence": "high",
+   "object_id": "martelo",
+   "position_world": [
+    700.3,
+    1.5,
+    -2
+   ],
+   "screen_position": {
+    "x": 0.604,
+    "y": 0.584
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "martelo_2",
+   "scene_id": "J",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 959.3,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "hammer",
+   "material": "wood",
+   "role": "foley",
+   "priority": "essential",
+   "intensity": 2,
+   "confidence": "high",
+   "object_id": "martelo",
+   "position_world": [
+    700.3,
+    1.5,
+    -2
+   ],
+   "screen_position": {
+    "x": 0.602,
+    "y": 0.584
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "multa",
+   "scene_id": "J",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 997,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "handle",
+   "material": "paper",
+   "role": "destaque",
+   "priority": "support",
+   "intensity": 3,
+   "confidence": "high",
+   "position_world": [
+    702.6,
+    2.1,
+    0.4
+   ],
+   "screen_position": {
+    "x": 1,
+    "y": 0.349
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "xarope_no_crepe",
+   "scene_id": "Dv",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 1045,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "pour",
+   "material": "syrup",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "high",
+   "duration_s": 1.1667,
+   "gain_db": 4,
+   "position_world": [
+    900.08,
+    1.25,
+    -0.35
+   ],
+   "screen_position": {
+    "x": 0.548,
+    "y": 0.502
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "garfo_no_prato",
+   "scene_id": "Dv",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 1087,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "place",
+   "material": "ceramic",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 2,
+   "confidence": "medium",
+   "position_world": [
+    900,
+    0.9,
+    -0.3
+   ],
+   "screen_position": {
+    "x": 0.556,
+    "y": 0.723
+   },
+   "perspective": "near"
+  },
+  {
+   "event_id": "bate_1",
+   "scene_id": "Z",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 1114.86,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "essential",
+   "intensity": 2,
+   "confidence": "high",
+   "object_id": "barril_final",
+   "position_world": [
+    301.3,
+    0.9,
+    0.4
+   ],
+   "screen_position": {
+    "x": 0.452,
+    "y": 0.481
+   },
+   "perspective": "near"
+  },
+  {
+   "event_id": "bate_2",
+   "scene_id": "Z",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 1126.28,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "essential",
+   "intensity": 2,
+   "confidence": "high",
+   "object_id": "barril_final",
+   "position_world": [
+    301.3,
+    0.9,
+    0.4
+   ],
+   "screen_position": {
+    "x": 0.452,
+    "y": 0.483
+   },
+   "perspective": "near"
+  },
+  {
+   "event_id": "bate_3",
+   "scene_id": "Z",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 1137.7,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "essential",
+   "intensity": 2,
+   "confidence": "high",
+   "object_id": "barril_final",
+   "position_world": [
+    301.3,
+    0.9,
+    0.4
+   ],
+   "screen_position": {
+    "x": 0.453,
+    "y": 0.486
+   },
+   "perspective": "mid"
+  },
+  {
+   "event_id": "eco_final",
+   "scene_id": "Z",
+   "source": "animation_event",
+   "anchor": {
+    "type": "frame",
+    "value": 1156,
+    "fps_num": 30,
+    "fps_den": 1
+   },
+   "action": "knock",
+   "material": "barrel_empty",
+   "role": "foley",
+   "priority": "support",
+   "intensity": 1,
+   "confidence": "medium",
+   "object_id": "eco",
+   "position_world": [
+    301.3,
+    0.9,
+    0.4
+   ],
+   "screen_position": {
+    "x": 0.457,
+    "y": 0.494
+   },
+   "perspective": "mid"
+  }
+ ],
+ "duracao_s": 40.93333333333333
+}

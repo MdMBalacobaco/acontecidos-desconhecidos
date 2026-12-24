@@ -1,0 +1,73 @@
+{
+ "ideia": "onibus-da-chuva",
+ "formato": "conto_brasileiro",
+ "promessa": "Você vai saber por que só a Dalva estava seca.",
+ "premissa": "Numa noite de chuva forte, todos no último ônibus estão encharcados, menos a Dalva; e ninguém responde quando ela fala.",
+ "angulo": "A pessoa que observa é a estranha da história.",
+ "tom": "Fim de noite, carinho escondido.",
+ "atalhos_proibidos": [
+  "acidente",
+  "sangue",
+  "espelho vazio como susto"
+ ],
+ "sabe_antes": "Motorista mal-humorado.",
+ "sabe_depois": "Ele a leva para casa toda noite, sem vê-la.",
+ "aberturas": [
+  {
+   "tipo": "contraste",
+   "texto": "Chovia forte, e no último ônibus da noite só a Dalva estava seca.",
+   "imagem": "uma seca, todos molhados"
+  },
+  {
+   "tipo": "acao",
+   "texto": "Ninguém deu sinal, e o ônibus parou.",
+   "imagem": "porta aberta na chuva"
+  },
+  {
+   "tipo": "pergunta",
+   "texto": "Por que ninguém senta naquele banco?",
+   "imagem": "banco seco"
+  }
+ ],
+ "abertura_escolhida": 1,
+ "por_que_esta_abertura": "Estranheza visível no primeiro segundo.",
+ "estruturas": [
+  {
+   "id": "H",
+   "como": "Pistas com desculpa, até uma sem desculpa."
+  },
+  {
+   "id": "A",
+   "como": "Fato estranho contado pelo motorista."
+  }
+ ],
+ "estrutura_escolhida": "H",
+ "por_que_esta_estrutura": "Pelo motorista, a virada chegaria cedo.",
+ "cadeia": [
+  "Ela está seca",
+  "Ninguém responde",
+  "O rapaz se arrepia",
+  "O ônibus para sem sinal",
+  "O motorista fala com o banco",
+  "Onze anos"
+ ],
+ "revelacao": "O banco está vazio.",
+ "payoff": "O motorista para no ponto dela sem ninguém pedir e fala com o banco seco: faz isso há onze anos.",
+ "cta": "silencio",
+ "duracao_s": [
+  36,
+  47
+ ],
+ "evidencias": [],
+ "nao_inventar": [
+  "linha ou cidade real"
+ ],
+ "reuso": [
+  "senhora",
+  "operário",
+  "luz da noite"
+ ],
+ "limites_de_producao": [
+  "um interior de ônibus"
+ ]
+}

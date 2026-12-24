@@ -19,10 +19,11 @@ Cada canal mantém seu visual e sua persona; estas regras valem para roteiro, ri
 - Limites: sem palavrão, nada sexual, nada de piada sobre grupos de pessoas.
 
 ## 3. CTA (chamada para ação)
-- **Exatamente 1 CTA por vídeo**, logo após a virada: uma pergunta específica OU um pedido de compartilhar/comentar.
-  Nunca os dois no mesmo vídeo.
+- **CTA é escolha, não obrigação** (no máximo 1 por vídeo). Quatro formas: **explícita** (manda, marca, segue), **implícita** (uma frase que dá
+  vontade de mandar, sem pedir), **pergunta contextual** (só faz sentido depois deste vídeo) e **encerramento sem CTA** (termina no payoff).
+- Escolher pelo objetivo do vídeo e pela força do payoff. Payoff forte pode terminar sozinho. Registrar a forma e o motivo no roteiro.
 - **Variar o formato** entre vídeos seguidos; nunca repetir a mesma frase em dois vídeos seguidos.
-- Vídeo sem CTA não é aceito nos próximos episódios (os já publicados não são reeditados).
+- Nenhuma forma vira padrão: conferir as últimas com `python3 nucleo/tools/editorial.py diversidade`.
 
 ## 4. Fonte
 - **1 dado real com fonte por vídeo** quando o assunto for fato histórico, científico ou documentado. Cartões de dado:

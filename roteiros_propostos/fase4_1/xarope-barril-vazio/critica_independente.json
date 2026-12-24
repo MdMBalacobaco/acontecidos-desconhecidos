@@ -1,0 +1,138 @@
+{
+ "versao": "C",
+ "versoes": {
+  "A": "original publicado ou anterior",
+  "B": "Fase 4",
+  "C": "Fase 4.1"
+ },
+ "aviso": "Críticos são do mesmo modelo que o autor, sem acesso às justificativas nem à origem. As notas não foram alteradas. Depois da rodada 2 houve ajustes de clareza não reavaliados (ver \"critica\" no roteiro).",
+ "votos": [
+  {
+   "critico": "tres",
+   "versao": "B",
+   "motivo": "É a que deixa a descoberta acontecer: o barril balança, vazio, o do lado também. E planta a preguiça da água para colher em 'Faltou um balde de água'. A T7 tem o mesmo esqueleto e fecha melhor, mas espreme a cena do inspetor.",
+   "melhor_piada": "G5: O roubo era quase perfeito. Faltou um balde de água."
+  },
+  {
+   "critico": "quatro",
+   "versao": "C",
+   "motivo": "Conta o crime inteiro em nove falas, com uma piada boa no meio e a causa da queda no fim: o ladrão perdeu por preguiça.",
+   "melhor_piada": "H5: O roubo era quase perfeito. Faltou um balde de água."
+  }
+ ],
+ "medias": {
+  "A": 2.56,
+  "B": 4.11,
+  "C": 4.39
+ },
+ "notas": {
+  "A": {
+   "tres": {
+    "clareza": 3,
+    "densidade": 2,
+    "humor": 1,
+    "originalidade": 2,
+    "hook": 3,
+    "payoff": 1,
+    "identidade": 2,
+    "fundamentacao": 3,
+    "visual": 3
+   },
+   "quatro": {
+    "clareza": 4,
+    "densidade": 2,
+    "humor": 2,
+    "originalidade": 4,
+    "hook": 3,
+    "payoff": 2,
+    "identidade": 3,
+    "fundamentacao": 3,
+    "visual": 3
+   }
+  },
+  "B": {
+   "tres": {
+    "clareza": 5,
+    "densidade": 4,
+    "humor": 4,
+    "originalidade": 4,
+    "hook": 5,
+    "payoff": 5,
+    "identidade": 4,
+    "fundamentacao": 4,
+    "visual": 4
+   },
+   "quatro": {
+    "clareza": 5,
+    "densidade": 4,
+    "humor": 3,
+    "originalidade": 4,
+    "hook": 4,
+    "payoff": 4,
+    "identidade": 4,
+    "fundamentacao": 3,
+    "visual": 4
+   }
+  },
+  "C": {
+   "tres": {
+    "clareza": 4,
+    "densidade": 5,
+    "humor": 4,
+    "originalidade": 4,
+    "hook": 5,
+    "payoff": 5,
+    "identidade": 4,
+    "fundamentacao": 4,
+    "visual": 4
+   },
+   "quatro": {
+    "clareza": 4,
+    "densidade": 5,
+    "humor": 4,
+    "originalidade": 5,
+    "hook": 4,
+    "payoff": 5,
+    "identidade": 5,
+    "fundamentacao": 4,
+    "visual": 4
+   }
+  }
+ },
+ "problemas": {
+  "A": {
+   "tres": "Furo de lógica: diz que enchiam os barris de água (fala 4) e depois o inspetor acha um 'vazio' (fala 8), sem explicar. O espectador atento trava aí. 'Doce vitória pra polícia' é trocadilho de telejornal, sem graça, e ainda fica no lugar do desfecho. 'Era a reserva estratégica' também exagera: era parte dela.",
+   "quatro": "É uma ficha de ocorrência lida em pedacinhos: 'Estava vazio.' 'Faltavam quase dez mil barris.' 'Dezoito milhões de dólares canadenses.' Perde a ironia central, que é terem parado de pôr água. 'Doce vitória pra polícia' é trocadilho de rodapé de telejornal."
+  },
+  "B": {
+   "tres": "A fala 12 ('O que podia sumir da sua casa...') pisa no melhor fecho do lote. A fala 9 é ficha técnica entre a descoberta e a punição, e diz 'dólares' sem dizer que são canadenses. 'Funcionou tão bem que, talvez por preguiça' é suposição, mas está sinalizada.",
+   "quatro": "Explica tudo duas vezes: 'Funcionou por meses. Funcionou tão bem que, talvez por preguiça...'. A pergunta da 12 ('O que podia sumir da sua casa?') apaga o balde de água. 'Vendidos pra gente que não desconfiava' é suspeito: houve comprador condenado. E faltou dizer que o dólar é canadense."
+  },
+  "C": {
+   "tres": "Comprimida demais no clímax: na fala 6 a conferência chega, o inspetor sobe e o barril balança numa frase só, sem tempo para o susto. 'Essa ficava sem câmera' deixa o 'essa' solto, e dá a entender que era a reserva inteira. 'Xarope diet' é piadinha fácil enfiada no meio do plano.",
+   "quatro": "Não diz quando foi, e 'Essa ficava sem câmera' chega sem explicar que era um galpão alugado da reserva. Da 7 para a 8 pula de 'vazio' para a sentença: como acharam os ladrões some. Números conferem com o que conheço (cerca de 3 mil toneladas, C$ 18 milhões, oito anos, multa na casa de nove)."
+  }
+ },
+ "rodada_1": {
+  "nota": "Leitura da primeira tentativa da versão C, reescrita depois disso.",
+  "votos": [
+   {
+    "critico": "um",
+    "versao": "B",
+    "motivo": "Planta a preguiça da água no meio e cobra no fim: \"Faltou um balde de água\" explica como o golpe foi possível e como caiu, que é a promessa do canal.",
+    "melhor_piada": "D3: O roubo era quase perfeito. Faltou um balde de água."
+   },
+   {
+    "critico": "dois",
+    "versao": "B",
+    "motivo": "O fim nasce do meio: a preguiça de encher de água derruba o golpe, e o texto marca como 'talvez' o que ninguém sabe.",
+    "melhor_piada": "H9: O roubo era quase perfeito. Faltou um balde de água."
+   }
+  ],
+  "medias": {
+   "A": 2.72,
+   "B": 4.11,
+   "C": 3.44
+  }
+ }
+}

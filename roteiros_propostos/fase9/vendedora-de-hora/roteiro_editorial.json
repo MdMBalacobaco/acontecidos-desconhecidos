@@ -1,0 +1,764 @@
+{
+ "canal": "acontecidos",
+ "id": "vendedora-de-hora",
+ "biblia": "17ffee5301",
+ "ideia": "vendedora-de-hora",
+ "titulo": "A mulher que vendia a hora certa",
+ "formato": "caso_real",
+ "tema": "Ruth Belville e o serviço da hora de Greenwich",
+ "promessa": "Você vai entender como alguém vendia uma coisa que todo mundo tem.",
+ "objetivo": "retencao",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "cidade dos relogios",
+  "elemento": "hora certa num relogio de bolsa",
+  "mecanismo": "servico-invisivel-que-todos-precisam",
+  "consequencia": "concorrente ataca",
+  "payoff": "ataque vira propaganda",
+  "estrutura": "rotina-ameacada"
+ },
+ "content_type": "factual_documentary",
+ "gancho": {
+  "mecanismo": "afirmacao_surpreendente",
+  "imagem": "Senhora de chapéu abre a bolsa, mostra um relógio de bolso, e um relojoeiro acerta o dele e entrega uma moeda.",
+  "pergunta": "Quem comprava a hora, e até quando?",
+  "respondida_em": 10,
+  "entrega": "Ruth só parou na Segunda Guerra",
+  "alternativas": [
+   {
+    "texto": "Quanto você pagaria pra saber que horas são?",
+    "mecanismo": "pergunta_impossivel",
+    "por_que_nao": "Tira do caso e joga para o espectador antes de ter motivo."
+   },
+   {
+    "texto": "O homem que tentou acabar com a mulher do relógio.",
+    "mecanismo": "acao_em_andamento",
+    "por_que_nao": "Exagera a disputa: houve um discurso, não uma perseguição."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Essa mulher passou quase cinquenta anos vendendo a hora certa, de porta em porta.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "intrigado",
+   "visual": "Senhora de chapéu abre a bolsa e mostra um relógio de bolso; um relojoeiro acerta o dele e paga",
+   "producao": {
+    "assets": [
+     "senhora",
+     "vendedor",
+     "ambiente cidade",
+     "relógio Arnold"
+    ],
+    "complexidade": "baixa",
+    "essencial": "relógio mostrado e moeda na mão"
+   }
+  },
+  {
+   "fala": "Londres, começo do século vinte. Relógio não faltava. Faltava saber qual estava certo.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "contexto",
+    "expectativa"
+   ],
+   "emocao": "explicando baixo",
+   "visual": "Parede de relojoaria: cada relógio marca uma hora",
+   "rehook": true,
+   "producao": {
+    "assets": [
+     "ambiente cidade",
+     "relógio Arnold"
+    ],
+    "complexidade": "media",
+    "essencial": "relógios discordando",
+    "plano_b": "três relógios em uma mesa"
+   }
+  },
+  {
+   "fala": "Toda semana, Ruth Belville ia ao observatório de Greenwich, tomava um chá com o porteiro e acertava o dela.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "dado",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "rotina",
+   "visual": "Colina do observatório; xícara de um lado, relógio do outro",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pessoa",
+     "ambiente campo",
+     "relógio Arnold"
+    ],
+    "complexidade": "baixa",
+    "essencial": "chá e relógio na portaria",
+    "som": "colher na xícara"
+   }
+  },
+  {
+   "fala": "Era um relógio de bolso com nome de gente: Arnold.",
+   "funcao": "dado",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "informacao",
+    "personagem"
+   ],
+   "emocao": "apresentando",
+   "visual": "Close no Arnold, com um certificado dobrado",
+   "producao": {
+    "assets": [
+     "relógio Arnold",
+     "carta"
+    ],
+    "complexidade": "baixa",
+    "essencial": "Arnold em destaque"
+   }
+  },
+  {
+   "fala": "Depois visitava até quarenta clientes. Eles acertavam os relógios pelo Arnold e pagavam.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    3,
+    4
+   ],
+   "recompensa": "dado",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "passo firme",
+   "visual": "Porta, relógio, moeda; porta, relógio, moeda",
+   "producao": {
+    "assets": [
+     "senhora",
+     "vendedor",
+     "ambiente cidade",
+     "relógio Arnold"
+    ],
+    "complexidade": "baixa",
+    "essencial": "três portas em ritmo"
+   }
+  },
+  {
+   "fala": "Em mil novecentos e oito, o diretor de uma empresa de hora por telégrafo zombou dela num discurso.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    5
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "seco",
+   "visual": "Homem discursa; atrás dele, fios de telégrafo",
+   "producao": {
+    "assets": [
+     "chefe",
+     "ambiente cidade"
+    ],
+    "complexidade": "media",
+    "essencial": "discurso contra a Ruth",
+    "plano_b": "só o orador e o cartaz de um relógio de bolso"
+   }
+  },
+  {
+   "fala": "O jornal publicou. Só não contou que ele era o concorrente.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "piada",
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "irônico, contido",
+   "visual": "Jornal dobrado; o leitor não vê o nome da empresa, coberto pelo polegar",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "carta"
+    ],
+    "complexidade": "baixa",
+    "essencial": "polegar cobrindo o nome"
+   }
+  },
+  {
+   "fala": "Foi propaganda de graça. A clientela dela cresceu.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    7
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "humor"
+   ],
+   "emocao": "satisfeito",
+   "visual": "Fila na porta seguinte; o Arnold passa de mão em mão",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pessoa",
+     "relógio Arnold"
+    ],
+    "complexidade": "baixa",
+    "essencial": "fila de clientes novos"
+   }
+  },
+  {
+   "fala": "Veio o rádio, dando a hora com apitos. Veio a hora por telefone. E ela lá, batendo na porta.",
+   "funcao": "escalada",
+   "liga": "mas",
+   "depende_de": [
+    8
+   ],
+   "recompensa": "escalada",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "crescendo",
+   "visual": "Um rádio, um telefone, e a mesma bolsa no mesmo braço",
+   "producao": {
+    "assets": [
+     "senhora",
+     "ambiente cidade"
+    ],
+    "complexidade": "baixa",
+    "essencial": "rádio, telefone e a bolsa"
+   }
+  },
+  {
+   "fala": "Ruth só parou na Segunda Guerra, com mais de oitenta anos. Contam que o Arnold ficou na cabeceira dela.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    4,
+    9
+   ],
+   "recompensa": "callback",
+   "contribui": [
+    "payoff",
+    "informacao"
+   ],
+   "emocao": "sereno",
+   "visual": "Quarto simples; o Arnold aceso pela luz da janela, funcionando",
+   "producao": {
+    "assets": [
+     "relógio Arnold"
+    ],
+    "complexidade": "baixa",
+    "essencial": "Arnold na cabeceira",
+    "som": "tique-taque sozinho"
+   }
+  }
+ ],
+ "payoff": "Nem telégrafo, nem rádio, nem telefone: só a guerra a fez parar.",
+ "payoff_tipo": "permanencia",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "O tique-taque na cabeceira é o fecho; todos os dez últimos vídeos terminaram pedindo comentário."
+ },
+ "humor": [
+  {
+   "linha": 4,
+   "mecanismo": "subestimacao",
+   "esperava": "equipamento de precisão",
+   "recebeu": "um relógio chamado Arnold"
+  },
+  {
+   "linha": 7,
+   "mecanismo": "ironia",
+   "esperava": "uma crítica técnica",
+   "recebeu": "era o concorrente"
+  },
+  {
+   "linha": 8,
+   "mecanismo": "reversao",
+   "esperava": "o ataque acabaria com ela",
+   "recebeu": "trouxe clientes"
+  }
+ ],
+ "visual_novo": [
+  "relógio Arnold"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Tudo começou em mil oitocentos e trinta e seis, com o pai dela.",
+   "problema": "Dois antepassados antes da ação.",
+   "mudou": "Cortados; a história é da Ruth."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "Cronômetro certificado a um décimo de segundo.",
+   "problema": "Dado técnico sem uso.",
+   "mudou": "Virou \"um relógio com nome de gente\"."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "O rádio chegava sem ligação.",
+   "mudou": "L9 responde a L8: cada máquina nova devia acabar com ela."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "O orador era vilão de desenho.",
+   "mudou": "Só o fato: o jornal não contou."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "",
+   "problema": "Datas de mais.",
+   "mudou": "Ficou 1908; as outras viraram ordem dos acontecimentos."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "Conta nos comentários se você pagaria.",
+   "problema": "Igual a dez vídeos seguidos.",
+   "mudou": "Termina no relógio."
+  }
+ ],
+ "ponto_mais_fraco": "L6 tem dezoito palavras e precisa ser dita sem correr.",
+ "ciclos": 2,
+ "rubrica": {
+  "premissa": {
+   "nota": 5,
+   "por_que": "L1 é verdade ao pé da letra e parece impossível: vender a hora."
+  },
+  "gancho": {
+   "nota": 4,
+   "por_que": "L1 mostra o produto na mão e a moeda."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L6 nasce do sucesso de L5; L8 inverte L6; L9 testa L8."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L10 responde até quando e devolve o Arnold."
+  },
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L1: nenhum vídeo do canal acompanhou um trabalho comum."
+  },
+  "falavel": {
+   "nota": 3,
+   "por_que": "L3 e L6 são longas para uma respiração."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L7 tem a ironia documental do canal."
+  },
+  "integracao": {
+   "nota": 4,
+   "por_que": "L7 esconde o nome da empresa na imagem."
+  },
+  "viabilidade": {
+   "nota": 4,
+   "por_que": "L1 a L10 usam vila, senhora e um relógio."
+  },
+  "valor_canal": {
+   "nota": 4,
+   "por_que": "L2 ensina que hora certa já foi mercadoria."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L1 a L5, L9 e L10 vêm do museu de Greenwich; L6 a L8 de duas fontes secundárias."
+  },
+  "veracidade_da_promessa": {
+   "nota": 5,
+   "por_que": "L1 descreve literalmente o serviço pago que o museu de Greenwich documenta, sem aumentar nada."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L7 explica L8."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 diz por que alguém pagava."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L10 mostra o que a fez parar."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L4 e L8 são os respiros."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L7 e L10."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Quem comprava a hora certa?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "Riram dela no discurso. A clientela dobrou a esquina.",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "A mulher que vendia a hora certa",
+    "enfoque": "situacao"
+   }
+  ],
+  "escolhido": "A mulher que vendia a hora certa",
+  "por_que": "Fato verdadeiro e estranho em sete palavras.",
+  "primeiro_quadro": {
+   "quem": "Ruth Belville",
+   "acao": "mostra o relógio e recebe uma moeda",
+   "foco": "relógio de bolso no centro"
+  },
+  "legenda": "Ruth Belville, Londres. Fonte principal: Royal Museums Greenwich. O episódio de 1908 vem de fontes secundárias.",
+  "tags": [
+   "historia",
+   "londres",
+   "relogio",
+   "acontecidos"
+  ]
+ },
+ "revisao_humana": "pendente",
+ "versao": "9",
+ "tem_vitima": false,
+ "fatos": [
+  {
+   "afirmacao": "Por 48 anos, Ruth levou a hora do observatório a clientes de Londres e cobrou pela visita",
+   "linhas": [
+    1,
+    5
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+     "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "making her way to the 30-40 customers who paid for a weekly visit"
+     }
+    }
+   ],
+   "incerteza": "A fonte fala em 30 a 40 clientes; outra, em 50 no fim da vida.",
+   "uso": "centro do vídeo",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala; as fontes derivam quase todas do mesmo livro, não são confirmações independentes"
+   }
+  },
+  {
+   "afirmacao": "Conseguir a hora certa exigia ir ao observatório ou receber um sinal",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+     "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "one of the ways for clockmakers to obtain the correct time involved having to physically go to the Observatory"
+     }
+    }
+   ],
+   "incerteza": "A frase da fonte trata do começo do século 19; no 20 já havia sinal por telégrafo, que aparece em L6.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "a frase do museu trata do começo do século 19; a fala diz só que faltava saber qual relógio estava certo, o que segue valendo"
+   }
+  },
+  {
+   "afirmacao": "Ia toda semana, tomava chá com o porteiro e recebia um certificado",
+   "linhas": [
+    3
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+     "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "have a cup of tea with the porter and receive a certificate of accuracy"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala; as fontes derivam quase todas do mesmo livro, não são confirmações independentes"
+   }
+  },
+  {
+   "afirmacao": "O relógio era chamado de Arnold",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+     "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "which he nicknamed 'Arnold'"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala; as fontes derivam quase todas do mesmo livro, não são confirmações independentes"
+   }
+  },
+  {
+   "afirmacao": "Em 1908, St John Wynne, diretor da Standard Time Company, atacou o método em discurso",
+   "linhas": [
+    6
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Ruth Belville",
+     "url": "https://en.wikipedia.org/wiki/Ruth_Belville",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "that her [Belville's] methods were amusingly out of da"
+     }
+    },
+    {
+     "tipo": "academica",
+     "ref": "University of Houston, Engines of Our Ingenuity 2070",
+     "url": "https://engines.egr.uh.edu/episode/2070",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "His talk included a full-scale assault on Ruth Bellville"
+     }
+    }
+   ],
+   "incerteza": "\"Zombou\" resume \"amusingly out of date\".",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala; as fontes derivam quase todas do mesmo livro, não são confirmações independentes"
+   }
+  },
+  {
+   "afirmacao": "A publicação não disse que ele era concorrente",
+   "linhas": [
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Ruth Belville",
+     "url": "https://en.wikipedia.org/wiki/Ruth_Belville",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "the article did not mention the Standard Time Company or that Wynne was Belville's competitor"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala; as fontes derivam quase todas do mesmo livro, não são confirmações independentes"
+   }
+  },
+  {
+   "afirmacao": "A clientela cresceu com a publicidade; ela mesma chamou de propaganda grátis",
+   "linhas": [
+    8
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "University of Houston, Engines of Our Ingenuity 2070",
+     "url": "https://engines.egr.uh.edu/episode/2070",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Ruth Belville's subscriber list actually grew as a result of the publicity he'd given her"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Ruth Belville",
+     "url": "https://en.wikipedia.org/wiki/Ruth_Belville",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "all Wynne had managed to do was to give her free advertising"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "causa": "fonte",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala; as fontes derivam quase todas do mesmo livro, não são confirmações independentes"
+   }
+  },
+  {
+   "afirmacao": "BBC com os apitos em 1924 e hora falada por telefone em 1936",
+   "linhas": [
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+     "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "In 1924 the BBC began broadcasting the pips"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "relido em 24/12: a página do museu traz os apitos de 1924 e a hora por telefone de 1936"
+   }
+  },
+  {
+   "afirmacao": "Parou em 1940, com cerca de 85 anos, em parte pelo perigo da guerra",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+     "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Ruth chose to retire in 1940 at the age of 85, in part due to the danger of walking through London during the Second World War"
+     }
+    }
+   ],
+   "incerteza": "85 ou 86, conforme a fonte; a fala diz \"mais de oitenta\".",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala; as fontes derivam quase todas do mesmo livro, não são confirmações independentes"
+   }
+  },
+  {
+   "afirmacao": "O relógio estaria na cabeceira quando ela morreu",
+   "linhas": [
+    10
+   ],
+   "classe": "testemunho",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+     "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "with 'Arnold' the chronometer reportedly by her bedside"
+     }
+    }
+   ],
+   "incerteza": "A própria fonte diz \"reportedly\"; a fala usa \"contam\".",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala; as fontes derivam quase todas do mesmo livro, não são confirmações independentes"
+   }
+  }
+ ],
+ "limites": [
+  "As fontes não são independentes entre si: quase todas partem do mesmo livro sobre a família."
+ ]
+}

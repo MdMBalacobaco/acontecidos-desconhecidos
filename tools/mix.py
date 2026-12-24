@@ -43,6 +43,8 @@ for i in range(len(g)):
 s2 = s2 * gg[:, None]
 mix = v + m2 + s2
 sf.write(out, mix.astype(np.float32), SR)
+if '--pistas' in sys.argv:  # opcional: voz, música e efeitos no nível exato da mix (a mix não muda)
+    for n_, x_ in (('voz', v), ('trilha', m2), ('efeitos', s2)): sf.write(os.path.join(os.path.dirname(out), f'legado_{n_}.wav'), x_.astype(np.float32), SR, subtype='FLOAT')
 print(f'voz      : RMS com porta {db(Rv):6.1f} dBFS · pico {db(Pv):6.1f} dBFS')
 print(f'música   : {db(gated_rms(m2)) - db(Rv):+5.1f} dB vs voz (alvo {MUS_DB:+.1f})  · ganho {gm:.3f}')
 print(f'efeitos  : {db(gated_rms(s2)) - db(Rv):+5.1f} dB vs voz (alvo ≤ {SFX_DB:+.1f}) · pico {db(np.abs(s2).max()) - db(Pv):+5.1f} dB vs pico da voz (teto {20*np.log10(SFX_PK):+.1f})')

@@ -1,0 +1,436 @@
+{
+ "canal": "acontecidos",
+ "id": "onibus-da-chuva",
+ "biblia": "17ffee5301",
+ "ideia": "onibus-da-chuva",
+ "titulo": "O banco seco",
+ "formato": "conto_brasileiro",
+ "tema": "passageira que não percebe por que ninguém responde",
+ "promessa": "Você vai saber por que só a Dalva estava seca.",
+ "objetivo": "compartilhamento",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "onibus de madrugada",
+  "elemento": "vestido seco na chuva",
+  "mecanismo": "quem-observa-e-o-estranho",
+  "consequencia": "ninguem responde",
+  "payoff": "o motorista nunca esqueceu o ponto dela",
+  "estrutura": "pista-e-releitura"
+ },
+ "content_type": "original_horror_fiction",
+ "editorial_series": "historias_dos_antigos",
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Ônibus à noite, todo mundo encharcado, e uma única mulher de vestido seco no meio.",
+  "pergunta": "Por que só ela está seca?",
+  "respondida_em": 8,
+  "entrega": "olhou pro banco seco",
+  "alternativas": [
+   {
+    "texto": "Todos os bancos do ônibus estavam molhados, menos um.",
+    "mecanismo": "curiosidade",
+    "por_que_nao": "Bonita, mas a pessoa da história demora a aparecer."
+   },
+   {
+    "texto": "Ninguém deu sinal, e o ônibus parou.",
+    "mecanismo": "acao_em_andamento",
+    "por_que_nao": "É a melhor virada do meio; no começo perde o peso."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Chovia forte, e no último ônibus da noite só a Dalva estava seca.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "baixo, de quem viu",
+   "visual": "Passageiros pingando, guarda-chuvas abertos no chão; no meio, uma mulher de vestido seco",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pessoa",
+     "interior de ônibus"
+    ],
+    "complexidade": "media",
+    "essencial": "uma pessoa seca entre molhadas",
+    "som": "chuva no teto"
+   }
+  },
+  {
+   "fala": "Ela achou que era sorte. Deu boa-noite pro motorista, e ele não respondeu.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "natural",
+   "visual": "Motorista de olho na rua; ela passa sorrindo",
+   "rehook": true,
+   "producao": {
+    "assets": [
+     "senhora",
+     "operário",
+     "interior de ônibus"
+    ],
+    "complexidade": "baixa",
+    "essencial": "motorista sem reagir"
+   }
+  },
+  {
+   "fala": "Cansaço, ela pensou. A catraca também não girou. Defeito, ela pensou.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "piada",
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "explicando para si",
+   "visual": "Ela passa; os braços da catraca ficam parados",
+   "producao": {
+    "assets": [
+     "senhora",
+     "interior de ônibus"
+    ],
+    "complexidade": "baixa",
+    "essencial": "catraca parada"
+   }
+  },
+  {
+   "fala": "Aí um rapaz ensopado foi sentar bem no lugar dela. Parou no meio do caminho, arrepiou e foi lá pro fundo.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "devagar",
+   "visual": "O rapaz quase senta, olha o braço e se afasta",
+   "depois_em_silencio": {
+    "segundos": 0.8,
+    "ve": "uma gota para no ar e escorre por fora do ombro dela"
+   },
+   "producao": {
+    "assets": [
+     "senhora",
+     "menino",
+     "interior de ônibus"
+    ],
+    "complexidade": "baixa",
+    "essencial": "rapaz arrepiado diante do banco"
+   }
+  },
+  {
+   "fala": "Ela ia reclamar. Mas o ônibus começou a frear no ponto dela.",
+   "funcao": "escalada",
+   "liga": "mas",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "progressao"
+   ],
+   "emocao": "suspenso",
+   "visual": "Rua vazia, poste aceso, poças",
+   "producao": {
+    "assets": [
+     "interior de ônibus",
+     "luz da noite"
+    ],
+    "complexidade": "baixa",
+    "essencial": "ponto vazio se aproximando"
+   }
+  },
+  {
+   "fala": "Ninguém tinha dado sinal.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    5
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "seco",
+   "visual": "A luz de parada apagada em cima da porta",
+   "producao": {
+    "assets": [
+     "interior de ônibus"
+    ],
+    "complexidade": "baixa",
+    "essencial": "luz de parada apagada"
+   }
+  },
+  {
+   "fala": "A porta abriu. Ninguém desceu, ninguém subiu. E o motorista esperou.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "paciente",
+   "visual": "Chuva entra pela porta; os passageiros abaixam os olhos, com respeito",
+   "depois_em_silencio": {
+    "segundos": 1.0,
+    "ve": "só a chuva"
+   },
+   "producao": {
+    "assets": [
+     "operário",
+     "pessoa",
+     "interior de ônibus"
+    ],
+    "complexidade": "baixa",
+    "essencial": "motorista esperando"
+   }
+  },
+  {
+   "fala": "Então ele olhou pro banco seco e falou baixinho: chegou, dona Dalva.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    7
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "payoff",
+    "progressao"
+   ],
+   "emocao": "carinho contido",
+   "visual": "No retrovisor, o banco está vazio e seco",
+   "producao": {
+    "assets": [
+     "operário",
+     "interior de ônibus"
+    ],
+    "complexidade": "baixa",
+    "essencial": "banco vazio e seco no espelho"
+   }
+  },
+  {
+   "fala": "Fazia onze anos que ele não esquecia o ponto dela.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    6,
+    8
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "payoff",
+    "personagem"
+   ],
+   "emocao": "sereno",
+   "visual": "Na calçada, a chuva desenha a volta de uma pessoa que se afasta",
+   "producao": {
+    "assets": [
+     "interior de ônibus",
+     "luz da noite"
+    ],
+    "complexidade": "baixa",
+    "essencial": "contorno na chuva"
+   }
+  }
+ ],
+ "payoff": "O silêncio do motorista não era descaso: ele a leva para casa toda noite.",
+ "payoff_tipo": "identidade_revelada",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "A última frase muda o sentido de L2 e pede silêncio depois; o envio vem da emoção, não do pedido."
+ },
+ "humor": [
+  {
+   "linha": 3,
+   "mecanismo": "subestimacao",
+   "esperava": "ela percebe o problema",
+   "recebeu": "defeito, ela pensou"
+  }
+ ],
+ "visual_novo": [
+  "interior de ônibus"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Os bancos estavam molhados porque os outros é que eram os mortos.",
+   "problema": "Criava uma regra a mais e um susto mais comum.",
+   "mudou": "Todos estão vivos e molhados; só ela não."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "O reflexo dela não estava no vidro.",
+   "problema": "Recurso muito usado.",
+   "mudou": "Trocado pela parada sem sinal."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "Ela descobria sozinha.",
+   "mudou": "O gesto do motorista revela."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "As explicações dela eram longas.",
+   "mudou": "\"Cansaço, ela pensou. Defeito, ela pensou.\""
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "",
+   "problema": "\"Coletivo noturno\".",
+   "mudou": "\"Último ônibus\"."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "Ela nunca mais foi vista.",
+   "problema": "Muleta do gênero.",
+   "mudou": "Onze anos de cuidado."
+  }
+ ],
+ "ponto_mais_fraco": "A virada \"ela era quem ninguém via\" é conhecida; o que é nosso é o motorista.",
+ "ciclos": 2,
+ "rubrica": {
+  "premissa": {
+   "nota": 4,
+   "por_que": "L1 dá a estranheza numa imagem do dia a dia."
+  },
+  "gancho": {
+   "nota": 4,
+   "por_que": "L1 contrapõe chuva e vestido seco."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L2 a L4 são pistas com desculpa; L6 não tem desculpa."
+  },
+  "payoff": {
+   "nota": 5,
+   "por_que": "L9 transforma o descaso de L2 em cuidado e muda o gênero da história de medo para carinho."
+  },
+  "originalidade": {
+   "nota": 3,
+   "por_que": "L8 usa um tipo de revelação conhecido."
+  },
+  "falavel": {
+   "nota": 5,
+   "por_que": "L6 a L9 são frases curtas, com pausas naturais; nenhuma passa de quinze palavras."
+  },
+  "identidade": {
+   "nota": 3,
+   "por_que": "L1 é ficção urbana, terreno novo para o canal."
+  },
+  "integracao": {
+   "nota": 4,
+   "por_que": "L8 confirma pelo retrovisor sem a voz dizer."
+  },
+  "viabilidade": {
+   "nota": 4,
+   "por_que": "L1 a L9 usam um interior de ônibus só."
+  },
+  "valor_canal": {
+   "nota": 4,
+   "por_que": "L9 é o que faz mandar para alguém que pega o último ônibus."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 3,
+   "por_que": "L1: não se aplica, é ficção rotulada."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L8 responde L1."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L6 prepara L8."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L1."
+  },
+  "desfecho": {
+   "nota": 5,
+   "por_que": "L9 responde a pergunta e acrescenta uma emoção que ninguém esperava desse começo."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L4 e L7 têm silêncio."
+  },
+  "identidade": {
+   "nota": 3,
+   "por_que": "L1."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Por que só ela estava seca?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "Ninguém deu sinal. O ônibus parou.",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "O último ônibus da dona Dalva",
+    "enfoque": "situacao"
+   }
+  ],
+  "escolhido": "Ninguém deu sinal. O ônibus parou.",
+  "por_que": "Mistério verdadeiro do vídeo, sem entregar quem é a Dalva.",
+  "primeiro_quadro": {
+   "quem": "Dalva",
+   "acao": "sentada, seca, no meio de gente encharcada",
+   "foco": "o vestido seco",
+   "texto": "conto fictício"
+  },
+  "legenda": "Conto fictício. Para quem volta tarde, e para quem dirige.",
+  "tags": [
+   "conto",
+   "onibus",
+   "misterio",
+   "ficcao"
+  ]
+ },
+ "revisao_humana": "pendente",
+ "versao": "9",
+ "rotulo": {
+  "no_video": "Conto fictício",
+  "na_descricao": "Conto fictício da série Histórias que os antigos contam. Nenhum fato ou pessoa real."
+ },
+ "mecanica": {
+  "cenario_e_rotina": "Último ônibus da noite, passageira de sempre",
+  "regra": "Só ela está seca na chuva",
+  "primeira_pista": "O motorista não responde: deve estar cansado",
+  "contradicao": "O rapaz sente alguma coisa e desiste do lugar",
+  "decisao": "Ela ia reclamar e deixa para lá",
+  "revelacao": "O motorista fala com o banco seco",
+  "desfecho": "Ela desce no ponto que ele nunca esqueceu"
+ }
+}

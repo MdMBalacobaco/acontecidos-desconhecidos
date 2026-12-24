@@ -77,6 +77,18 @@
     "Pergunta ligada ao conteúdo."
    ]
   },
+  "conto_brasileiro": {
+   "papel": "experimental",
+   "proporcao_inicial": 0,
+   "descricao": "Lenda popular ou conto de ficção da série \"Histórias que os antigos contam\". Desligado: só entra na fila com o voto do dono (editorial/perfil.json, series.historias_dos_antigos.ativa).",
+   "estrutura": [
+    "Rótulo discreto no vídeo e na descrição (lenda popular, conto fictício ou inspirado no folclore).",
+    "Rotina e detalhe estranho.",
+    "Pista que ainda tem explicação simples.",
+    "Contradição e decisão.",
+    "Revelação que relê o começo e desfecho."
+   ]
+  },
   "legado": {
    "papel": "legado",
    "descricao": "Vídeos anteriores ao núcleo (até dez/2026). Linha de base do canal; fora da comparação entre formatos."

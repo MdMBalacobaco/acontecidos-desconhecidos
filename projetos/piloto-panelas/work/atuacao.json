@@ -1,0 +1,35 @@
+{
+ "_LEIA": "Bíblia de atuação do Acontecidos Desconhecidos, em formato que a ferramenta lê. Texto para gente: docs/BIBLIA_ATUACAO.md. Conferir um plano: node nucleo/tools/direcao.cjs conferir <direcao.json>",
+ "mode": "experimental",
+ "rollback": "anterior",
+ "note": "cena nova pode usar plano de direção (kit/web/direcao.js); voltar: mode = anterior e escrever a cena direto com corpo/rosto/enq, que continuam iguais",
+ "lead": "protagonista",
+ "pace": 3.4,
+ "shot_max": 4.2,
+ "evidence": true,
+ "_evidence": "todo beat diz se a encenação mostra algo documentado (com source) ou se é ilustração. Gesto de pessoa anônima é sempre ilustração",
+ "characters": {
+  "protagonista": { "names": ["homem", "general", "capitao", "inventor", "prefeito", "imperador"], "wants": "manter a pose diante do absurdo", "timing": { "olho": [0.05, 0.1], "cabeca": [0.18, 0.3], "pisca": [2, 4.6], "animo": 0.3 } },
+  "autoridade": { "names": ["chefe", "chefes", "rei", "autoridade"], "wants": "parecer no comando", "timing": { "olho": [0.07, 0.12], "cabeca": [0.24, 0.38], "pisca": [2.6, 5.4], "animo": 0.15 } },
+  "tropa": { "names": ["soldados", "tropa", "exercito"], "timing": { "pisca": [2, 5], "animo": 0.35 } },
+  "povo": { "names": ["trabalhadores", "multidao", "povo", "moradores", "fila"], "timing": { "pisca": [2, 5], "animo": 0.4 } },
+  "testemunha": { "names": ["testemunha", "vizinho", "guarda"], "timing": { "olho": [0.05, 0.09], "cabeca": [0.14, 0.24], "pisca": [1.8, 4], "animo": 0.45 } }
+ },
+ "emotions": { "alegria": "felicidade", "calma": "neutro", "constrangimento": "frustracao", "medo": "medo", "raiva": "raiva", "tristeza": "tristeza", "surpresa": "surpresa", "desconfianca": "desconfianca", "curiosidade": "curiosidade", "culpa": "derrota" },
+ "expressions": { "neutro": "presente, sem opinião", "felicidade": "sorriso aberto", "tristeza": "perda", "medo": "suor e sobrancelha alta", "panico": "boca aberta", "surpresa": "notou", "confusao": "um olho menor", "desconfianca": "meio olho fechado", "raiva": "sobrancelha baixa", "frustracao": "aperta os olhos", "deboche": "meio sorriso", "empolgacao": "ideia", "desespero": "dentes e suor", "curiosidade": "pensando", "alivio": "passou", "espanto": "boca pequena, olho grande", "riso": "gargalhada", "tonto": "espiral no olho", "orgulho": "confiante", "cansaco": "olho pesado" },
+ "actions": {
+  "apontar": { "channel": "mao", "object": true }, "alcancar": { "channel": "mao", "object": true }, "segurar": { "channel": "mao", "object": true, "hand": "pega" }, "largar": { "channel": "mao", "object": true, "hand": "solta" }, "bater": { "channel": "mao", "object": true }, "empurrar": { "channel": "mao", "object": true }, "arremessar": { "channel": "mao", "object": true, "hand": "solta" }, "proteger_os_olhos": { "channel": "mao" },
+  "mao_na_boca": { "channel": "mao" }, "segurar_na_cabeca": { "channel": "mao" }, "mao_no_queixo": { "channel": "mao" }, "mao_na_cabeca": { "channel": "mao" }, "mao_na_cintura": { "channel": "mao" }, "mao_no_peito": { "channel": "mao" }, "abrir_os_bracos": { "channel": "mao" }, "erguer_os_bracos": { "channel": "mao" }, "proteger_a_cabeca": { "channel": "mao" }, "bater_o_punho": { "channel": "mao" }, "susto": { "channel": "mao" }, "rir": { "channel": "mao" },
+  "estufar": { "channel": "corpo" }, "encolher": { "channel": "corpo" }, "recuar": { "channel": "corpo" }, "avancar": { "channel": "corpo" }, "espiar": { "channel": "corpo" }, "pular": { "channel": "corpo" }, "desabar": { "channel": "corpo" }, "abaixar": { "channel": "corpo" }, "cambalear": { "channel": "corpo" }, "tremer": { "channel": "tremor" },
+  "negar": { "channel": "cabeca" }, "assentir": { "channel": "cabeca" }, "batida": { "channel": "impacto" }, "bater_o_pe": { "channel": "pernas" }, "marchar": { "channel": "pernas" }, "correr": { "channel": "pernas" }
+ },
+ "shots": {
+  "geral": { "corpo": [0, 2.2], "ocupa": 0.34, "alt": 14, "fov": 42, "uso": "o lugar e o tamanho da coisa" },
+  "conjunto": { "corpo": [0, 2.1], "ocupa": 0.5, "alt": 5, "fov": 40, "uso": "quem está com quem" },
+  "inteiro": { "corpo": [0, 2.0], "ocupa": 0.62, "alt": 0, "fov": 42, "uso": "o corpo conta: marcha, queda, susto" },
+  "medio": { "corpo": [0.55, 2.0], "ocupa": 0.58, "alt": 2, "fov": 38, "uso": "gesto e rosto juntos" },
+  "busto": { "corpo": [0.95, 2.0], "ocupa": 0.56, "alt": 1, "fov": 36, "uso": "a reação" },
+  "close": { "corpo": [1.15, 1.95], "ocupa": 0.6, "alt": 0, "fov": 34, "uso": "a ficha caindo" },
+  "detalhe": { "ocupa": 0.34, "alt": 8, "fov": 34, "uso": "a prova: o objeto, o documento, a mão" }
+ }
+}

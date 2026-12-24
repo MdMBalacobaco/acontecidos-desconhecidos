@@ -1,0 +1,499 @@
+{
+ "canal": "acontecidos",
+ "id": "pegadas-do-avesso",
+ "biblia": "17ffee5301",
+ "ideia": "pegadas-do-avesso",
+ "titulo": "As pegadas que só saíam",
+ "formato": "conto_brasileiro",
+ "tema": "rastro virado ao contrário, inspirado no Curupira",
+ "promessa": "Você vai entender para que lado aquelas pegadas iam.",
+ "objetivo": "compartilhamento",
+ "dur_alvo": 50,
+ "conceito": {
+  "situacao": "casa na beira da mata",
+  "elemento": "pegadas na lama",
+  "mecanismo": "pista-lida-ao-contrario",
+  "consequencia": "segue para longe do perigo",
+  "payoff": "o visitante ja esta dentro",
+  "estrutura": "pista-e-releitura"
+ },
+ "content_type": "folklore_or_urban_legend",
+ "editorial_series": "historias_dos_antigos",
+ "origem": "motivo_tradicional_com_enredo_original",
+ "gancho": {
+  "mecanismo": "curiosidade",
+  "imagem": "Pegadas de criança na lama saem da porta de uma casa e somem na mata.",
+  "pergunta": "Quem sai da casa toda noite?",
+  "respondida_em": 8,
+  "entrega": "Toda noite, alguém entrava",
+  "alternativas": [
+   {
+    "texto": "Na mata do Curupira, não confie no rastro.",
+    "mecanismo": "problema_urgente",
+    "por_que_nao": "Entrega a criatura e mata a virada."
+   },
+   {
+    "texto": "Um caçador seguiu pegadas até o fim da mata.",
+    "mecanismo": "acao_em_andamento",
+    "por_que_nao": "Correta e comum; falta a conta que não fecha."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Toda manhã, havia pegadas na lama, saindo da casa do Anselmo. E nenhuma voltando.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "baixo, contando para um só",
+   "visual": "Lama em frente a uma casa de madeira; pegadas de criança vão da porta até a mata",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "ambiente campo",
+     "pegadas na lama"
+    ],
+    "complexidade": "baixa",
+    "essencial": "trilha saindo da porta",
+    "som": "galo ao longe"
+   }
+  },
+  {
+   "fala": "Pé pequeno, de criança. E o Anselmo morava sozinho.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "informacao",
+    "expectativa"
+   ],
+   "emocao": "pausado",
+   "visual": "Ele põe a própria bota ao lado: é o dobro",
+   "rehook": true,
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "pegadas na lama"
+    ],
+    "complexidade": "baixa",
+    "essencial": "bota ao lado da pegada"
+   }
+  },
+  {
+   "fala": "Ele caçava mais do que comia. Achou que era alguém mexendo nas armadilhas, e trancou a porta.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "personagem",
+    "progressao"
+   ],
+   "emocao": "natural",
+   "visual": "Gaiolas vazias empilhadas no alpendre; tranca de madeira desce",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "casa de madeira",
+     "gaiolas"
+    ],
+    "complexidade": "baixa",
+    "essencial": "tranca descendo"
+   }
+  },
+  {
+   "fala": "De manhã, a tranca estava no lugar. E as pegadas também.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "expectativa",
+    "progressao"
+   ],
+   "emocao": "mais baixo",
+   "visual": "Tranca intacta; do lado de fora, trilha fresca",
+   "depois_em_silencio": {
+    "segundos": 0.8,
+    "ve": "uma gota cai dentro da pegada"
+   },
+   "producao": {
+    "assets": [
+     "casa de madeira",
+     "pegadas na lama"
+    ],
+    "complexidade": "baixa",
+    "essencial": "tranca intacta e trilha nova"
+   }
+  },
+  {
+   "fala": "Então ele seguiu a trilha. Andou até a mata ficar escura de dia.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "escalada",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "caminhando",
+   "visual": "Copas fecham; ele passa por uma gaiola aberta, depois outra",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "árvores",
+     "gaiolas",
+     "pegadas na lama"
+    ],
+    "complexidade": "media",
+    "essencial": "gaiolas abertas pelo caminho",
+    "plano_b": "uma gaiola só, em três distâncias"
+   }
+  },
+  {
+   "fala": "Numa descida, o pé pequeno tinha escorregado no barro. E o risco apontava pra casa.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    5
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "informacao",
+    "expectativa"
+   ],
+   "emocao": "quase parado",
+   "visual": "Close: a marca de escorregão vai no sentido contrário dos dedos",
+   "producao": {
+    "assets": [
+     "pegadas na lama"
+    ],
+    "complexidade": "baixa",
+    "essencial": "risco no sentido da casa"
+   }
+  },
+  {
+   "fala": "Quem escorrega, escorrega pra onde está indo.",
+   "funcao": "dado",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "dado",
+   "contribui": [
+    "informacao"
+   ],
+   "emocao": "devagar",
+   "visual": "A bota do Anselmo escorrega um palmo, para a frente",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "pegadas na lama"
+    ],
+    "complexidade": "baixa",
+    "essencial": "bota escorregando para a frente"
+   }
+  },
+  {
+   "fala": "O Anselmo olhou os dedos, olhou o risco, e entendeu os pés virados. Ninguém saía da casa dele. Toda noite, alguém entrava.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    4,
+    7
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "payoff",
+    "progressao"
+   ],
+   "emocao": "sem subir a voz",
+   "visual": "O plano volta à porta do começo; as mesmas pegadas, agora lidas ao contrário",
+   "depois_em_silencio": {
+    "segundos": 1.0,
+    "ve": "vento na porta"
+   },
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "pegadas na lama",
+     "casa de madeira"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a mesma imagem do início"
+   }
+  },
+  {
+   "fala": "Ele abriu a última gaiola e dormiu com a porta destrancada.",
+   "funcao": "reacao",
+   "liga": "entao",
+   "depende_de": [
+    3,
+    8
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "personagem",
+    "progressao"
+   ],
+   "emocao": "aliviado e com medo",
+   "visual": "Passarinho sai; a tranca fica encostada na parede",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "gaiolas",
+     "luz da noite"
+    ],
+    "complexidade": "baixa",
+    "essencial": "gaiola aberta e tranca solta"
+   }
+  },
+  {
+   "fala": "De manhã, pela primeira vez, as pegadas vinham da mata até a porta. Ele respirou. Era alguém indo embora.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    8,
+    9
+   ],
+   "recompensa": "callback",
+   "contribui": [
+    "payoff",
+    "expectativa"
+   ],
+   "emocao": "sereno",
+   "visual": "Lama; pegadas de criança com os dedos virados para a casa; sol na soleira",
+   "producao": {
+    "assets": [
+     "fazendeiro",
+     "pegadas na lama",
+     "casa de madeira"
+    ],
+    "complexidade": "baixa",
+    "essencial": "dedos apontados para a porta"
+   }
+  }
+ ],
+ "payoff": "A pegada que chega é, na verdade, a despedida.",
+ "payoff_tipo": "releitura",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "O fim pede que a pessoa refaça a conta sozinha e volte ao primeiro quadro; explicar ou pedir algo estragaria."
+ },
+ "humor": [],
+ "visual_novo": [
+  "pegadas na lama",
+  "casa de madeira",
+  "gaiolas"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "No fim da trilha, as armadilhas estavam empilhadas.",
+   "problema": "Ele descobria duas coisas em lugares diferentes.",
+   "mudou": "As gaiolas abertas ficam no caminho; a descoberta é uma só."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "Quem anda afunda mais a ponta do pé.",
+   "problema": "Ninguém confere isso de cabeça.",
+   "mudou": "Trocado pelo escorregão, que qualquer um já viveu."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "Ele se arrependia sem motivo.",
+   "mudou": "L3 diz que caçava demais; L9 responde."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "Conto não pede piada.",
+   "mudou": "Nenhuma foi forçada."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "",
+   "problema": "\"Morfologia dos pés\".",
+   "mudou": "\"Os pés virados\"."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "Toda noite, alguém entrava.",
+   "problema": "Terminava no susto.",
+   "mudou": "A manhã seguinte vira despedida."
+  }
+ ],
+ "ponto_mais_fraco": "L6 a L8 pedem atenção de quem ouve; sem o close do escorregão, a virada não chega.",
+ "ciclos": 2,
+ "rubrica": {
+  "premissa": {
+   "nota": 5,
+   "por_que": "L1 é uma conta que não fecha, dita em catorze palavras, sem nenhum monstro."
+  },
+  "gancho": {
+   "nota": 5,
+   "por_que": "L1 e o quadro dizem a mesma coisa e os dois escondem o erro de leitura à vista de todos."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L2 estranha, L3 explica errado, L4 desmente, L6 dá a prova."
+  },
+  "payoff": {
+   "nota": 5,
+   "por_que": "L10 obriga a reler L1: pegada que vem é visita que vai; a imagem é a mesma, o sentido mudou."
+  },
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L6 usa o pé virado como erro de quem lê."
+  },
+  "falavel": {
+   "nota": 4,
+   "por_que": "L8 tem três frases e pede pausa entre elas."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L7 resolve o medo com uma observação, como o canal faz com casos reais."
+  },
+  "integracao": {
+   "nota": 5,
+   "por_que": "L6 e L10 só funcionam com a imagem do rastro; a voz não descreve os dedos no fim."
+  },
+  "viabilidade": {
+   "nota": 4,
+   "por_que": "L1, L6 e L10 são o mesmo cenário com pegadas diferentes."
+  },
+  "valor_canal": {
+   "nota": 4,
+   "por_que": "L8 traz um motivo brasileiro sem transformar em bicho mau."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 3,
+   "por_que": "L8: motivo com artigo acadêmico e enciclopédia; não há fonte para o enredo, que é nosso."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L1 cumpre o que mostra e o rótulo diz o que é."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L6 permite L8."
+  },
+  "contexto": {
+   "nota": 3,
+   "por_que": "L3 é curta sobre a caça."
+  },
+  "desfecho": {
+   "nota": 5,
+   "por_que": "L10 fecha a história e abre a releitura sem explicar a conta para o espectador."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L4 e L8 têm silêncio marcado."
+  },
+  "identidade": {
+   "nota": 3,
+   "por_que": "L1: ficção é novidade no canal; por isso é teste."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Quem sai da casa do Anselmo toda noite?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "Pegadas que saem e nenhuma que volta",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "As pegadas na porta do caçador",
+    "enfoque": "situacao"
+   }
+  ],
+  "escolhido": "Pegadas que saem e nenhuma que volta",
+  "por_que": "Diz a estranheza e não revela a leitura certa.",
+  "primeiro_quadro": {
+   "quem": "Porta da casa",
+   "acao": "pegadas pequenas saem para a mata",
+   "foco": "a trilha na lama",
+   "texto": "lenda popular"
+  },
+  "legenda": "Conto inspirado no folclore brasileiro. A lenda dos pés virados é antiga; o Anselmo é invenção nossa.",
+  "tags": [
+   "folclore",
+   "lenda",
+   "conto",
+   "curupira"
+  ]
+ },
+ "revisao_humana": "pendente",
+ "versao": "9",
+ "tem_vitima": false,
+ "fatos": [
+  {
+   "afirmacao": "O Curupira é contado com os pés virados para trás, de modo que o rastro engana",
+   "linhas": [
+    8
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Revista de Letras (UFC): O Curupira, memória e identidade",
+     "url": "https://periodicos.ufc.br/revletras/article/download/92286/250594/362066",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "seus pés voltados para trás, de tal modo que suas pegadas ficam ao revés"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Curupira",
+     "url": "https://pt.wikipedia.org/wiki/Curupira",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "seus pés estão virados para trás para confundir os caçadores sem escrúpulos, deixando rastros enganosos"
+     }
+    }
+   ],
+   "incerteza": "A aparência varia muito conforme a região e quem conta.",
+   "uso": "só o motivo dos pés virados; o Anselmo e a história são criação nossa"
+  }
+ ],
+ "excecoes": {
+  "humor": "É um conto de suspense; a leveza fica para a manhã seguinte, em L10."
+ },
+ "rotulo": {
+  "no_video": "Lenda popular",
+  "na_descricao": "Conto inspirado no folclore brasileiro (Curupira). Personagens e enredo são ficção; os pés virados são lenda popular."
+ },
+ "mecanica": {
+  "cenario_e_rotina": "Casa isolada na beira da mata; caçador que mora sozinho e caça demais",
+  "regra": "As pegadas só saem, nunca voltam",
+  "primeira_pista": "Alguém mexendo nas armadilhas",
+  "contradicao": "A tranca intacta e a trilha nova",
+  "decisao": "Seguir a trilha mata adentro",
+  "revelacao": "O escorregão mostra que os dedos apontam para o lado errado",
+  "desfecho": "Ele solta o último bicho e a visita vai embora"
+ }
+}

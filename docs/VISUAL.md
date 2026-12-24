@@ -1,0 +1,52 @@
+# Visual da fábrica: Acontecidos Desconhecidos
+
+**Estado (23/12/2026):** direção HERO aprovada pelo dono. O perfil **H** entra **sozinho** em todo vídeo novo. Vídeo já feito não muda.
+Quem decide: `kit/visual.json`. O que está em `legado` sai no visual antigo; o resto sai em H.
+
+## O que acontece sem você fazer nada
+- `kit/tools/render.mjs` lê `kit/visual.json` e liga `?perfil=H`: pintura em camadas, céu com nuvens, profundidade de ar, borrão sem rastro.
+- `kit/tools/setup.sh` já copia `acabamento.js`, `paisagem.js`, `aderecos.js` e `tomadas.js` para o projeto novo.
+- O render avisa no log: `visual: H` ou `visual: antigo`.
+
+## Biblioteca (use antes de criar qualquer coisa)
+| Arquivo (`kit/web/`) | Tem |
+|---|---|
+| `paisagem.js` | `montarAmbiente({ pai, tipo })`: campo, toscana, medieval, vila, cidade, neve, deserto; `corDoChao(tipo)`; `andar(t)` |
+| `acabamento.js` | pintura, `tufos`, tipos de superfície (`userData.tipo`) |
+| `aderecos.js` | balde e objetos de mão |
+| `atuacao.js`, `luz.js`, `tomadas.js` | rosto, corpo, enquadramento, foco, clima, planos |
+
+## Como usar numa cena nova
+- No `build` da história: `montarAmbiente({ pai: scene, tipo: 'vila', x: 0, livre: (x, z) => Math.abs(x) > 3 })`; por quadro, `andar(f / 30)`.
+- **A época manda no cenário:** torre só em `toscana` e `medieval`; `vila` de 1700 a 1930; `cidade` do século XX em diante.
+- Chão grande com textura verde vira grama; pedra, areia e neve continuam o que são. Para forçar: `mesh.userData.tipo = 'pedra'`.
+
+## Atuação e direção
+Quem atua, como e com que câmera: `BIBLIA_ATUACAO.md`, na mesma pasta deste arquivo. Experimental.
+
+## Manifesto de maturidade visual
+1. Personagem, proporção e cor oficiais não mudam. O que evolui é acabamento, luz, cenário e atuação.
+2. Uma direção de luz por cena. Sombra tem cor e direção, e pousa no chão.
+3. Todo objeto protagonista tem material próprio e uma ação própria.
+4. Antecipar, agir, assentar. Olhos antes da cabeça, cabeça antes do corpo.
+5. O quadro tem um assunto. Fundo rico não compete com rosto, objeto da piada nem legenda.
+6. Efeito que tapa o rosto está errado. Filtro global sobre as cores oficiais, também.
+7. Visual serve à história: se o roteiro é fraco, luz bonita não salva.
+
+## Registro de recursos
+| Recurso | Implementado | Testado em cena fora do HERO | Aprovado pelo dono |
+|---|---|---|---|
+| Visual automático | sim | EP24 e EP26 (cópias) | pendente |
+| Paisagem da estrada e da colina | sim | não (só piloto) | sim |
+| `montarAmbiente` (7 ambientes) | sim | projeto novo criado do zero | pendente |
+
+## Custo medido (máquina sem placa de vídeo, 1080x1920)
+- Por quadro (p50): perfil B 7,4 s; H **6,8 s**. Memória por processo: 1,2 GB → 1,47 GB.
+
+## Pendente e limites conhecidos
+- Interior e cena noturna usam só o acabamento; não há sala ou palácio prontos na biblioteca.
+- Mar, navio e ambiente tropical ainda não existem.
+
+## Voltar atrás
+- Tudo: `"perfil_padrao": null` em `kit/visual.json`. Um projeto: ponha a pasta em `legado`. Uma vez: `--perfil nenhum`.
+- Etiquetas locais do git: antes `fase3-inicio`, depois `visual-v3.0`.

@@ -1,0 +1,106 @@
+{
+ "schema_version": 1,
+ "channel_id": "acontecidos",
+ "script_id": "xarope-som",
+ "voice_profile_id": "dirigida",
+ "beats": [
+  {
+   "id": "b01",
+   "purpose": "hook",
+   "spoken_text": "Roubaram três mil toneladas de xarope de bordo.",
+   "style": "brisk, wry storyteller"
+  },
+  {
+   "id": "b02",
+   "purpose": "setup",
+   "spoken_text": "Era a reserva estratégica de Quebec."
+  },
+  {
+   "id": "b03",
+   "purpose": "setup",
+   "spoken_text": "Ficava num galpão sem câmera e sem alarme."
+  },
+  {
+   "id": "b04",
+   "purpose": "explanation",
+   "spoken_text": "Os ladrões levavam os barris,",
+   "style": "conspiratorial, brisk"
+  },
+  {
+   "id": "b05",
+   "purpose": "explanation",
+   "spoken_text": "tiravam o xarope e enchiam de água."
+  },
+  {
+   "id": "b06",
+   "purpose": "punchline",
+   "spoken_text": "Xarope diet.",
+   "style": "dry joke"
+  },
+  {
+   "id": "b07",
+   "purpose": "explanation",
+   "spoken_text": "Aí devolviam tudo ao galpão,"
+  },
+  {
+   "id": "b08",
+   "purpose": "evidence",
+   "spoken_text": "onde só se conferia uma vez por ano."
+  },
+  {
+   "id": "b09",
+   "purpose": "setup",
+   "spoken_text": "Em julho de dois mil e doze,",
+   "style": "intrigued"
+  },
+  {
+   "id": "b10",
+   "purpose": "revelation",
+   "spoken_text": "um inspetor subiu num barril e quase caiu.",
+   "pause_after": "curta"
+  },
+  {
+   "id": "b11",
+   "purpose": "revelation",
+   "spoken_text": "Estava vazio.",
+   "style": "surprised"
+  },
+  {
+   "id": "b12",
+   "purpose": "evidence",
+   "spoken_text": "Faltavam quase dez mil barris."
+  },
+  {
+   "id": "b13",
+   "purpose": "evidence",
+   "spoken_text": "Dezoito milhões de dólares canadenses."
+  },
+  {
+   "id": "b14",
+   "purpose": "conclusion",
+   "spoken_text": "A polícia prendeu dezessete pessoas."
+  },
+  {
+   "id": "b15",
+   "purpose": "conclusion",
+   "spoken_text": "O chefe pegou oito anos de cadeia e uma multa de milhões."
+  },
+  {
+   "id": "b16",
+   "purpose": "punchline",
+   "spoken_text": "Doce vitória pra polícia.",
+   "style": "amused"
+  },
+  {
+   "id": "b17",
+   "purpose": "cta",
+   "spoken_text": "Você notaria um barril vazio?",
+   "style": "inviting"
+  },
+  {
+   "id": "b18",
+   "purpose": "cta",
+   "spoken_text": "Conta nos comentários."
+  }
+ ]
+}
