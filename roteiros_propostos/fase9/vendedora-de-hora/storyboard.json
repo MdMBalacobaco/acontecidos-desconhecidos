@@ -1,0 +1,706 @@
+{
+ "_LEIA": "Rascunho técnico. O texto aprovado (hash a29c17ea) não muda; tempo estimado, sem voz. Técnicas de retenção: brilho no objeto na palavra (4), documento cheio (7), repetição do mesmo quadro (1, 5 e 9), final em laço (10 para 1).",
+ "canal": "acontecidos",
+ "id": "vendedora-de-hora",
+ "roteiro": "vendedora-de-hora",
+ "arquivo_do_roteiro": "roteiros_propostos/fase9/vendedora-de-hora/roteiro_editorial.json",
+ "elenco": [
+  "protagonista",
+  "povo",
+  "autoridade",
+  "testemunha"
+ ],
+ "conjuntos": {
+  "rua": {
+   "usar": "cidade"
+  },
+  "observatorio": {
+   "usar": "campo"
+  },
+  "relojoaria": {
+   "falta": "balcão com fundo escuro; três relógios bastam"
+  },
+  "discurso": {
+   "falta": "palanque com cortina e fios de telégrafo"
+  },
+  "quarto": {
+   "falta": "mesa de cabeceira, parede e janela"
+  }
+ },
+ "objetos": {
+  "arnold": {
+   "falta": "relógio de bolso com tampa, ponteiros que andam e brilho; peça principal",
+   "nome": "Arnold"
+  },
+  "moeda": {
+   "falta": "moeda de época",
+   "nome": "moeda"
+  },
+  "relogio_a": {
+   "falta": "relógio de parede com hora ajustável",
+   "nome": "relógio A"
+  },
+  "relogio_b": {
+   "falta": "o mesmo relógio, outra hora",
+   "nome": "relógio B"
+  },
+  "relogio_c": {
+   "falta": "o mesmo relógio, terceira hora",
+   "nome": "relógio C"
+  },
+  "xicara": {
+   "falta": "xícara com pires",
+   "nome": "xícara"
+  },
+  "certificado": {
+   "usar": "papel_oficial"
+  },
+  "porta": {
+   "ponto": true
+  },
+  "cartaz": {
+   "falta": "cartaz de relógio de bolso riscado",
+   "nome": "cartaz"
+  },
+  "jornal": {
+   "falta": "jornal com área coberta pelo polegar",
+   "nome": "jornal"
+  },
+  "fila": {
+   "ponto": true
+  },
+  "radio": {
+   "falta": "rádio de mesa",
+   "nome": "rádio"
+  },
+  "telefone": {
+   "usar": "telefone_antigo"
+  }
+ },
+ "marcas": {
+  "porta_1": [
+   0.6,
+   0,
+   0.2
+  ]
+ },
+ "quadros": [
+  {
+   "fala": 1,
+   "cena": "rua",
+   "quem": "protagonista",
+   "junto": [
+    "povo"
+   ],
+   "mostra": "Ela já está com o Arnold aberto na mão. O relojoeiro acerta o dele, confere duas vezes e põe a moeda na mão dela.",
+   "intencao": "entender o negócio no mudo: ela mostra a hora e recebe por isso",
+   "emocao": [
+    "neutro",
+    "orgulho",
+    "certa"
+   ],
+   "faz": [
+    {
+     "r": "demonstrar",
+     "quem": "protagonista",
+     "objeto": "arnold",
+     "em": 0.1,
+     "porque": "a hora é a mercadoria"
+    },
+    {
+     "r": "pegar",
+     "quem": "protagonista",
+     "objeto": "moeda",
+     "em": "vendendo",
+     "porque": "a moeda muda de dono: é uma venda"
+    },
+    {
+     "r": "reagir",
+     "jeito": "curioso",
+     "quem": "povo",
+     "objeto": "arnold",
+     "em": "cinquenta",
+     "porque": "ele confere duas vezes"
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "o cliente e a rua são ilustração; o ofício é documentado",
+    "camera": [
+     {
+      "at": 0,
+      "shot": "busto",
+      "target": [
+       "protagonista",
+       "arnold"
+      ],
+      "move": "fica",
+      "why": "o relógio grande na frente, ela atrás"
+     },
+     {
+      "shot": "detalhe",
+      "target": [
+       "arnold",
+       "moeda"
+      ],
+      "move": "aproxima",
+      "why": "relógio e moeda no mesmo quadro",
+      "at": "cinquenta",
+      "plus": 0
+     },
+     {
+      "shot": "conjunto",
+      "target": [
+       "protagonista",
+       "povo"
+      ],
+      "move": "afasta",
+      "why": "aparece a porta, e a próxima porta ao lado",
+      "at": "certa",
+      "plus": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "fala": 2,
+   "cena": "relojoaria",
+   "quem": "povo",
+   "mostra": "O relojoeiro diante de três relógios, cada um com uma hora. Ele olha um, olha outro, e desiste.",
+   "intencao": "mostrar por que alguém pagaria pela hora",
+   "emocao": [
+    "neutro",
+    "confusao",
+    "certo"
+   ],
+   "faz": [
+    {
+     "r": "comparar",
+     "quem": "povo",
+     "objeto": "relogio_a",
+     "com": "relogio_b",
+     "em": "faltava",
+     "porque": "dois relógios, duas horas"
+    }
+   ],
+   "tela": "LONDRES",
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "relojoaria genérica da época",
+    "camera": [
+     {
+      "at": 0,
+      "shot": "conjunto",
+      "target": [
+       "relogio_a",
+       "relogio_b",
+       "relogio_c"
+      ],
+      "move": "fica",
+      "why": "três mostradores que discordam"
+     },
+     {
+      "shot": "close",
+      "target": [
+       "povo"
+      ],
+      "move": "aproxima",
+      "why": "a dúvida chega ao rosto",
+      "at": "saber",
+      "plus": 0
+     }
+    ]
+   }
+  },
+  {
+   "fala": 3,
+   "cena": "observatorio",
+   "quem": "protagonista",
+   "junto": [
+    "povo"
+   ],
+   "mostra": "Mesinha na portaria. Ela e o porteiro tomam chá; o Arnold, aberto ao lado do pires, é acertado sem pressa.",
+   "intencao": "a hora oficial do império passa por uma xícara de chá",
+   "emocao": [
+    "neutro",
+    "felicidade",
+    "chá"
+   ],
+   "faz": [
+    {
+     "r": "pegar",
+     "quem": "protagonista",
+     "objeto": "xicara",
+     "em": "chá",
+     "porque": "a intimidade do ritual"
+    },
+    {
+     "r": "demonstrar",
+     "quem": "protagonista",
+     "objeto": "arnold",
+     "em": "acertava",
+     "porque": "o acerto é o motivo da visita"
+    },
+    {
+     "r": "reagir",
+     "jeito": "curioso",
+     "quem": "povo",
+     "objeto": "arnold",
+     "em": "acertava",
+     "porque": "o porteiro acompanha"
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "a mesinha na portaria é ilustração; o chá é relato",
+    "camera": [
+     {
+      "at": 0,
+      "shot": "geral",
+      "target": [
+       "protagonista",
+       "povo"
+      ],
+      "move": "fica",
+      "why": "a colina e o portão dizem onde estamos"
+     },
+     {
+      "shot": "medio",
+      "target": [
+       "protagonista",
+       "xicara"
+      ],
+      "move": "fica",
+      "why": "duas pessoas e um chá",
+      "at": "tomava",
+      "plus": -0.15
+     },
+     {
+      "shot": "detalhe",
+      "target": [
+       "arnold"
+      ],
+      "move": "aproxima",
+      "why": "os ponteiros andam um pouquinho",
+      "at": "porteiro",
+      "plus": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "fala": 4,
+   "cena": "observatorio",
+   "quem": "protagonista",
+   "mostra": "O Arnold fecha e abre de novo; a luz corre pela tampa na hora do nome. O certificado dobrado está embaixo.",
+   "intencao": "apresentar o Arnold como personagem",
+   "emocao": [
+    "neutro",
+    "orgulho",
+    "Arnold"
+   ],
+   "faz": [
+    {
+     "r": "revelar",
+     "quem": "protagonista",
+     "objeto": "arnold",
+     "em": "Arnold",
+     "porque": "o nome e o rosto do relógio chegam juntos"
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "o desenho do relógio e do certificado é aproximado; o nome é documentado",
+    "camera": [
+     {
+      "at": 0,
+      "shot": "close",
+      "target": [
+       "protagonista"
+      ],
+      "move": "fica",
+      "why": "ela apresenta como quem apresenta um parente"
+     },
+     {
+      "shot": "detalhe",
+      "target": [
+       "arnold",
+       "certificado"
+      ],
+      "move": "aproxima",
+      "why": "só o relógio, e a luz corre na palavra Arnold",
+      "at": "bolso",
+      "plus": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "fala": 5,
+   "cena": "rua",
+   "quem": "protagonista",
+   "junto": [
+    "povo"
+   ],
+   "mostra": "Três portas no mesmo enquadramento. Porta, relógio, moeda; porta, relógio, moeda. Na terceira a mão já sai com a moeda pronta.",
+   "intencao": "repetição que acelera e vira rotina",
+   "emocao": [
+    "neutro",
+    "felicidade",
+    "pagavam"
+   ],
+   "faz": [
+    {
+     "r": "entrar",
+     "quem": "protagonista",
+     "marca": "porta_1",
+     "em": 0.1,
+     "porque": "mais uma porta"
+    },
+    {
+     "r": "demonstrar",
+     "quem": "protagonista",
+     "objeto": "arnold",
+     "em": "acertavam",
+     "porque": "mesmo gesto do começo"
+    },
+    {
+     "r": "pegar",
+     "quem": "protagonista",
+     "objeto": "moeda",
+     "em": "pagavam",
+     "porque": "fecha a rima da rotina"
+    },
+    {
+     "r": "reagir",
+     "jeito": "curioso",
+     "quem": "povo",
+     "objeto": "arnold",
+     "em": "acertavam",
+     "porque": "cada cliente acerta o seu"
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "os clientes são tipos; o número é documentado",
+    "camera": [
+     {
+      "at": 0,
+      "shot": "inteiro",
+      "target": [
+       "protagonista",
+       "porta"
+      ],
+      "move": "fica",
+      "why": "primeira porta"
+     },
+     {
+      "shot": "medio",
+      "target": [
+       "protagonista",
+       "povo"
+      ],
+      "move": "fica",
+      "why": "segunda porta, mesmo quadro",
+      "at": "clientes",
+      "plus": 0.3
+     },
+     {
+      "shot": "detalhe",
+      "target": [
+       "moeda"
+      ],
+      "move": "fica",
+      "why": "terceira porta: a moeda sai antes",
+      "at": "Arnold",
+      "plus": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "fala": 6,
+   "cena": "discurso",
+   "quem": "autoridade",
+   "mostra": "O diretor discursa e aponta para o cartaz de um relógio de bolso, riscado. Atrás dele, fios de telégrafo.",
+   "intencao": "o rival parece só um homem moderno com razão",
+   "emocao": [
+    "orgulho",
+    "deboche",
+    "zombou"
+   ],
+   "faz": [
+    {
+     "r": "apontar",
+     "quem": "autoridade",
+     "objeto": "cartaz",
+     "em": "zombou",
+     "porque": "o alvo da zombaria"
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "nenhuma frase do discurso é encenada como citação",
+    "camera": [
+     {
+      "at": 0,
+      "shot": "medio",
+      "target": [
+       "autoridade"
+      ],
+      "move": "aproxima",
+      "why": "ele cresce no palanque"
+     },
+     {
+      "shot": "conjunto",
+      "target": [
+       "autoridade",
+       "cartaz"
+      ],
+      "move": "fica",
+      "why": "o alvo entra no quadro",
+      "at": "zombou",
+      "plus": -0.1
+     }
+    ]
+   }
+  },
+  {
+   "fala": 7,
+   "cena": "rua",
+   "quem": "testemunha",
+   "mostra": "Um leitor com o jornal. O polegar dele cobre o nome da empresa; quando ele muda a mão, aparece: HORA POR TELÉGRAFO.",
+   "intencao": "quem assiste descobre o conflito de interesse junto com a palavra concorrente",
+   "emocao": [
+    "neutro",
+    "desconfianca",
+    "concorrente"
+   ],
+   "faz": [
+    {
+     "r": "revelar",
+     "quem": "testemunha",
+     "objeto": "jornal",
+     "em": "concorrente",
+     "porque": "o polegar sai na última palavra"
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "a página é desenhada; não reproduz o jornal real",
+    "camera": [
+     {
+      "at": 0,
+      "shot": "medio",
+      "target": [
+       "testemunha",
+       "jornal"
+      ],
+      "move": "fica",
+      "why": "o jornal inteiro, com o polegar no lugar errado"
+     },
+     {
+      "shot": "detalhe",
+      "target": [
+       "jornal"
+      ],
+      "move": "aproxima",
+      "why": "o nome que faltava",
+      "at": "era",
+      "plus": 0
+     }
+    ]
+   }
+  },
+  {
+   "fala": 8,
+   "cena": "rua",
+   "quem": "protagonista",
+   "junto": [
+    "povo",
+    "testemunha"
+   ],
+   "mostra": "O mesmo leitor agora é o primeiro da fila. A fila passa da porta. Ela olha para a fila e depois para o jornal.",
+   "intencao": "a consequência ao contrário, sem comentário",
+   "emocao": [
+    "surpresa",
+    "felicidade",
+    "cresceu"
+   ],
+   "faz": [
+    {
+     "r": "reagir",
+     "quem": "protagonista",
+     "objeto": "fila",
+     "em": "cresceu",
+     "porque": "ela conta a fila com os olhos"
+    },
+    {
+     "r": "reagir",
+     "jeito": "curioso",
+     "quem": "testemunha",
+     "objeto": "protagonista",
+     "em": "propaganda",
+     "porque": "o leitor virou cliente"
+    },
+    {
+     "r": "reagir",
+     "jeito": "curioso",
+     "quem": "povo",
+     "objeto": "arnold",
+     "em": "clientela",
+     "porque": "a fila quer ver o relógio"
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "a fila resume o aumento de clientes",
+    "camera": [
+     {
+      "at": 0,
+      "shot": "geral",
+      "target": [
+       "protagonista",
+       "testemunha"
+      ],
+      "move": "afasta",
+      "why": "a fila não acaba"
+     },
+     {
+      "shot": "close",
+      "target": [
+       "protagonista"
+      ],
+      "move": "fica",
+      "why": "ela percebe quem fez a propaganda",
+      "at": "clientela",
+      "plus": 0
+     }
+    ]
+   }
+  },
+  {
+   "fala": 9,
+   "cena": "rua",
+   "quem": "protagonista",
+   "mostra": "Um rádio apita na janela. Um telefone toca na outra. Ela passa pelos dois, com a mesma bolsa no mesmo braço, e bate na porta.",
+   "intencao": "o mundo muda e ela não muda o passo",
+   "emocao": [
+    "neutro",
+    "orgulho",
+    "batendo"
+   ],
+   "faz": [
+    {
+     "r": "entrar",
+     "quem": "protagonista",
+     "marca": "porta_1",
+     "em": "ela",
+     "porque": "entra pelo mesmo lado de sempre"
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "janelas e aparelhos resumem décadas",
+    "camera": [
+     {
+      "at": 0,
+      "shot": "detalhe",
+      "target": [
+       "radio"
+      ],
+      "move": "fica",
+      "why": "apito"
+     },
+     {
+      "shot": "detalhe",
+      "target": [
+       "telefone"
+      ],
+      "move": "fica",
+      "why": "campainha",
+      "at": "telefone",
+      "plus": -0.2
+     },
+     {
+      "shot": "inteiro",
+      "target": [
+       "protagonista",
+       "porta"
+      ],
+      "move": "fica",
+      "why": "o quadro da fala 5, igual",
+      "at": "ela",
+      "plus": -0.1
+     }
+    ]
+   }
+  },
+  {
+   "fala": 10,
+   "cena": "quarto",
+   "quem": "protagonista",
+   "silencio": 1.2,
+   "mostra": "Mesa de cabeceira. O Arnold aberto, funcionando. Ela dá corda, pousa o relógio e a mão sai do quadro. Fica só o tique-taque.",
+   "intencao": "o Arnold fica com o último quadro; o tique-taque emenda no começo",
+   "emocao": [
+    "cansaco",
+    "alivio",
+    "cabeceira"
+   ],
+   "faz": [
+    {
+     "r": "pegar",
+     "quem": "protagonista",
+     "objeto": "arnold",
+     "em": "oitenta",
+     "fica": true,
+     "porque": "ela dá corda uma última vez"
+    },
+    {
+     "r": "largar",
+     "quem": "protagonista",
+     "objeto": "arnold",
+     "em": "cabeceira",
+     "porque": "pela primeira vez ele sai da mão dela"
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "a cabeceira é relato ('contam que'); o quarto é ilustração",
+    "camera": [
+     {
+      "at": 0,
+      "shot": "medio",
+      "target": [
+       "protagonista",
+       "arnold"
+      ],
+      "move": "fica",
+      "why": "ela, mais velha, sentada"
+     },
+     {
+      "shot": "close",
+      "target": [
+       "protagonista"
+      ],
+      "move": "fica",
+      "why": "ela dá corda sem olhar para nós",
+      "at": "oitenta",
+      "plus": 0.2
+     },
+     {
+      "shot": "detalhe",
+      "target": [
+       "arnold"
+      ],
+      "move": "aproxima",
+      "why": "igual ao relógio do primeiro quadro, para emendar",
+      "at": "cabeceira",
+      "plus": 0.4
+     }
+    ]
+   }
+  }
+ ]
+}

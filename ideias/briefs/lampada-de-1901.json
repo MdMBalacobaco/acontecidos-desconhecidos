@@ -1,0 +1,80 @@
+{
+ "ideia": "lampada-de-1901",
+ "formato": "caso_real",
+ "promessa": "Você vai ver o que já quebrou tentando cuidar de uma lâmpada que não quebra.",
+ "premissa": "Uma lâmpada acesa em 1901 num quartel de bombeiros da Califórnia continua funcionando; três câmeras e o aparelho que a protegia pifaram antes dela.",
+ "angulo": "Tudo o que foi posto para cuidar da lâmpada quebrou primeiro.",
+ "tom": "Documental, solene com coisa pequena.",
+ "atalhos_proibidos": [
+  "dizer que nunca apagou",
+  "afirmar a causa da duração",
+  "falar em conspiração de fabricantes"
+ ],
+ "sabe_antes": "Lâmpada queima.",
+ "sabe_depois": "Uma cidade inteira organiza obra e escolta em volta de uma lâmpada.",
+ "aberturas": [
+  {
+   "tipo": "resultado_parcial",
+   "texto": "Três webcams já pifaram filmando esta lâmpada.",
+   "imagem": "câmera caindo ao lado da lâmpada acesa"
+  },
+  {
+   "tipo": "estranheza_visual",
+   "texto": "Existe uma lâmpada acesa há cento e vinte e cinco anos.",
+   "imagem": "lâmpada sozinha no galpão"
+  },
+  {
+   "tipo": "acao",
+   "texto": "Antes do incêndio, os bombeiros davam um tapinha nela.",
+   "imagem": "mãos tocando a lâmpada"
+  }
+ ],
+ "abertura_escolhida": 1,
+ "por_que_esta_abertura": "É a consequência estranha e verdadeira; a versão direta já foi feita por muita gente.",
+ "estruturas": [
+  {
+   "id": "A",
+   "como": "Fato estranho, uso original, fama, proteção que falha, obra que espera."
+  },
+  {
+   "id": "C",
+   "como": "Esperava-se que a lâmpada queimasse; queimou tudo em volta."
+  }
+ ],
+ "estrutura_escolhida": "C",
+ "por_que_esta_estrutura": "A inversão se repete três vezes e dá a escalada.",
+ "cadeia": [
+  "Bombeiros ganham uma lâmpada para não perder tempo com lampião",
+  "Ela não queima, e um repórter nota",
+  "Vira recorde e muda de quartel com escolta",
+  "Ganha um aparelho de proteção",
+  "O aparelho falha e a apaga",
+  "Religada direto, ela brilha mais",
+  "A obra do quartel passa a depender do plano dela"
+ ],
+ "revelacao": "Quem falhou foi o aparelho que a protegia.",
+ "payoff": "O quartel vai ser demolido, mas a licença só sai depois de aprovado o plano de mudança da lâmpada.",
+ "cta": "silencio",
+ "duracao_s": [
+  41,
+  55
+ ],
+ "evidencias": [
+  "Patch Livermore: Mayor calls the Centennial Bulb a constant in our community",
+  "Pleasanton Weekly, 15/07/2026",
+  "Comitê da lâmpada de Livermore: Facts",
+  "Wikipedia: Centennial Light",
+  "Pleasanton Weekly, 25/08/2026"
+ ],
+ "nao_inventar": [
+  "causa da duração",
+  "hora exata que ficou apagada"
+ ],
+ "reuso": [
+  "pessoa",
+  "ambiente cidade"
+ ],
+ "limites_de_producao": [
+  "lâmpada, câmera, aparelho, carro de bombeiro e máquina são peças novas"
+ ]
+}

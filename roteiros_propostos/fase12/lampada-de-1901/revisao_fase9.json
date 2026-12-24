@@ -1,0 +1,148 @@
+{
+ "candidate_id": "lampada-de-1901",
+ "schema_version": 1,
+ "rubric_version": "9.1",
+ "scores": {
+  "premissa": 4,
+  "gancho": 4,
+  "progressao": 4,
+  "payoff": 4,
+  "originalidade": 4,
+  "falavel": 4,
+  "identidade": 4,
+  "integracao": 4,
+  "viabilidade": 4,
+  "valor_canal": 4
+ },
+ "scores_especiais": {
+  "fontes": 4,
+  "veracidade_da_promessa": 4,
+  "causalidade": 4,
+  "contexto": 4,
+  "desfecho": 4,
+  "ritmo_documental": 4,
+  "identidade": 4
+ },
+ "hard_failures": [],
+ "reviewer_findings": [
+  {
+   "severidade": "warning",
+   "codigo": "causalidade",
+   "beat": null,
+   "trecho": null,
+   "motivo": "causalidade: L[9] podem ser cortadas sem a história mudar; a piada compensa?",
+   "sugestao": "ligue ao que veio antes ou corte"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "humor",
+   "beat": "L5",
+   "trecho": "Aí ela mudou de quartel com escolta: polícia e caminhão de bombeiro.",
+   "motivo": "humor: \"incongruencia\" é raro neste canal (L5)",
+   "sugestao": null
+  },
+  {
+   "severidade": "warning",
+   "codigo": "humor",
+   "beat": "L6",
+   "trecho": "E ganhou guarda-costas: um aparelho só dela, contra pico de energia.",
+   "motivo": "humor: \"incongruencia\" é raro neste canal (L6)",
+   "sugestao": null
+  },
+  {
+   "severidade": "warning",
+   "codigo": "visual",
+   "beat": null,
+   "trecho": null,
+   "motivo": "visual: 6 itens a construir (referência 4): lâmpada, câmera, aparelho, carro de bombeiro, tela, máquina",
+   "sugestao": "reaproveite acervo"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R3 zona morta: 7.8 s sem recompensa entre frases 4 e 6",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R4 explicação seguida: 2 frases seguidas só explicando",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R8 densidade (diagnóstico): 132 palavras para ~45 s (2.93/s): pouco acima da referência de 126",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  }
+ ],
+ "evidence": {
+  "palavras": 132,
+  "duracao_estimada_s": [
+   41.0,
+   55.0
+  ],
+  "pausas_s": 0,
+  "vizinhos": [
+   {
+    "id": "ep23-escorregador",
+    "sinal": "livre",
+    "texto": 0.08,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep19-fordlandia",
+    "sinal": "livre",
+    "texto": 0.07,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep01v3-praga-danca",
+    "sinal": "livre",
+    "texto": 0.06,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep02-gatos-pelusio",
+    "sinal": "livre",
+    "texto": 0.05,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep04-guerra-emus",
+    "sinal": "livre",
+    "texto": 0.05,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   }
+  ],
+  "causalidade": 1.0,
+  "densidade": 4.14
+ },
+ "repair_actions": [],
+ "pass_count": 2,
+ "decision": "auto_check_passed",
+ "comparability_notes": "notas dadas pelo mesmo modelo que escreveu; não é avaliação independente",
+ "source_access": {
+  "fontes": 5,
+  "lidas": 5,
+  "abertas": []
+ },
+ "human_feedback": null,
+ "roteiro": "roteiros_propostos/fase12/lampada-de-1901/roteiro_editorial.json"
+}

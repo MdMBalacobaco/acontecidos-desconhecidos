@@ -1,0 +1,128 @@
+{
+ "candidate_id": "trem-largo-demais",
+ "schema_version": 1,
+ "rubric_version": "9.1",
+ "scores": {
+  "premissa": 4,
+  "gancho": 4,
+  "progressao": 4,
+  "payoff": 4,
+  "originalidade": 4,
+  "falavel": 4,
+  "identidade": 4,
+  "integracao": 4,
+  "viabilidade": 3,
+  "valor_canal": 4
+ },
+ "scores_especiais": {
+  "fontes": 4,
+  "veracidade_da_promessa": 4,
+  "causalidade": 4,
+  "contexto": 4,
+  "desfecho": 4,
+  "ritmo_documental": 4,
+  "identidade": 4
+ },
+ "hard_failures": [],
+ "reviewer_findings": [
+  {
+   "severidade": "warning",
+   "codigo": "causalidade",
+   "beat": null,
+   "trecho": null,
+   "motivo": "causalidade: L[9] podem ser cortadas sem a história mudar; a piada compensa?",
+   "sugestao": "ligue ao que veio antes ou corte"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R3 zona morta: 7.2 s sem recompensa entre frases 4 e 6",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R8 densidade (diagnóstico): 131 palavras para ~45 s (2.91/s): pouco acima da referência de 126",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "diversidade",
+   "beat": null,
+   "trecho": null,
+   "motivo": "diversidade: mecanismo de humor \"ironia\" em 6 dos últimos 8 vídeos, contando este",
+   "sugestao": null
+  }
+ ],
+ "evidence": {
+  "palavras": 131,
+  "duracao_estimada_s": [
+   41.0,
+   55.0
+  ],
+  "pausas_s": 0,
+  "vizinhos": [
+   {
+    "id": "ilha-que-nao-existia",
+    "sinal": "livre",
+    "texto": 0.0,
+    "trechos": 0.0,
+    "eixos": [
+     "estrutura"
+    ],
+    "motivo": ""
+   },
+   {
+    "id": "cafe-dos-gemeos",
+    "sinal": "livre",
+    "texto": 0.0,
+    "trechos": 0.0,
+    "eixos": [
+     "estrutura"
+    ],
+    "motivo": ""
+   },
+   {
+    "id": "ep11-onda-melaco",
+    "sinal": "livre",
+    "texto": 0.15,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep07-louca-suja",
+    "sinal": "livre",
+    "texto": 0.12,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep09-torre-eiffel",
+    "sinal": "livre",
+    "texto": 0.08,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   }
+  ],
+  "causalidade": 1.0,
+  "densidade": 4.17
+ },
+ "repair_actions": [],
+ "pass_count": 2,
+ "decision": "auto_check_passed",
+ "comparability_notes": "notas dadas pelo mesmo modelo que escreveu; não é avaliação independente",
+ "source_access": {
+  "fontes": 3,
+  "lidas": 3,
+  "abertas": []
+ },
+ "human_feedback": null,
+ "roteiro": "roteiros_propostos/fase12/trem-largo-demais/roteiro_editorial.json"
+}

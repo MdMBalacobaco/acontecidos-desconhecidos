@@ -1,0 +1,830 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "formato": "caso_real",
+ "objetivo": "retencao",
+ "content_type": "factual_documentary",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "id": "lampada-de-1901",
+ "ideia": "lampada-de-1901",
+ "titulo": "A lâmpada que enterrou o próprio guarda-costas",
+ "tema": "A lâmpada centenária dos bombeiros de Livermore, Califórnia",
+ "promessa": "Você vai ver o que já quebrou tentando cuidar de uma lâmpada que não quebra.",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "quartel de bombeiros",
+  "elemento": "lampada centenaria",
+  "mecanismo": "o-que-protege-quebra-antes-do-protegido",
+  "consequencia": "cidade cuida da lampada como celebridade",
+  "payoff": "demolicao espera a mudanca da lampada",
+  "estrutura": "objeto-que-sobrevive-a-tudo"
+ },
+ "gancho": {
+  "mecanismo": "afirmacao_surpreendente",
+  "imagem": "Uma câmera de segurança solta fumaça e cai; a lâmpada, no mesmo fio, continua acesa.",
+  "pergunta": "O que mais pifa em volta desta lâmpada antes dela?",
+  "respondida_em": 8,
+  "entrega": "Quem pifou foi o guarda-costas",
+  "alternativas": [
+   {
+    "texto": "Existe uma lâmpada acesa há cento e vinte e cinco anos.",
+    "mecanismo": "fato_direto",
+    "por_que_nao": "É a versão que todo vídeo sobre ela usa; fica como o lado 'fato' do teste de abertura."
+   },
+   {
+    "texto": "Os bombeiros davam um tapinha nela para dar sorte.",
+    "mecanismo": "acao_em_andamento",
+    "por_que_nao": "Só tem graça depois que se sabe a idade dela."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Três webcams já pifaram filmando esta lâmpada. Ela funciona há cento e vinte e cinco anos.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "seco, constatando",
+   "visual": "A câmera de vigilância solta fumaça e cai da parede. A lâmpada, ao lado, nem pisca.",
+   "producao": {
+    "assets": [
+     "lâmpada",
+     "câmera"
+    ],
+    "complexidade": "baixa",
+    "essencial": "câmera caindo, lâmpada acesa"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "Foi dada aos bombeiros de uma cidade da Califórnia, para ninguém perder tempo acendendo lampião.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "explicando",
+   "visual": "Galpão antigo: um bombeiro briga com o lampião; outro acende a lâmpada e sai",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "lâmpada",
+     "ambiente vila"
+    ],
+    "complexidade": "baixa",
+    "essencial": "lampião apagado, lâmpada acesa"
+   },
+   "recompensa": "dado",
+   "rehook": true
+  },
+  {
+   "fala": "Contam que, na saída para o incêndio, davam um tapinha nela, para dar sorte.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "contribui": [
+    "informacao",
+    "humor",
+    "progressao"
+   ],
+   "emocao": "divertido, contido",
+   "visual": "Bombeiros no estribo do carro passam por baixo: tapa, tapa, tapa. A lâmpada balança e continua",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "lâmpada",
+     "carro de bombeiro"
+    ],
+    "complexidade": "media",
+    "essencial": "mãos batendo de leve na lâmpada",
+    "plano_b": "só as mãos passando no quadro, sem o carro inteiro"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Até um repórter ir atrás da idade dela. Deu recorde mundial.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "notícia",
+   "visual": "Bloquinho, lupa, e a mão do próximo bombeiro para no ar",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "lâmpada"
+    ],
+    "complexidade": "baixa",
+    "essencial": "repórter olhando para cima"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "Aí ela mudou de quartel com escolta: polícia e caminhão de bombeiro.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "contribui": [
+    "progressao",
+    "humor"
+   ],
+   "emocao": "solene",
+   "visual": "Cortejo inteiro em volta de uma caixinha",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "carro de bombeiro",
+     "ambiente cidade"
+    ],
+    "complexidade": "media",
+    "essencial": "caixinha no meio do cortejo",
+    "plano_b": "caixinha no banco e as luzes passando"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "E ganhou guarda-costas: um aparelho só dela, contra pico de energia.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    5
+   ],
+   "contribui": [
+    "informacao",
+    "humor",
+    "expectativa"
+   ],
+   "emocao": "orgulhoso",
+   "visual": "Aparelho maior que a lâmpada, com uma luzinha verde",
+   "producao": {
+    "assets": [
+     "lâmpada",
+     "aparelho"
+    ],
+    "complexidade": "baixa",
+    "essencial": "aparelho ligado à lâmpada"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Numa madrugada, quem assistia pela internet deu o aviso: ela apagou.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    6
+   ],
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "baixo, grave",
+   "visual": "Tela de computador escura; rostos iluminados só pelo monitor",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "tela"
+    ],
+    "complexidade": "baixa",
+    "essencial": "tela preta"
+   },
+   "recompensa": "virada",
+   "silencio": 0.5
+  },
+  {
+   "fala": "Chamaram um eletricista. A lâmpada estava ótima. Quem pifou foi o guarda-costas.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    6,
+    7
+   ],
+   "contribui": [
+    "informacao",
+    "humor",
+    "progressao"
+   ],
+   "emocao": "seco, última palavra limpa",
+   "visual": "O eletricista olha a lâmpada, olha para baixo: o aparelho solta um fio de fumaça",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "lâmpada",
+     "aparelho"
+    ],
+    "complexidade": "baixa",
+    "essencial": "aparelho com fumaça"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "Ligada direto, sem proteção, ela brilhou por algumas horas como nova. Ninguém sabe por quê.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    8
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "admirado",
+   "visual": "A luz cresce e enche o galpão; todos cobrem os olhos; depois volta à luz fraquinha",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "lâmpada"
+    ],
+    "complexidade": "baixa",
+    "essencial": "luz crescendo"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "Agora o quartel vai ser demolido. Mas só depois de aprovarem a mudança da lâmpada.",
+   "funcao": "payoff",
+   "liga": "mas",
+   "depende_de": [
+    5,
+    8
+   ],
+   "contribui": [
+    "payoff",
+    "humor"
+   ],
+   "emocao": "sereno",
+   "visual": "Máquina de demolição parada, motor ligado, esperando; a caixinha passa na frente",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "lâmpada",
+     "máquina"
+    ],
+    "complexidade": "media",
+    "essencial": "máquina esperando a caixinha",
+    "plano_b": "placa de obra e a lâmpada acesa atrás dela"
+   },
+   "recompensa": "callback"
+  }
+ ],
+ "payoff": "Tudo em volta quebra ou é derrubado, e a lâmpada continua com prioridade.",
+ "payoff_tipo": "permanencia",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "A máquina esperando a lâmpada é a piada final; pergunta depois dela enfraquece. Os dez últimos vídeos pediram comentário."
+ },
+ "humor": [
+  {
+   "linha": 3,
+   "mecanismo": "contraste",
+   "esperava": "cuidado com uma relíquia",
+   "recebeu": "tapa para dar sorte"
+  },
+  {
+   "linha": 5,
+   "mecanismo": "incongruencia",
+   "esperava": "escolta de autoridade",
+   "recebeu": "escolta de lâmpada"
+  },
+  {
+   "linha": 10,
+   "mecanismo": "callback",
+   "esperava": "a lâmpada sai junto com o entulho",
+   "recebeu": "a obra espera por ela"
+  },
+  {
+   "linha": 8,
+   "mecanismo": "reversao",
+   "esperava": "a lâmpada queimou",
+   "recebeu": "pifou o guarda-costas"
+  },
+  {
+   "linha": 6,
+   "mecanismo": "incongruencia",
+   "esperava": "um equipamento de proteção",
+   "recebeu": "um guarda-costas de lâmpada"
+  }
+ ],
+ "visual_novo": [
+  "lâmpada",
+  "câmera",
+  "aparelho",
+  "carro de bombeiro",
+  "tela",
+  "máquina"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Em 1901, a dona da companhia de luz doou a lâmpada.",
+   "problema": "Biografia do objeto virava lista.",
+   "mudou": "O fio agora é: tudo o que tentou cuidar dela falhou antes."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "sistema de alimentação ininterrupta",
+   "problema": "Termo técnico.",
+   "mudou": "Virou 'guarda-costas: um aparelho só dela'."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "A escolta aparecia sem motivo.",
+   "mudou": "L4 dá o recorde; L5 é consequência."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "A piada do protetor vinha no meio da frase.",
+   "mudou": "Guarda-costas é a última palavra de L8."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "",
+   "problema": "Cinco datas.",
+   "mudou": "Nenhuma data falada; só a idade."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "E você, tem alguma coisa velha que funciona?",
+   "problema": "Pergunta genérica.",
+   "mudou": "Termina na demolição que espera."
+  }
+ ],
+ "ponto_mais_fraco": "L2 é explicação e cai logo depois do gancho: a imagem do lampião precisa ter ação.",
+ "rubrica": {
+  "premissa": {
+   "nota": 4,
+   "por_que": "L1 junta duas coisas verdadeiras que parecem trocadas: a câmera quebra, a lâmpada não."
+  },
+  "gancho": {
+   "nota": 4,
+   "por_que": "L1 mostra a câmera caindo ao lado da lâmpada acesa; entende-se no mudo."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L5 nasce de L4, L6 de L5, e L8 vira L6 do avesso."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L10 repete a ideia de L1 em escala maior."
+  },
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L8: nenhum vídeo do canal usou um protetor que quebra antes."
+  },
+  "falavel": {
+   "nota": 4,
+   "por_que": "L9 é a única fala longa."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L5 tem a solenidade ridícula do canal."
+  },
+  "integracao": {
+   "nota": 4,
+   "por_que": "L10 só funciona inteira com a máquina esperando."
+  },
+  "viabilidade": {
+   "nota": 4,
+   "por_que": "L1 a L10 usam gente pronta e uma lâmpada."
+  },
+  "valor_canal": {
+   "nota": 4,
+   "por_que": "L9 admite o que não se sabe."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L1 e L8 vêm do prefeito; L10, do jornal local de 2026; L9, do comitê da lâmpada."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L1 é literal: três câmeras expiraram, 125 anos completados em 2026."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L8 explica L7."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 diz para que servia."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L10 é o estado atual do caso."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L7 tem silêncio antes da resposta."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L3 e L5."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "A lâmpada que enterrou o próprio guarda-costas",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "Por que essa lâmpada não apaga?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "Uma lâmpada com escolta da polícia",
+    "enfoque": "situacao"
+   }
+  ],
+  "escolhido": "A lâmpada que enterrou o próprio guarda-costas",
+  "por_que": "Fato verdadeiro e invertido; não entrega o fim.",
+  "primeiro_quadro": {
+   "quem": "a lâmpada",
+   "acao": "a câmera ao lado cai soltando fumaça",
+   "foco": "lâmpada acesa no centro"
+  },
+  "legenda": "Livermore, Califórnia. Fontes: comitê da lâmpada, prefeitura (via Patch) e Pleasanton Weekly.",
+  "tags": [
+   "historia",
+   "curiosidades",
+   "lampada",
+   "acontecidos"
+  ]
+ },
+ "fatos": [
+  {
+   "afirmacao": "Três câmeras instaladas para filmar a lâmpada pararam de funcionar",
+   "linhas": [
+    1
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Patch Livermore: Mayor calls the Centennial Bulb a constant in our community",
+     "url": "https://patch.com/california/livermore/mayor-calls-the-centennial-bulb-a-constant-in-our-community",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "we have installed three bulb cams over the years. Each had expired after their relatively short lives"
+     }
+    }
+   ],
+   "incerteza": "Declaração do prefeito, de 2013 ou pouco depois; pode ter havido outras câmeras desde então.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A lâmpada funciona desde 1901 e completou 125 anos em 2026",
+   "linhas": [
+    1
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Pleasanton Weekly, 15/07/2026",
+     "url": "https://www.pleasantonweekly.com/family-lifestyle/2026/07/15/legendary-livermore-lamp-reaches-125-year-milestone/",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Since 1901, the bulb has burned for over 1.5 million hours with intermittent outs"
+     }
+    },
+    {
+     "tipo": "primaria",
+     "ref": "Comitê da lâmpada de Livermore: Facts",
+     "url": "https://www.centennialbulb.org/facts.htm",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "First installed at the fire department hose cart house on L Street in 1901"
+     }
+    }
+   ],
+   "incerteza": "Apagou algumas vezes; por isso a fala diz 'funciona', e não 'nunca apagou'.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Foi doada aos bombeiros e servia para não perder tempo com lampião",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Patch Livermore: Mayor calls the Centennial Bulb a constant in our community",
+     "url": "https://patch.com/california/livermore/mayor-calls-the-centennial-bulb-a-constant-in-our-community",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "so that the firefighters would not waste precious moments lighting a kerosene lantern"
+     }
+    },
+    {
+     "tipo": "primaria",
+     "ref": "Comitê da lâmpada de Livermore: Facts",
+     "url": "https://www.centennialbulb.org/facts.htm",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Was donated to the Fire Department in 1901 by Dennis Bernal"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Os bombeiros tocavam na lâmpada para dar sorte ao sair",
+   "linhas": [
+    3
+   ],
+   "classe": "testemunho",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Pleasanton Weekly, 15/07/2026",
+     "url": "https://www.pleasantonweekly.com/family-lifestyle/2026/07/15/legendary-livermore-lamp-reaches-125-year-milestone/",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "you would reach over your head and you"
+     }
+    }
+   ],
+   "incerteza": "Lembrança de um bombeiro aposentado que entrou nos anos 1970.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Um repórter notou a idade dela em 1972 e o recorde foi reconhecido",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Centennial Light",
+     "url": "https://en.wikipedia.org/wiki/Centennial_Light",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Its unusual longevity was first noticed in 1972 by reporter Mike Dunstan"
+     }
+    },
+    {
+     "tipo": "primaria",
+     "ref": "Comitê da lâmpada de Livermore: Facts",
+     "url": "https://www.centennialbulb.org/facts.htm",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Declared the oldest known working lightbulb by Guinness Book of World Records"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Em 1976 mudou de quartel com escolta de polícia e caminhão de bombeiro",
+   "linhas": [
+    5
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "primaria",
+     "ref": "Comitê da lâmpada de Livermore: Facts",
+     "url": "https://www.centennialbulb.org/facts.htm",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "In 1976 it was moved with a full police and fire truck escort"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Recebeu um aparelho de energia para protegê-la de picos",
+   "linhas": [
+    6
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Patch Livermore: Mayor calls the Centennial Bulb a constant in our community",
+     "url": "https://patch.com/california/livermore/mayor-calls-the-centennial-bulb-a-constant-in-our-community",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "to protect the light bulb from power surges"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Quem viu a lâmpada apagada pela internet, de madrugada, avisou",
+   "linhas": [
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Patch Livermore: Mayor calls the Centennial Bulb a constant in our community",
+     "url": "https://patch.com/california/livermore/mayor-calls-the-centennial-bulb-a-constant-in-our-community",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "to look at our light bulb at 2:00 in the morning and notified us as soon as they saw the unthinkable"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Quem falhou foi o aparelho de proteção, não a lâmpada; um eletricista foi chamado",
+   "linhas": [
+    8
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Patch Livermore: Mayor calls the Centennial Bulb a constant in our community",
+     "url": "https://patch.com/california/livermore/mayor-calls-the-centennial-bulb-a-constant-in-our-community",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "the device installed to protect the bulb had failed"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Centennial Light",
+     "url": "https://en.wikipedia.org/wiki/Centennial_Light",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "an electrician was called in to confirm its status"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Religada direto, brilhou a 60 watts por algumas horas e voltou a 4 watts; a razão é desconhecida",
+   "linhas": [
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "primaria",
+     "ref": "Comitê da lâmpada de Livermore: Facts",
+     "url": "https://www.centennialbulb.org/facts.htm",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "When it was plugged back in it shined at 60 Watts for a few hours"
+     }
+    }
+   ],
+   "incerteza": "60 watts é a potência original.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O quartel será demolido a partir de agosto de 2027, e a licença depende do plano de mudança da lâmpada",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Pleasanton Weekly, 25/08/2026",
+     "url": "https://www.pleasantonweekly.com/fire-wildfire/2026/08/25/lpfd-fire-station-no-6-overhaul-to-begin-next-year-temporarily-relocating-centennial-light-bulb/",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Prior to issuing a permit for demolition, city staff are set to approve a plan to relocate the light bulb"
+     }
+    }
+   ],
+   "incerteza": "Previsão de agosto de 2026: reconferir antes de gerar a voz.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "O número de horas apagada em 2013 diverge entre as fontes (6 a quase 10): o roteiro não diz.",
+  "A causa da duração não é afirmada."
+ ]
+}

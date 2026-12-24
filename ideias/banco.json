@@ -437,22 +437,22 @@
    "familia": "objeto_com_destino",
    "formato": "caso_real",
    "fila": "familiar",
-   "premissa": "Uma lâmpada acesa em 1901, num quartel de bombeiros, continua acesa; ela já ganhou festa de aniversário.",
-   "promessa": "Você vai conhecer a lâmpada que ninguém tem coragem de trocar.",
-   "angulo": "Objeto comum tratado como celebridade.",
-   "primeiro_quadro": "Lâmpada fraquinha no teto do quartel, com chapéu de festa pendurado do lado.",
+   "premissa": "Uma lâmpada acesa em 1901 num quartel de bombeiros da Califórnia continua funcionando; três câmeras e o aparelho que a protegia pifaram antes dela.",
+   "promessa": "Você vai ver o que já quebrou tentando cuidar de uma lâmpada que não quebra.",
+   "angulo": "Tudo o que foi posto para cuidar da lâmpada quebrou primeiro.",
+   "primeiro_quadro": "Uma câmera de segurança solta fumaça e cai; a lâmpada, no mesmo fio, continua acesa.",
    "lacuna": "Por que ela não queima?",
-   "payoff_texto": "Mudou de quartel com escolta do caminhão de bombeiros.",
+   "payoff_texto": "O quartel vai ser demolido, mas a licença só sai depois de aprovado o plano de mudança da lâmpada.",
    "situacao_publico": "A sua queimou semana passada.",
    "motivo_compartilhar": "\"E a minha dura três meses.\"",
    "hipotese": "",
    "conceito": {
     "situacao": "quartel de bombeiros",
-    "elemento": "lampada",
-    "mecanismo": "objeto-comum-vira-celebridade",
-    "consequencia": "todos tem medo de mexer",
-    "payoff": "mudança com escolta",
-    "estrutura": "biografia-de-objeto"
+    "elemento": "lampada centenaria",
+    "mecanismo": "o-que-protege-quebra-antes-do-protegido",
+    "consequencia": "cidade cuida da lampada como celebridade",
+    "payoff": "demolicao espera a mudanca da lampada",
+    "estrutura": "objeto-que-sobrevive-a-tudo"
    },
    "notas": {
     "curiosidade": 4,
@@ -468,16 +468,46 @@
    },
    "justificativa": {
     "forte": "Humor vem pronto dos fatos.",
-    "fraco": "Biografia de objeto pode virar lista.",
-    "incerteza": "O motivo da duração tem várias explicações."
+    "fraco": "L2 é explicação e cai logo depois do gancho: a imagem do lampião precisa ter ação.",
+    "incerteza": "O número de horas apagada em 2013 diverge entre as fontes (6 a quase 10): o roteiro não diz."
    },
    "afeto": "surpresa",
    "gancho_tipo": "contraste",
    "complexidade": "baixa",
    "riscos": [],
    "pesquisa": {
-    "situacao": "parcial",
+    "situacao": "verificada",
     "fontes": [
+     {
+      "tipo": "imprensa",
+      "ref": "Patch Livermore: Mayor calls the Centennial Bulb a constant in our community",
+      "url": "https://patch.com/california/livermore/mayor-calls-the-centennial-bulb-a-constant-in-our-community",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "we have installed three bulb cams over the years. Each had expired after their relatively short lives"
+      }
+     },
+     {
+      "tipo": "imprensa",
+      "ref": "Pleasanton Weekly, 15/07/2026",
+      "url": "https://www.pleasantonweekly.com/family-lifestyle/2026/07/15/legendary-livermore-lamp-reaches-125-year-milestone/",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "Since 1901, the bulb has burned for over 1.5 million hours with intermittent outs"
+      }
+     },
+     {
+      "tipo": "primaria",
+      "ref": "Comitê da lâmpada de Livermore: Facts",
+      "url": "https://www.centennialbulb.org/facts.htm",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "First installed at the fire department hose cart house on L Street in 1901"
+      }
+     },
      {
       "tipo": "enciclopedia",
       "ref": "Wikipedia: Centennial Light",
@@ -485,15 +515,25 @@
       "consulta": {
        "em": "2026-12-24",
        "situacao": "lida",
-       "trecho": "which was made in a specially designed box and with full firetruck escort"
+       "trecho": "Its unusual longevity was first noticed in 1972 by reporter Mike Dunstan"
+      }
+     },
+     {
+      "tipo": "imprensa",
+      "ref": "Pleasanton Weekly, 25/08/2026",
+      "url": "https://www.pleasantonweekly.com/fire-wildfire/2026/08/25/lpfd-fire-station-no-6-overhaul-to-begin-next-year-temporarily-relocating-centennial-light-bulb/",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "Prior to issuing a permit for demolition, city staff are set to approve a plan to relocate the light bulb"
       }
      }
     ],
-    "nota": "Falta fonte forte além da enciclopédia."
+    "nota": "páginas lidas em 24/12/2026"
    },
-   "recomendacao": "guardar",
+   "recomendacao": "roteirizar",
    "content_type": "factual_documentary",
-   "estado": "research_pending",
+   "estado": "review_ready",
    "decisoes": [
     {
      "em": "2026-12-24",
@@ -508,6 +548,34 @@
      "para": "research_pending",
      "por": "claude",
      "motivo": "Falta fonte forte além da enciclopédia."
+    },
+    {
+     "em": "2026-12-24",
+     "de": "research_pending",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "fontes lidas e trechos localizados nas páginas"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "brief_ready",
+     "por": "claude",
+     "motivo": "brief conferido sem bloqueio"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "brief_ready",
+     "para": "drafted",
+     "por": "claude",
+     "motivo": "roteiro escrito em 24/12"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "drafted",
+     "para": "review_ready",
+     "por": "claude",
+     "motivo": "conferência automática sem bloqueio; espera o voto do dono"
     }
    ],
    "atualizado_em": "2026-12-24",
@@ -515,7 +583,8 @@
     "decisao": "quero",
     "em": "2026-12-24",
     "quer_dizer": "pode planejar e escrever; não aprova texto"
-   }
+   },
+   "auto_check_passed": true
   },
   {
    "id": "crianca-no-correio",
@@ -1021,22 +1090,22 @@
    "familia": "erro_e_conserto",
    "formato": "caso_real",
    "fila": "familiar",
-   "premissa": "A França encomendou dois mil trens novos e descobriu depois que eles eram largos demais para muitas plataformas.",
-   "promessa": "Você vai ver uma conta de cinquenta milhões por causa de uns centímetros.",
-   "angulo": "Medida não conferida, em escala nacional.",
-   "primeiro_quadro": "Trem novo se aproxima da estação. A plataforma começa a raspar.",
+   "premissa": "A França comprou trens regionais mais largos e precisou raspar plataformas para eles passarem; as próprias empresas investigaram e concluíram que ninguém errou.",
+   "promessa": "Você vai entender como um país compra um trem que não passa na estação, e quem levou a culpa.",
+   "angulo": "O investigado investiga, e a culpa sobra para a plataforma.",
+   "primeiro_quadro": "Trem novo para de repente: a lateral encosta na plataforma. Um operário começa a lixar a plataforma.",
    "lacuna": "Ninguém mediu?",
-   "payoff_texto": "Saiu mais barato lixar as estações do que mexer nos trens.",
+   "payoff_texto": "O relatório das próprias empresas concluiu que não houve erro: o trem estava na norma, as plataformas é que eram antigas.",
    "situacao_publico": "Quem já comprou sofá que não passou na porta.",
    "motivo_compartilhar": "\"Eu com o sofá.\"",
    "hipotese": "",
    "conceito": {
-    "situacao": "ferrovia francesa",
-    "elemento": "trem largo",
-    "mecanismo": "medida-nao-conferida",
-    "consequencia": "raspa na plataforma",
-    "payoff": "mudam a estacao",
-    "estrutura": "erro-e-remendo"
+    "situacao": "ferrovia de um pais",
+    "elemento": "trem largo demais",
+    "mecanismo": "adaptar-o-mundo-ao-erro",
+    "consequencia": "obra em mil e trezentas plataformas",
+    "payoff": "investigacao conclui que ninguem errou",
+    "estrutura": "erro-investigado-pelos-autores"
    },
    "notas": {
     "curiosidade": 4,
@@ -1050,32 +1119,52 @@
    "por_que": {},
    "justificativa": {
     "forte": "Comparação com o sofá é imediata.",
-    "fraco": "Próximo do Gimli (erro de medida).",
-    "incerteza": "O motivo exato do erro de medição precisa de mais fonte."
+    "fraco": "L10 tem duas frases e fecha o vídeo: precisa de pausa entre elas.",
+    "incerteza": "As matérias da semana repetem em parte a mesma nota das empresas."
    },
    "afeto": "ironia",
    "gancho_tipo": "contraste",
    "complexidade": "media",
    "riscos": [],
    "pesquisa": {
-    "situacao": "parcial",
+    "situacao": "verificada",
     "fontes": [
      {
       "tipo": "imprensa",
-      "ref": "BBC News: French red faces over trains that are too wide",
+      "ref": "BBC News, 21/05/2014",
       "url": "https://www.bbc.com/news/world-europe-27497727",
       "consulta": {
        "em": "2026-12-24",
        "situacao": "lida",
-       "trecho": "2,000 new trains it ordered at a cost of 15bn euros"
+       "trecho": "are too wide for many regional platforms"
+      }
+     },
+     {
+      "tipo": "imprensa",
+      "ref": "macommune.info, 21/05/2014",
+      "url": "https://www.macommune.info/nouveaux-trains-regionaux-trop-larges-1300-quais-a-raboter-101911",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "Ca peut consister à raboter un quai de quelques centimètres"
+      }
+     },
+     {
+      "tipo": "imprensa",
+      "ref": "AFP via Webmanagercenter, 26/05/2014",
+      "url": "https://www.webmanagercenter.com/2014/05/26/150559/cuvillier-defend-la-sncf-sur-les-ter-trop-larges-mais-annonce-des-mesures/",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "réalisé en interne par la SNCF et RFF"
       }
      }
     ],
-    "nota": "O \"mais barato\" ainda não tem fonte."
+    "nota": "páginas lidas em 24/12/2026"
    },
-   "recomendacao": "guardar",
+   "recomendacao": "roteirizar",
    "content_type": "factual_documentary",
-   "estado": "research_pending",
+   "estado": "review_ready",
    "decisoes": [
     {
      "em": "2026-12-24",
@@ -1090,6 +1179,34 @@
      "para": "research_pending",
      "por": "claude",
      "motivo": "O \"mais barato\" ainda não tem fonte."
+    },
+    {
+     "em": "2026-12-24",
+     "de": "research_pending",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "fontes lidas e trechos localizados nas páginas"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "brief_ready",
+     "por": "claude",
+     "motivo": "brief conferido sem bloqueio"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "brief_ready",
+     "para": "drafted",
+     "por": "claude",
+     "motivo": "roteiro escrito em 24/12"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "drafted",
+     "para": "review_ready",
+     "por": "claude",
+     "motivo": "conferência automática sem bloqueio; espera o voto do dono"
     }
    ],
    "atualizado_em": "2026-12-24",
@@ -1097,7 +1214,8 @@
     "decisao": "quero",
     "em": "2026-12-24",
     "quer_dizer": "pode planejar e escrever; não aprova texto"
-   }
+   },
+   "auto_check_passed": true
   },
   {
    "id": "cafe-dos-gemeos",

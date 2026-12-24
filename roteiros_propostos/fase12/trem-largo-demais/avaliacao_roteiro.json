@@ -1,0 +1,61 @@
+{
+ "canal": "acontecidos",
+ "video": "trem-largo-demais",
+ "formato": "caso_real",
+ "lint": "sem FAIL; avisos R3 e R8 lidos e mantidos",
+ "checklist": {
+  "ideia_interessante": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "gancho_imediato": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compreensivel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "pergunta_mantem": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "narrativa_evolui": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "recompensas": {
+   "estado": "fraco",
+   "comentario": "O lint acusa 7,5 s entre L4 e L6; L5 é o valor da conta e passa rápido."
+  },
+  "momento_memoravel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "humor_ou_informacao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "final_entrega": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compartilhamento": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "discussao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "identidade": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "motivo_para_seguir": {
+   "estado": "fraco",
+   "comentario": "Não puxa um próximo caso."
+  }
+ },
+ "diagnostico": "O fim é a melhor parte. O risco é soar como acusação; por isso L10 dá a versão oficial."
+}

@@ -1,0 +1,78 @@
+{
+ "ideia": "trem-largo-demais",
+ "formato": "caso_real",
+ "promessa": "Você vai entender como um país compra um trem que não passa na estação, e quem levou a culpa.",
+ "premissa": "A França comprou trens regionais mais largos e precisou raspar plataformas para eles passarem; as próprias empresas investigaram e concluíram que ninguém errou.",
+ "angulo": "O investigado investiga, e a culpa sobra para a plataforma.",
+ "tom": "Seco, como leitura de relatório.",
+ "atalhos_proibidos": [
+  "dizer que foi mais barato raspar",
+  "acusar uma pessoa",
+  "dizer o número de trens"
+ ],
+ "sabe_antes": "Alguém mede antes de comprar um trem.",
+ "sabe_depois": "Um país pode seguir a norma e mesmo assim o trem não passar.",
+ "aberturas": [
+  {
+   "tipo": "resultado_parcial",
+   "texto": "A França comprou trens novos e teve que raspar as estações para eles passarem.",
+   "imagem": "trem preso na plataforma"
+  },
+  {
+   "tipo": "pergunta",
+   "texto": "Quem errou a largura do trem?",
+   "imagem": "fita métrica"
+  },
+  {
+   "tipo": "contraste",
+   "texto": "O trem estava na norma. A estação, não.",
+   "imagem": "trem e plataforma"
+  }
+ ],
+ "abertura_escolhida": 1,
+ "por_que_esta_abertura": "Causa e solução absurda numa frase só, verdadeira ao pé da letra.",
+ "estruturas": [
+  {
+   "id": "A",
+   "como": "Fato incomum, por que eram largos, obra, investigação, conclusão."
+  },
+  {
+   "id": "B",
+   "como": "Pergunta quem errou e segue as pistas até o relatório."
+  }
+ ],
+ "estrutura_escolhida": "A",
+ "por_que_esta_estrutura": "Quem assiste precisa ver a obra antes de perguntar de quem é a culpa.",
+ "cadeia": [
+  "O trem novo é mais largo, por conforto",
+  "Muita plataforma fica perto demais do trilho",
+  "Começa a obra de 50 milhões",
+  "Um jornal satírico conta e as empresas confirmam",
+  "O governo manda investigar",
+  "As próprias empresas fazem o relatório",
+  "Conclusão: ninguém errou"
+ ],
+ "revelacao": "A investigação ficou com as próprias empresas.",
+ "payoff": "O relatório das próprias empresas concluiu que não houve erro: o trem estava na norma, as plataformas é que eram antigas.",
+ "cta": "silencio",
+ "duracao_s": [
+  41,
+  55
+ ],
+ "evidencias": [
+  "BBC News, 21/05/2014",
+  "macommune.info, 21/05/2014",
+  "AFP via Webmanagercenter, 26/05/2014"
+ ],
+ "nao_inventar": [
+  "pensamento do porta-voz",
+  "quem mediu errado"
+ ],
+ "reuso": [
+  "pessoa",
+  "ambiente cidade"
+ ],
+ "limites_de_producao": [
+  "trem, plataforma e jornal são peças novas"
+ ]
+}

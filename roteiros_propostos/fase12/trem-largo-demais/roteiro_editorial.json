@@ -1,0 +1,818 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "formato": "caso_real",
+ "objetivo": "retencao",
+ "content_type": "factual_documentary",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "id": "trem-largo-demais",
+ "ideia": "trem-largo-demais",
+ "titulo": "O trem não cabia. Rasparam a estação.",
+ "tema": "Os trens regionais largos demais e a investigação de 2014 na França",
+ "promessa": "Você vai entender como um país compra um trem que não passa na estação, e quem levou a culpa.",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "ferrovia de um pais",
+  "elemento": "trem largo demais",
+  "mecanismo": "adaptar-o-mundo-ao-erro",
+  "consequencia": "obra em mil e trezentas plataformas",
+  "payoff": "investigacao conclui que ninguem errou",
+  "estrutura": "erro-investigado-pelos-autores"
+ },
+ "gancho": {
+  "mecanismo": "afirmacao_surpreendente",
+  "imagem": "Trem novo para de repente: a lateral encosta na plataforma. Um operário começa a lixar a plataforma.",
+  "pergunta": "Quem errou na largura do trem?",
+  "respondida_em": 10,
+  "entrega": "concluíram que ninguém errou",
+  "alternativas": [
+   {
+    "texto": "Mil e trezentas estações eram estreitas demais para o trem novo.",
+    "mecanismo": "fato_direto",
+    "por_que_nao": "Fala em estação quando o número é de plataformas."
+   },
+   {
+    "texto": "Quem você demitiria por comprar um trem que não cabe?",
+    "mecanismo": "pergunta_impossivel",
+    "por_que_nao": "Afirma culpa antes de contar o caso."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "A França comprou trens novos e teve que raspar as estações para eles passarem.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "seco",
+   "visual": "Trem novo e brilhante chega e trava, raspando na plataforma. Um operário já está de lixa na mão",
+   "producao": {
+    "assets": [
+     "trem",
+     "plataforma",
+     "operário"
+    ],
+    "complexidade": "media",
+    "essencial": "trem encostando na plataforma",
+    "plano_b": "só a borda do trem e a borda da plataforma"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "Eram vinte centímetros mais largos. De propósito, para dar mais conforto.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "explicando",
+   "visual": "Dentro do vagão, passageiro abre os cotovelos, satisfeito",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "trem"
+    ],
+    "complexidade": "baixa",
+    "essencial": "poltrona folgada"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "Faltou combinar com as plataformas: mil e trezentas iam precisar de obra.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    2
+   ],
+   "contribui": [
+    "informacao",
+    "humor",
+    "progressao"
+   ],
+   "emocao": "irônico, contido",
+   "visual": "De cima: o trem na linha, as bordas chegando perto dos dois lados",
+   "producao": {
+    "assets": [
+     "trem",
+     "plataforma"
+    ],
+    "complexidade": "media",
+    "essencial": "trem espremido entre plataformas",
+    "plano_b": "uma plataforma só, com fita métrica"
+   },
+   "recompensa": "piada",
+   "rehook": true
+  },
+  {
+   "fala": "Em algumas, bastava tirar uns centímetros da beirada. Em outras, mudar um armário elétrico de lugar.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "prático",
+   "visual": "Operário lixa; outro empurra um armário dois palmos para trás e confere com a fita",
+   "producao": {
+    "assets": [
+     "operário",
+     "plataforma"
+    ],
+    "complexidade": "baixa",
+    "essencial": "fita métrica e lixa"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "A conta: uns cinquenta milhões de euros.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "sem enfeite",
+   "visual": "Poeira de concreto cai e vira pilha; em cima, a etiqueta do valor",
+   "producao": {
+    "assets": [
+     "operário"
+    ],
+    "complexidade": "baixa",
+    "essencial": "pilha de pó e o valor"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "Quem contou foi um jornal de humor. E não era piada: as empresas confirmaram.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    5
+   ],
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "pausa antes da confirmação",
+   "visual": "Leitor ri do jornal; vira a página, para de rir",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "jornal"
+    ],
+    "complexidade": "baixa",
+    "essencial": "riso que morre"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Um porta-voz admitiu: descobriram o problema um pouco tarde.",
+   "funcao": "dado",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "quase inaudível no fim",
+   "visual": "Porta-voz no microfone; atrás dele, o trem parado e a lixadeira ligada",
+   "producao": {
+    "assets": [
+     "chefe",
+     "trem"
+    ],
+    "complexidade": "baixa",
+    "essencial": "trem parado atrás do porta-voz"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "O governo mandou investigar. E a investigação ficou com as próprias empresas.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    7
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "seco",
+   "visual": "Pasta 'investigação' passa de mão em mão e volta para quem a recebeu primeiro",
+   "producao": {
+    "assets": [
+     "chefe",
+     "carta"
+    ],
+    "complexidade": "baixa",
+    "essencial": "pasta que volta para o mesmo homem"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "Elas notaram que a dona dos trilhos não tinha um registro completo da própria rede.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    8
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "surpreso, baixo",
+   "visual": "Gaveta enorme aberta; dentro, uma folha pela metade",
+   "producao": {
+    "assets": [
+     "chefe",
+     "carta"
+    ],
+    "complexidade": "baixa",
+    "essencial": "arquivo quase vazio"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "E concluíram que ninguém errou. O trem estava na norma. Muita plataforma é que era do tempo do trem mais magro.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    3,
+    8
+   ],
+   "contribui": [
+    "payoff",
+    "humor",
+    "informacao"
+   ],
+   "emocao": "conclusão de relatório",
+   "visual": "O trem passa, enfim, encolhendo a barriga; a plataforma raspada solta um último grão",
+   "producao": {
+    "assets": [
+     "trem",
+     "plataforma",
+     "operário"
+    ],
+    "complexidade": "media",
+    "essencial": "trem passando justo",
+    "plano_b": "folga de um dedo entre as duas bordas"
+   },
+   "recompensa": "callback"
+  }
+ ],
+ "payoff": "As próprias empresas investigaram e concluíram que ninguém errou; as estações é que eram antigas.",
+ "payoff_tipo": "ironia",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "A conclusão do relatório já é a piada; quem quiser discutir a culpa comenta sozinho."
+ },
+ "humor": [
+  {
+   "linha": 3,
+   "mecanismo": "subestimacao",
+   "esperava": "erro técnico explicado",
+   "recebeu": "faltou combinar com as plataformas"
+  },
+  {
+   "linha": 6,
+   "mecanismo": "reversao",
+   "esperava": "era piada do jornal",
+   "recebeu": "as empresas confirmaram"
+  },
+  {
+   "linha": 7,
+   "mecanismo": "subestimacao",
+   "esperava": "uma desculpa técnica",
+   "recebeu": "um pouco tarde"
+  },
+  {
+   "linha": 10,
+   "mecanismo": "ironia",
+   "esperava": "um culpado",
+   "recebeu": "a plataforma"
+  }
+ ],
+ "visual_novo": [
+  "trem",
+  "plataforma",
+  "jornal"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Saiu mais barato lixar as estações.",
+   "problema": "Não há fonte para 'mais barato'.",
+   "mudou": "Saiu; o fim passou a ser a investigação."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "dois mil trens",
+   "problema": "BBC fala em 2.000; a Assembleia francesa, em 341.",
+   "mudou": "Sem número de trens."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "O roteiro acusava a empresa de ter medido errado.",
+   "mudou": "O relatório oficial nega erro; a fala conta as duas coisas."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "Fala do ministro repetia a piada.",
+   "mudou": "Cortada."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "",
+   "problema": "Siglas das duas empresas.",
+   "mudou": "'As empresas' e 'a dona dos trilhos'."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "",
+   "problema": "Terminava no valor.",
+   "mudou": "Termina em quem levou a culpa."
+  }
+ ],
+ "ponto_mais_fraco": "L10 tem duas frases e fecha o vídeo: precisa de pausa entre elas.",
+ "rubrica": {
+  "premissa": {
+   "nota": 4,
+   "por_que": "L1 é verdade ao pé da letra e parece piada."
+  },
+  "gancho": {
+   "nota": 4,
+   "por_que": "L1 mostra o trem preso; entende-se no mudo."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L8 nasce de L6 e L7; L10 fecha L1."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L10 troca o culpado esperado pela plataforma."
+  },
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L8: primeira história do canal em que o investigado investiga."
+  },
+  "falavel": {
+   "nota": 4,
+   "por_que": "L4 e L10 pedem respiração."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L8 a L10 são instituição séria contra fato ridículo."
+  },
+  "integracao": {
+   "nota": 4,
+   "por_que": "L8 é contada pela pasta que volta."
+  },
+  "viabilidade": {
+   "nota": 3,
+   "por_que": "L1 e L3 pedem trem e plataforma, que o canal não tem."
+  },
+  "valor_canal": {
+   "nota": 4,
+   "por_que": "L9 explica como foi possível."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L2 a L7 na imprensa da semana; L8 a L10 na AFP e na BBC."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L1 é literal."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L10 usa a explicação da BBC."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 diz por que eram largos."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L10 traz a versão oficial."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L5 e L7 são curtas."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L8."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "O trem não cabia. Rasparam a estação.",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "Quem errou a largura do trem?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "Investigaram a si mesmos e não acharam culpado",
+    "enfoque": "contraste"
+   }
+  ],
+  "escolhido": "O trem não cabia. Rasparam a estação.",
+  "por_que": "Causa e solução absurda em sete palavras.",
+  "primeiro_quadro": {
+   "quem": "trem novo",
+   "acao": "trava raspando na plataforma",
+   "foco": "ponto de contato no centro"
+  },
+  "legenda": "França, 2014. Fontes: BBC, AFP e imprensa regional. O relatório oficial concluiu que não houve erro na encomenda.",
+  "tags": [
+   "historia",
+   "franca",
+   "trem",
+   "acontecidos"
+  ]
+ },
+ "fatos": [
+  {
+   "afirmacao": "Plataformas precisaram ser raspadas para a passagem dos trens novos",
+   "linhas": [
+    1,
+    4
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC News, 21/05/2014",
+     "url": "https://www.bbc.com/news/world-europe-27497727",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "are too wide for many regional platforms"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "macommune.info, 21/05/2014",
+     "url": "https://www.macommune.info/nouveaux-trains-regionaux-trop-larges-1300-quais-a-raboter-101911",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Ca peut consister à raboter un quai de quelques centimètres"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Os trens eram 20 cm mais largos, para dar mais conforto",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "macommune.info, 21/05/2014",
+     "url": "https://www.macommune.info/nouveaux-trains-regionaux-trop-larges-1300-quais-a-raboter-101911",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "plus larges de 20 cm que les précédents pour plus de confort"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   },
+   "causa": "fonte"
+  },
+  {
+   "afirmacao": "1.300 plataformas precisavam de obra para receber os trens",
+   "linhas": [
+    3
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "macommune.info, 21/05/2014",
+     "url": "https://www.macommune.info/nouveaux-trains-regionaux-trop-larges-1300-quais-a-raboter-101911",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "la modernisation de 1.300 quais sur les 8.700 quais"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "BBC News, 21/05/2014",
+     "url": "https://www.bbc.com/news/world-europe-27497727",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "The platform edges are too close to the tracks in some stations"
+     }
+    }
+   ],
+   "incerteza": "1.300 é o total com obra, por motivos diferentes; a fala não diz que todas estavam perto demais do trilho.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Em outros casos, bastava deslocar um armário elétrico",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "macommune.info, 21/05/2014",
+     "url": "https://www.macommune.info/nouveaux-trains-regionaux-trop-larges-1300-quais-a-raboter-101911",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "déplacer une armoire électrique"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O custo foi estimado em 50 milhões de euros",
+   "linhas": [
+    5
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "macommune.info, 21/05/2014",
+     "url": "https://www.macommune.info/nouveaux-trains-regionaux-trop-larges-1300-quais-a-raboter-101911",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "pour un coût de 50 millions d"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "BBC News, 21/05/2014",
+     "url": "https://www.bbc.com/news/world-europe-27497727",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "over 50m euros"
+     }
+    }
+   ],
+   "incerteza": "Um audit falou em 50 a 60 milhões; a fala diz 'uns'.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O caso saiu num jornal satírico e as empresas confirmaram",
+   "linhas": [
+    6
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "macommune.info, 21/05/2014",
+     "url": "https://www.macommune.info/nouveaux-trains-regionaux-trop-larges-1300-quais-a-raboter-101911",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "ont confirmé la SNCF et RFF dans un communiqué, accréditant une information du Canard Enchaîné"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O porta-voz admitiu que descobriram um pouco tarde",
+   "linhas": [
+    7
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "macommune.info, 21/05/2014",
+     "url": "https://www.macommune.info/nouveaux-trains-regionaux-trop-larges-1300-quais-a-raboter-101911",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "On a découvert le problème un peu tardivement"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O governo pediu um relatório, feito internamente pelas duas empresas",
+   "linhas": [
+    8
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "AFP via Webmanagercenter, 26/05/2014",
+     "url": "https://www.webmanagercenter.com/2014/05/26/150559/cuvillier-defend-la-sncf-sur-les-ter-trop-larges-mais-annonce-des-mesures/",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "réalisé en interne par la SNCF et RFF"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O relatório notou que a dona da rede não tinha registro completo e atualizado da infraestrutura",
+   "linhas": [
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "AFP via Webmanagercenter, 26/05/2014",
+     "url": "https://www.webmanagercenter.com/2014/05/26/150559/cuvillier-defend-la-sncf-sur-les-ter-trop-larges-mais-annonce-des-mesures/",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "RFF n’a pas de registre complet et à jour de l’ensemble de l’infrastructure"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Conclusão: não houve erro nas encomendas, e os trens seguiam as normas europeias",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "AFP via Webmanagercenter, 26/05/2014",
+     "url": "https://www.webmanagercenter.com/2014/05/26/150559/cuvillier-defend-la-sncf-sur-les-ter-trop-larges-mais-annonce-des-mesures/",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Il n’y a pas eu d’erreur dans les commandes"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "AFP via Webmanagercenter, 26/05/2014",
+     "url": "https://www.webmanagercenter.com/2014/05/26/150559/cuvillier-defend-la-sncf-sur-les-ter-trop-larges-mais-annonce-des-mesures/",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Les trains trop larges répondent aux normes européennes"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Muitas plataformas tinham mais de 50 anos, de quando os trens eram um pouco mais estreitos",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC News, 21/05/2014",
+     "url": "https://www.bbc.com/news/world-europe-27497727",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "built more than 50 years ago when trains were a little slimmer"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho da página lido e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "As matérias da semana repetem em parte a mesma nota das empresas.",
+  "O número de trens diverge entre as fontes e não é dito."
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "canal": "acontecidos",
+ "video": "lampada-de-1901",
+ "formato": "caso_real",
+ "lint": "sem FAIL; avisos R3 e R8 lidos e mantidos",
+ "checklist": {
+  "ideia_interessante": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "gancho_imediato": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compreensivel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "pergunta_mantem": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "narrativa_evolui": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "recompensas": {
+   "estado": "fraco",
+   "comentario": "O lint acusa 7,9 s sem recompensa entre L5 e L7; L6 traz a piada do guarda-costas, que ele não conta."
+  },
+  "momento_memoravel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "humor_ou_informacao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "final_entrega": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compartilhamento": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "discussao": {
+   "estado": "fraco",
+   "comentario": "Sem pergunta final; pouco a discordar."
+  },
+  "identidade": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "motivo_para_seguir": {
+   "estado": "fraco",
+   "comentario": "Não puxa um próximo caso."
+  }
+ },
+ "diagnostico": "A sequência de coisas que quebram dá unidade. A parte mais fraca é L2, explicação logo depois do gancho."
+}

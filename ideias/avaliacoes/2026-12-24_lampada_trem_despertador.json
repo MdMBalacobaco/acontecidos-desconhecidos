@@ -1,0 +1,242 @@
+{
+ "canal": "acontecidos",
+ "data": "2026-12-24",
+ "aprendizados_consultados": [
+  "APRENDIZADOS.md"
+ ],
+ "ideias": [
+  {
+   "id": "trem-largo-demais",
+   "titulo": "O trem não cabia. Rasparam a estação.",
+   "formato": "caso_real",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "trem novo preso na plataforma já no primeiro quadro"
+    },
+    "curiosidade": {
+     "nota": 8,
+     "justificativa": "fica a pergunta de quem errou a largura"
+    },
+    "identificacao": {
+     "nota": 7,
+     "justificativa": "todo mundo já comprou móvel que não passa na porta"
+    },
+    "originalidade": {
+     "nota": 8,
+     "justificativa": "adaptar o mundo ao erro é motor novo no canal"
+    },
+    "clareza": {
+     "nota": 9,
+     "justificativa": "uma única frase explica o caso inteiro"
+    },
+    "retencao": {
+     "nota": 8,
+     "justificativa": "obra, jornal, investigação"
+    },
+    "recompensa": {
+     "nota": 8,
+     "justificativa": "a conclusão do relatório fecha a pergunta"
+    },
+    "surpresa": {
+     "nota": 8,
+     "justificativa": "o relatório diz que ninguém errou"
+    },
+    "compartilhamento": {
+     "nota": 8,
+     "justificativa": "serve para qualquer firma que investiga a si mesma"
+    },
+    "discussao": {
+     "nota": 8,
+     "justificativa": "dá para discordar da conclusão"
+    },
+    "conversao": {
+     "nota": 6,
+     "justificativa": "caso único, não puxa uma série"
+    },
+    "identidade": {
+     "nota": 9,
+     "justificativa": "instituição séria contra fato ridículo"
+    },
+    "transmissao_social": {
+     "nota": 8,
+     "justificativa": "lembra o chefe que audita a si mesmo"
+    },
+    "verificabilidade": {
+     "nota": 8,
+     "justificativa": "BBC, AFP e imprensa regional lidas"
+    },
+    "pouco_conhecido": {
+     "nota": 7,
+     "justificativa": "saiu em jornal brasileiro na época"
+    },
+    "revelacao_progressiva": {
+     "nota": 8,
+     "justificativa": "três camadas até o relatório"
+    },
+    "vontade_de_contar": {
+     "nota": 8,
+     "justificativa": "dá para contar em uma frase no almoço"
+    }
+   },
+   "riscos": "trem e plataforma precisam ser construídos; versão oficial nega erro: a fala não pode acusar",
+   "diagnostico": "O final é o ponto mais forte. O mais fraco é a conversão: não puxa um próximo caso."
+  },
+  {
+   "id": "lampada-de-1901",
+   "titulo": "A lâmpada que enterrou o próprio guarda-costas",
+   "formato": "caso_real",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "a câmera cai e a lâmpada continua acesa"
+    },
+    "curiosidade": {
+     "nota": 8,
+     "justificativa": "o que mais pifa antes dela?"
+    },
+    "identificacao": {
+     "nota": 6,
+     "justificativa": "coisa velha que não quebra"
+    },
+    "originalidade": {
+     "nota": 7,
+     "justificativa": "lâmpada conhecida; ângulo do protetor é pouco contado"
+    },
+    "clareza": {
+     "nota": 9,
+     "justificativa": "uma única frase explica o caso inteiro"
+    },
+    "retencao": {
+     "nota": 7,
+     "justificativa": "cada cuidado novo é maior que o anterior"
+    },
+    "recompensa": {
+     "nota": 8,
+     "justificativa": "dois finais: guarda-costas e demolição"
+    },
+    "surpresa": {
+     "nota": 8,
+     "justificativa": "quem pifou foi a proteção"
+    },
+    "compartilhamento": {
+     "nota": 7,
+     "justificativa": "manda-se para quem guarda coisa antiga"
+    },
+    "discussao": {
+     "nota": 5,
+     "justificativa": "há pouco o que discutir depois do fim"
+    },
+    "conversao": {
+     "nota": 6,
+     "justificativa": "caso único, não puxa uma série"
+    },
+    "identidade": {
+     "nota": 8,
+     "justificativa": "solenidade com coisa pequena"
+    },
+    "transmissao_social": {
+     "nota": 7,
+     "justificativa": "'a geladeira da minha avó'"
+    },
+    "verificabilidade": {
+     "nota": 8,
+     "justificativa": "prefeito, comitê e jornal local lidos"
+    },
+    "pouco_conhecido": {
+     "nota": 5,
+     "justificativa": "a lâmpada em si é bem conhecida"
+    },
+    "revelacao_progressiva": {
+     "nota": 7,
+     "justificativa": "guarda-costas e depois a obra"
+    },
+    "vontade_de_contar": {
+     "nota": 8,
+     "justificativa": "história boa para contar à mesa"
+    }
+   },
+   "riscos": "a existência da lâmpada já é conhecida; a previsão de demolição precisa ser reconferida antes da voz",
+   "diagnostico": "Segura pela sequência de coisas que quebram. O ponto mais fraco é ser um objeto conhecido."
+  },
+  {
+   "id": "despertador-humano",
+   "titulo": "A mulher que acordava a rua com ervilhas",
+   "formato": "caso_real",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "zarabatana atirando ervilha na janela"
+    },
+    "curiosidade": {
+     "nota": 8,
+     "justificativa": "quem acordava quem acorda?"
+    },
+    "identificacao": {
+     "nota": 7,
+     "justificativa": "todo mundo odeia despertador"
+    },
+    "originalidade": {
+     "nota": 7,
+     "justificativa": "parente da vendedora de hora"
+    },
+    "clareza": {
+     "nota": 9,
+     "justificativa": "uma única frase explica o ofício"
+    },
+    "retencao": {
+     "nota": 6,
+     "justificativa": "vira lista de curiosidades"
+    },
+    "recompensa": {
+     "nota": 6,
+     "justificativa": "não tem virada, só o detalhe da ervilha"
+    },
+    "surpresa": {
+     "nota": 7,
+     "justificativa": "a ervilha é a única surpresa"
+    },
+    "compartilhamento": {
+     "nota": 7,
+     "justificativa": "boa para o colega que atrasa"
+    },
+    "discussao": {
+     "nota": 5,
+     "justificativa": "há pouco o que discutir depois do fim"
+    },
+    "conversao": {
+     "nota": 6,
+     "justificativa": "caso único, não puxa uma série"
+    },
+    "identidade": {
+     "nota": 8,
+     "justificativa": "ofício estranho combina com o canal"
+    },
+    "transmissao_social": {
+     "nota": 7,
+     "justificativa": "manda-se para o colega que atrasa"
+    },
+    "verificabilidade": {
+     "nota": 5,
+     "justificativa": "só enciclopédia até agora"
+    },
+    "pouco_conhecido": {
+     "nota": 6,
+     "justificativa": "já aparece em listas de profissões antigas"
+    },
+    "revelacao_progressiva": {
+     "nota": 5,
+     "justificativa": "entrega tudo na primeira camada"
+    },
+    "vontade_de_contar": {
+     "nota": 7,
+     "justificativa": "conta-se fácil, mas sem fecho"
+    }
+   },
+   "riscos": "publicar perto da vendedora repete o assunto; falta fonte forte",
+   "diagnostico": "Boa imagem e história curta, sem virada. Fica para depois da vendedora de hora, que é parente próxima."
+  }
+ ],
+ "escolhida": "trem-largo-demais",
+ "motivo": "Tem a virada mais forte e a melhor frase para contar a alguém; a lâmpada vai junto porque o pedido é de dois roteiros. O despertador espera por ser parente da vendedora de hora."
+}
