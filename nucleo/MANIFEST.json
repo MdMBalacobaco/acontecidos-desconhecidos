@@ -1,7 +1,7 @@
 {
  "origem": "MdMBalacobaco/sfx-central",
  "versao": "1.13.0",
- "commit": "574ad734109178df02bdbcfa36f7c04cd236c159",
+ "commit": "3911203af19b76246aa12354eeaa291adfda1434",
  "arquivos": {
   "AUTORIZAR_GOOGLE.md": "b179cb6447c58bc0cd0a186ea6cc261d1e4ec88189d530f969a9c5ed2e37f250",
   "AVALIACAO_IDEIA.md": "9419c62fe5bb23474707e96be77474ecd2114bf005d43f8cf89b0e2b4f8001c2",
@@ -137,6 +137,6 @@
  },
  "workflows": {
   "metricas.yml": "8db276d28d5c304f7ac96e9d538b3cbb8503a60b7dd58e288d6237988bbe27c9",
-  "nucleo.yml": "815f181143a6578b59b0903cc1535ce0265e46a04246f1a99b0537089c9988cf"
+  "nucleo.yml": "0c0bc091e18204f8aab39ae8b751871b33bd76d509c6b12deeac04334c0ed2fd"
  }
 }
