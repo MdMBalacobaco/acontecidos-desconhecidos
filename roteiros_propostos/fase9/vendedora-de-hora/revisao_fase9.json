@@ -1,0 +1,148 @@
+{
+ "candidate_id": "vendedora-de-hora",
+ "schema_version": 1,
+ "rubric_version": "9.1",
+ "scores": {
+  "premissa": 5,
+  "gancho": 4,
+  "progressao": 4,
+  "payoff": 4,
+  "originalidade": 4,
+  "falavel": 3,
+  "identidade": 4,
+  "integracao": 4,
+  "viabilidade": 4,
+  "valor_canal": 4
+ },
+ "scores_especiais": {
+  "fontes": 4,
+  "veracidade_da_promessa": 5,
+  "causalidade": 4,
+  "contexto": 4,
+  "desfecho": 4,
+  "ritmo_documental": 4,
+  "identidade": 4
+ },
+ "hard_failures": [],
+ "reviewer_findings": [
+  {
+   "severidade": "warning",
+   "codigo": "bordão",
+   "beat": null,
+   "trecho": null,
+   "motivo": "bordão do canal reaproveitado: \"em mil novecentos e\" (em 6 vídeos)",
+   "sugestao": null
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R4 explicação seguida: 2 frases seguidas só explicando",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R8 densidade (diagnóstico): 144 palavras para ~45 s (3.20/s): pouco acima da referência de 126",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "duração",
+   "beat": null,
+   "trecho": null,
+   "motivo": "duração: ~51 s estimados, no limite do teto de 50 s",
+   "sugestao": "corte texto"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "diversidade",
+   "beat": null,
+   "trecho": null,
+   "motivo": "diversidade: mecanismo de humor \"ironia\" em 6 dos últimos 8 vídeos, contando este",
+   "sugestao": null
+  },
+  {
+   "severidade": "info",
+   "codigo": "originalidade",
+   "beat": null,
+   "trecho": null,
+   "motivo": "originalidade: mecanismo_humoristico em relação a ep25-xarope-bordo: mesmo motor da piada ou da história (\"servico-invisivel-que-todos-precisam\" e \"roubo-invisivel\")",
+   "sugestao": "mude o motor da ideia ou diga em \"evolucao\" o que é novo"
+  }
+ ],
+ "evidence": {
+  "palavras": 144,
+  "duracao_estimada_s": [
+   45.0,
+   60.0
+  ],
+  "pausas_s": 0,
+  "vizinhos": [
+   {
+    "id": "ep25-xarope-bordo",
+    "sinal": "atencao",
+    "texto": 0.06,
+    "trechos": 0.0,
+    "eixos": [
+     "mecanismo"
+    ],
+    "motivo": "mesmo motor, assunto diferente"
+   },
+   {
+    "id": "ep24-imperador-norton",
+    "sinal": "livre",
+    "texto": 0.1,
+    "trechos": 0.0,
+    "eixos": [
+     "situacao"
+    ],
+    "motivo": ""
+   },
+   {
+    "id": "ep15-cidade-com-fogo",
+    "sinal": "livre",
+    "texto": 0.08,
+    "trechos": 0.0,
+    "eixos": [
+     "situacao"
+    ],
+    "motivo": ""
+   },
+   {
+    "id": "ep23-escorregador",
+    "sinal": "livre",
+    "texto": 0.0,
+    "trechos": 0.0,
+    "eixos": [
+     "situacao"
+    ],
+    "motivo": ""
+   },
+   {
+    "id": "ep03-microondas",
+    "sinal": "livre",
+    "texto": 0.13,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   }
+  ],
+  "causalidade": 1.0,
+  "densidade": 3.79
+ },
+ "repair_actions": [],
+ "pass_count": 2,
+ "decision": "auto_check_passed",
+ "comparability_notes": "notas dadas pelo mesmo modelo que escreveu; não é avaliação independente",
+ "source_access": {
+  "fontes": 3,
+  "lidas": 3,
+  "abertas": []
+ },
+ "human_feedback": null,
+ "roteiro": "roteiros_propostos/fase9/vendedora-de-hora/roteiro_editorial.json"
+}

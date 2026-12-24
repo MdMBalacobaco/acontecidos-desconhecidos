@@ -1,0 +1,71 @@
+{
+ "nota": "Proposta de teste, sem agenda: só começa se a série for ligada pelo dono. Reais e contos se alternam; mesma duração e mesmo horário para os dois lados.",
+ "medir": [
+  "retenção em 3 s e no fim (Fase 11, ambiente privado)",
+  "envios por mil visualizações",
+  "comentários que confundem conto com caso real"
+ ],
+ "parar_se": "se mais de um em dez comentários tratar o conto como caso real, o rótulo não está funcionando",
+ "dias": [
+  {
+   "ideia": "vendedora-de-hora",
+   "classificacao": "fato",
+   "hipotese": "personagem comum com ironia segura sem tragédia"
+  },
+  {
+   "ideia": "pegadas-do-avesso",
+   "classificacao": "lenda popular / conto inspirado",
+   "hipotese": "virada que relê a primeira imagem gera revisão"
+  },
+  {
+   "ideia": "vulcao-no-milharal",
+   "classificacao": "fato",
+   "hipotese": "imagem enorme com pessoa comum"
+  },
+  {
+   "ideia": "onibus-da-chuva",
+   "classificacao": "conto fictício",
+   "hipotese": "final de carinho gera envio"
+  },
+  {
+   "ideia": "trinta-de-fevereiro",
+   "classificacao": "fato",
+   "hipotese": "contradição de calendário"
+  },
+  {
+   "ideia": "cachorro-da-ponte",
+   "classificacao": "conto fictício",
+   "hipotese": "explicação concreta agrada quem vem pelos fatos"
+  },
+  {
+   "ideia": "ilha-que-nao-existia",
+   "classificacao": "fato",
+   "hipotese": "investigação com prova recente"
+  },
+  {
+   "ideia": "poco-que-responde",
+   "classificacao": "conto fictício",
+   "hipotese": "círculo de tempo gera revisão"
+  },
+  {
+   "ideia": "crianca-no-correio",
+   "classificacao": "fato",
+   "hipotese": "fato conhecido com encenação nova"
+  },
+  {
+   "ideia": "crina-trancada",
+   "classificacao": "lenda popular / conto inspirado",
+   "hipotese": "folclore com final terno"
+  },
+  {
+   "ideia": "lampada-de-1901",
+   "classificacao": "fato",
+   "hipotese": "objeto como personagem"
+  },
+  {
+   "ideia": "radio-da-avo",
+   "classificacao": "conto fictício",
+   "hipotese": "carinho de família"
+  }
+ ]
+}

@@ -1,0 +1,938 @@
+{
+ "channel": "acontecidos-desconhecidos",
+ "script": "ep26, narração nova",
+ "status": "Fase 6, experimental",
+ "pace": 3.4,
+ "cast": [
+  "general",
+  "vigia",
+  "tropa",
+  "capitao",
+  "contador",
+  "piadista",
+  "modena"
+ ],
+ "objects": [
+  "ceu",
+  "tropa_meio",
+  "general_longe",
+  "passagem",
+  "morro",
+  "fuga",
+  "publico"
+ ],
+ "acting": {
+  "general": {
+   "olho": [
+    0.07,
+    0.11
+   ],
+   "cabeca": [
+    0.2,
+    0.3
+   ],
+   "pisca": [
+    2.4,
+    5
+   ],
+   "animo": 0.3
+  },
+  "vigia": {
+   "olho": [
+    0.05,
+    0.08
+   ],
+   "cabeca": [
+    0.12,
+    0.2
+   ],
+   "pisca": [
+    1.8,
+    3.8
+   ],
+   "animo": 0.5
+  },
+  "capitao": {
+   "olho": [
+    0.06,
+    0.1
+   ],
+   "cabeca": [
+    0.18,
+    0.28
+   ],
+   "pisca": [
+    2.4,
+    5
+   ],
+   "animo": 0.2
+  },
+  "contador": {
+   "cabeca": [
+    0.12,
+    0.2
+   ],
+   "pisca": [
+    1.6,
+    3.4
+   ],
+   "animo": 0.5
+  },
+  "piadista": {
+   "pisca": [
+    2,
+    4
+   ],
+   "animo": 0.6
+  }
+ },
+ "beats": [
+  {
+   "beat_id": "exercito",
+   "scene": "bolonha",
+   "evidence": "ilustracao",
+   "text": "Bolonha tinha trinta e dois mil soldados",
+   "narrative_intent": "a pose: um homem convencido de que já ganhou",
+   "subject": "general",
+   "secondary": [
+    "vigia",
+    "tropa"
+   ],
+   "emotion": {
+    "initial": "raiva",
+    "final": "orgulho",
+    "turn": "trinta",
+    "intensity": 0.9
+   },
+   "action": [
+    {
+     "do": "marchar",
+     "at": 0,
+     "plus": -0.5,
+     "dur": 3.0,
+     "protect": true
+    },
+    {
+     "do": "apontar",
+     "object": "tropa_meio",
+     "hand": "E",
+     "at": "trinta",
+     "plus": 0.22,
+     "dur": 0.75
+    },
+    {
+     "do": "assentir",
+     "at": "mil",
+     "plus": 0.1,
+     "dur": 0.5
+    }
+   ],
+   "secondary_actions": [
+    {
+     "who": "vigia",
+     "do": "marchar",
+     "at": 0,
+     "plus": -0.5,
+     "dur": 3.0,
+     "protect": true,
+     "so_pernas": true
+    }
+   ],
+   "look_at": [
+    {
+     "target": "publico",
+     "at": 0,
+     "plus": -0.4
+    },
+    {
+     "target": "tropa_meio",
+     "at": "trinta",
+     "plus": 0.04
+    },
+    {
+     "target": "publico",
+     "at": "mil",
+     "plus": 0.05
+    },
+    {
+     "who": "vigia",
+     "target": "general",
+     "at": 0,
+     "plus": -0.4
+    }
+   ],
+   "camera": [
+    {
+     "shot": "inteiro",
+     "target": "general",
+     "yaw": -16,
+     "alt": -3,
+     "fov": 46,
+     "ocupa": 0.66,
+     "roll": -2,
+     "move": "segue",
+     "why": "ele cresce na lente: a pose vem antes do número"
+    },
+    {
+     "shot": "geral",
+     "target": [
+      "general",
+      "tropa_meio"
+     ],
+     "raio": 1.7,
+     "yaw": 17,
+     "alt": 20,
+     "ocupa": 0.92,
+     "at": "trinta",
+     "plus": -0.04,
+     "move": "afasta",
+     "why": "o tamanho do exército atrás dele"
+    }
+   ],
+   "continuity": {
+    "start": {
+     "cabeça do general": "só com o chapéu"
+    },
+    "changes": []
+   }
+  },
+  {
+   "beat_id": "balde",
+   "scene": "bolonha",
+   "evidence": "ilustracao",
+   "text": "e levou um balde.",
+   "narrative_intent": "o soldado vê antes; o general vê tarde",
+   "subject": "general",
+   "secondary": [
+    "vigia",
+    "tropa"
+   ],
+   "emotion": {
+    "initial": "orgulho",
+    "final": "tonto",
+    "turn": "balde",
+    "plus": 0.2,
+    "dur": 0.12,
+    "intensity": 1
+   },
+   "faces": [
+    {
+     "exp": "curiosidade",
+     "at": "levou",
+     "plus": 0.2,
+     "dur": 0.16
+    },
+    {
+     "exp": "surpresa",
+     "at": "balde",
+     "plus": -0.14,
+     "dur": 0.1
+    },
+    {
+     "who": "vigia",
+     "exp": "espanto",
+     "at": "e",
+     "plus": 0.12,
+     "dur": 0.1
+    },
+    {
+     "who": "vigia",
+     "exp": "riso",
+     "at": "balde",
+     "plus": 0.42,
+     "dur": 0.2
+    }
+   ],
+   "action": [
+    {
+     "do": "estufar",
+     "at": "e",
+     "plus": 0.1,
+     "dur": 0.42
+    },
+    {
+     "do": "batida",
+     "at": "balde",
+     "plus": 0.0,
+     "dur": 0.5,
+     "curve": "seca",
+     "protect": true,
+     "forca": 0.3
+    },
+    {
+     "do": "susto",
+     "at": "balde",
+     "plus": 0.05,
+     "dur": 0.12,
+     "curve": "rapida",
+     "pre": 0,
+     "vai": 0.07,
+     "volta": 0.2,
+     "protect": true
+    },
+    {
+     "do": "segurar_na_cabeca",
+     "hands": 2,
+     "at": "balde",
+     "plus": 0.36,
+     "dur": 1.2,
+     "curve": "suave",
+     "vai": 0.22,
+     "priority": 2,
+     "protect": true
+    },
+    {
+     "do": "cambalear",
+     "at": "balde",
+     "plus": 0.3,
+     "dur": 1.2,
+     "curve": "suave"
+    }
+   ],
+   "secondary_actions": [
+    {
+     "who": "vigia",
+     "do": "apontar",
+     "object": "ceu",
+     "hand": "E",
+     "at": "levou",
+     "plus": 0.06,
+     "dur": 0.42,
+     "curve": "rapida"
+    },
+    {
+     "who": "vigia",
+     "do": "recuar",
+     "side": 1,
+     "dist": 0.22,
+     "at": "um",
+     "plus": 0.04,
+     "dur": 1.4,
+     "curve": "reacao"
+    },
+    {
+     "who": "vigia",
+     "do": "mao_na_boca",
+     "hand": "E",
+     "at": "balde",
+     "plus": 0.5,
+     "dur": 0.6,
+     "curve": "suave",
+     "priority": 2
+    }
+   ],
+   "look_at": [
+    {
+     "who": "vigia",
+     "target": "ceu",
+     "at": "e",
+     "plus": 0.08
+    },
+    {
+     "target": "publico",
+     "at": 0
+    },
+    {
+     "target": "vigia",
+     "at": "levou",
+     "plus": 0.1
+    },
+    {
+     "target": "ceu",
+     "at": "levou",
+     "plus": 0.36
+    },
+    {
+     "target": "publico",
+     "at": "balde",
+     "plus": 0.1
+    },
+    {
+     "who": "vigia",
+     "target": "general",
+     "at": "balde",
+     "plus": 0.04
+    }
+   ],
+   "reactions": [
+    {
+     "to": {
+      "at": "balde",
+      "plus": 0.03
+     },
+     "cast": [
+      {
+       "who": "tropa",
+       "role": "surpreso",
+       "delay": 0.1,
+       "wave": 11,
+       "origem": "general",
+       "ignora": 0.1,
+       "caras": [
+        "surpresa",
+        "espanto",
+        "panico"
+       ],
+       "poses": [
+        "susto",
+        "susto",
+        "encolher"
+       ],
+       "look": "general",
+       "force": 0.8
+      }
+     ]
+    }
+   ],
+   "effect": [
+    {
+     "do": "tremor",
+     "at": "balde",
+     "force": 1.2
+    }
+   ],
+   "camera": [
+    {
+     "shot": "busto",
+     "target": [
+      "general",
+      "vigia"
+     ],
+     "corpo": [
+      0.95,
+      2.5
+     ],
+     "ocupa": 0.72,
+     "yaw": -7,
+     "alt": -2,
+     "at": 0,
+     "plus": 0.0,
+     "move": "aproxima",
+     "quanto": 0.05,
+     "why": "o aviso acontece atrás do ombro dele"
+    },
+    {
+     "shot": "busto",
+     "target": "vigia",
+     "corpo": [
+      1.05,
+      2.1
+     ],
+     "ocupa": 0.62,
+     "yaw": 10,
+     "alt": 0,
+     "at": "balde",
+     "plus": 0.36,
+     "move": "fica",
+     "why": "o riso preso do soldado: quem viu tudo é ele"
+    }
+   ],
+   "continuity": {
+    "changes": [
+     {
+      "who": "cabeça do general",
+      "from": "só com o chapéu",
+      "to": "com o balde",
+      "at": "balde"
+     }
+    ]
+   }
+  },
+  {
+   "beat_id": "modena",
+   "scene": "modena",
+   "evidence": "ilustracao",
+   "text": "Do outro lado, Modena tinha sete mil.",
+   "narrative_intent": "a mesma pose, com muito menos gente; o capitão percebe",
+   "subject": "capitao",
+   "secondary": [
+    "contador",
+    "piadista",
+    "modena"
+   ],
+   "emotion": {
+    "initial": "orgulho",
+    "final": "frustracao",
+    "turn": "sete",
+    "plus": 0.28,
+    "intensity": 0.9
+   },
+   "faces": [
+    {
+     "exp": "deboche",
+     "at": "mil",
+     "plus": 0.32
+    },
+    {
+     "who": "contador",
+     "exp": "neutro",
+     "at": 0
+    },
+    {
+     "who": "contador",
+     "exp": "curiosidade",
+     "at": "tinha",
+     "plus": -0.1
+    },
+    {
+     "who": "contador",
+     "exp": "medo",
+     "at": "sete",
+     "plus": 0.1
+    },
+    {
+     "who": "piadista",
+     "exp": "riso",
+     "at": "Do",
+     "plus": 0.05
+    }
+   ],
+   "action": [
+    {
+     "do": "estufar",
+     "at": "Modena",
+     "plus": 0.05,
+     "dur": 0.95
+    },
+    {
+     "do": "mao_na_cintura",
+     "hands": 2,
+     "at": "mil",
+     "plus": 0.2,
+     "dur": 0.9,
+     "priority": 2
+    }
+   ],
+   "secondary_actions": [
+    {
+     "who": "piadista",
+     "do": "apontar",
+     "object": "general_longe",
+     "hand": "E",
+     "at": "Do",
+     "plus": 0.1,
+     "dur": 0.6,
+     "curve": "rapida"
+    },
+    {
+     "who": "piadista",
+     "do": "rir",
+     "at": "lado",
+     "plus": 0.1,
+     "dur": 0.9
+    },
+    {
+     "who": "contador",
+     "do": "assentir",
+     "at": "tinha",
+     "plus": -0.15,
+     "dur": 0.4
+    },
+    {
+     "who": "contador",
+     "do": "mao_no_queixo",
+     "hand": "E",
+     "at": "sete",
+     "plus": -0.02,
+     "dur": 0.5
+    },
+    {
+     "who": "contador",
+     "do": "encolher",
+     "at": "mil",
+     "plus": 0.12,
+     "dur": 0.7,
+     "curve": "reacao"
+    }
+   ],
+   "look_at": [
+    {
+     "target": "general_longe",
+     "at": 0
+    },
+    {
+     "target": "publico",
+     "at": "Modena",
+     "plus": 0.0
+    },
+    {
+     "target": "contador",
+     "at": "sete",
+     "plus": 0.14
+    },
+    {
+     "target": "publico",
+     "at": "mil",
+     "plus": 0.24
+    },
+    {
+     "who": "contador",
+     "target": "general_longe",
+     "at": 0
+    },
+    {
+     "who": "contador",
+     "target": "piadista",
+     "at": "tinha",
+     "plus": -0.2
+    },
+    {
+     "who": "contador",
+     "target": "capitao",
+     "at": "sete",
+     "plus": 0.04
+    },
+    {
+     "who": "piadista",
+     "target": "general_longe",
+     "at": 0
+    },
+    {
+     "who": "piadista",
+     "target": "capitao",
+     "at": "sete",
+     "plus": 0.3
+    }
+   ],
+   "reactions": [
+    {
+     "to": {
+      "at": "sete",
+      "plus": 0.05
+     },
+     "cast": [
+      {
+       "who": "modena",
+       "role": "atrasado",
+       "wave": 9,
+       "origem": "capitao",
+       "ignora": 0,
+       "caras": [
+        "desconfianca",
+        "confusao"
+       ],
+       "look": "capitao",
+       "force": 0.3
+      }
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "conjunto",
+     "target": [
+      "contador",
+      "capitao",
+      "piadista"
+     ],
+     "raio": 0.5,
+     "yaw": 17,
+     "alt": -4,
+     "fov": 42,
+     "ocupa": 0.92,
+     "move": "aproxima",
+     "quanto": 0.06,
+     "why": "são poucos e o quadro mostra todos"
+    },
+    {
+     "shot": "busto",
+     "target": [
+      "capitao",
+      "contador"
+     ],
+     "yaw": -9,
+     "alt": 1,
+     "ocupa": 0.9,
+     "at": "sete",
+     "plus": -0.08,
+     "move": "fica",
+     "why": "ele confere a tropa com o canto do olho"
+    }
+   ],
+   "continuity": {
+    "changes": []
+   }
+  },
+  {
+   "beat_id": "vitoria",
+   "scene": "campo",
+   "evidence": "ilustracao",
+   "text": "Pelas contas da época, Modena ganhou.",
+   "narrative_intent": "o balde vai embora na cabeça do perdedor e a pose muda de dono",
+   "subject": "capitao",
+   "secondary": [
+    "contador",
+    "piadista",
+    "modena",
+    "general",
+    "vigia"
+   ],
+   "emotion": {
+    "initial": "deboche",
+    "final": "felicidade",
+    "turn": "ganhou",
+    "plus": -0.1,
+    "intensity": 1
+   },
+   "faces": [
+    {
+     "who": "general",
+     "exp": "desespero",
+     "at": 0
+    },
+    {
+     "who": "vigia",
+     "exp": "panico",
+     "at": 0
+    },
+    {
+     "who": "contador",
+     "exp": "surpresa",
+     "at": 0,
+     "plus": 0.1
+    },
+    {
+     "who": "contador",
+     "exp": "riso",
+     "at": "ganhou",
+     "plus": 0.12
+    },
+    {
+     "who": "piadista",
+     "exp": "felicidade",
+     "at": "ganhou",
+     "plus": 0.05
+    }
+   ],
+   "action": [
+    {
+     "do": "erguer_os_bracos",
+     "hand": "D",
+     "at": "ganhou",
+     "plus": 0.06,
+     "dur": 0.9,
+     "curve": "rapida",
+     "pre": 0.3,
+     "vai": 0.2,
+     "protect": true,
+     "bate": 5
+    },
+    {
+     "do": "pular",
+     "at": "ganhou",
+     "plus": 0.04,
+     "dur": 0.34,
+     "alto": 0.2,
+     "protect": true,
+     "curve": "rapida"
+    }
+   ],
+   "secondary_actions": [
+    {
+     "who": "general",
+     "do": "correr",
+     "at": 0,
+     "plus": -0.3,
+     "dur": 2.6,
+     "side": -1,
+     "so_pernas": true,
+     "protect": true
+    },
+    {
+     "who": "general",
+     "do": "segurar_na_cabeca",
+     "hands": 2,
+     "at": 0,
+     "plus": -0.3,
+     "dur": 2.6,
+     "protect": true
+    },
+    {
+     "who": "vigia",
+     "do": "correr",
+     "at": 0,
+     "plus": -0.3,
+     "dur": 2.6,
+     "side": -1,
+     "protect": true
+    },
+    {
+     "who": "vigia",
+     "do": "erguer_os_bracos",
+     "at": 0,
+     "plus": -0.3,
+     "dur": 2.6,
+     "bate": 18,
+     "protect": true
+    },
+    {
+     "who": "piadista",
+     "do": "apontar",
+     "object": "fuga",
+     "hand": "E",
+     "at": "contas",
+     "plus": 0.05,
+     "dur": 0.7
+    },
+    {
+     "who": "piadista",
+     "do": "pular",
+     "at": "ganhou",
+     "plus": 0.26,
+     "dur": 0.36,
+     "alto": 0.17
+    },
+    {
+     "who": "piadista",
+     "do": "erguer_os_bracos",
+     "at": "ganhou",
+     "plus": 0.24,
+     "dur": 0.8
+    },
+    {
+     "who": "contador",
+     "do": "espiar",
+     "side": 1,
+     "at": "época",
+     "plus": 0.0,
+     "dur": 0.4
+    },
+    {
+     "who": "contador",
+     "do": "erguer_os_bracos",
+     "at": "ganhou",
+     "plus": 0.36,
+     "dur": 0.8
+    },
+    {
+     "who": "contador",
+     "do": "pular",
+     "at": "ganhou",
+     "plus": 0.4,
+     "dur": 0.36,
+     "alto": 0.2
+    }
+   ],
+   "look_at": [
+    {
+     "target": "fuga",
+     "at": 0
+    },
+    {
+     "target": "publico",
+     "at": "ganhou",
+     "plus": -0.05
+    },
+    {
+     "who": "piadista",
+     "target": "fuga",
+     "at": 0
+    },
+    {
+     "who": "contador",
+     "target": "fuga",
+     "at": 0,
+     "plus": 0.15
+    },
+    {
+     "who": "contador",
+     "target": "capitao",
+     "at": "ganhou",
+     "plus": -0.1
+    },
+    {
+     "who": "general",
+     "target": "vigia",
+     "at": 0
+    },
+    {
+     "who": "vigia",
+     "target": "capitao",
+     "at": 0,
+     "plus": 0.3
+    }
+   ],
+   "reactions": [
+    {
+     "to": {
+      "at": "ganhou",
+      "plus": 0.05
+     },
+     "cast": [
+      {
+       "who": "modena",
+       "role": "atrasado",
+       "delay": 0.2,
+       "wave": 7,
+       "origem": "capitao",
+       "ignora": 0,
+       "caras": [
+        "felicidade",
+        "riso"
+       ],
+       "poses": [
+        "comemorar"
+       ],
+       "force": 0.6
+      }
+     ]
+    }
+   ],
+   "effect": [
+    {
+     "do": "tremor",
+     "at": "ganhou",
+     "plus": 0.05,
+     "force": 0.8
+    }
+   ],
+   "camera": [
+    {
+     "shot": "conjunto",
+     "target": [
+      "morro",
+      "passagem"
+     ],
+     "raio": 1.25,
+     "yaw": 9,
+     "alt": 2,
+     "fov": 46,
+     "ocupa": 0.92,
+     "desce": 0.05,
+     "move": "fica",
+     "why": "quem foge passa na frente de quem ficou"
+    },
+    {
+     "shot": "medio",
+     "target": [
+      "contador",
+      "capitao",
+      "piadista"
+     ],
+     "yaw": 5,
+     "alt": -5,
+     "fov": 42,
+     "corpo": [
+      0.3,
+      2.9
+     ],
+     "ocupa": 0.92,
+     "at": "ganhou",
+     "plus": -0.1,
+     "move": "soco",
+     "quanto": 0.08,
+     "why": "a vitória começa no capitão e se espalha"
+    }
+   ],
+   "continuity": {
+    "start": {
+     "cabeça do general": "com o balde"
+    },
+    "changes": [],
+    "end": {
+     "cabeça do general": "com o balde"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "ideia": "trinta-de-fevereiro",
+ "formato": "caso_real",
+ "promessa": "Você vai entender como um país inventou um dia que não existe.",
+ "premissa": "A Suécia teve um 30 de fevereiro, e um casal casou nesse dia: nunca mais existiu uma data para comemorar.",
+ "angulo": "Um país tenta corrigir o calendário aos pouquinhos e esquece.",
+ "tom": "Burocracia com humor contido.",
+ "atalhos_proibidos": [
+  "explicar toda a reforma"
+ ],
+ "sabe_antes": "Trinta de fevereiro não existe.",
+ "sabe_depois": "Existiu na Suécia, em 1712, por causa de um conserto abandonado no meio.",
+ "aberturas": [
+  {
+   "tipo": "contraste",
+   "texto": "Trinta de fevereiro não existe. Mas teve gente que casou nesse dia.",
+   "imagem": "noivos e calendário"
+  },
+  {
+   "tipo": "pergunta",
+   "texto": "Em que dia esse casal faz aniversário de casamento?",
+   "imagem": "noivos contando nos dedos"
+  },
+  {
+   "tipo": "resultado_parcial",
+   "texto": "A Suécia ficou com um calendário só dela.",
+   "imagem": "mapa com um relógio diferente"
+  }
+ ],
+ "abertura_escolhida": 1,
+ "por_que_esta_abertura": "Contradiz uma certeza e mostra gente.",
+ "estruturas": [
+  {
+   "id": "C",
+   "como": "O que se sabe, o que aconteceu, por quê."
+  },
+  {
+   "id": "B",
+   "como": "Do registro de casamento até o decreto."
+  }
+ ],
+ "estrutura_escolhida": "C",
+ "por_que_esta_estrutura": "A investigação pediria mais tempo de tela.",
+ "cadeia": [
+  "O reino quer mudar o calendário aos poucos",
+  "Pula um dia bissexto",
+  "Vem a guerra e esquecem",
+  "Ficam diferentes de todo mundo",
+  "Para voltar, somam um dia",
+  "O dia 30 existe uma vez"
+ ],
+ "revelacao": "Um casal casou nesse dia.",
+ "payoff": "O registro da igreja está lá: casados em 30 de fevereiro de 1712.",
+ "cta": "silencio",
+ "duracao_s": [
+  42,
+  56
+ ],
+ "evidencias": [
+  "C. Tøndering: 30 February (almanaque e registro de 1712)"
+ ],
+ "nao_inventar": [
+  "motivo do rei sem fonte",
+  "vida do casal"
+ ],
+ "reuso": [
+  "ambiente neve",
+  "pessoa"
+ ],
+ "limites_de_producao": [
+  "calendário e dois noivos"
+ ]
+}

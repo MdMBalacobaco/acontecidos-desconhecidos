@@ -1,0 +1,30 @@
+{
+ "_LEIA": "Laboratório de ganchos: gere 3+ alternativas de mecanismos diferentes e escolha. As expressões gastas geram aviso, não bloqueio.",
+ "mecanismos": {
+  "curiosidade": "Mostra que falta uma peça e que ela vem.",
+  "contradicao": "Duas afirmações verdadeiras que parecem não caber juntas.",
+  "consequencia_inesperada": "Começa pelo resultado estranho de algo comum.",
+  "identificacao": "Descreve um comportamento que o espectador reconhece.",
+  "pergunta_impossivel": "Pergunta que ninguém nunca fez e todo mundo quer responder.",
+  "afirmacao_surpreendente": "Fato ou regra que contraria o senso comum.",
+  "problema_urgente": "Algo já deu errado e há pouco tempo.",
+  "dilema": "Duas opções que dão vontade.",
+  "acao_em_andamento": "A história começa no meio do acontecimento."
+ },
+ "gastas": [
+  "você sabia que",
+  "prepare-se",
+  "você não vai acreditar",
+  "fica até o fim",
+  "olha só",
+  "presta atenção",
+  "o que aconteceu depois",
+  "vai te surpreender",
+  "ninguém te conta",
+  "chocante",
+  "inacreditável",
+  "hoje vamos",
+  "já imaginou",
+  "e se eu te dissesse"
+ ]
+}

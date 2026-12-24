@@ -1,0 +1,38 @@
+{
+ "nota": "Proposta de ordem, não agenda. Cada dia só vale depois do voto e da pesquisa pendente.",
+ "dias": [
+  {
+   "ideia": "vendedora-de-hora"
+  },
+  {
+   "ideia": "vulcao-no-milharal"
+  },
+  {
+   "ideia": "ilha-que-nao-existia"
+  },
+  {
+   "ideia": "crianca-no-correio"
+  },
+  {
+   "ideia": "trinta-de-fevereiro"
+  },
+  {
+   "ideia": "trem-largo-demais"
+  },
+  {
+   "ideia": "lampada-de-1901"
+  },
+  {
+   "ideia": "rinoceronte-vereador"
+  },
+  {
+   "ideia": "despertador-humano"
+  },
+  {
+   "ideia": "guerra-da-lagosta"
+  },
+  {
+   "ideia": "corrida-da-cegonha"
+  }
+ ]
+}

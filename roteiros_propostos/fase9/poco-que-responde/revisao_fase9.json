@@ -1,0 +1,132 @@
+{
+ "candidate_id": "poco-que-responde",
+ "schema_version": 1,
+ "rubric_version": "9.1",
+ "scores": {
+  "premissa": 5,
+  "gancho": 5,
+  "progressao": 5,
+  "payoff": 4,
+  "originalidade": 4,
+  "falavel": 4,
+  "identidade": 3,
+  "integracao": 4,
+  "viabilidade": 4,
+  "valor_canal": 4
+ },
+ "scores_especiais": {
+  "fontes": 3,
+  "veracidade_da_promessa": 4,
+  "causalidade": 5,
+  "contexto": 4,
+  "desfecho": 4,
+  "ritmo_documental": 4,
+  "identidade": 3
+ },
+ "hard_failures": [],
+ "reviewer_findings": [
+  {
+   "severidade": "warning",
+   "codigo": "causalidade",
+   "beat": null,
+   "trecho": null,
+   "motivo": "causalidade: L[3] podem ser cortadas sem a história mudar; a piada compensa?",
+   "sugestao": "ligue ao que veio antes ou corte"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R3 zona morta: 9.2 s sem recompensa entre frases 6 e 9",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R4 explicação seguida: 2 frases seguidas só explicando",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R8 densidade (diagnóstico): 141 palavras para ~50 s (2.82/s): pouco acima da referência de 140",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "duração",
+   "beat": null,
+   "trecho": null,
+   "motivo": "duração: ~50 s estimados, no limite do teto de 50 s",
+   "sugestao": "corte texto"
+  }
+ ],
+ "evidence": {
+  "palavras": 141,
+  "duracao_estimada_s": [
+   44.0,
+   59.0
+  ],
+  "pausas_s": 0,
+  "vizinhos": [
+   {
+    "id": "pegadas-do-avesso",
+    "sinal": "livre",
+    "texto": 0.1,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "porteira-da-sexta",
+    "sinal": "livre",
+    "texto": 0.07,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "cachorro-da-ponte",
+    "sinal": "livre",
+    "texto": 0.07,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "sino-da-capela",
+    "sinal": "livre",
+    "texto": 0.06,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep04-guerra-emus",
+    "sinal": "livre",
+    "texto": 0.05,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   }
+  ],
+  "causalidade": 1.0,
+  "densidade": 3.37
+ },
+ "repair_actions": [],
+ "pass_count": 2,
+ "decision": "auto_check_passed",
+ "comparability_notes": "notas dadas pelo mesmo modelo que escreveu; não é avaliação independente",
+ "source_access": {
+  "fontes": 0,
+  "lidas": 0,
+  "abertas": []
+ },
+ "human_feedback": null,
+ "roteiro": "roteiros_propostos/fase9/poco-que-responde/roteiro_editorial.json"
+}

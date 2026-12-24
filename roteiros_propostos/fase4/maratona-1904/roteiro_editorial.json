@@ -1,0 +1,426 @@
+{
+ "canal": "acontecidos",
+ "id": "maratona-1904",
+ "biblia": "e0ce938806",
+ "titulo": "A pior maratona da história olímpica",
+ "formato": "caso_real",
+ "tema": "maratona olímpica de 1904",
+ "promessa": "Você vai conhecer três jeitos de terminar uma maratona sem correr direito.",
+ "objetivo": "comentario",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "maratona olimpica no calor",
+  "elemento": "carro veneno e maca",
+  "mecanismo": "competicao-em-que-todos-erram",
+  "consequencia": "cada corredor pior que o outro",
+  "payoff": "o quarto lugar dormiu no caminho",
+  "estrutura": "placar-de-tres"
+ },
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Linha de chegada de 1904. Um homem cruza carregado, mexendo os pés no ar.",
+  "pergunta": "Quem ganhou, afinal?",
+  "respondida_em": 8,
+  "alternativas": [
+   {
+    "texto": "Um maratonista tomou veneno e ganhou o ouro.",
+    "mecanismo": "afirmacao_surpreendente",
+    "por_que_nao": "Verdadeira, mas gasta o melhor corredor."
+   },
+   {
+    "texto": "O primeiro a chegar na maratona tinha vindo de carro.",
+    "mecanismo": "consequencia_inesperada",
+    "por_que_nao": "Quase escolhida; virou a segunda metade do gancho."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "O campeão olímpico cruzou a linha carregado. O que chegou antes dele tinha vindo de carro.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "recompensa": "surpresa",
+   "emocao": "cara séria",
+   "visual": "Corredor no ar, mexendo os pés"
+  },
+  {
+   "fala": "Estados Unidos, mil novecentos e quatro. Trinta e dois graus, estrada de terra e um único ponto de água.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "dado",
+   "emocao": "seco",
+   "visual": "Poeira; um poço; fila de línguas de fora",
+   "rehook": true
+  },
+  {
+   "fala": "O primeiro teve cãibra, pegou uma carona e acenou pros outros corredores. Perto do estádio, desceu e voltou a correr.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "surpresa",
+   "emocao": "cara de pau",
+   "visual": "Carro antigo; ele acena como miss"
+  },
+  {
+   "fala": "Foi aplaudido como campeão. Até descobrirem a carona. Ele disse que era brincadeira.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "virada",
+   "emocao": "flagrante",
+   "visual": "Coroa a um palmo da cabeça; para no ar",
+   "reacao": "sorriso amarelo"
+  },
+  {
+   "fala": "Então o ouro foi pro segundo, que vinha vendo coisas.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "surpresa",
+   "emocao": "preocupado",
+   "visual": "Corredor cumprimenta uma árvore"
+  },
+  {
+   "fala": "Em vez de água, deram pra ele clara de ovo, conhaque e estricnina. Que é veneno de rato.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2,
+    5
+   ],
+   "recompensa": "dado",
+   "emocao": "incrédulo",
+   "visual": "Bandeja com três copos; um rato recusa"
+  },
+  {
+   "fala": "Os treinadores carregaram ele até o fim, com os pés mexendo no ar.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "escalada",
+   "emocao": "solene",
+   "visual": "Mesma imagem do começo, por outro ângulo"
+  },
+  {
+   "fala": "Valeu. Ouro.",
+   "funcao": "reacao",
+   "liga": "entao",
+   "depende_de": [
+    7
+   ],
+   "recompensa": "piada",
+   "emocao": "carimbo",
+   "visual": "Medalha balança",
+   "reacao": "os treinadores se cumprimentam"
+  },
+  {
+   "fala": "Mas o meu preferido é o quarto: um carteiro cubano que correu de calça e sapato.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "virada",
+   "emocao": "carinho",
+   "visual": "Calça cortada no joelho, boina"
+  },
+  {
+   "fala": "Contam que ele parou num pomar, comeu maçã estragada, passou mal, deitou e dormiu.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    9
+   ],
+   "recompensa": "escalada",
+   "emocao": "cada vez mais calmo",
+   "visual": "Soneca debaixo da árvore; corredores passam"
+  },
+  {
+   "fala": "Acordou, voltou a correr e chegou em quarto. Da Olimpíada.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    9,
+    10
+   ],
+   "recompensa": "revelação",
+   "emocao": "admiração",
+   "visual": "Ele cruza a linha sozinho, com os próprios pés"
+  },
+  {
+   "fala": "Carro, conhaque ou soneca: qual era a sua estratégia?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    3,
+    6,
+    10
+   ],
+   "recompensa": "pergunta",
+   "emocao": "provocação",
+   "visual": "Pódio com um carro, um copo e um travesseiro"
+  }
+ ],
+ "payoff": "Quem dormiu no meio da maratona olímpica ainda ficou em quarto.",
+ "cta": {
+  "tipo": "decisao",
+  "por_que": "Três estratégias mostradas no vídeo; a resposta é uma palavra."
+ },
+ "humor": [
+  {
+   "linha": 4,
+   "mecanismo": "personalidade",
+   "esperava": "um pedido de desculpas",
+   "recebeu": "\"era brincadeira\""
+  },
+  {
+   "linha": 6,
+   "mecanismo": "contraste",
+   "esperava": "água",
+   "recebeu": "um rato recusa"
+  },
+  {
+   "linha": 8,
+   "mecanismo": "subestimacao",
+   "esperava": "polêmica",
+   "recebeu": "\"Valeu. Ouro.\""
+  },
+  {
+   "linha": 11,
+   "mecanismo": "reversao",
+   "esperava": "último lugar",
+   "recebeu": "quarto na Olimpíada"
+  }
+ ],
+ "visual_novo": [
+  "estrada de terra de 1904",
+  "carro antigo",
+  "pódio"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "problema": "Contava a corrida em ordem.",
+   "mudou": "Três corredores, três estratégias."
+  },
+  {
+   "passada": "clareza",
+   "problema": "Nomes próprios confundiam.",
+   "mudou": "Só primeiro, segundo e quarto."
+  },
+  {
+   "passada": "causalidade",
+   "problema": "O calor sumia depois do contexto.",
+   "mudou": "A falta de água leva ao conhaque."
+  },
+  {
+   "passada": "humor",
+   "problema": "\"O carro quebrou\" era ótimo, mas só achei na Wikipédia.",
+   "mudou": "Cortado; ficou o aceno, da Smithsonian."
+  },
+  {
+   "passada": "naturalidade",
+   "problema": "Ok.",
+   "mudou": ""
+  },
+  {
+   "passada": "fecho",
+   "problema": "Terminava no ouro.",
+   "mudou": "O quarto é o mais querido."
+  }
+ ],
+ "ponto_mais_fraco": "A soneca aparece na Smithsonian e não na Olympedia, que só cita as maçãs; por isso o \"contam que\".",
+ "rubrica": {
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L9 a L11 dão o vídeo ao quarto lugar; o caso é conhecido na internet"
+  },
+  "clareza": {
+   "nota": 5,
+   "por_que": "L3 a L11 seguem uma pessoa por vez"
+  },
+  "hook": {
+   "nota": 5,
+   "por_que": "L1 tem dois absurdos verdadeiros"
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L4 causa L5; L9 recomeça com outro personagem"
+  },
+  "identidade": {
+   "nota": 5,
+   "por_que": "L8 é a cara séria do canal"
+  },
+  "naturalidade": {
+   "nota": 5,
+   "por_que": "L9 e L10 são caso contado"
+  },
+  "visual": {
+   "nota": 5,
+   "por_que": "L3, L7 e L10 se entendem no mudo"
+  },
+  "payoff": {
+   "nota": 5,
+   "por_que": "L11 surpreende depois de tudo dar errado"
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L12 é fácil de responder com uma palavra"
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L11 fecha sem abrir outro caso"
+  }
+ },
+ "revisao_humana": "pendente",
+ "fatos": [
+  {
+   "afirmacao": "Hicks foi carregado sobre a linha; Lorz chegou antes, tendo ido de carro",
+   "linhas": [
+    1,
+    7
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Smithsonian Magazine, 1904 marathon",
+     "url": "https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Athletics at the 1904 Summer Olympics, Men's marathon",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon"
+    }
+   ],
+   "incerteza": "Olympedia não menciona que foi carregado",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "St. Louis, 30/08/1904; 32 °C; um único ponto de água, na milha 12",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Olympedia, Marathon Men 1904",
+     "url": "https://www.olympedia.org/results/56131"
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Smithsonian Magazine, 1904 marathon",
+     "url": "https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Lorz teve cãibras, pegou carona, acenou, foi aplaudido e disse que era brincadeira",
+   "linhas": [
+    3,
+    4
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Smithsonian Magazine, 1904 marathon",
+     "url": "https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/"
+    },
+    {
+     "tipo": "academica",
+     "ref": "Olympedia, Marathon Men 1904",
+     "url": "https://www.olympedia.org/results/56131"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Hicks alucinava; recebeu estricnina, clara de ovo e conhaque",
+   "linhas": [
+    5,
+    6
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Smithsonian Magazine, 1904 marathon",
+     "url": "https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/"
+    },
+    {
+     "tipo": "academica",
+     "ref": "Olympedia, Marathon Men 1904",
+     "url": "https://www.olympedia.org/results/56131"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Carvajal, carteiro cubano, de calça e sapato; quarto lugar",
+   "linhas": [
+    9,
+    11
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Olympedia, Marathon Men 1904",
+     "url": "https://www.olympedia.org/results/56131"
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Smithsonian Magazine, 1904 marathon",
+     "url": "https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Parou para comer maçãs, passou mal e dormiu",
+   "linhas": [
+    10
+   ],
+   "classe": "divergente",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Smithsonian Magazine, 1904 marathon",
+     "url": "https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/"
+    },
+    {
+     "tipo": "academica",
+     "ref": "Olympedia, Marathon Men 1904",
+     "url": "https://www.olympedia.org/results/56131"
+    }
+   ],
+   "incerteza": "a soneca só está na Smithsonian; Olympedia fala de maçãs verdes",
+   "uso": "direto na fala"
+  }
+ ]
+}

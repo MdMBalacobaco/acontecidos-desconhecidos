@@ -1,0 +1,465 @@
+{
+ "canal": "acontecidos",
+ "id": "xarope-barril-vazio",
+ "biblia": "17ffee5301",
+ "titulo": "O roubo que ninguém viu porque nada sumiu",
+ "formato": "caso_real",
+ "tema": "roubo do xarope de bordo",
+ "promessa": "Você vai entender como três mil toneladas saíram de um galpão sem faltar um barril.",
+ "objetivo": "retencao",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "galpao de reserva estrategica",
+  "elemento": "barril cheio de agua",
+  "mecanismo": "roubo-que-mantem-a-aparencia",
+  "consequencia": "a preguica entrega",
+  "payoff": "pararam de encher de agua",
+  "estrutura": "misterio-com-pista"
+ },
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Galpão com milhares de barris alinhados. Tudo no lugar. Um letreiro: roubado.",
+  "pergunta": "Se nada parecia faltar, como descobriram?",
+  "respondida_em": 9,
+  "alternativas": [
+   {
+    "texto": "O maior roubo do Canadá foi de xarope.",
+    "mecanismo": "afirmacao_surpreendente",
+    "por_que_nao": "Superlativo discutível e sem mistério."
+   },
+   {
+    "texto": "Um barril balançou. E caiu um império do crime.",
+    "mecanismo": "curiosidade",
+    "por_que_nao": "Exagera o caso."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Roubaram três mil toneladas de xarope de um galpão. E os barris continuaram no lugar.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "recompensa": "surpresa",
+   "contribui": [
+    "expectativa"
+   ],
+   "emocao": "intrigado",
+   "visual": "Parede de barris perfeita; um pingo no chão"
+  },
+  {
+   "fala": "No Canadá, xarope de bordo tem reserva estratégica. Igual petróleo.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "sério",
+   "visual": "Barris com bandeira, guarda batendo continência"
+  },
+  {
+   "fala": "Essa ficava sem câmera, sem alarme, conferida uma vez por ano.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "baixa a voz",
+   "visual": "Cadeado frouxo; calendário com um dia marcado",
+   "rehook": true
+  },
+  {
+   "fala": "Os ladrões tiravam o xarope, enchiam de água e devolviam. Xarope diet.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "piada",
+   "contribui": [
+    "progressao",
+    "humor"
+   ],
+   "emocao": "cúmplice",
+   "visual": "Mangueira, balde, barril de volta à pilha"
+  },
+  {
+   "fala": "Com o tempo, talvez por preguiça, pararam até de pôr a água.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "bocejo",
+   "visual": "O balde encostado, com teia"
+  },
+  {
+   "fala": "Chegou o dia da conferência. O inspetor subiu na pilha, e um barril de quase trezentos quilos balançou.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    3,
+    5
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "suspense",
+   "visual": "Inspetor de braços abertos, equilibrando-se"
+  },
+  {
+   "fala": "Vazio. Tinham sumido dezoito milhões de dólares canadenses em xarope.",
+   "funcao": "dado",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "revelação",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "queda",
+   "visual": "Peteleco no barril: som de oco que ecoa até o fundo do galpão"
+  },
+  {
+   "fala": "O chefe pegou oito anos e uma multa de nove milhões.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    7
+   ],
+   "recompensa": "dado",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "seco",
+   "visual": "Martelo do juiz gruda na mesa"
+  },
+  {
+   "fala": "O roubo era quase perfeito. Faltou um balde de água.",
+   "funcao": "payoff",
+   "liga": "mas",
+   "depende_de": [
+    5,
+    6
+   ],
+   "recompensa": "callback",
+   "contribui": [
+    "payoff",
+    "humor"
+   ],
+   "emocao": "sentença",
+   "visual": "O balde com teia, em close"
+  }
+ ],
+ "payoff": "A preguiça de encher de água derruba o golpe.",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "O balde encerra a história; a pergunta sobre a casa da pessoa enfraquecia o fim."
+ },
+ "humor": [
+  {
+   "linha": 2,
+   "mecanismo": "contraste",
+   "esperava": "petróleo e ouro",
+   "recebeu": "xarope"
+  },
+  {
+   "linha": 4,
+   "mecanismo": "duplo_sentido",
+   "esperava": "um golpe sofisticado",
+   "recebeu": "xarope diet"
+  },
+  {
+   "linha": 9,
+   "mecanismo": "callback",
+   "esperava": "um grande erro",
+   "recebeu": "um balde de água"
+  }
+ ],
+ "visual_novo": [
+  "galpão de barris",
+  "balde"
+ ],
+ "ponto_mais_fraco": "\"Quase perfeito\" é piada do narrador: também havia barris com água entre os descobertos.",
+ "revisao_humana": "pendente",
+ "fatos": [
+  {
+   "afirmacao": "Quase 3.000 toneladas levadas de um galpão ao longo de meses, em 2011 e 2012",
+   "linhas": [
+    1
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Great Canadian Maple Syrup Heist",
+     "url": "https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "the theft over several months in 2011 and 2012 of nearly 3,000 tonnes"
+     }
+    }
+   ],
+   "incerteza": "Parte dos barris saía, era trocada e voltava; os que ficaram no galpão é que estavam com água ou vazios.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Reserva estratégica de xarope, mantida pela federação dos produtores",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Great Canadian Maple Syrup Heist",
+     "url": "https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "officially known as the International Strategic Reserve"
+     }
+    }
+   ],
+   "incerteza": "\"Igual petróleo\" é comparação do narrador.",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Sem câmera nem alarme; inspeção anual",
+   "linhas": [
+    3
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Great Canadian Maple Syrup Heist",
+     "url": "https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "without cameras or alarm systems"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Great Canadian Maple Syrup Heist",
+     "url": "https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "inspected only once a year"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Tiravam o xarope, punham água e devolviam; depois deixaram de encher",
+   "linhas": [
+    4,
+    5,
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Great Canadian Maple Syrup Heist",
+     "url": "https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "refilled the barrels with water, then returned them to the facility"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Great Canadian Maple Syrup Heist",
+     "url": "https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "the thieves started siphoning syrup directly off barrels in the reserve without refilling them"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "CBC: Ringleader in maple syrup heist",
+     "url": "https://www.cbc.ca/news/canada/montreal/maple-syrup-heist-sentence-1.4090811",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "dozens of its barrels contained not syrup, but water"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Julho de 2012: na conferência, o inspetor quase caiu ao subir em barris que deveriam pesar 270 kg",
+   "linhas": [
+    6,
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Great Canadian Maple Syrup Heist",
+     "url": "https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "nearly fell, expecting 600-pound (270 kg) barrels but finding them to be empty"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "CBC: Ringleader in maple syrup heist",
+     "url": "https://www.cbc.ca/news/canada/montreal/maple-syrup-heist-sentence-1.4090811",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "The heist was discovered when a routine inventory check in July 2012 turned up an empty barrel"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "causa": "fonte"
+  },
+  {
+   "afirmacao": "Mais de C$ 18 milhões em xarope",
+   "linhas": [
+    7
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: Great Canadian Maple Syrup Heist",
+     "url": "https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "9,571 barrels"
+     }
+    },
+    {
+     "tipo": "orgao_publico",
+     "ref": "Suprema Corte do Canadá: R. c. Vallières, resumo do caso",
+     "url": "https://scc-csc.ca/judgments-jugements/cb/2022/39162/",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "The stolen syrup was worth over $18 million"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": ""
+  },
+  {
+   "afirmacao": "Vallières: oito anos e multa superior a C$ 9 milhões, mantida em 2022",
+   "linhas": [
+    8
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "orgao_publico",
+     "ref": "Suprema Corte do Canadá: R. c. Vallières, resumo do caso",
+     "url": "https://scc-csc.ca/judgments-jugements/cb/2022/39162/",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "The judge sentenced Mr. Vallières to eight years in prison and fined him over $9 million"
+     }
+    },
+    {
+     "tipo": "orgao_publico",
+     "ref": "Suprema Corte do Canadá: R. c. Vallières, resumo do caso",
+     "url": "https://scc-csc.ca/judgments-jugements/cb/2022/39162/",
+     "consulta": {
+      "em": "2026-12-23",
+      "situacao": "lida",
+      "trecho": "The Supreme Court upholds a fine of more than $9 million"
+     }
+    }
+   ],
+   "incerteza": "A CBC de 2017 fala em 9,4 milhões; o valor final foi 9,17 milhões.",
+   "uso": ""
+  }
+ ],
+ "reescreve": "ep25-xarope-bordo",
+ "payoff_tipo": "callback",
+ "versao": "4.1",
+ "critica": [
+  {
+   "passada": "estrutura",
+   "problema": "Doze falas; preço, venda e pena em três.",
+   "mudou": "Dez falas curtas, no ritmo da original."
+  },
+  {
+   "passada": "clareza",
+   "problema": "Conferida na leitura em voz alta.",
+   "mudou": ""
+  },
+  {
+   "passada": "causalidade",
+   "problema": "\"Funcionou tão bem que pararam\" era motivo inventado por nós.",
+   "mudou": "\"Com o tempo, pararam\": só o fato."
+  },
+  {
+   "passada": "humor",
+   "problema": "A B cortou \"xarope diet\" e \"doce vitória\", as melhores piadas da original.",
+   "mudou": "As duas voltaram."
+  },
+  {
+   "passada": "naturalidade",
+   "problema": "Conferida na leitura em voz alta.",
+   "mudou": ""
+  },
+  {
+   "passada": "fecho",
+   "problema": "\"Faltou um balde de água\" sugeria que a água salvaria o plano, o que ninguém sabe.",
+   "mudou": "O barril leve, que é como a fonte conta a descoberta."
+  },
+  {
+   "passada": "crítica separada (rodada 1)",
+   "problema": "Os dois críticos: \"faltavam nove mil barris\" contradizia a abertura (o que faltava era xarope), \"doce vitória\" era trocadilho automático e o fim da Fase 4 era melhor.",
+   "mudou": "O balde voltou como fecho, o \"vazio\" vem na hora do balanço, e a preguiça ficou marcada como \"talvez\". \"Xarope diet\" ficou."
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "_LEIA": "Bíblia criativa do canal. É lida por nucleo/tools/editorial.py (briefing, ideias, conferir): mudar aqui muda a conferência e obriga os roteiros em aberto a reler.",
+ "acontecimentos_reais": true,
+ "promessa_editorial": "Aconteceu de verdade, quase ninguém conta, e no fim você entende como foi possível.",
+ "diferencial_a_preservar": [
+  "Toda afirmação relevante tem fonte aberta e lida, com o trecho registrado. Endereço guardado não é fonte consultada.",
+  "Causa histórica não é simplificada para o gancho ficar melhor: se foram três motivos, não vira um.",
+  "Evidência insuficiente: reformular com ressalva ou tirar a fala.",
+  "Fontes que divergem: usar o que todas sustentam ou dizer que divergem."
+ ],
+ "motivos_para_acompanhar": [
+  "Ter uma história real boa para contar hoje.",
+  "Confiar que o absurdo tem fonte.",
+  "Entender a lógica por trás de uma decisão que parece loucura."
+ ],
+ "personalidade": {
+  "narrador": "Contador de casos com cara séria. A ironia está nos fatos e na ordem em que eles aparecem. Diz o que não se sabe com a mesma naturalidade.",
+  "personagens": "Cabeças de feijão que acreditam no que estão fazendo. Ninguém age como quem sabe que é piada."
+ },
+ "regras_do_universo": [
+  "Nada inventado: nem data, nem fala, nem motivo.",
+  "Lenda, relato e disputa entre fontes têm ressalva na própria fala.",
+  "Gancho forte, porém verdadeiro ao pé da letra.",
+  "Vítima não é piada.",
+  "Interpretação do narrador é marcada como interpretação."
+ ],
+ "linguagem_do_narrador": [
+  "Uma pessoa, um problema, uma decisão de cada vez.",
+  "Data e lugar em até seis palavras, nunca na primeira frase.",
+  "Comparação cotidiana no lugar de medida técnica.",
+  "Virada por causa dos fatos, não como enfeite; variar o conectivo ou não usar nenhum."
+ ],
+ "humor_permitido": [
+  "ironia do fato",
+  "contraste entre solenidade e ridículo",
+  "callback de um detalhe real"
+ ],
+ "humor_inadequado": [
+  "trocadilho sobre morte ou tragédia",
+  "deboche de povo ou cultura",
+  "fala inventada entre aspas"
+ ],
+ "estruturas": [
+  "FATO INTRIGANTE → CONTEXTO → COMPLICAÇÃO → EVIDÊNCIA → REVELAÇÃO → CONSEQUÊNCIA HISTÓRICA",
+  "PLANO PERFEITO → O DETALHE QUE NINGUÉM VIU → DOMINÓ",
+  "MISTÉRIO: o que está errado nesta cena? → pistas → resposta",
+  "PLACAR: três pessoas, três jeitos de lidar com o mesmo desastre"
+ ],
+ "relacoes": [
+  "Pessoas de época contra a própria decisão.",
+  "Instituição séria contra um fato ridículo."
+ ],
+ "recorrentes": [
+  "O detalhe pequeno que derruba o plano grande",
+  "O destino do objeto: onde ele está hoje"
+ ],
+ "exemplos_positivos": [
+  "'Pelas contas do próprio major: dez tiros para derrubar cada passarinho.' (emus): o fato é a piada.",
+  "'Os dois vizinhos provaram vômito de urubu.' (chuva de carne): payoff plantado na segunda frase."
+ ],
+ "exemplos_negativos": [
+  "'Você sabia dessa cidade da Ford no meio da Amazônia?': CTA que só pede sim ou não.",
+  "Sete fatos seguidos sem 'por causa disso' (Yamaguchi, Norton): vira verbete."
+ ],
+ "cliches": [
+  "'Conta nos comentários'",
+  "'Mas aqui vai o detalhe / a virada'",
+  "'Resumo:' e 'Moral:'",
+  "data por extenso em toda frase",
+  "'Diz a lenda' sem dizer o que se sabe",
+  "'Só que' em toda virada",
+  "'Só tem um problema'"
+ ],
+ "diversidade": {
+  "esperado": {
+   "gancho": [
+    "afirmação"
+   ]
+  }
+ },
+ "criterios_de_originalidade": [
+  "Caso muito contado só entra com ângulo novo e verdadeiro.",
+  "Animal em cargo, guerra por motivo bobo e golpe famoso já foram feitos: precisa de outro motor."
+ ],
+ "blocos": [
+  "fatos"
+ ],
+ "visual": {
+  "max_novos": 4,
+  "elenco": {}
+ },
+ "pesos_rubrica": {
+  "originalidade": 2,
+  "clareza": 3,
+  "hook": 3,
+  "progressao": 3,
+  "identidade": 1,
+  "naturalidade": 2,
+  "visual": 2,
+  "payoff": 3,
+  "compartilhamento": 2,
+  "conversao": 1
+ },
+ "fontes_historico": [
+  {
+   "glob": "projetos/ep*/script.txt"
+  }
+ ],
+ "ignorar_no_historico": [
+  "ep01-praga-danca"
+ ],
+ "ingredientes": {
+  "contextos": [
+   "numa cidade pequena",
+   "no meio do mar",
+   "numa olimpíada",
+   "numa fábrica",
+   "num hospital do século passado",
+   "numa repartição pública",
+   "numa expedição",
+   "num laboratório",
+   "numa ferrovia",
+   "numa ilha disputada"
+  ],
+  "elementos": [
+   "uma decisão de um dia",
+   "um disfarce improvável",
+   "um erro de unidade",
+   "um buraco no lugar errado",
+   "uma regra levada a sério demais",
+   "um herói acidental",
+   "um objeto que ninguém conferiu",
+   "um mapa errado",
+   "uma aposta",
+   "uma invenção que deu certo pelo motivo errado"
+  ],
+  "restricoes": [
+   "sem ninguém perceber por anos",
+   "em poucas horas",
+   "com autorização oficial",
+   "contra o tempo",
+   "sem testemunha confiável",
+   "com o equipamento errado"
+  ],
+  "consequencias": [
+   "o lugar mudou para sempre",
+   "o objeto está num museu",
+   "ninguém foi punido",
+   "a solução criou outra história",
+   "a natureza respondeu",
+   "o segundo lugar é mais interessante que o primeiro"
+  ]
+ },
+ "regras_de_producao": [
+  "Afirmação científica ou histórica é validada uma por uma antes da narração (`editorial.py liberar`), mesmo que o lote já tenha sido aprovado.",
+  "Estimativa teórica nunca é narrada como resultado de experimento.",
+  "A versão mais curta pode vencer. Se ela conta melhor, fica ela.",
+  "Nenhuma técnica é obrigatória: rehook, callback, CTA e virada entram quando a história pede."
+ ],
+ "validacao_historica": [
+  "Fonte lida e trecho copiado para cada fato. Causa só com fonte que afirme a causa.",
+  "Encenação de multidão, gesto ou fala que nenhuma fonte descreve é ilustração: genérica, sem ação específica atribuída a pessoa real."
+ ]
+}

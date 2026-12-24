@@ -1,0 +1,42 @@
+{
+ "_LEIA": "Sinais de texto genérico. É contextual: cada sinal só pesa quando se acumula ou quando a frase não tem nada de concreto. Não é lista de palavras proibidas.",
+ "abstratas": [
+  "incrível",
+  "fascinante",
+  "surpreendente",
+  "jornada",
+  "universo de",
+  "magia",
+  "essência",
+  "verdadeiro significado",
+  "mudou tudo",
+  "para sempre",
+  "nunca mais será o mesmo",
+  "algo muito maior",
+  "mais do que isso",
+  "o poder de",
+  "segredo por trás"
+ ],
+ "moldes": [
+  {
+   "nome": "não é X, é Y",
+   "re": "\\bnao (e|era|foi) [^.!?]{2,40}[.,;] ?(e|era|foi) "
+  },
+  {
+   "nome": "não só X, mas Y",
+   "re": "\\bnao (so|apenas) [^.!?]{2,40} mas "
+  },
+  {
+   "nome": "moral anunciada",
+   "re": "^(moral|resumo|resumindo|conclusao|ou seja|no fim das contas)\\b"
+  },
+  {
+   "nome": "suspense vazio",
+   "re": "(mas aqui vai|so que tem um detalhe|tem uma pegadinha|o que ninguem|o detalhe e que)"
+  },
+  {
+   "nome": "reação declarada",
+   "re": "(e serio|acredite|pasme|isso mesmo|simplesmente)"
+  }
+ ]
+}

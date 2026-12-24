@@ -1,0 +1,460 @@
+{
+ "canal": "acontecidos",
+ "id": "poco-que-responde",
+ "biblia": "17ffee5301",
+ "ideia": "poco-que-responde",
+ "titulo": "O poço que respondia antes",
+ "formato": "conto_brasileiro",
+ "tema": "eco que chega antes da voz",
+ "promessa": "Você vai saber quem estava avisando a Lurdes.",
+ "objetivo": "retencao",
+ "dur_alvo": 50,
+ "conceito": {
+  "situacao": "sitio com poço",
+  "elemento": "eco adiantado",
+  "mecanismo": "aviso-de-si-mesmo-no-passado",
+  "consequencia": "a corda estava podre",
+  "payoff": "ela fecha o circulo",
+  "estrutura": "circulo"
+ },
+ "content_type": "original_horror_fiction",
+ "editorial_series": "historias_dos_antigos",
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Mulher debruçada num poço, de boca fechada, enquanto a voz dela sobe lá de dentro.",
+  "pergunta": "De onde vem uma voz que ela ainda não usou?",
+  "respondida_em": 9,
+  "entrega": "gritou: solta a corda",
+  "alternativas": [
+   {
+    "texto": "Nunca responda a um poço.",
+    "mecanismo": "problema_urgente",
+    "por_que_nao": "Ameaça de gênero, sem a regra que torna este poço diferente."
+   },
+   {
+    "texto": "A Lurdes tinha um poço que adivinhava o tempo.",
+    "mecanismo": "curiosidade",
+    "por_que_nao": "Boa para o meio; no começo parece história de previsão."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "No sítio da Lurdes, o eco do poço chegava sempre antes do grito.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "baixo, natural",
+   "visual": "Lurdes se debruça no poço de boca fechada; lá de dentro sobe a voz dela",
+   "producao": {
+    "assets": [
+     "senhora",
+     "poço",
+     "ambiente campo"
+    ],
+    "complexidade": "baixa",
+    "essencial": "boca fechada e voz subindo",
+    "som": "voz abafada no poço"
+   }
+  },
+  {
+   "fala": "Ela encostava na beirada e ouvia, lá do fundo, o próprio bom-dia. Aí dava bom-dia.",
+   "funcao": "regra",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "informacao",
+    "expectativa"
+   ],
+   "emocao": "rotina",
+   "visual": "Ela ouve, sorri e só então fala",
+   "rehook": true,
+   "producao": {
+    "assets": [
+     "senhora",
+     "poço"
+    ],
+    "complexidade": "baixa",
+    "essencial": "ela responde depois do eco"
+   }
+  },
+  {
+   "fala": "Com o tempo, ficou útil. Se o poço dizia \"que chuva\", ela recolhia a roupa.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "piada",
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "quase divertido",
+   "visual": "Varal vazio um segundo antes da chuva",
+   "producao": {
+    "assets": [
+     "senhora",
+     "poço",
+     "varal"
+    ],
+    "complexidade": "baixa",
+    "essencial": "roupa recolhida com sol"
+   }
+  },
+  {
+   "fala": "Até a manhã em que ela foi puxar água, e o poço falou: solta a corda.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "corta o tom",
+   "visual": "Mão na corda; o balde preso lá embaixo",
+   "depois_em_silencio": {
+    "segundos": 0.8,
+    "ve": "a corda range"
+   },
+   "producao": {
+    "assets": [
+     "senhora",
+     "poço",
+     "balde"
+    ],
+    "complexidade": "baixa",
+    "essencial": "mão na corda"
+   }
+  },
+  {
+   "fala": "Ela esperou a frase sair da própria boca. Não saiu. Não tinha motivo pra dizer aquilo.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "surpresa",
+   "contribui": [
+    "expectativa",
+    "progressao"
+   ],
+   "emocao": "estranhando",
+   "visual": "Ela mexe os lábios, sem som",
+   "producao": {
+    "assets": [
+     "senhora",
+     "poço"
+    ],
+    "complexidade": "baixa",
+    "essencial": "lábios sem som"
+   }
+  },
+  {
+   "fala": "E o eco repetiu. Era a voz dela, com medo.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    5
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "expectativa",
+    "personagem"
+   ],
+   "emocao": "quase sussurro",
+   "visual": "A água lá embaixo treme em círculos",
+   "producao": {
+    "assets": [
+     "poço",
+     "luz da noite"
+    ],
+    "complexidade": "baixa",
+    "essencial": "água tremendo"
+   }
+  },
+  {
+   "fala": "Lurdes soltou e deu um passo pra trás. A beirada onde ela estava apoiada caiu inteira no poço.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "seco",
+   "visual": "Tijolos somem; a marca dos pés dela fica na borda",
+   "producao": {
+    "assets": [
+     "senhora",
+     "poço"
+    ],
+    "complexidade": "media",
+    "essencial": "borda desabando",
+    "plano_b": "só o som, a poeira e o buraco maior",
+    "som": "pedras e água"
+   }
+  },
+  {
+   "fala": "O poço passou o dia mudo. De noite, ela entendeu o que faltava.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    7
+   ],
+   "recompensa": "pergunta",
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "pensando",
+   "visual": "Lampião na mesa; ela olha para a porta",
+   "producao": {
+    "assets": [
+     "senhora",
+     "luz da noite"
+    ],
+    "complexidade": "baixa",
+    "essencial": "ela levanta com o lampião"
+   }
+  },
+  {
+   "fala": "Voltou com o lampião, chegou perto do buraco, lembrou do susto e gritou: solta a corda!",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    4,
+    8
+   ],
+   "recompensa": "virada",
+   "contribui": [
+    "progressao",
+    "payoff"
+   ],
+   "emocao": "subindo, contido",
+   "visual": "Ela grita para o escuro; a voz desce",
+   "producao": {
+    "assets": [
+     "senhora",
+     "poço",
+     "luz da noite"
+    ],
+    "complexidade": "baixa",
+    "essencial": "grito para dentro do poço"
+   }
+  },
+  {
+   "fala": "Gritou duas vezes. De manhã, alguém ia precisar ouvir.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    6,
+    9
+   ],
+   "recompensa": "callback",
+   "contribui": [
+    "payoff",
+    "expectativa"
+   ],
+   "emocao": "sereno",
+   "visual": "Lá embaixo, no reflexo, é dia; e a outra Lurdes se debruça",
+   "producao": {
+    "assets": [
+     "senhora",
+     "poço"
+    ],
+    "complexidade": "baixa",
+    "essencial": "o reflexo com luz de manhã"
+   }
+  }
+ ],
+ "payoff": "O aviso que a salvou é ela mesma, na noite seguinte.",
+ "payoff_tipo": "circulo",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "O círculo se fecha na última palavra e leva de volta à primeira fala."
+ },
+ "humor": [
+  {
+   "linha": 3,
+   "mecanismo": "subestimacao",
+   "esperava": "um poço que fala do futuro assusta",
+   "recebeu": "serve para recolher roupa"
+  }
+ ],
+ "visual_novo": [
+  "poço",
+  "varal"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "A corda estava podre.",
+   "problema": "O perigo aparecia só na explicação.",
+   "mudou": "A borda cai na frente dela."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "Alguém, ontem, precisava ouvir.",
+   "problema": "Obrigava a pessoa a fazer conta de dias.",
+   "mudou": "\"De manhã, alguém ia precisar ouvir\"."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "Ela voltava ao poço sem razão.",
+   "mudou": "L8 mostra que falta uma frase."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "Só medo cansa.",
+   "mudou": "L3 deixa a regra útil e leve."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "",
+   "problema": "\"Temporalmente deslocado\".",
+   "mudou": "\"Chegava antes do grito\"."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "",
+   "problema": "Explicava o círculo inteiro.",
+   "mudou": "A última imagem mostra a manhã no fundo."
+  }
+ ],
+ "ponto_mais_fraco": "L9 e L10 carregam a ideia de tempo; se a voz não separar as duas, a pessoa perde o círculo.",
+ "ciclos": 2,
+ "rubrica": {
+  "premissa": {
+   "nota": 5,
+   "por_que": "L1 é impossível, curta e se entende sem explicação: eco antes do grito."
+  },
+  "gancho": {
+   "nota": 5,
+   "por_que": "L1 contradiz a imagem da boca fechada, e as duas juntas criam a pergunta sozinhas."
+  },
+  "progressao": {
+   "nota": 5,
+   "por_que": "L2 ensina, L3 usa, L4 quebra, L6 confirma, L7 paga, L8 cobra e L9 devolve: cada fala precisa da anterior."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L10 usa o \"repetiu\" de L6 para fechar."
+  },
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L4: o assombro avisa em vez de ameaçar."
+  },
+  "falavel": {
+   "nota": 4,
+   "por_que": "L7 é a mais longa."
+  },
+  "identidade": {
+   "nota": 3,
+   "por_que": "L1: ficção pura, sem fato por trás; o canal ainda não provou esse formato."
+  },
+  "integracao": {
+   "nota": 4,
+   "por_que": "L10 deixa o reflexo dizer que é dia."
+  },
+  "viabilidade": {
+   "nota": 4,
+   "por_que": "L1 a L10 ficam em um poço, com luz diferente."
+  },
+  "valor_canal": {
+   "nota": 4,
+   "por_que": "L10 convida a rever."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 3,
+   "por_que": "L1: não se aplica, é ficção rotulada."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L1 vale do começo ao fim."
+  },
+  "causalidade": {
+   "nota": 5,
+   "por_que": "L8 e L9: sem o grito da noite não existe o aviso da manhã; a história só fecha por isso."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 e L3 ensinam a regra em duas falas."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L10."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L4 para tudo."
+  },
+  "identidade": {
+   "nota": 3,
+   "por_que": "L1."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "De quem era a voz no poço da Lurdes?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "O eco vinha antes do grito",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "O poço que avisou a Lurdes",
+    "enfoque": "situacao"
+   }
+  ],
+  "escolhido": "O eco vinha antes do grito",
+  "por_que": "É a regra impossível em seis palavras.",
+  "primeiro_quadro": {
+   "quem": "Lurdes",
+   "acao": "ouve o poço de boca fechada",
+   "foco": "a boca fechada e o buraco escuro",
+   "texto": "conto fictício"
+  },
+  "legenda": "Conto fictício. Se quiser, volte ao começo e conte quantas vezes o poço repetiu.",
+  "tags": [
+   "conto",
+   "misterio",
+   "sitio",
+   "ficcao"
+  ]
+ },
+ "revisao_humana": "pendente",
+ "versao": "9",
+ "rotulo": {
+  "no_video": "Conto fictício",
+  "na_descricao": "Conto fictício da série Histórias que os antigos contam. Nada aqui aconteceu."
+ },
+ "mecanica": {
+  "cenario_e_rotina": "Sítio com poço, mulher que puxa água toda manhã",
+  "regra": "O eco chega antes da voz",
+  "primeira_pista": "Ele adianta frases bobas, como a da chuva",
+  "contradicao": "Uma frase que ela não tem motivo para dizer",
+  "decisao": "Obedecer à própria voz",
+  "revelacao": "Ela precisa ir gritar para que o aviso exista",
+  "desfecho": "Grita duas vezes, como ouviu"
+ }
+}

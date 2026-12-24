@@ -1,0 +1,111 @@
+{
+ "candidate_id": "pegadas-do-avesso",
+ "schema_version": 1,
+ "rubric_version": "9.1",
+ "scores": {
+  "premissa": 5,
+  "gancho": 5,
+  "progressao": 4,
+  "payoff": 5,
+  "originalidade": 4,
+  "falavel": 4,
+  "identidade": 4,
+  "integracao": 5,
+  "viabilidade": 4,
+  "valor_canal": 4
+ },
+ "scores_especiais": {
+  "fontes": 3,
+  "veracidade_da_promessa": 4,
+  "causalidade": 4,
+  "contexto": 3,
+  "desfecho": 5,
+  "ritmo_documental": 4,
+  "identidade": 3
+ },
+ "hard_failures": [],
+ "reviewer_findings": [
+  {
+   "severidade": "info",
+   "codigo": "humor",
+   "beat": null,
+   "trecho": null,
+   "motivo": "humor: nenhum momento de humor registrado",
+   "sugestao": null,
+   "excecao": "É um conto de suspense; a leveza fica para a manhã seguinte, em L10."
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R3 zona morta: 8.5 s sem recompensa entre frases 17 e 19",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  }
+ ],
+ "evidence": {
+  "palavras": 138,
+  "duracao_estimada_s": [
+   43.0,
+   58.0
+  ],
+  "pausas_s": 0,
+  "vizinhos": [
+   {
+    "id": "onibus-da-chuva",
+    "sinal": "livre",
+    "texto": 0.1,
+    "trechos": 0.0,
+    "eixos": [
+     "estrutura"
+    ],
+    "motivo": ""
+   },
+   {
+    "id": "sino-da-capela",
+    "sinal": "livre",
+    "texto": 0.12,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep20-escola-robos",
+    "sinal": "livre",
+    "texto": 0.09,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "cachorro-da-ponte",
+    "sinal": "livre",
+    "texto": 0.09,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "lamparina-emprestada",
+    "sinal": "livre",
+    "texto": 0.09,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   }
+  ],
+  "causalidade": 1.0,
+  "densidade": 3.45
+ },
+ "repair_actions": [],
+ "pass_count": 2,
+ "decision": "auto_check_passed",
+ "comparability_notes": "notas dadas pelo mesmo modelo que escreveu; não é avaliação independente",
+ "source_access": {
+  "fontes": 2,
+  "lidas": 2,
+  "abertas": []
+ },
+ "human_feedback": null,
+ "roteiro": "roteiros_propostos/fase9/pegadas-do-avesso/roteiro_editorial.json"
+}

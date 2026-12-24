@@ -1,0 +1,20 @@
+{
+ "_LEIA": "Exemplo: o piloto da Fase 7. Copie, troque os campos e rode esteira.py planejar <nome do arquivo>.",
+ "episode_id": "piloto-xarope",
+ "canal": "acontecidos",
+ "projeto": "projetos/piloto-som",
+ "parametros": {
+  "legendas_cfg": "legendas.json"
+ },
+ "publicacao": {
+  "titulo": "Roubaram 3 mil toneladas de xarope",
+  "descricao": "O roubo da reserva de xarope de bordo do Canadá.",
+  "hashtags": [
+   "#historia"
+  ]
+ },
+ "formato": "legado_de_teste",
+ "roteiro": "piloto-xarope",
+ "voz_plano": "projetos/piloto-som/voz.json",
+ "sons": []
+}

@@ -1,0 +1,207 @@
+{
+ "versao": 1,
+ "_LEIA": "Só cresce. Guia: nucleo/EDITORIAL.md, \"Decisões do dono\". Vale a última linha de cada alvo.",
+ "decisoes": [
+  {
+   "em": "2026-12-24",
+   "tipo": "amostra",
+   "alvo": "lago-pelo-ralo",
+   "decisao": "aprovar",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)",
+   "sha256": "b6de657a6071fb672795f69eaf67d6c916e4a42727f472641d2a54ae2dcaf962",
+   "versao": "Versão 2",
+   "texto_sha256": "08d9d49b1dd32096f4256406beb1e5e146421ca3db0d5e82c6cd126608907847"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "amostra",
+   "alvo": "lago-que-um-furo-bebeu",
+   "decisao": "nao_escolhida",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)",
+   "sha256": "b2ba47959be49a731f68fa0f9b0b51d7656fc28c85c3d4ce774aca6d10a0062e",
+   "versao": "Versão 1",
+   "texto_sha256": "f4b780992a91eec3bf467792c13e7d56a9b2ba07121529bfc887f6ec8e10eb5a"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "perfil",
+   "alvo": "escrita",
+   "decisao": "anterior",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "roteiro",
+   "alvo": "vendedora-de-hora",
+   "decisao": "aprovar",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)",
+   "sha256": "a29c17eacf74f3ed607e2bd46c3ce863a6b30946a98df44cd1cddd5c480bf160",
+   "texto_sha256": "dfca6a44cd5853c9a53b38f7738e9ce4f877c2e44d26d6904205a3159ffae4bf"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "roteiro",
+   "alvo": "vulcao-no-milharal",
+   "decisao": "rejeitar",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)",
+   "sha256": "5fc7baa9174e91c39e53a0fe1ba5a5b7d4b441766cb65dd3ec995f6bb5f84bb2",
+   "texto_sha256": "88a7810a424713927076c4ae8ca3ff392474fb10755cb819f4c2c76f0a01bf88"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "roteiro",
+   "alvo": "pegadas-do-avesso",
+   "decisao": "testar",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)",
+   "sha256": "4ea5f781c6a95a4e692e48be70cc8741266a8b7a8c376caa5d177e7db07e9ad4",
+   "texto_sha256": "deb3a5d0b4b6cfb31b72b852c95ab0d5a844f4bdc76fc0c2423a37b4cf7bdcc5"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "roteiro",
+   "alvo": "poco-que-responde",
+   "decisao": "testar",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)",
+   "sha256": "393a2cc1bcf062701383282ca6ca3cd59af105dd79c65a25bc9e435a8160190c",
+   "texto_sha256": "d70ac341faf1cc64b46de29d1302764d269f906d7d6ffdc39e8c1fd3add6ea04"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "roteiro",
+   "alvo": "onibus-da-chuva",
+   "decisao": "sem_voto",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)",
+   "sha256": "6a278c04a6cedeba7b4bb05655812edfb685332f26bb6e7134ba517e45d17f13",
+   "texto_sha256": "d5e8ba4ec262e4f4054d09ce965815645a2a3fb7dcd8e1cf4ceaa74147cda2f5"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "lampada-de-1901",
+   "decisao": "quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "despertador-humano",
+   "decisao": "quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "rinoceronte-vereador",
+   "decisao": "quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "trem-largo-demais",
+   "decisao": "quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "cafe-dos-gemeos",
+   "decisao": "quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "trinta-de-fevereiro",
+   "decisao": "nao_quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "ilha-que-nao-existia",
+   "decisao": "nao_quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "crianca-no-correio",
+   "decisao": "nao_quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "corrida-da-cegonha",
+   "decisao": "nao_quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "guerra-da-lagosta",
+   "decisao": "nao_quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "serie",
+   "alvo": "historias_dos_antigos",
+   "decisao": "desligar",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1). \"Testar\" em dois contos é interesse de ensaio isolado e não liga a série. Tema preferido: mistério urbano."
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "camera",
+   "alvo": "render_ritmo",
+   "decisao": "manter",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1). Preferiu a Versão 1 (suave), sem aprovar a troca: a câmera aprovada na Fase 8 continua.",
+   "clipe_preferido_sha256": "b04e8ad2b1aaa10eb312aa080923e09342b82208e816f50822dc7a313175a5aa"
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "ideia",
+   "alvo": "rinoceronte-vereador",
+   "decisao": "quero",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, seção 2 do pedido \"Consolidação da Fase 9.1, Fase 10.1 e Fase 11\"",
+   "etapa": "escrever o roteiro",
+   "abertura_escolhida": "Ela teve uns cem mil votos e nunca pisou na Câmara."
+  },
+  {
+   "em": "2026-12-24",
+   "tipo": "roteiro",
+   "alvo": "rinoceronte-vereador",
+   "decisao": "aprovar",
+   "por": "dono",
+   "prova": "voto do dono em 24/12/2026, seção 2 do pedido \"Fase 12\": Roteiro: APROVAR",
+   "sha256": "29eec9cba31bd67e81aa11cf501dc3d3fab5a0ca2b6c16111969121801fe7c52",
+   "texto_sha256": "cb173f31c6724d4411d8935f5bee93897bc60ff7b9e05a55285178f3e16f74f2",
+   "cena_sha256": "b1528d6f66ed09d7088d1ac77a1020d7a12390cf4762ed6db21d64c7c418071c",
+   "afirmacoes_sha256": "95cb9b4f84ceff132cc7a875d8c192bf4997016a939ee64141c1fd628c0e8738",
+   "perfil_escrita": null,
+   "perfil_versao": 2
+  }
+ ]
+}

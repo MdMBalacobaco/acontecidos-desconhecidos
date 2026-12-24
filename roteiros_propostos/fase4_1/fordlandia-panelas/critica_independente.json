@@ -1,0 +1,138 @@
+{
+ "versao": "C",
+ "versoes": {
+  "A": "original publicado ou anterior",
+  "B": "Fase 4",
+  "C": "Fase 4.1"
+ },
+ "aviso": "Críticos são do mesmo modelo que o autor, sem acesso às justificativas nem à origem. As notas não foram alteradas. Depois da rodada 2 houve ajustes de clareza não reavaliados (ver \"critica\" no roteiro).",
+ "votos": [
+  {
+   "critico": "tres",
+   "versao": "C",
+   "motivo": "Abre no cardápio, passa pela revolta do refeitório e fecha com as pragas como únicas satisfeitas. O fim nasce do começo e é a última frase.",
+   "melhor_piada": "F6: Foram os únicos que gostaram do cardápio."
+  },
+  {
+   "critico": "quatro",
+   "versao": "C",
+   "motivo": "O fim volta ao cardápio prometido na primeira fala e coincide com a explicação do fracasso; e não vende a revolta como causa do fim da cidade.",
+   "melhor_piada": "Z6: Foram os únicos que gostaram do cardápio."
+  }
+ ],
+ "medias": {
+  "A": 2.17,
+  "B": 3.94,
+  "C": 4.11
+ },
+ "notas": {
+  "C": {
+   "tres": {
+    "clareza": 4,
+    "densidade": 4,
+    "humor": 4,
+    "originalidade": 4,
+    "hook": 4,
+    "payoff": 5,
+    "identidade": 4,
+    "fundamentacao": 4,
+    "visual": 4
+   },
+   "quatro": {
+    "clareza": 3,
+    "densidade": 4,
+    "humor": 4,
+    "originalidade": 5,
+    "hook": 3,
+    "payoff": 5,
+    "identidade": 5,
+    "fundamentacao": 4,
+    "visual": 4
+   }
+  },
+  "B": {
+   "tres": {
+    "clareza": 4,
+    "densidade": 4,
+    "humor": 4,
+    "originalidade": 4,
+    "hook": 5,
+    "payoff": 3,
+    "identidade": 4,
+    "fundamentacao": 3,
+    "visual": 5
+   },
+   "quatro": {
+    "clareza": 4,
+    "densidade": 4,
+    "humor": 4,
+    "originalidade": 4,
+    "hook": 4,
+    "payoff": 3,
+    "identidade": 5,
+    "fundamentacao": 3,
+    "visual": 4
+   }
+  },
+  "A": {
+   "tres": {
+    "clareza": 4,
+    "densidade": 2,
+    "humor": 1,
+    "originalidade": 2,
+    "hook": 3,
+    "payoff": 2,
+    "identidade": 2,
+    "fundamentacao": 2,
+    "visual": 2
+   },
+   "quatro": {
+    "clareza": 3,
+    "densidade": 2,
+    "humor": 1,
+    "originalidade": 3,
+    "hook": 2,
+    "payoff": 1,
+    "identidade": 2,
+    "fundamentacao": 2,
+    "visual": 3
+   }
+  }
+ },
+ "problemas": {
+  "C": {
+   "tres": "A fala 6 é um parágrafo de economia (guerra, Ásia, sintética, dois valores) no ponto em que o vídeo deveria acelerar para o final. E a fala 2 sai picotada: 'Álcool, nem em casa' não diz que era uma proibição da cidade.",
+   "quatro": "Fala 2 espremida: 'Era pra dar borracha pros pneus dele. Álcool, nem em casa. No prato: aveia...' são três assuntos sem ponte. A 6, com guerra, Ásia, sintética e dois valores, é um parágrafo de apostila bem antes da piada final. 'Quebraram o refeitório' não diz quem quebrou."
+  },
+  "B": {
+   "tres": "O gancho mente: 'perdeu ela pra uma fila de almoço', mas a própria fala 8 diz que a fila acabou, e a Ford ficou mais quinze anos. A piada do cardápio está na fala 9 e depois vêm três falas de balanço e pergunta. 'Devolveu tudo' também é impreciso: vendeu ao governo brasileiro.",
+   "quatro": "O gancho mente: 'perdeu ela pra uma fila de almoço'. A revolta foi em 1930 e a Ford ficou até 1945; a própria fala 8 desmente. E gasta 'Foram os únicos que gostaram do cardápio' na 9, para depois ler balanço contábil e fazer pergunta. A melhor frase ficou soterrada."
+  },
+  "A": {
+   "tres": "Verbete lido em voz alta: joga fora a revolta, o cardápio e os barcos, que são o vídeo. 'Dezessete anos depois, veio a borracha sintética' é data de venda disfarçada de causa; a sintética já crescia durante a guerra. Os 'trinta e cinco centavos por dia, mais que os ingleses' surgem sem contexto e são suspeitos.",
+   "quatro": "Tira a revolta do refeitório, que é a melhor parte da história, e fica com relatório: 'A produção nunca engrenou.' A fala 6 joga 'mais que os ingleses' sem dizer que ingleses. Ano de fundação, salário, prejuízo e nenhuma cena. O fim pergunta se você sabia."
+  }
+ },
+ "rodada_1": {
+  "nota": "Leitura da primeira tentativa da versão C, reescrita depois disso.",
+  "votos": [
+   {
+    "critico": "um",
+    "versao": "B",
+    "motivo": "Da aveia ao fungo, tudo passa pela mesma mesa, e \"Foram os únicos que gostaram do cardápio\" sai da história real. A pergunta da panela é a única do lote que nasce do episódio. Corrigir o \"perdeu ela\".",
+    "melhor_piada": "G9: Foram os únicos que gostaram do cardápio."
+   },
+   {
+    "critico": "dois",
+    "versao": "B",
+    "motivo": "Conta em cena, com fôlego para ouvir, e o cardápio volta no fungo. Prefiro com uma condição: trocar a segunda frase do gancho, que é falsa. A B8 é mais correta e mais apertada.",
+    "melhor_piada": "N4: Foram os únicos que gostaram do cardápio."
+   }
+  ],
+  "medias": {
+   "A": 2.28,
+   "B": 4.11,
+   "C": 3.33
+  }
+ }
+}

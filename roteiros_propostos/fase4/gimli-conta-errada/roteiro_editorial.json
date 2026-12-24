@@ -1,0 +1,461 @@
+{
+ "canal": "acontecidos",
+ "id": "gimli-conta-errada",
+ "biblia": "e0ce938806",
+ "titulo": "O avião que ficou sem combustível no ar",
+ "formato": "caso_real",
+ "tema": "Gimli Glider",
+ "promessa": "Você vai descobrir como uma conta errada parou um avião e o que o salvou.",
+ "objetivo": "compartilhamento",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "voo de passageiros",
+  "elemento": "combustivel medido errado",
+  "mecanismo": "erro-pequeno-e-sorte-acumulada",
+  "consequencia": "planeia ate uma pista de corrida",
+  "payoff": "o que quebrou ajudou a parar",
+  "estrutura": "problema-dentro-do-problema"
+ },
+ "gancho": {
+  "mecanismo": "problema_urgente",
+  "imagem": "Avião enorme no céu, de noitinha. As duas turbinas param. O som some.",
+  "pergunta": "Como se pousa isso?",
+  "respondida_em": 9,
+  "alternativas": [
+   {
+    "texto": "Um avião pousou no meio de uma corrida.",
+    "mecanismo": "consequencia_inesperada",
+    "por_que_nao": "É a melhor surpresa do meio."
+   },
+   {
+    "texto": "Trocaram libra por quilo e o avião caiu do céu.",
+    "mecanismo": "afirmacao_surpreendente",
+    "por_que_nao": "Falso: ele não caiu."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "A doze mil metros, os dois motores de um avião pararam. Faltava combustível. Sobrava conta errada.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "recompensa": "surpresa",
+   "emocao": "tenso e seco",
+   "visual": "Turbinas param; silêncio"
+  },
+  {
+   "fala": "Canadá, mil novecentos e oitenta e três. O marcador do tanque estava quebrado, então mediram na mão.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "dado",
+   "emocao": "desconfiado",
+   "visual": "Vareta no tanque; prancheta",
+   "rehook": true
+  },
+  {
+   "fala": "Só que o país estava trocando libra por quilo. Usaram o número das libras.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "revelação",
+   "emocao": "ai",
+   "visual": "Mesmo número, duas unidades na lousa"
+  },
+  {
+   "fala": "Decolou com menos da metade do que precisava.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "escalada",
+   "emocao": "grave",
+   "visual": "Tanque visto por dentro: uma poça"
+  },
+  {
+   "fala": "Sorte número um: o comandante pilotava planador nas horas vagas.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    1,
+    4
+   ],
+   "recompensa": "virada",
+   "emocao": "alívio",
+   "visual": "Comandante estala os dedos"
+  },
+  {
+   "fala": "Sorte número dois: o copiloto conhecia uma base aérea abandonada ali perto.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    5
+   ],
+   "recompensa": "surpresa",
+   "emocao": "esperança",
+   "visual": "Mapa; dedo num ponto"
+  },
+  {
+   "fala": "Azar número um: a base tinha virado pista de corrida. E era dia de corrida.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "virada",
+   "emocao": "ops",
+   "visual": "Kart, churrasco, barracas"
+  },
+  {
+   "fala": "E avião sem motor não avisa que está chegando. Dois meninos de bicicleta descobriram olhando pra trás.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    7
+   ],
+   "recompensa": "surpresa",
+   "emocao": "contido",
+   "visual": "Dois meninos pedalam; uma sombra cresce atrás deles",
+   "reacao": "pedalam muito mais rápido"
+  },
+  {
+   "fala": "Aí a roda da frente não travou. O nariz bateu no chão e saiu raspando. E foi isso que ajudou a frear.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    7
+   ],
+   "recompensa": "virada",
+   "emocao": "rápido, depois solta",
+   "visual": "Faíscas; o avião para; poeira"
+  },
+  {
+   "fala": "Sessenta e nove pessoas a bordo. Nenhum ferido grave.",
+   "funcao": "dado",
+   "liga": "entao",
+   "depende_de": [
+    9
+   ],
+   "recompensa": "dado",
+   "emocao": "alívio",
+   "visual": "Portas abrem; alguém segura um espeto de churrasco"
+  },
+  {
+   "fala": "E o avião? Consertaram. Voou mais vinte e cinco anos, com o apelido de Planador de Gimli.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    2,
+    9
+   ],
+   "recompensa": "callback",
+   "emocao": "sorriso seco",
+   "visual": "O mesmo avião decola; alguém pinta asas de planador na lousa"
+  },
+  {
+   "fala": "Manda pra quem faz conta de cabeça e nunca confere.",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "emocao": "cúmplice",
+   "visual": "Lousa com as duas unidades"
+  }
+ ],
+ "payoff": "O avião quebrado volta a voar por vinte e cinco anos, e o truque do comandante vira apelido.",
+ "cta": {
+  "tipo": "compartilhamento",
+  "por_que": "Recado específico, que nasce da causa do acidente."
+ },
+ "humor": [
+  {
+   "linha": 1,
+   "mecanismo": "contraste",
+   "esperava": "uma pane",
+   "recebeu": "\"sobrava conta errada\""
+  },
+  {
+   "linha": 7,
+   "mecanismo": "ironia",
+   "esperava": "pista livre",
+   "recebeu": "dia de corrida"
+  },
+  {
+   "linha": 11,
+   "mecanismo": "callback",
+   "esperava": "aposentadoria do avião",
+   "recebeu": "vira planador no nome"
+  }
+ ],
+ "visual_novo": [
+  "pista de corrida",
+  "cabine"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "problema": "A cronologia era plana.",
+   "mudou": "Sorte e azar numerados criam placar."
+  },
+  {
+   "passada": "clareza",
+   "problema": "Libra por litro é técnico.",
+   "mudou": "\"Número das libras\"."
+  },
+  {
+   "passada": "causalidade",
+   "problema": "A roda não tinha motivo.",
+   "mudou": "Sem motor, falta força para baixar a roda; fica na imagem."
+  },
+  {
+   "passada": "humor",
+   "problema": "O episódio publicado diz 61 a bordo.",
+   "mudou": "São 61 passageiros + 8 tripulantes = 69."
+  },
+  {
+   "passada": "naturalidade",
+   "problema": "Ok.",
+   "mudou": ""
+  },
+  {
+   "passada": "fecho",
+   "problema": "A CTA falava de matemática em geral.",
+   "mudou": "Agora cita a conta não conferida."
+  }
+ ],
+ "ponto_mais_fraco": "O caso já foi publicado no EP21: só vale regravar como nova versão, se o dono quiser.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 3,
+   "por_que": "L5 a L7 dão forma nova a um caso já feito no EP21"
+  },
+  "clareza": {
+   "nota": 5,
+   "por_que": "L3 explica a conversão sem fórmula"
+  },
+  "hook": {
+   "nota": 5,
+   "por_que": "L1 começa no pior momento"
+  },
+  "progressao": {
+   "nota": 5,
+   "por_que": "L4 a L9 alternam sorte e azar"
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L8 tem a ironia de fatos do canal"
+  },
+  "naturalidade": {
+   "nota": 5,
+   "por_que": "L5 a L7 são contadas como caso"
+  },
+  "visual": {
+   "nota": 5,
+   "por_que": "L8 é o quadro que fica na memória"
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L11 é leve depois do susto"
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L12 tem dono certo em todo grupo"
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L11 fecha o caso, sem série"
+  }
+ },
+ "revisao_humana": "pendente",
+ "fatos": [
+  {
+   "afirmacao": "Pane a ~41 mil pés (12,5 km), dois motores apagados por falta de combustível",
+   "linhas": [
+    1
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CBC Archives, When a metric mix-up led to the Gimli Glider emergency",
+     "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+    },
+    {
+     "tipo": "orgao_publico",
+     "ref": "FAA, Lessons Learned: Air Canada 143",
+     "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "1983; indicador de combustível inoperante; cálculo manual",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CBC Archives, When a metric mix-up led to the Gimli Glider emergency",
+     "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+    },
+    {
+     "tipo": "orgao_publico",
+     "ref": "FAA, Lessons Learned: Air Canada 143",
+     "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Usado o fator em libras no lugar do quilo; ~45% do necessário",
+   "linhas": [
+    3,
+    4
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CBC Archives, When a metric mix-up led to the Gimli Glider emergency",
+     "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+    }
+   ],
+   "incerteza": "CBC diz \"metade\"; Wikipédia, 45%",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Pearson pilotava planador; Quintal serviu em Gimli",
+   "linhas": [
+    5,
+    6
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CBC Archives, When a metric mix-up led to the Gimli Glider emergency",
+     "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Pista usada para corrida naquele dia; dois meninos de bicicleta; aproximação quase sem ruído",
+   "linhas": [
+    7,
+    8
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CBC Archives, When a metric mix-up led to the Gimli Glider emergency",
+     "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Trem do nariz não travou; o atrito ajudou a parar",
+   "linhas": [
+    9
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CBC Archives, When a metric mix-up led to the Gimli Glider emergency",
+     "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "61 passageiros + 8 tripulantes, sem ferimentos graves",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Voltou a voar até 2008",
+   "linhas": [
+    11
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Gimli Glider",
+     "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+    }
+   ],
+   "incerteza": "apelido em inglês: Gimli Glider",
+   "uso": "direto na fala"
+  }
+ ],
+ "reescreve": "ep21-gimli-glider"
+}

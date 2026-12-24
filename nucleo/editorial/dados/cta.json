@@ -1,0 +1,62 @@
+{
+ "_LEIA": "'forma' é COMO o vídeo termina (inclusive sem pedido nenhum); 'tipo' é PARA QUE serve o pedido, quando existe. Escolha pelo objetivo e pela força do payoff, e olhe 'editorial.py diversidade' antes de repetir a forma dos últimos vídeos.",
+ "formas": {
+  "explicito": "Pede uma ação: mandar, marcar, seguir. Quando a história já fez alguém lembrar de uma pessoa.",
+  "implicito": "Não pede nem pergunta: uma frase que dá vontade de mandar ou responder.",
+  "pergunta": "Pergunta que só faz sentido depois deste vídeo.",
+  "sem_cta": "Termina no payoff. Quando qualquer frase a mais estragaria o fim, ou quando o objetivo é replay."
+ },
+ "tipos": {
+  "comentario": {
+   "serve_para": [
+    "comentario"
+   ],
+   "como": "Pergunta que se responde em até 5 palavras e que o vídeo preparou."
+  },
+  "compartilhamento": {
+   "serve_para": [
+    "compartilhamento"
+   ],
+   "como": "Descreve o comportamento da pessoa, não 'um amigo'."
+  },
+  "identificacao": {
+   "serve_para": [
+    "comentario",
+    "compartilhamento"
+   ],
+   "como": "Pede que o espectador se reconheça ou conte o caso dele."
+  },
+  "continuidade": {
+   "serve_para": [
+    "conversao"
+   ],
+   "como": "Promete algo específico do próximo vídeo que já existe ou está decidido."
+  },
+  "decisao": {
+   "serve_para": [
+    "comentario"
+   ],
+   "como": "Escolha com motivo; as opções nasceram na história."
+  },
+  "sugestao_tema": {
+   "serve_para": [
+    "comentario",
+    "conversao"
+   ],
+   "como": "Pede o próximo elemento de uma série, com exemplo do tipo de resposta."
+  }
+ },
+ "genericas": [
+  "comenta aí",
+  "conta nos comentários",
+  "deixa nos comentários",
+  "marca um amigo",
+  "curta e siga",
+  "segue para mais",
+  "segue pra mais",
+  "deixe seu like",
+  "compartilhe com seus amigos",
+  "o que você acha",
+  "você sabia"
+ ]
+}

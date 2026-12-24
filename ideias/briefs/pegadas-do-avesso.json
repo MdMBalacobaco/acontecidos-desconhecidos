@@ -1,0 +1,78 @@
+{
+ "ideia": "pegadas-do-avesso",
+ "formato": "conto_brasileiro",
+ "promessa": "Você vai entender para que lado aquelas pegadas iam.",
+ "premissa": "Toda manhã há pegadas saindo da casa em direção à mata; o caçador segue até entender que os pés estavam virados.",
+ "angulo": "A pista sempre disse a verdade; quem leu errado foi ele.",
+ "tom": "Contado baixo, sem susto.",
+ "atalhos_proibidos": [
+  "mostrar a criatura",
+  "grito",
+  "\"nunca mais\""
+ ],
+ "sabe_antes": "Curupira tem os pés virados.",
+ "sabe_depois": "Quem lê o rastro como sempre leu entende o contrário do que está vendo.",
+ "aberturas": [
+  {
+   "tipo": "estranheza_visual",
+   "texto": "Toda manhã, havia pegadas na lama, saindo da casa do Anselmo. E nenhuma voltando.",
+   "imagem": "trilha da porta à mata"
+  },
+  {
+   "tipo": "regra",
+   "texto": "Na beira daquela mata, rastro não se segue.",
+   "imagem": "placa de madeira"
+  },
+  {
+   "tipo": "acao",
+   "texto": "Ele seguiu as pegadas até escurecer.",
+   "imagem": "caçador na mata"
+  }
+ ],
+ "abertura_escolhida": 1,
+ "por_que_esta_abertura": "A pista e o engano estão na mesma imagem.",
+ "estruturas": [
+  {
+   "id": "H",
+   "como": "Rotina, pista, contradição, decisão, revelação."
+  },
+  {
+   "id": "B",
+   "como": "Investigação do rastro como caso."
+  }
+ ],
+ "estrutura_escolhida": "H",
+ "por_que_esta_estrutura": "A investigação pareceria fato real.",
+ "cadeia": [
+  "Pegadas saindo",
+  "Tranca intacta",
+  "Ele segue",
+  "O escorregão contradiz os dedos",
+  "Alguém entrava",
+  "Ele solta os bichos",
+  "A visita vai embora"
+ ],
+ "revelacao": "Toda noite alguém entrava.",
+ "payoff": "Ninguém saiu: toda noite alguém entrou.",
+ "cta": "silencio",
+ "duracao_s": [
+  43,
+  56
+ ],
+ "evidencias": [
+  "Revista de Letras (UFC): O Curupira, memória e identidade"
+ ],
+ "nao_inventar": [
+  "relato de morador",
+  "lugar real",
+  "versão nossa como tradição"
+ ],
+ "reuso": [
+  "fazendeiro",
+  "árvores",
+  "luz da noite"
+ ],
+ "limites_de_producao": [
+  "uma casa e um chão de lama"
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "phrases": [
+  {
+   "text": "Roubaram três mil toneladas de xarope de bordo.",
+   "start": 0.0,
+   "end": 2.96,
+   "f0": 0,
+   "f1": 89,
+   "stop": "."
+  },
+  {
+   "text": "Era a reserva estratégica de Quebec.",
+   "start": 2.96,
+   "end": 5.04,
+   "f0": 89,
+   "f1": 151,
+   "stop": "."
+  },
+  {
+   "text": "Ficava num galpão sem câmera e sem alarme.",
+   "start": 5.04,
+   "end": 7.76,
+   "f0": 151,
+   "f1": 233,
+   "stop": "."
+  },
+  {
+   "text": "Os ladrões levavam os barris,",
+   "start": 7.76,
+   "end": 9.52,
+   "f0": 233,
+   "f1": 286,
+   "stop": ","
+  },
+  {
+   "text": "tiravam o xarope e enchiam de água.",
+   "start": 9.52,
+   "end": 12.0,
+   "f0": 286,
+   "f1": 360,
+   "stop": "."
+  },
+  {
+   "text": "Xarope diet.",
+   "start": 12.0,
+   "end": 13.6,
+   "f0": 360,
+   "f1": 408,
+   "stop": "."
+  },
+  {
+   "text": "Aí devolviam tudo ao galpão,",
+   "start": 13.6,
+   "end": 15.36,
+   "f0": 408,
+   "f1": 461,
+   "stop": ","
+  },
+  {
+   "text": "onde só se conferia uma vez por ano.",
+   "start": 15.36,
+   "end": 17.36,
+   "f0": 461,
+   "f1": 521,
+   "stop": "."
+  },
+  {
+   "text": "Em julho de dois mil e doze,",
+   "start": 17.36,
+   "end": 18.96,
+   "f0": 521,
+   "f1": 569,
+   "stop": ","
+  },
+  {
+   "text": "um inspetor subiu num barril e quase caiu.",
+   "start": 18.96,
+   "end": 21.7,
+   "f0": 569,
+   "f1": 651,
+   "stop": "."
+  },
+  {
+   "text": "Estava vazio.",
+   "start": 21.7,
+   "end": 23.14,
+   "f0": 651,
+   "f1": 694,
+   "stop": "."
+  },
+  {
+   "text": "Faltavam quase dez mil barris.",
+   "start": 23.14,
+   "end": 25.78,
+   "f0": 694,
+   "f1": 773,
+   "stop": "."
+  },
+  {
+   "text": "Dezoito milhões de dólares canadenses.",
+   "start": 25.78,
+   "end": 28.5,
+   "f0": 773,
+   "f1": 855,
+   "stop": "."
+  },
+  {
+   "text": "A polícia prendeu dezessete pessoas.",
+   "start": 28.5,
+   "end": 30.82,
+   "f0": 855,
+   "f1": 925,
+   "stop": "."
+  },
+  {
+   "text": "O chefe pegou oito anos de cadeia e uma multa de milhões.",
+   "start": 30.82,
+   "end": 34.82,
+   "f0": 925,
+   "f1": 1045,
+   "stop": "."
+  },
+  {
+   "text": "Doce vitória pra polícia.",
+   "start": 34.82,
+   "end": 37.06,
+   "f0": 1045,
+   "f1": 1112,
+   "stop": "."
+  },
+  {
+   "text": "Você notaria um barril vazio?",
+   "start": 37.06,
+   "end": 38.9,
+   "f0": 1112,
+   "f1": 1167,
+   "stop": "?"
+  },
+  {
+   "text": "Conta nos comentários.",
+   "start": 38.9,
+   "end": 40.02,
+   "f0": 1167,
+   "f1": 1201,
+   "stop": "."
+  }
+ ],
+ "frames": 1228,
+ "duration": 40.93333333333333
+}

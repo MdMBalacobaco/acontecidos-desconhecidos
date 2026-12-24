@@ -3,11 +3,12 @@
 
   python3 nucleo/tools/verificar_publico.py
 
+Também falha se houver exportação do Studio ou da Meta, ou a base de desempenho, em qualquer pasta.
 Falha (saída 1) se algum arquivo em metricas/ tiver dado que não pode ser público: campos do YouTube Analytics
 (retenção, % assistida, tempo assistido, inscritos por vídeo, views de Shorts em 90 dias), texto de comentário ou
 autor de comentário. Em repositório privado não faz nada. Roda no workflow "Núcleo" a cada push e PR.
 """
-import json, os, sys
+import json, os, re, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import canal as C  # noqa: E402
@@ -42,7 +43,19 @@ def verificar(raiz):
                 continue
             for x in dados:
                 erros += [f'{rel}: {a}' for a in achados(x)]
+    for rel in rastreados(raiz):   # a base e os arquivos do Studio/Meta são do repositório privado, seja qual for a pasta
+        n = os.path.basename(rel)
+        if ANALYTICS.search(rel) or (n.endswith('.csv') and not rel.startswith('nucleo/') and cabecalho(os.path.join(raiz, rel))): erros.append(f'{rel}: exportação ou base de Analytics')
     return sorted(set(erros))
+
+
+ANALYTICS = re.compile(r'(^|/)(privado/|perf\.sqlite|Dados da tabela\.csv|Dados do gr|Reten[^/]*de_p[^/]*\.zip|PAINEL_DESEMPENHO)', re.I)
+def cabecalho(p):
+    with open(p, encoding='utf-8', errors='replace') as f: c = f.readline().lower()
+    return any(x in c for x in ('retenção absoluta', 'inscritos', 'porcentagem visualizada', 'tempo de exibição', 'alcance', 'metrica,valor'))
+def rastreados(raiz):
+    """O que está ou pode entrar no git (o que o .gitignore cobre fica de fora)."""
+    r = subprocess.run(['git', '-C', raiz, 'ls-files', '-co', '--exclude-standard', '-z'], capture_output=True, text=True); return [x for x in r.stdout.split('\0') if x]
 
 
 def main():
@@ -51,7 +64,7 @@ def main():
         print('[PASS] privacidade: repositório privado (nada a verificar)'); return 0
     erros = verificar(raiz)
     for e in erros: print(f'[FAIL] dado que não pode ser público: {e}')
-    if not erros: print('[PASS] privacidade: metricas/ só tem dados públicos do YouTube')
+    if not erros: print('[PASS] privacidade: metricas/ só tem dados públicos do YouTube; nenhuma exportação de Analytics no repositório')
     return 1 if erros else 0
 
 

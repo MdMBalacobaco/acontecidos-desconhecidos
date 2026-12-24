@@ -1,0 +1,209 @@
+{
+ "_LEIA": "Biblioteca de humor do núcleo. adequacao por fábrica: 3 = combina muito, 2 = usar com cuidado, 1 = raro, 0 = não usar. A avaliação automática confere se o mecanismo existe, varia e cabe no canal; NÃO prova que é engraçado.",
+ "perguntas_do_critico": [
+  "Dá para dizer em uma frase o que o espectador esperava e o que recebeu?",
+  "A piada continua fazendo sentido se eu tirar a imagem?",
+  "A piada muda alguma coisa na história ou pode ser cortada?",
+  "Já fizemos esta mesma piada neste canal?",
+  "A graça depende de rir de alguém que não merece?",
+  "Outra pessoa do elenco poderia dizer isto? Se sim, falta personalidade.",
+  "A melhor palavra está no fim da frase?"
+ ],
+ "mecanismos": {
+  "incongruencia": {
+   "descricao": "Duas coisas que não combinam são tratadas como se combinassem.",
+   "condicoes": "O espectador reconhece as duas metades na hora.",
+   "exemplo_bom": "Valdo tira do bolso um 'salame diplomático' diante de uma cachorra brava.",
+   "exemplo_ruim": "Juntar dois objetos aleatórios sem que um explique o outro.",
+   "limites": "Sozinha cansa depois de duas falas: precisa virar consequência.",
+   "adequacao": {
+    "escolha": 2,
+    "fisica": 2,
+    "valdo": 3,
+    "acontecidos": 1
+   }
+  },
+  "contraste": {
+   "descricao": "Tom, tamanho ou importância opostos lado a lado.",
+   "condicoes": "A distância entre os dois polos é clara sem explicação.",
+   "exemplo_bom": "Narrador calmíssimo enquanto a cozinha é interditada.",
+   "exemplo_ruim": "Gritar que é engraçado.",
+   "limites": "Depende da voz e da imagem; avisar a direção.",
+   "adequacao": {
+    "escolha": 2,
+    "fisica": 3,
+    "valdo": 3,
+    "acontecidos": 3
+   }
+  },
+  "reversao": {
+   "descricao": "A frase ou a cena termina no contrário do que preparou.",
+   "condicoes": "A preparação cria uma expectativa específica, e a virada continua lógica.",
+   "exemplo_bom": "'Acabou a desculpa do trânsito. Esse é o problema: acabou a desculpa do trânsito.'",
+   "exemplo_ruim": "Virada que não tem relação com a preparação.",
+   "limites": "Uma grande por vídeo; várias seguidas viram ruído.",
+   "adequacao": {
+    "escolha": 3,
+    "fisica": 3,
+    "valdo": 3,
+    "acontecidos": 2
+   }
+  },
+  "callback": {
+   "descricao": "Algo do começo volta mais tarde com função nova.",
+   "condicoes": "O elemento foi plantado sem parecer importante, e a volta muda o sentido dele.",
+   "exemplo_bom": "'Não chame o cavalo. Ainda.' … 'Agora, sim: chame o cavalo.'",
+   "exemplo_ruim": "Só repetir a piada do começo.",
+   "limites": "Precisa de pelo menos dois beats no meio.",
+   "adequacao": {
+    "escolha": 3,
+    "fisica": 3,
+    "valdo": 3,
+    "acontecidos": 3
+   }
+  },
+  "exagero": {
+   "descricao": "A consequência cresce além do razoável, mas na mesma direção.",
+   "condicoes": "O primeiro degrau é real e reconhecível.",
+   "exemplo_bom": "'A saída leva de quarenta minutos a dois Natais.'",
+   "exemplo_ruim": "Número gigante sem imagem.",
+   "limites": "Na Física, exagero nunca pode virar dado errado.",
+   "adequacao": {
+    "escolha": 3,
+    "fisica": 1,
+    "valdo": 3,
+    "acontecidos": 0
+   }
+  },
+  "subestimacao": {
+   "descricao": "Algo enorme descrito como detalhe.",
+   "condicoes": "O espectador vê o tamanho real.",
+   "exemplo_bom": "'O avião também.' depois de 300 mil patos pousarem.",
+   "exemplo_ruim": "Diminuir algo que ninguém entendeu ainda.",
+   "limites": "Perde força se a imagem também for pequena.",
+   "adequacao": {
+    "escolha": 2,
+    "fisica": 3,
+    "valdo": 3,
+    "acontecidos": 3
+   }
+  },
+  "literalizacao": {
+   "descricao": "Uma expressão ou papel é levado ao pé da letra.",
+   "condicoes": "A expressão é conhecida no Brasil.",
+   "exemplo_bom": "Uma frente fria chega como a família da nuvem.",
+   "exemplo_ruim": "Trocadilho que só funciona escrito.",
+   "limites": "No máximo uma por vídeo.",
+   "adequacao": {
+    "escolha": 2,
+    "fisica": 3,
+    "valdo": 3,
+    "acontecidos": 1
+   }
+  },
+  "ironia": {
+   "descricao": "O fato contradiz a intenção de quem agiu.",
+   "condicoes": "A intenção foi mostrada antes.",
+   "exemplo_bom": "A cidade planejada por Ford é derrotada pela fila do almoço.",
+   "exemplo_ruim": "Comentário sarcástico do narrador sem fato que o sustente.",
+   "limites": "Nunca à custa de vítima.",
+   "adequacao": {
+    "escolha": 2,
+    "fisica": 2,
+    "valdo": 2,
+    "acontecidos": 3
+   }
+  },
+  "reacao": {
+   "descricao": "A graça está em como alguém recebe o que aconteceu.",
+   "condicoes": "O personagem tem opinião própria e previsível só em parte.",
+   "exemplo_bom": "Dona Cocó não gosta da comparação e desce da balança.",
+   "exemplo_ruim": "Personagem olhando para a câmera sem motivo.",
+   "limites": "É visual: precisa de quadro e tempo para ler.",
+   "adequacao": {
+    "escolha": 2,
+    "fisica": 3,
+    "valdo": 2,
+    "acontecidos": 2
+   }
+  },
+  "escalada": {
+   "descricao": "Cada passo piora o anterior por causa do anterior.",
+   "condicoes": "Dá para explicar cada degrau com 'por causa disso'.",
+   "exemplo_bom": "Pingar seis manchas, dar nome italiano, vender para o chefe.",
+   "exemplo_ruim": "Lista de coisas cada vez maiores sem ligação.",
+   "limites": "Três ou quatro degraus; depois disso precisa virar.",
+   "adequacao": {
+    "escolha": 2,
+    "fisica": 3,
+    "valdo": 3,
+    "acontecidos": 2
+   }
+  },
+  "regra_de_tres": {
+   "descricao": "Dois itens criam o padrão, o terceiro quebra.",
+   "condicoes": "Os dois primeiros são curtos e do mesmo tipo.",
+   "exemplo_bom": "'Vendedor, golpe, já tô saindo: atchim.'",
+   "exemplo_ruim": "Três itens igualmente engraçados.",
+   "limites": "É o ritmo mais usado por IA: uma por vídeo, no máximo.",
+   "adequacao": {
+    "escolha": 2,
+    "fisica": 2,
+    "valdo": 2,
+    "acontecidos": 1
+   }
+  },
+  "quebra_de_expectativa": {
+   "descricao": "O óbvio não acontece.",
+   "condicoes": "O óbvio foi enunciado ou mostrado.",
+   "exemplo_bom": "A última batata: ninguém encosta.",
+   "exemplo_ruim": "Surpresa sem expectativa anterior.",
+   "limites": "Confunde-se com aleatório: teste se dá para explicar em uma frase.",
+   "adequacao": {
+    "escolha": 3,
+    "fisica": 3,
+    "valdo": 3,
+    "acontecidos": 2
+   }
+  },
+  "situacional": {
+   "descricao": "A graça nasce de uma situação que todo mundo já viveu.",
+   "condicoes": "O detalhe é específico e verdadeiro.",
+   "exemplo_bom": "O tapa na coxa antes de 'bom, já vou indo'.",
+   "exemplo_ruim": "'Quem nunca?' no lugar do detalhe.",
+   "limites": "É o que mais dá motivo para enviar a alguém.",
+   "adequacao": {
+    "escolha": 3,
+    "fisica": 2,
+    "valdo": 3,
+    "acontecidos": 0
+   }
+  },
+  "personalidade": {
+   "descricao": "O personagem age pelo jeito dele, e isso cria o problema.",
+   "condicoes": "O traço aparece em ação, não em descrição.",
+   "exemplo_bom": "O estagiário amarra trezentos mil patos, um por um.",
+   "exemplo_ruim": "Dizer que o personagem é maluco.",
+   "limites": "O traço precisa ter consequência na história.",
+   "adequacao": {
+    "escolha": 1,
+    "fisica": 3,
+    "valdo": 3,
+    "acontecidos": 2
+   }
+  },
+  "duplo_sentido": {
+   "descricao": "Uma palavra serve a duas leituras no contexto.",
+   "condicoes": "As duas leituras fazem sentido na cena.",
+   "exemplo_bom": "'Manda pra quem diz que não aguenta pressão', depois de 17 toneladas de ar.",
+   "exemplo_ruim": "Malícia colada em qualquer frase.",
+   "limites": "Sem conteúdo sexual; se precisar explicar, corte.",
+   "adequacao": {
+    "escolha": 2,
+    "fisica": 3,
+    "valdo": 2,
+    "acontecidos": 1
+   }
+  }
+ }
+}

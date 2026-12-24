@@ -1,0 +1,42 @@
+{
+ "_LEIA": "Vozes do canal. Guia: nucleo/VOZ.md. Trocar \"producao\" só com aprovação de quem é dono do canal.",
+ "modo": "ativa",
+ "rollback": "anterior",
+ "producao": "dirigida",
+ "teto_diario": {
+  "gemini-3.8-flash-tts": 2,
+  "gemini-3.8-flash-lite-tts": 1
+ },
+ "cache": "projetos/_cache_voz",
+ "registro_cota": "logs/cota_voz.json",
+ "se_falhar": "parar e avisar: nunca trocar de voz sozinho, nem no meio do episódio",
+ "perfis": {
+  "atual": {
+   "motor": "manual",
+   "modelo": "gemini-3.8-flash-tts",
+   "voz": "Orus",
+   "script": "tools/narrar.py",
+   "aprovado": true
+  },
+  "dirigida": {
+   "motor": "gemini-3.8",
+   "modelo": "gemini-3.8-flash-tts",
+   "voz": "Orus",
+   "idioma": "pt-BR",
+   "versao": 1,
+   "identidade": {
+    "tom_hz": [
+     110,
+     160
+    ],
+    "_LEIA": "faixa medida em 7 ou 8 episódios publicados; fora dela a voz pode soar outra pessoa"
+   },
+   "enfase": "caps",
+   "aprovado": true,
+   "nota": "mesma voz e mesmo modelo; a direção sai do texto e vai para o campo certo",
+   "aprovacao": "aprovada por quem é dono do canal na avaliação da Fase 6; vale para vídeos novos, nada publicado foi refeito"
+  }
+ },
+ "interpretacao": "documentário curioso, com suspense controlado; sóbrio em tragédia; peso em data, lugar e consequência; nada de terror como padrão",
+ "registro_parada": "logs/voz_parada.json"
+}

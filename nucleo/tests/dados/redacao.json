@@ -1,0 +1,1685 @@
+{
+ "nota": "Roteiro real do Acontecidos (repositório público) usado como texto bom de regressão.",
+ "rot": {
+  "canal": "acontecidos",
+  "id": "vendedora-de-hora",
+  "biblia": "17ffee5301",
+  "ideia": "vendedora-de-hora",
+  "titulo": "A mulher que vendia a hora certa",
+  "formato": "caso_real",
+  "tema": "Ruth Belville e o serviço da hora de Greenwich",
+  "promessa": "Você vai entender como alguém vendia uma coisa que todo mundo tem.",
+  "objetivo": "retencao",
+  "dur_alvo": 45,
+  "conceito": {
+   "situacao": "cidade dos relogios",
+   "elemento": "hora certa num relogio de bolsa",
+   "mecanismo": "servico-invisivel-que-todos-precisam",
+   "consequencia": "concorrente ataca",
+   "payoff": "ataque vira propaganda",
+   "estrutura": "rotina-ameacada"
+  },
+  "content_type": "factual_documentary",
+  "gancho": {
+   "mecanismo": "afirmacao_surpreendente",
+   "imagem": "Senhora de chapéu abre a bolsa, mostra um relógio de bolso, e um relojoeiro acerta o dele e entrega uma moeda.",
+   "pergunta": "Quem comprava a hora, e até quando?",
+   "respondida_em": 10,
+   "entrega": "Ruth só parou na Segunda Guerra",
+   "alternativas": [
+    {
+     "texto": "Quanto você pagaria pra saber que horas são?",
+     "mecanismo": "pergunta_impossivel",
+     "por_que_nao": "Tira do caso e joga para o espectador antes de ter motivo."
+    },
+    {
+     "texto": "O homem que tentou acabar com a mulher do relógio.",
+     "mecanismo": "acao_em_andamento",
+     "por_que_nao": "Exagera a disputa: houve um discurso, não uma perseguição."
+    }
+   ]
+  },
+  "linhas": [
+   {
+    "fala": "Essa mulher passou quase cinquenta anos vendendo a hora certa, de porta em porta.",
+    "funcao": "gancho",
+    "liga": "inicio",
+    "depende_de": [],
+    "contribui": [
+     "expectativa",
+     "informacao"
+    ],
+    "emocao": "intrigado",
+    "visual": "Senhora de chapéu abre a bolsa e mostra um relógio de bolso; um relojoeiro acerta o dele e paga",
+    "producao": {
+     "assets": [
+      "senhora",
+      "vendedor",
+      "ambiente cidade",
+      "relógio Arnold"
+     ],
+     "complexidade": "baixa",
+     "essencial": "relógio mostrado e moeda na mão"
+    }
+   },
+   {
+    "fala": "Londres, começo do século vinte. Relógio não faltava. Faltava saber qual estava certo.",
+    "funcao": "contexto",
+    "liga": "entao",
+    "depende_de": [
+     1
+    ],
+    "recompensa": "surpresa",
+    "contribui": [
+     "contexto",
+     "expectativa"
+    ],
+    "emocao": "explicando baixo",
+    "visual": "Parede de relojoaria: cada relógio marca uma hora",
+    "rehook": true,
+    "producao": {
+     "assets": [
+      "ambiente cidade",
+      "relógio Arnold"
+     ],
+     "complexidade": "media",
+     "essencial": "relógios discordando",
+     "plano_b": "três relógios em uma mesa"
+    }
+   },
+   {
+    "fala": "Toda semana, Ruth Belville ia ao observatório de Greenwich, tomava um chá com o porteiro e acertava o dela.",
+    "funcao": "escalada",
+    "liga": "entao",
+    "depende_de": [
+     2
+    ],
+    "recompensa": "dado",
+    "contribui": [
+     "informacao",
+     "progressao"
+    ],
+    "emocao": "rotina",
+    "visual": "Colina do observatório; xícara de um lado, relógio do outro",
+    "producao": {
+     "assets": [
+      "senhora",
+      "pessoa",
+      "ambiente campo",
+      "relógio Arnold"
+     ],
+     "complexidade": "baixa",
+     "essencial": "chá e relógio na portaria",
+     "som": "colher na xícara"
+    }
+   },
+   {
+    "fala": "Era um relógio de bolso com nome de gente: Arnold.",
+    "funcao": "dado",
+    "liga": "entao",
+    "depende_de": [
+     3
+    ],
+    "recompensa": "surpresa",
+    "contribui": [
+     "informacao",
+     "personagem"
+    ],
+    "emocao": "apresentando",
+    "visual": "Close no Arnold, com um certificado dobrado",
+    "producao": {
+     "assets": [
+      "relógio Arnold",
+      "carta"
+     ],
+     "complexidade": "baixa",
+     "essencial": "Arnold em destaque"
+    }
+   },
+   {
+    "fala": "Depois visitava até quarenta clientes. Eles acertavam os relógios pelo Arnold e pagavam.",
+    "funcao": "escalada",
+    "liga": "entao",
+    "depende_de": [
+     3,
+     4
+    ],
+    "recompensa": "dado",
+    "contribui": [
+     "informacao",
+     "progressao"
+    ],
+    "emocao": "passo firme",
+    "visual": "Porta, relógio, moeda; porta, relógio, moeda",
+    "producao": {
+     "assets": [
+      "senhora",
+      "vendedor",
+      "ambiente cidade",
+      "relógio Arnold"
+     ],
+     "complexidade": "baixa",
+     "essencial": "três portas em ritmo"
+    }
+   },
+   {
+    "fala": "Em mil novecentos e oito, o diretor de uma empresa de hora por telégrafo zombou dela num discurso.",
+    "funcao": "complicacao",
+    "liga": "mas",
+    "depende_de": [
+     5
+    ],
+    "recompensa": "virada",
+    "contribui": [
+     "progressao",
+     "expectativa"
+    ],
+    "emocao": "seco",
+    "visual": "Homem discursa; atrás dele, fios de telégrafo",
+    "producao": {
+     "assets": [
+      "chefe",
+      "ambiente cidade"
+     ],
+     "complexidade": "media",
+     "essencial": "discurso contra a Ruth",
+     "plano_b": "só o orador e o cartaz de um relógio de bolso"
+    }
+   },
+   {
+    "fala": "O jornal publicou. Só não contou que ele era o concorrente.",
+    "funcao": "virada",
+    "liga": "mas",
+    "depende_de": [
+     6
+    ],
+    "recompensa": "piada",
+    "contribui": [
+     "informacao",
+     "humor"
+    ],
+    "emocao": "irônico, contido",
+    "visual": "Jornal dobrado; o leitor não vê o nome da empresa, coberto pelo polegar",
+    "producao": {
+     "assets": [
+      "pessoa",
+      "carta"
+     ],
+     "complexidade": "baixa",
+     "essencial": "polegar cobrindo o nome"
+    }
+   },
+   {
+    "fala": "Foi propaganda de graça. A clientela dela cresceu.",
+    "funcao": "virada",
+    "liga": "entao",
+    "depende_de": [
+     5,
+     7
+    ],
+    "recompensa": "virada",
+    "contribui": [
+     "progressao",
+     "humor"
+    ],
+    "emocao": "satisfeito",
+    "visual": "Fila na porta seguinte; o Arnold passa de mão em mão",
+    "producao": {
+     "assets": [
+      "senhora",
+      "pessoa",
+      "relógio Arnold"
+     ],
+     "complexidade": "baixa",
+     "essencial": "fila de clientes novos"
+    }
+   },
+   {
+    "fala": "Veio o rádio, dando a hora com apitos. Veio a hora por telefone. E ela lá, batendo na porta.",
+    "funcao": "escalada",
+    "liga": "mas",
+    "depende_de": [
+     8
+    ],
+    "recompensa": "escalada",
+    "contribui": [
+     "informacao",
+     "progressao"
+    ],
+    "emocao": "crescendo",
+    "visual": "Um rádio, um telefone, e a mesma bolsa no mesmo braço",
+    "producao": {
+     "assets": [
+      "senhora",
+      "ambiente cidade"
+     ],
+     "complexidade": "baixa",
+     "essencial": "rádio, telefone e a bolsa"
+    }
+   },
+   {
+    "fala": "Ruth só parou na Segunda Guerra, com mais de oitenta anos. Contam que o Arnold ficou na cabeceira dela.",
+    "funcao": "payoff",
+    "liga": "entao",
+    "depende_de": [
+     4,
+     9
+    ],
+    "recompensa": "callback",
+    "contribui": [
+     "payoff",
+     "informacao"
+    ],
+    "emocao": "sereno",
+    "visual": "Quarto simples; o Arnold aceso pela luz da janela, funcionando",
+    "producao": {
+     "assets": [
+      "relógio Arnold"
+     ],
+     "complexidade": "baixa",
+     "essencial": "Arnold na cabeceira",
+     "som": "tique-taque sozinho"
+    }
+   }
+  ],
+  "payoff": "Nem telégrafo, nem rádio, nem telefone: só a guerra a fez parar.",
+  "payoff_tipo": "permanencia",
+  "cta": {
+   "forma": "sem_cta",
+   "por_que": "O tique-taque na cabeceira é o fecho; todos os dez últimos vídeos terminaram pedindo comentário."
+  },
+  "humor": [
+   {
+    "linha": 4,
+    "mecanismo": "subestimacao",
+    "esperava": "equipamento de precisão",
+    "recebeu": "um relógio chamado Arnold"
+   },
+   {
+    "linha": 7,
+    "mecanismo": "ironia",
+    "esperava": "uma crítica técnica",
+    "recebeu": "era o concorrente"
+   },
+   {
+    "linha": 8,
+    "mecanismo": "reversao",
+    "esperava": "o ataque acabaria com ela",
+    "recebeu": "trouxe clientes"
+   }
+  ],
+  "visual_novo": [
+   "relógio Arnold"
+  ],
+  "critica": [
+   {
+    "passada": "estrutura",
+    "trecho": "Tudo começou em mil oitocentos e trinta e seis, com o pai dela.",
+    "problema": "Dois antepassados antes da ação.",
+    "mudou": "Cortados; a história é da Ruth."
+   },
+   {
+    "passada": "clareza",
+    "trecho": "Cronômetro certificado a um décimo de segundo.",
+    "problema": "Dado técnico sem uso.",
+    "mudou": "Virou \"um relógio com nome de gente\"."
+   },
+   {
+    "passada": "causalidade",
+    "trecho": "",
+    "problema": "O rádio chegava sem ligação.",
+    "mudou": "L9 responde a L8: cada máquina nova devia acabar com ela."
+   },
+   {
+    "passada": "humor",
+    "trecho": "",
+    "problema": "O orador era vilão de desenho.",
+    "mudou": "Só o fato: o jornal não contou."
+   },
+   {
+    "passada": "naturalidade",
+    "trecho": "",
+    "problema": "Datas de mais.",
+    "mudou": "Ficou 1908; as outras viraram ordem dos acontecimentos."
+   },
+   {
+    "passada": "fecho",
+    "trecho": "Conta nos comentários se você pagaria.",
+    "problema": "Igual a dez vídeos seguidos.",
+    "mudou": "Termina no relógio."
+   }
+  ],
+  "ponto_mais_fraco": "L6 tem dezoito palavras e precisa ser dita sem correr.",
+  "ciclos": 2,
+  "rubrica": {
+   "premissa": {
+    "nota": 5,
+    "por_que": "L1 é verdade ao pé da letra e parece impossível: vender a hora."
+   },
+   "gancho": {
+    "nota": 4,
+    "por_que": "L1 mostra o produto na mão e a moeda."
+   },
+   "progressao": {
+    "nota": 4,
+    "por_que": "L6 nasce do sucesso de L5; L8 inverte L6; L9 testa L8."
+   },
+   "payoff": {
+    "nota": 4,
+    "por_que": "L10 responde até quando e devolve o Arnold."
+   },
+   "originalidade": {
+    "nota": 4,
+    "por_que": "L1: nenhum vídeo do canal acompanhou um trabalho comum."
+   },
+   "falavel": {
+    "nota": 3,
+    "por_que": "L3 e L6 são longas para uma respiração."
+   },
+   "identidade": {
+    "nota": 4,
+    "por_que": "L7 tem a ironia documental do canal."
+   },
+   "integracao": {
+    "nota": 4,
+    "por_que": "L7 esconde o nome da empresa na imagem."
+   },
+   "viabilidade": {
+    "nota": 4,
+    "por_que": "L1 a L10 usam vila, senhora e um relógio."
+   },
+   "valor_canal": {
+    "nota": 4,
+    "por_que": "L2 ensina que hora certa já foi mercadoria."
+   }
+  },
+  "rubrica_especial": {
+   "fontes": {
+    "nota": 4,
+    "por_que": "L1 a L5, L9 e L10 vêm do museu de Greenwich; L6 a L8 de duas fontes secundárias."
+   },
+   "veracidade_da_promessa": {
+    "nota": 5,
+    "por_que": "L1 descreve literalmente o serviço pago que o museu de Greenwich documenta, sem aumentar nada."
+   },
+   "causalidade": {
+    "nota": 4,
+    "por_que": "L7 explica L8."
+   },
+   "contexto": {
+    "nota": 4,
+    "por_que": "L2 diz por que alguém pagava."
+   },
+   "desfecho": {
+    "nota": 4,
+    "por_que": "L10 mostra o que a fez parar."
+   },
+   "ritmo_documental": {
+    "nota": 4,
+    "por_que": "L4 e L8 são os respiros."
+   },
+   "identidade": {
+    "nota": 4,
+    "por_que": "L7 e L10."
+   }
+  },
+  "embalagem": {
+   "titulos": [
+    {
+     "texto": "Quem comprava a hora certa?",
+     "enfoque": "pergunta"
+    },
+    {
+     "texto": "Riram dela no discurso. A clientela dobrou a esquina.",
+     "enfoque": "contraste"
+    },
+    {
+     "texto": "A mulher que vendia a hora certa",
+     "enfoque": "situacao"
+    }
+   ],
+   "escolhido": "A mulher que vendia a hora certa",
+   "por_que": "Fato verdadeiro e estranho em sete palavras.",
+   "primeiro_quadro": {
+    "quem": "Ruth Belville",
+    "acao": "mostra o relógio e recebe uma moeda",
+    "foco": "relógio de bolso no centro"
+   },
+   "legenda": "Ruth Belville, Londres. Fonte principal: Royal Museums Greenwich. O episódio de 1908 vem de fontes secundárias.",
+   "tags": [
+    "historia",
+    "londres",
+    "relogio",
+    "acontecidos"
+   ]
+  },
+  "revisao_humana": "pendente",
+  "versao": "9",
+  "tem_vitima": false,
+  "fatos": [
+   {
+    "afirmacao": "Por 48 anos, Ruth levou a hora do observatório a clientes de Londres e cobrou pela visita",
+    "linhas": [
+     1,
+     5
+    ],
+    "classe": "fato",
+    "confianca": "media",
+    "fontes": [
+     {
+      "tipo": "museu",
+      "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+      "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "making her way to the 30-40 customers who paid for a weekly visit"
+      }
+     }
+    ],
+    "incerteza": "A fonte fala em 30 a 40 clientes; outra, em 50 no fim da vida.",
+    "uso": "centro do vídeo"
+   },
+   {
+    "afirmacao": "Conseguir a hora certa exigia ir ao observatório ou receber um sinal",
+    "linhas": [
+     2
+    ],
+    "classe": "fato",
+    "confianca": "media",
+    "fontes": [
+     {
+      "tipo": "museu",
+      "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+      "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "one of the ways for clockmakers to obtain the correct time involved having to physically go to the Observatory"
+      }
+     }
+    ],
+    "incerteza": "A frase da fonte trata do começo do século 19; no 20 já havia sinal por telégrafo, que aparece em L6.",
+    "uso": ""
+   },
+   {
+    "afirmacao": "Ia toda semana, tomava chá com o porteiro e recebia um certificado",
+    "linhas": [
+     3
+    ],
+    "classe": "fato",
+    "confianca": "media",
+    "fontes": [
+     {
+      "tipo": "museu",
+      "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+      "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "have a cup of tea with the porter and receive a certificate of accuracy"
+      }
+     }
+    ],
+    "incerteza": "",
+    "uso": ""
+   },
+   {
+    "afirmacao": "O relógio era chamado de Arnold",
+    "linhas": [
+     4
+    ],
+    "classe": "fato",
+    "confianca": "media",
+    "fontes": [
+     {
+      "tipo": "museu",
+      "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+      "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "which he nicknamed 'Arnold'"
+      }
+     }
+    ],
+    "incerteza": "",
+    "uso": ""
+   },
+   {
+    "afirmacao": "Em 1908, St John Wynne, diretor da Standard Time Company, atacou o método em discurso",
+    "linhas": [
+     6
+    ],
+    "classe": "fato",
+    "confianca": "media",
+    "fontes": [
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipedia: Ruth Belville",
+      "url": "https://en.wikipedia.org/wiki/Ruth_Belville",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "that her [Belville's] methods were amusingly out of da"
+      }
+     },
+     {
+      "tipo": "academica",
+      "ref": "University of Houston, Engines of Our Ingenuity 2070",
+      "url": "https://engines.egr.uh.edu/episode/2070",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "His talk included a full-scale assault on Ruth Bellville"
+      }
+     }
+    ],
+    "incerteza": "\"Zombou\" resume \"amusingly out of date\".",
+    "uso": ""
+   },
+   {
+    "afirmacao": "A publicação não disse que ele era concorrente",
+    "linhas": [
+     7
+    ],
+    "classe": "fato",
+    "confianca": "media",
+    "fontes": [
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipedia: Ruth Belville",
+      "url": "https://en.wikipedia.org/wiki/Ruth_Belville",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "the article did not mention the Standard Time Company or that Wynne was Belville's competitor"
+      }
+     }
+    ],
+    "incerteza": "",
+    "uso": ""
+   },
+   {
+    "afirmacao": "A clientela cresceu com a publicidade; ela mesma chamou de propaganda grátis",
+    "linhas": [
+     8
+    ],
+    "classe": "fato",
+    "confianca": "media",
+    "fontes": [
+     {
+      "tipo": "academica",
+      "ref": "University of Houston, Engines of Our Ingenuity 2070",
+      "url": "https://engines.egr.uh.edu/episode/2070",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "Ruth Belville's subscriber list actually grew as a result of the publicity he'd given her"
+      }
+     },
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipedia: Ruth Belville",
+      "url": "https://en.wikipedia.org/wiki/Ruth_Belville",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "all Wynne had managed to do was to give her free advertising"
+      }
+     }
+    ],
+    "incerteza": "",
+    "uso": "",
+    "causa": "fonte"
+   },
+   {
+    "afirmacao": "BBC com os apitos em 1924 e hora falada por telefone em 1936",
+    "linhas": [
+     9
+    ],
+    "classe": "fato",
+    "confianca": "media",
+    "fontes": [
+     {
+      "tipo": "museu",
+      "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+      "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "In 1924 the BBC began broadcasting the pips"
+      }
+     }
+    ],
+    "incerteza": "",
+    "uso": ""
+   },
+   {
+    "afirmacao": "Parou em 1940, com cerca de 85 anos, em parte pelo perigo da guerra",
+    "linhas": [
+     10
+    ],
+    "classe": "fato",
+    "confianca": "media",
+    "fontes": [
+     {
+      "tipo": "museu",
+      "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+      "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "Ruth chose to retire in 1940 at the age of 85, in part due to the danger of walking through London during the Second World War"
+      }
+     }
+    ],
+    "incerteza": "85 ou 86, conforme a fonte; a fala diz \"mais de oitenta\".",
+    "uso": ""
+   },
+   {
+    "afirmacao": "O relógio estaria na cabeceira quando ela morreu",
+    "linhas": [
+     10
+    ],
+    "classe": "testemunho",
+    "confianca": "media",
+    "fontes": [
+     {
+      "tipo": "museu",
+      "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+      "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "with 'Arnold' the chronometer reportedly by her bedside"
+      }
+     }
+    ],
+    "incerteza": "A própria fonte diz \"reportedly\"; a fala usa \"contam\".",
+    "uso": ""
+   }
+  ],
+  "limites": [
+   "As fontes não são independentes entre si: quase todas partem do mesmo livro sobre a família."
+  ]
+ },
+ "conto": {
+  "canal": "acontecidos",
+  "id": "poco-que-responde",
+  "biblia": "17ffee5301",
+  "ideia": "poco-que-responde",
+  "titulo": "O poço que respondia antes",
+  "formato": "conto_brasileiro",
+  "tema": "eco que chega antes da voz",
+  "promessa": "Você vai saber quem estava avisando a Lurdes.",
+  "objetivo": "retencao",
+  "dur_alvo": 50,
+  "conceito": {
+   "situacao": "sitio com poço",
+   "elemento": "eco adiantado",
+   "mecanismo": "aviso-de-si-mesmo-no-passado",
+   "consequencia": "a corda estava podre",
+   "payoff": "ela fecha o circulo",
+   "estrutura": "circulo"
+  },
+  "content_type": "original_horror_fiction",
+  "editorial_series": "historias_dos_antigos",
+  "gancho": {
+   "mecanismo": "contradicao",
+   "imagem": "Mulher debruçada num poço, de boca fechada, enquanto a voz dela sobe lá de dentro.",
+   "pergunta": "De onde vem uma voz que ela ainda não usou?",
+   "respondida_em": 9,
+   "entrega": "gritou: solta a corda",
+   "alternativas": [
+    {
+     "texto": "Nunca responda a um poço.",
+     "mecanismo": "problema_urgente",
+     "por_que_nao": "Ameaça de gênero, sem a regra que torna este poço diferente."
+    },
+    {
+     "texto": "A Lurdes tinha um poço que adivinhava o tempo.",
+     "mecanismo": "curiosidade",
+     "por_que_nao": "Boa para o meio; no começo parece história de previsão."
+    }
+   ]
+  },
+  "linhas": [
+   {
+    "fala": "No sítio da Lurdes, o eco do poço chegava sempre antes do grito.",
+    "funcao": "gancho",
+    "liga": "inicio",
+    "depende_de": [],
+    "contribui": [
+     "expectativa",
+     "informacao"
+    ],
+    "emocao": "baixo, natural",
+    "visual": "Lurdes se debruça no poço de boca fechada; lá de dentro sobe a voz dela",
+    "producao": {
+     "assets": [
+      "senhora",
+      "poço",
+      "ambiente campo"
+     ],
+     "complexidade": "baixa",
+     "essencial": "boca fechada e voz subindo",
+     "som": "voz abafada no poço"
+    }
+   },
+   {
+    "fala": "Ela encostava na beirada e ouvia, lá do fundo, o próprio bom-dia. Aí dava bom-dia.",
+    "funcao": "regra",
+    "liga": "entao",
+    "depende_de": [
+     1
+    ],
+    "recompensa": "surpresa",
+    "contribui": [
+     "informacao",
+     "expectativa"
+    ],
+    "emocao": "rotina",
+    "visual": "Ela ouve, sorri e só então fala",
+    "rehook": true,
+    "producao": {
+     "assets": [
+      "senhora",
+      "poço"
+     ],
+     "complexidade": "baixa",
+     "essencial": "ela responde depois do eco"
+    }
+   },
+   {
+    "fala": "Com o tempo, ficou útil. Se o poço dizia \"que chuva\", ela recolhia a roupa.",
+    "funcao": "escalada",
+    "liga": "entao",
+    "depende_de": [
+     2
+    ],
+    "recompensa": "piada",
+    "contribui": [
+     "informacao",
+     "progressao"
+    ],
+    "emocao": "quase divertido",
+    "visual": "Varal vazio um segundo antes da chuva",
+    "producao": {
+     "assets": [
+      "senhora",
+      "poço",
+      "varal"
+     ],
+     "complexidade": "baixa",
+     "essencial": "roupa recolhida com sol"
+    }
+   },
+   {
+    "fala": "Até a manhã em que ela foi puxar água, e o poço falou: solta a corda.",
+    "funcao": "complicacao",
+    "liga": "mas",
+    "depende_de": [
+     2
+    ],
+    "recompensa": "virada",
+    "contribui": [
+     "progressao",
+     "expectativa"
+    ],
+    "emocao": "corta o tom",
+    "visual": "Mão na corda; o balde preso lá embaixo",
+    "depois_em_silencio": {
+     "segundos": 0.8,
+     "ve": "a corda range"
+    },
+    "producao": {
+     "assets": [
+      "senhora",
+      "poço",
+      "balde"
+     ],
+     "complexidade": "baixa",
+     "essencial": "mão na corda"
+    }
+   },
+   {
+    "fala": "Ela esperou a frase sair da própria boca. Não saiu. Não tinha motivo pra dizer aquilo.",
+    "funcao": "escalada",
+    "liga": "entao",
+    "depende_de": [
+     4
+    ],
+    "recompensa": "surpresa",
+    "contribui": [
+     "expectativa",
+     "progressao"
+    ],
+    "emocao": "estranhando",
+    "visual": "Ela mexe os lábios, sem som",
+    "producao": {
+     "assets": [
+      "senhora",
+      "poço"
+     ],
+     "complexidade": "baixa",
+     "essencial": "lábios sem som"
+    }
+   },
+   {
+    "fala": "E o eco repetiu. Era a voz dela, com medo.",
+    "funcao": "virada",
+    "liga": "mas",
+    "depende_de": [
+     5
+    ],
+    "recompensa": "virada",
+    "contribui": [
+     "expectativa",
+     "personagem"
+    ],
+    "emocao": "quase sussurro",
+    "visual": "A água lá embaixo treme em círculos",
+    "producao": {
+     "assets": [
+      "poço",
+      "luz da noite"
+     ],
+     "complexidade": "baixa",
+     "essencial": "água tremendo"
+    }
+   },
+   {
+    "fala": "Lurdes soltou e deu um passo pra trás. A beirada onde ela estava apoiada caiu inteira no poço.",
+    "funcao": "escalada",
+    "liga": "entao",
+    "depende_de": [
+     6
+    ],
+    "recompensa": "virada",
+    "contribui": [
+     "progressao",
+     "informacao"
+    ],
+    "emocao": "seco",
+    "visual": "Tijolos somem; a marca dos pés dela fica na borda",
+    "producao": {
+     "assets": [
+      "senhora",
+      "poço"
+     ],
+     "complexidade": "media",
+     "essencial": "borda desabando",
+     "plano_b": "só o som, a poeira e o buraco maior",
+     "som": "pedras e água"
+    }
+   },
+   {
+    "fala": "O poço passou o dia mudo. De noite, ela entendeu o que faltava.",
+    "funcao": "complicacao",
+    "liga": "mas",
+    "depende_de": [
+     7
+    ],
+    "recompensa": "pergunta",
+    "contribui": [
+     "progressao",
+     "expectativa"
+    ],
+    "emocao": "pensando",
+    "visual": "Lampião na mesa; ela olha para a porta",
+    "producao": {
+     "assets": [
+      "senhora",
+      "luz da noite"
+     ],
+     "complexidade": "baixa",
+     "essencial": "ela levanta com o lampião"
+    }
+   },
+   {
+    "fala": "Voltou com o lampião, chegou perto do buraco, lembrou do susto e gritou: solta a corda!",
+    "funcao": "virada",
+    "liga": "entao",
+    "depende_de": [
+     4,
+     8
+    ],
+    "recompensa": "virada",
+    "contribui": [
+     "progressao",
+     "payoff"
+    ],
+    "emocao": "subindo, contido",
+    "visual": "Ela grita para o escuro; a voz desce",
+    "producao": {
+     "assets": [
+      "senhora",
+      "poço",
+      "luz da noite"
+     ],
+     "complexidade": "baixa",
+     "essencial": "grito para dentro do poço"
+    }
+   },
+   {
+    "fala": "Gritou duas vezes. De manhã, alguém ia precisar ouvir.",
+    "funcao": "payoff",
+    "liga": "entao",
+    "depende_de": [
+     6,
+     9
+    ],
+    "recompensa": "callback",
+    "contribui": [
+     "payoff",
+     "expectativa"
+    ],
+    "emocao": "sereno",
+    "visual": "Lá embaixo, no reflexo, é dia; e a outra Lurdes se debruça",
+    "producao": {
+     "assets": [
+      "senhora",
+      "poço"
+     ],
+     "complexidade": "baixa",
+     "essencial": "o reflexo com luz de manhã"
+    }
+   }
+  ],
+  "payoff": "O aviso que a salvou é ela mesma, na noite seguinte.",
+  "payoff_tipo": "circulo",
+  "cta": {
+   "forma": "sem_cta",
+   "por_que": "O círculo se fecha na última palavra e leva de volta à primeira fala."
+  },
+  "humor": [
+   {
+    "linha": 3,
+    "mecanismo": "subestimacao",
+    "esperava": "um poço que fala do futuro assusta",
+    "recebeu": "serve para recolher roupa"
+   }
+  ],
+  "visual_novo": [
+   "poço",
+   "varal"
+  ],
+  "critica": [
+   {
+    "passada": "estrutura",
+    "trecho": "A corda estava podre.",
+    "problema": "O perigo aparecia só na explicação.",
+    "mudou": "A borda cai na frente dela."
+   },
+   {
+    "passada": "clareza",
+    "trecho": "Alguém, ontem, precisava ouvir.",
+    "problema": "Obrigava a pessoa a fazer conta de dias.",
+    "mudou": "\"De manhã, alguém ia precisar ouvir\"."
+   },
+   {
+    "passada": "causalidade",
+    "trecho": "",
+    "problema": "Ela voltava ao poço sem razão.",
+    "mudou": "L8 mostra que falta uma frase."
+   },
+   {
+    "passada": "humor",
+    "trecho": "",
+    "problema": "Só medo cansa.",
+    "mudou": "L3 deixa a regra útil e leve."
+   },
+   {
+    "passada": "naturalidade",
+    "trecho": "",
+    "problema": "\"Temporalmente deslocado\".",
+    "mudou": "\"Chegava antes do grito\"."
+   },
+   {
+    "passada": "fecho",
+    "trecho": "",
+    "problema": "Explicava o círculo inteiro.",
+    "mudou": "A última imagem mostra a manhã no fundo."
+   }
+  ],
+  "ponto_mais_fraco": "L9 e L10 carregam a ideia de tempo; se a voz não separar as duas, a pessoa perde o círculo.",
+  "ciclos": 2,
+  "rubrica": {
+   "premissa": {
+    "nota": 5,
+    "por_que": "L1 é impossível, curta e se entende sem explicação: eco antes do grito."
+   },
+   "gancho": {
+    "nota": 5,
+    "por_que": "L1 contradiz a imagem da boca fechada, e as duas juntas criam a pergunta sozinhas."
+   },
+   "progressao": {
+    "nota": 5,
+    "por_que": "L2 ensina, L3 usa, L4 quebra, L6 confirma, L7 paga, L8 cobra e L9 devolve: cada fala precisa da anterior."
+   },
+   "payoff": {
+    "nota": 4,
+    "por_que": "L10 usa o \"repetiu\" de L6 para fechar."
+   },
+   "originalidade": {
+    "nota": 4,
+    "por_que": "L4: o assombro avisa em vez de ameaçar."
+   },
+   "falavel": {
+    "nota": 4,
+    "por_que": "L7 é a mais longa."
+   },
+   "identidade": {
+    "nota": 3,
+    "por_que": "L1: ficção pura, sem fato por trás; o canal ainda não provou esse formato."
+   },
+   "integracao": {
+    "nota": 4,
+    "por_que": "L10 deixa o reflexo dizer que é dia."
+   },
+   "viabilidade": {
+    "nota": 4,
+    "por_que": "L1 a L10 ficam em um poço, com luz diferente."
+   },
+   "valor_canal": {
+    "nota": 4,
+    "por_que": "L10 convida a rever."
+   }
+  },
+  "rubrica_especial": {
+   "fontes": {
+    "nota": 3,
+    "por_que": "L1: não se aplica, é ficção rotulada."
+   },
+   "veracidade_da_promessa": {
+    "nota": 4,
+    "por_que": "L1 vale do começo ao fim."
+   },
+   "causalidade": {
+    "nota": 5,
+    "por_que": "L8 e L9: sem o grito da noite não existe o aviso da manhã; a história só fecha por isso."
+   },
+   "contexto": {
+    "nota": 4,
+    "por_que": "L2 e L3 ensinam a regra em duas falas."
+   },
+   "desfecho": {
+    "nota": 4,
+    "por_que": "L10."
+   },
+   "ritmo_documental": {
+    "nota": 4,
+    "por_que": "L4 para tudo."
+   },
+   "identidade": {
+    "nota": 3,
+    "por_que": "L1."
+   }
+  },
+  "embalagem": {
+   "titulos": [
+    {
+     "texto": "De quem era a voz no poço da Lurdes?",
+     "enfoque": "pergunta"
+    },
+    {
+     "texto": "O eco vinha antes do grito",
+     "enfoque": "contraste"
+    },
+    {
+     "texto": "O poço que avisou a Lurdes",
+     "enfoque": "situacao"
+    }
+   ],
+   "escolhido": "O eco vinha antes do grito",
+   "por_que": "É a regra impossível em seis palavras.",
+   "primeiro_quadro": {
+    "quem": "Lurdes",
+    "acao": "ouve o poço de boca fechada",
+    "foco": "a boca fechada e o buraco escuro",
+    "texto": "conto fictício"
+   },
+   "legenda": "Conto fictício. Se quiser, volte ao começo e conte quantas vezes o poço repetiu.",
+   "tags": [
+    "conto",
+    "misterio",
+    "sitio",
+    "ficcao"
+   ]
+  },
+  "revisao_humana": "pendente",
+  "versao": "9",
+  "rotulo": {
+   "no_video": "Conto fictício",
+   "na_descricao": "Conto fictício da série Histórias que os antigos contam. Nada aqui aconteceu."
+  },
+  "mecanica": {
+   "cenario_e_rotina": "Sítio com poço, mulher que puxa água toda manhã",
+   "regra": "O eco chega antes da voz",
+   "primeira_pista": "Ele adianta frases bobas, como a da chuva",
+   "contradicao": "Uma frase que ela não tem motivo para dizer",
+   "decisao": "Obedecer à própria voz",
+   "revelacao": "Ela precisa ir gritar para que o aviso exista",
+   "desfecho": "Grita duas vezes, como ouviu"
+  }
+ },
+ "biblia": {
+  "_LEIA": "Bíblia criativa do canal. É lida por nucleo/tools/editorial.py (briefing, ideias, conferir): mudar aqui muda a conferência e obriga os roteiros em aberto a reler.",
+  "acontecimentos_reais": true,
+  "promessa_editorial": "Aconteceu de verdade, quase ninguém conta, e no fim você entende como foi possível.",
+  "diferencial_a_preservar": [
+   "Toda afirmação relevante tem fonte aberta e lida, com o trecho registrado. Endereço guardado não é fonte consultada.",
+   "Causa histórica não é simplificada para o gancho ficar melhor: se foram três motivos, não vira um.",
+   "Evidência insuficiente: reformular com ressalva ou tirar a fala.",
+   "Fontes que divergem: usar o que todas sustentam ou dizer que divergem."
+  ],
+  "motivos_para_acompanhar": [
+   "Ter uma história real boa para contar hoje.",
+   "Confiar que o absurdo tem fonte.",
+   "Entender a lógica por trás de uma decisão que parece loucura."
+  ],
+  "personalidade": {
+   "narrador": "Contador de casos com cara séria. A ironia está nos fatos e na ordem em que eles aparecem. Diz o que não se sabe com a mesma naturalidade.",
+   "personagens": "Cabeças de feijão que acreditam no que estão fazendo. Ninguém age como quem sabe que é piada."
+  },
+  "regras_do_universo": [
+   "Nada inventado: nem data, nem fala, nem motivo.",
+   "Lenda, relato e disputa entre fontes têm ressalva na própria fala.",
+   "Gancho forte, porém verdadeiro ao pé da letra.",
+   "Vítima não é piada.",
+   "Interpretação do narrador é marcada como interpretação."
+  ],
+  "linguagem_do_narrador": [
+   "Uma pessoa, um problema, uma decisão de cada vez.",
+   "Data e lugar em até seis palavras, nunca na primeira frase.",
+   "Comparação cotidiana no lugar de medida técnica.",
+   "Virada por causa dos fatos, não como enfeite; variar o conectivo ou não usar nenhum."
+  ],
+  "humor_permitido": [
+   "ironia do fato",
+   "contraste entre solenidade e ridículo",
+   "callback de um detalhe real"
+  ],
+  "humor_inadequado": [
+   "trocadilho sobre morte ou tragédia",
+   "deboche de povo ou cultura",
+   "fala inventada entre aspas"
+  ],
+  "estruturas": [
+   "FATO INTRIGANTE → CONTEXTO → COMPLICAÇÃO → EVIDÊNCIA → REVELAÇÃO → CONSEQUÊNCIA HISTÓRICA",
+   "PLANO PERFEITO → O DETALHE QUE NINGUÉM VIU → DOMINÓ",
+   "MISTÉRIO: o que está errado nesta cena? → pistas → resposta",
+   "PLACAR: três pessoas, três jeitos de lidar com o mesmo desastre"
+  ],
+  "relacoes": [
+   "Pessoas de época contra a própria decisão.",
+   "Instituição séria contra um fato ridículo."
+  ],
+  "recorrentes": [
+   "O detalhe pequeno que derruba o plano grande",
+   "O destino do objeto: onde ele está hoje"
+  ],
+  "exemplos_positivos": [
+   "'Pelas contas do próprio major: dez tiros para derrubar cada passarinho.' (emus): o fato é a piada.",
+   "'Os dois vizinhos provaram vômito de urubu.' (chuva de carne): payoff plantado na segunda frase."
+  ],
+  "exemplos_negativos": [
+   "'Você sabia dessa cidade da Ford no meio da Amazônia?': CTA que só pede sim ou não.",
+   "Sete fatos seguidos sem 'por causa disso' (Yamaguchi, Norton): vira verbete."
+  ],
+  "cliches": [
+   "'Conta nos comentários'",
+   "'Mas aqui vai o detalhe / a virada'",
+   "'Resumo:' e 'Moral:'",
+   "data por extenso em toda frase",
+   "'Diz a lenda' sem dizer o que se sabe",
+   "'Só que' em toda virada",
+   "'Só tem um problema'"
+  ],
+  "diversidade": {
+   "esperado": {
+    "gancho": [
+     "afirmação"
+    ]
+   }
+  },
+  "criterios_de_originalidade": [
+   "Caso muito contado só entra com ângulo novo e verdadeiro.",
+   "Animal em cargo, guerra por motivo bobo e golpe famoso já foram feitos: precisa de outro motor."
+  ],
+  "blocos": [
+   "fatos"
+  ],
+  "visual": {
+   "max_novos": 4,
+   "elenco": {}
+  },
+  "pesos_rubrica": {
+   "originalidade": 2,
+   "clareza": 3,
+   "hook": 3,
+   "progressao": 3,
+   "identidade": 1,
+   "naturalidade": 2,
+   "visual": 2,
+   "payoff": 3,
+   "compartilhamento": 2,
+   "conversao": 1
+  },
+  "fontes_historico": [
+   {
+    "glob": "projetos/ep*/script.txt"
+   }
+  ],
+  "ignorar_no_historico": [
+   "ep01-praga-danca"
+  ],
+  "ingredientes": {
+   "contextos": [
+    "numa cidade pequena",
+    "no meio do mar",
+    "numa olimpíada",
+    "numa fábrica",
+    "num hospital do século passado",
+    "numa repartição pública",
+    "numa expedição",
+    "num laboratório",
+    "numa ferrovia",
+    "numa ilha disputada"
+   ],
+   "elementos": [
+    "uma decisão de um dia",
+    "um disfarce improvável",
+    "um erro de unidade",
+    "um buraco no lugar errado",
+    "uma regra levada a sério demais",
+    "um herói acidental",
+    "um objeto que ninguém conferiu",
+    "um mapa errado",
+    "uma aposta",
+    "uma invenção que deu certo pelo motivo errado"
+   ],
+   "restricoes": [
+    "sem ninguém perceber por anos",
+    "em poucas horas",
+    "com autorização oficial",
+    "contra o tempo",
+    "sem testemunha confiável",
+    "com o equipamento errado"
+   ],
+   "consequencias": [
+    "o lugar mudou para sempre",
+    "o objeto está num museu",
+    "ninguém foi punido",
+    "a solução criou outra história",
+    "a natureza respondeu",
+    "o segundo lugar é mais interessante que o primeiro"
+   ]
+  },
+  "regras_de_producao": [
+   "Afirmação científica ou histórica é validada uma por uma antes da narração (`editorial.py liberar`), mesmo que o lote já tenha sido aprovado.",
+   "Estimativa teórica nunca é narrada como resultado de experimento.",
+   "A versão mais curta pode vencer. Se ela conta melhor, fica ela.",
+   "Nenhuma técnica é obrigatória: rehook, callback, CTA e virada entram quando a história pede."
+  ],
+  "validacao_historica": [
+   "Fonte lida e trecho copiado para cada fato. Causa só com fonte que afirme a causa.",
+   "Encenação de multidão, gesto ou fala que nenhuma fonte descreve é ilustração: genérica, sem ação específica atribuída a pessoa real."
+  ]
+ },
+ "perfil": {
+  "_LEIA": "Perfil editorial da Fase 9. Guia: nucleo/EDITORIAL.md, \"Antes do roteiro\". A bíblia continua valendo; aqui fica só o que ela não diz.",
+  "versao": 1,
+  "canal": "acontecidos",
+  "familias": [
+   {
+    "nome": "engenhosidade",
+    "o_que": "alguém resolveu um problema de um jeito improvável"
+   },
+   {
+    "nome": "decisao_ruim_com_boa_intencao",
+    "o_que": "a regra ou plano que produziu o contrário"
+   },
+   {
+    "nome": "natureza_estranha",
+    "o_que": "fenômeno documentado com explicação"
+   },
+   {
+    "nome": "objeto_com_destino",
+    "o_que": "coisa comum que teve uma vida incomum"
+   },
+   {
+    "nome": "gente_pouco_lembrada",
+    "o_que": "pessoa com história que quase ninguém conta"
+   },
+   {
+    "nome": "erro_e_conserto",
+    "o_que": "engano registrado, com conserto e consequência"
+   },
+   {
+    "nome": "historia_de_antigo",
+    "o_que": "lenda, conto rural ou urbano: só na série, com rótulo"
+   }
+  ],
+  "estruturas": [
+   {
+    "id": "A",
+    "nome": "fato incomum",
+    "passos": [
+     "fato incomum",
+     "contexto que explica a estranheza",
+     "acontecimento documentado",
+     "consequência ou legado"
+    ]
+   },
+   {
+    "id": "B",
+    "nome": "investigação",
+    "passos": [
+     "pergunta",
+     "evidências documentadas",
+     "hipóteses e limites",
+     "o que se sabe hoje"
+    ]
+   },
+   {
+    "id": "C",
+    "nome": "expectativa e fato",
+    "passos": [
+     "o que se esperava",
+     "o que aconteceu",
+     "explicação",
+     "implicação"
+    ]
+   },
+   {
+    "id": "H",
+    "nome": "história de antigo",
+    "passos": [
+     "rotina e lugar",
+     "detalhe estranho",
+     "pista explicável",
+     "contradição",
+     "decisão",
+     "revelação",
+     "desfecho"
+    ]
+   }
+  ],
+  "eixos_chave": [
+   "premissa",
+   "progressao",
+   "payoff",
+   "identidade",
+   "valor_canal"
+  ],
+  "pesos": {
+   "curiosidade": 15,
+   "abertura": 10,
+   "narrativa": 20,
+   "originalidade": 15,
+   "identidade": 10,
+   "viabilidade": 10,
+   "valor": 20
+  },
+  "rubrica_especial": {
+   "fontes": "fonte forte lida, com trecho, e independência entre elas",
+   "veracidade_da_promessa": "o gancho é verdadeiro ao pé da letra",
+   "causalidade": "cada fato explica o próximo",
+   "contexto": "dá para entender por que aquilo fazia sentido na época",
+   "desfecho": "termina em consequência, não em curiosidade solta",
+   "ritmo_documental": "há respiro depois da informação difícil",
+   "identidade": "continua sendo o Acontecidos"
+  },
+  "ritmo": {
+   "lento": 2.4,
+   "rapido": 3.2,
+   "prova": "27 vídeos com tempo por palavra: 2,59 a 3,67, mediana 3,05; pilotos com a voz dirigida 2,41 e 2,62"
+  },
+  "acervo": {
+   "pessoa": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "person"
+   },
+   "gato": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "cat"
+   },
+   "pato": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "duck"
+   },
+   "porco": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "pig"
+   },
+   "emu": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "emu"
+   },
+   "fazendeiro": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "FARMER"
+   },
+   "senhora": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "LADY"
+   },
+   "cientista": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "LABMATE"
+   },
+   "chefe": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "BOSS"
+   },
+   "engenheiro": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "ENGINEER"
+   },
+   "menino": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "KID_PERCY"
+   },
+   "operário": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "NAVVY"
+   },
+   "enfermeira": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "NURSE"
+   },
+   "vendedor": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "VENDOR"
+   },
+   "lupa": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "magnifier"
+   },
+   "carta": {
+    "onde": "kit/web/cast.js",
+    "simbolo": "scroll"
+   },
+   "balde": {
+    "onde": "kit/web/aderecos.js",
+    "simbolo": "balde"
+   },
+   "ambiente campo": {
+    "onde": "kit/web/paisagem.js",
+    "simbolo": "campo:"
+   },
+   "ambiente vila": {
+    "onde": "kit/web/paisagem.js",
+    "simbolo": "vila:"
+   },
+   "ambiente cidade": {
+    "onde": "kit/web/paisagem.js",
+    "simbolo": "cidade:"
+   },
+   "ambiente medieval": {
+    "onde": "kit/web/paisagem.js",
+    "simbolo": "medieval:"
+   },
+   "ambiente deserto": {
+    "onde": "kit/web/paisagem.js",
+    "simbolo": "deserto:"
+   },
+   "ambiente neve": {
+    "onde": "kit/web/paisagem.js",
+    "simbolo": "neve:"
+   },
+   "árvores": {
+    "onde": "kit/web/paisagem.js",
+    "simbolo": "ESPECIES"
+   },
+   "luz da noite": {
+    "onde": "kit/web/luz.js",
+    "simbolo": "noite:"
+   }
+  },
+  "series": {
+   "historias_dos_antigos": {
+    "ativa": false,
+    "nome_publico": "Histórias que os antigos contam",
+    "nota": "Proposta de nome para testar; o canal não muda de nome. Só o voto do dono liga (\"ativa\": true pede aprovacao_humana.prova).",
+    "rotulos": {
+     "folklore_or_urban_legend": [
+      "lenda popular",
+      "relato não comprovado"
+     ],
+     "original_horror_fiction": [
+      "conto fictício",
+      "conto inspirado no folclore brasileiro"
+     ]
+    },
+    "proibido_afirmar": [
+     "caso real",
+     "aconteceu de verdade",
+     "baseado em fatos",
+     "fatos reais",
+     "história real",
+     "os moradores confirmam",
+     "segundo a polícia",
+     "registro policial",
+     "saiu no jornal",
+     "arquivo da época",
+     "testemunhas"
+    ],
+    "muletas": [
+     "nunca olhe para trás",
+     "era meia-noite",
+     "ninguém acreditou",
+     "nunca mais foi visto",
+     "até hoje ninguém sabe",
+     "dizem que até hoje"
+    ],
+    "mecanica": [
+     "cenario_e_rotina",
+     "regra",
+     "primeira_pista",
+     "contradicao",
+     "decisao",
+     "revelacao",
+     "desfecho"
+    ],
+    "mecanismos": [
+     "presença invisível",
+     "objeto impossível",
+     "voz fora do lugar",
+     "regra quebrada",
+     "espaço que muda",
+     "criatura por vestígios",
+     "repetição perturbadora",
+     "som que some",
+     "pista ressignificada"
+    ],
+    "direcao": {
+     "luz": "uma fonte que existe na cena (lampião, poste, lua, painel do ônibus) e o assunto sempre legível no celular; nada de filtro escuro global",
+     "camera": "plano que mostra o lugar, espaço vazio com intenção, pista de perto, reação, revelação; movimento lento só quando cria espera",
+     "som": "só o que existe na cena, com hora certa; silêncio vale como evento; sem música nova",
+     "respeito": "tradição indígena, afro-brasileira ou religião viva não é monstro; versão nossa não é apresentada como tradição"
+    },
+    "tarefas_antes_de_ligar": [
+     "voto do dono",
+     "escolher o nome da série",
+     "tempo do rótulo na tela",
+     "conferir a cena escura em tamanho de celular"
+    ]
+   }
+  },
+  "camera_aprovada": "desligado",
+  "presets_aprovados": {
+   "camera": {
+    "modo": "desligado",
+    "versao_votada": "Versão 2",
+    "qual_era": "câmera de hoje",
+    "em": "2026-12-24",
+    "por": "dono",
+    "prova": "sfx-central/docs/FASE8_APROVACAO_E_7_1.md",
+    "volta": "\"camera\": {\"modo\": \"desligado\"} no direcao.json"
+   }
+  }
+ },
+ "canal": {
+  "canal": "acontecidos",
+  "nome": "Acontecidos Desconhecidos",
+  "reacao_principal": "surpresa, curiosidade e vontade de contar a alguém: 'como isso aconteceu?'",
+  "lint": {
+   "canal": "acontecidos",
+   "dur_alvo": 45
+  },
+  "formatos": {
+   "caso_real": {
+    "papel": "principal",
+    "proporcao_inicial": 0.8,
+    "descricao": "Um acontecimento real com revelação progressiva.",
+    "estrutura": [
+     "Acontecimento surpreendente.",
+     "Pergunta ou mistério.",
+     "Contexto.",
+     "Revelações progressivas.",
+     "A descoberta mais interessante.",
+     "Consequência, reflexão ou informação inesperada."
+    ]
+   },
+   "serie_tematica": {
+    "papel": "experimental",
+    "proporcao_inicial": 0.1,
+    "descricao": "Episódios ligados por tema (guerras absurdas, cidades estranhas) com referência ao anterior.",
+    "estrutura": [
+     "Mesma estrutura do caso real.",
+     "Gancho de série no fim (próximo caso)."
+    ]
+   },
+   "caso_seguidor_ficcao": {
+    "papel": "experimental",
+    "proporcao_inicial": 0.1,
+    "descricao": "Ficção a partir de ideia de seguidor, marcada como ficção (no máximo 1 a cada 5 vídeos).",
+    "estrutura": [
+     "Selo de ficção desde o primeiro quadro.",
+     "História com reviravolta.",
+     "Crédito ao seguidor sem @ sem autorização.",
+     "Pergunta ligada ao conteúdo."
+    ]
+   },
+   "conto_brasileiro": {
+    "papel": "experimental",
+    "proporcao_inicial": 0,
+    "descricao": "Lenda popular ou conto de ficção da série \"Histórias que os antigos contam\". Desligado: só entra na fila com o voto do dono (editorial/perfil.json, series.historias_dos_antigos.ativa).",
+    "estrutura": [
+     "Rótulo discreto no vídeo e na descrição (lenda popular, conto fictício ou inspirado no folclore).",
+     "Rotina e detalhe estranho.",
+     "Pista que ainda tem explicação simples.",
+     "Contradição e decisão.",
+     "Revelação que relê o começo e desfecho."
+    ]
+   },
+   "legado": {
+    "papel": "legado",
+    "descricao": "Vídeos anteriores ao núcleo (até dez/2026). Linha de base do canal; fora da comparação entre formatos."
+   }
+  }
+ }
+}

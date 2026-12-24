@@ -1,0 +1,314 @@
+{
+ "_LEIA": "Perfil editorial da Fase 9. Guia: nucleo/EDITORIAL.md, \"Antes do roteiro\". A bíblia continua valendo; aqui fica só o que ela não diz.",
+ "versao": 2,
+ "canal": "acontecidos",
+ "escrita": {
+  "padrao": "anterior",
+  "guia": "editorial/biblia.json",
+  "bloqueados": [
+   "fase9"
+  ],
+  "ferramentas": "Fonte, trecho lido e independência conferem sempre. Fim, comparação e gancho não são impostos pela ferramenta.",
+  "pistas": [
+   "fato estranho, contexto, causa e consequência",
+   "espaço para absorver depois da informação difícil",
+   "não enfileirar todos os fatos",
+   "comparação só quando ajuda",
+   "final simples vale"
+  ],
+  "limite": "Hipótese de um voto por canal.",
+  "decidido_em": "24/12/2026",
+  "registro": "editorial/decisoes.json"
+ },
+ "familias": [
+  {
+   "nome": "engenhosidade",
+   "o_que": "alguém resolveu um problema de um jeito improvável"
+  },
+  {
+   "nome": "decisao_ruim_com_boa_intencao",
+   "o_que": "a regra ou plano que produziu o contrário"
+  },
+  {
+   "nome": "natureza_estranha",
+   "o_que": "fenômeno documentado com explicação"
+  },
+  {
+   "nome": "objeto_com_destino",
+   "o_que": "coisa comum que teve uma vida incomum"
+  },
+  {
+   "nome": "gente_pouco_lembrada",
+   "o_que": "pessoa com história que quase ninguém conta"
+  },
+  {
+   "nome": "erro_e_conserto",
+   "o_que": "engano registrado, com conserto e consequência"
+  },
+  {
+   "nome": "historia_de_antigo",
+   "o_que": "lenda, conto rural ou urbano: só na série, com rótulo"
+  }
+ ],
+ "estruturas": [
+  {
+   "id": "A",
+   "nome": "fato incomum",
+   "passos": [
+    "fato incomum",
+    "contexto que explica a estranheza",
+    "acontecimento documentado",
+    "consequência ou legado"
+   ]
+  },
+  {
+   "id": "B",
+   "nome": "investigação",
+   "passos": [
+    "pergunta",
+    "evidências documentadas",
+    "hipóteses e limites",
+    "o que se sabe hoje"
+   ]
+  },
+  {
+   "id": "C",
+   "nome": "expectativa e fato",
+   "passos": [
+    "o que se esperava",
+    "o que aconteceu",
+    "explicação",
+    "implicação"
+   ]
+  },
+  {
+   "id": "H",
+   "nome": "história de antigo",
+   "passos": [
+    "rotina e lugar",
+    "detalhe estranho",
+    "pista explicável",
+    "contradição",
+    "decisão",
+    "revelação",
+    "desfecho"
+   ]
+  }
+ ],
+ "eixos_chave": [
+  "premissa",
+  "progressao",
+  "payoff",
+  "identidade",
+  "valor_canal"
+ ],
+ "pesos": {
+  "curiosidade": 15,
+  "abertura": 10,
+  "narrativa": 20,
+  "originalidade": 15,
+  "identidade": 10,
+  "viabilidade": 10,
+  "valor": 20
+ },
+ "rubrica_especial": {
+  "fontes": "fonte forte lida, com trecho, e independência entre elas",
+  "veracidade_da_promessa": "o gancho é verdadeiro ao pé da letra",
+  "causalidade": "cada fato explica o próximo",
+  "contexto": "dá para entender por que aquilo fazia sentido na época",
+  "desfecho": "termina em consequência, não em curiosidade solta",
+  "ritmo_documental": "há respiro depois da informação difícil",
+  "identidade": "continua sendo o Acontecidos"
+ },
+ "ritmo": {
+  "lento": 2.4,
+  "rapido": 3.2,
+  "prova": "27 vídeos com tempo por palavra: 2,59 a 3,67, mediana 3,05; pilotos com a voz dirigida 2,41 e 2,62"
+ },
+ "acervo": {
+  "pessoa": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "person"
+  },
+  "gato": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "cat"
+  },
+  "pato": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "duck"
+  },
+  "porco": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "pig"
+  },
+  "emu": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "emu"
+  },
+  "fazendeiro": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "FARMER"
+  },
+  "senhora": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "LADY"
+  },
+  "cientista": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "LABMATE"
+  },
+  "chefe": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "BOSS"
+  },
+  "engenheiro": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "ENGINEER"
+  },
+  "menino": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "KID_PERCY"
+  },
+  "operário": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "NAVVY"
+  },
+  "enfermeira": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "NURSE"
+  },
+  "vendedor": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "VENDOR"
+  },
+  "lupa": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "magnifier"
+  },
+  "carta": {
+   "onde": "kit/web/cast.js",
+   "simbolo": "scroll"
+  },
+  "balde": {
+   "onde": "kit/web/aderecos.js",
+   "simbolo": "balde"
+  },
+  "ambiente campo": {
+   "onde": "kit/web/paisagem.js",
+   "simbolo": "campo:"
+  },
+  "ambiente vila": {
+   "onde": "kit/web/paisagem.js",
+   "simbolo": "vila:"
+  },
+  "ambiente cidade": {
+   "onde": "kit/web/paisagem.js",
+   "simbolo": "cidade:"
+  },
+  "ambiente medieval": {
+   "onde": "kit/web/paisagem.js",
+   "simbolo": "medieval:"
+  },
+  "ambiente deserto": {
+   "onde": "kit/web/paisagem.js",
+   "simbolo": "deserto:"
+  },
+  "ambiente neve": {
+   "onde": "kit/web/paisagem.js",
+   "simbolo": "neve:"
+  },
+  "árvores": {
+   "onde": "kit/web/paisagem.js",
+   "simbolo": "ESPECIES"
+  },
+  "luz da noite": {
+   "onde": "kit/web/luz.js",
+   "simbolo": "noite:"
+  }
+ },
+ "series": {
+  "historias_dos_antigos": {
+   "ativa": false,
+   "nome_publico": "Histórias que os antigos contam",
+   "nota": "Série recusada pelo dono em 24/12/2026: guardada, não apagada. Não programar, não produzir, não publicar.",
+   "rotulos": {
+    "folklore_or_urban_legend": [
+     "relato folclórico documentado",
+     "conto fictício inspirado no folclore"
+    ],
+    "original_horror_fiction": [
+     "conto fictício",
+     "conto fictício inspirado no folclore"
+    ]
+   },
+   "proibido_afirmar": [
+    "caso real",
+    "aconteceu de verdade",
+    "baseado em fatos",
+    "fatos reais",
+    "história real",
+    "os moradores confirmam",
+    "segundo a polícia",
+    "registro policial",
+    "saiu no jornal",
+    "arquivo da época",
+    "testemunhas"
+   ],
+   "muletas": [
+    "nunca olhe para trás",
+    "era meia-noite",
+    "ninguém acreditou",
+    "nunca mais foi visto",
+    "até hoje ninguém sabe",
+    "dizem que até hoje"
+   ],
+   "mecanica": [
+    "cenario_e_rotina",
+    "regra",
+    "primeira_pista",
+    "contradicao",
+    "decisao",
+    "revelacao",
+    "desfecho"
+   ],
+   "mecanismos": [
+    "presença invisível",
+    "objeto impossível",
+    "voz fora do lugar",
+    "regra quebrada",
+    "espaço que muda",
+    "criatura por vestígios",
+    "repetição perturbadora",
+    "som que some",
+    "pista ressignificada"
+   ],
+   "direcao": {
+    "luz": "uma fonte que existe na cena (lampião, poste, lua, painel do ônibus) e o assunto sempre legível no celular; nada de filtro escuro global",
+    "camera": "plano que mostra o lugar, espaço vazio com intenção, pista de perto, reação, revelação; movimento lento só quando cria espera",
+    "som": "só o que existe na cena, com hora certa; silêncio vale como evento; sem música nova",
+    "respeito": "tradição indígena, afro-brasileira ou religião viva não é monstro; versão nossa não é apresentada como tradição"
+   },
+   "tarefas_antes_de_ligar": [
+    "voto do dono",
+    "escolher o nome da série",
+    "tempo do rótulo na tela",
+    "conferir a cena escura em tamanho de celular"
+   ],
+   "regra_do_rotulo": "Enredo nosso é sempre \"conto fictício inspirado no folclore\", mesmo quando a criatura é da tradição. \"Lenda popular\" não rotula enredo nosso.",
+   "se_voltar_um_dia": "Suspense vem de incerteza, pista e recompensa; não de escurecer a cena nem de efeito forte."
+  }
+ },
+ "camera_aprovada": "desligado",
+ "presets_aprovados": {
+  "camera": {
+   "modo": "desligado",
+   "versao_votada": "Versão 2",
+   "qual_era": "câmera de hoje",
+   "em": "2026-12-24",
+   "por": "dono",
+   "prova": "sfx-central/docs/FASE8_APROVACAO_E_7_1.md",
+   "volta": "\"camera\": {\"modo\": \"desligado\"} no direcao.json"
+  }
+ }
+}

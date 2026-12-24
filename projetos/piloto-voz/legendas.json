@@ -1,0 +1,15 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "hud_ass": "work/hud.ass",
+ "assinatura": {"linhas": [["ACONTECIDOS","branco"],["DESCONHECIDOS","amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2},
+ "trocas": {"trinta e dois mil": "32 mil", "sete mil": "7 mil", "dois mil": "2 mil", "mil trezentos e vinte e cinco": "1325", "trezentos anos": "300 anos"},
+ "destaques": ["balde", "7 mil", "ganhou", "muralhas", "2 mil", "1325", "castelo", "tradição", "cômico", "réplica", "pose", "lutaria"],
+ "juntar": ["trinta e dois mil", "um balde", "levou um", "do outro", "outro lado", "sete mil", "pelas contas", "da época", "modena ganhou", "das muralhas", "dois mil", "a guerra", "mil trezentos e vinte e cinco", "nem era", "um castelo", "de bolonha", "o balde", "veio depois", "a tradição", "um poço", "trezentos anos", "um poeta", "um poema", "uma réplica", "do balde", "na torre", "de modena", "a batalha", "a pose", "você lutaria", "nos comentários"],
+ "selos": [
+  {"texto": "LEVOU UM BALDE", "cor": "amarelo", "t0": 1.25, "ate": "do", "y": 330, "tam": 96}
+ ]
+}

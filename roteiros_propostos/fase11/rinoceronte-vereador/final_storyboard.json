@@ -1,0 +1,158 @@
+{
+ "_LEIA": "Só o começo e o fim: prova o final pela montagem, sem mudar nenhuma palavra aprovada.",
+ "canal": "acontecidos",
+ "id": "cacareco-final",
+ "roteiro": "rinoceronte-vereador",
+ "arquivo_do_roteiro": "roteiros_propostos/fase11/rinoceronte-vereador/roteiro_editorial.json",
+ "trecho": true,
+ "elenco": [
+  "autoridade"
+ ],
+ "conjuntos": {
+  "camara": {
+   "falta": "plenário simples com janela"
+  },
+  "patio": {
+   "falta": "pátio de saída do zoológico"
+  }
+ },
+ "objetos": {
+  "cadeira": {
+   "falta": "cadeira de vereador com plaquinha",
+   "nome": "cadeira"
+  },
+  "janela": {
+   "falta": "janela com o cercado do zoológico ao fundo, a mesma nos dois momentos",
+   "nome": "janela"
+  },
+  "cercado": {
+   "falta": "cercado com cocho e portão",
+   "nome": "cercado"
+  },
+  "pilha": {
+   "falta": "pilha de cédulas que cresce",
+   "nome": "pilha"
+  },
+  "cedula": {
+   "falta": "uma cédula sozinha",
+   "nome": "cédula"
+  },
+  "caminhao": {
+   "falta": "caminhão de época, de ré",
+   "nome": "caminhão"
+  },
+  "rinoceronte": {
+   "falta": "rinoceronte com rig",
+   "nome": "Cacareco"
+  }
+ },
+ "quadros": [
+  {
+   "fala": 1,
+   "cena": "camara",
+   "quem": "autoridade",
+   "mostra": "A cadeira vazia em primeiro plano. Na janela, ao fundo e fora de foco, um cercado vazio com o portão aberto. Ninguém chama atenção para ele.",
+   "intencao": "plantar a resposta no primeiro quadro, sem avisar",
+   "emocao": [
+    "neutro"
+   ],
+   "camera": [
+    {
+     "shot": "geral",
+     "target": [
+      "cadeira",
+      "janela"
+     ],
+     "move": "fica",
+     "why": "a cadeira manda no olho; a janela já conta o fim"
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "o lugar é ilustração: ninguém documentou uma janela da Câmara com vista para o zoológico"
+   }
+  },
+  {
+   "fala": 8,
+   "cena": "patio",
+   "quem": "autoridade",
+   "mostra": "O caminhão da chegada, agora de ré. Ela olha para trás com o resto da corda na boca. O portão fica aberto.",
+   "intencao": "a corda da disputa volta como despedida",
+   "emocao": [
+    "neutro"
+   ],
+   "camera": [
+    {
+     "shot": "conjunto",
+     "target": [
+      "caminhao",
+      "rinoceronte"
+     ],
+     "move": "afasta",
+     "why": "ela vai embora e o portão fica"
+    },
+    {
+     "shot": "detalhe",
+     "target": [
+      "cercado"
+     ],
+     "move": "fica",
+     "why": "o portão aberto é o que a última cena vai reconhecer",
+     "at": "devolvido",
+     "plus": 0.2
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "o lugar é ilustração: ninguém documentou uma janela da Câmara com vista para o zoológico"
+   }
+  },
+  {
+   "fala": 9,
+   "silencio": 1.2,
+   "cena": "camara",
+   "quem": "autoridade",
+   "mostra": "O mesmo enquadramento do primeiro quadro. O foco sai da cadeira e vai para a janela: o cercado já estava vazio. Uma cédula atrasada cai na cadeira.",
+   "intencao": "quem assiste percebe que viu a resposta no segundo zero",
+   "emocao": [
+    "neutro"
+   ],
+   "camera": [
+    {
+     "shot": "geral",
+     "target": [
+      "cadeira",
+      "janela"
+     ],
+     "move": "fica",
+     "why": "idêntico ao primeiro quadro, para emendar com ele"
+    },
+    {
+     "shot": "detalhe",
+     "target": [
+      "janela"
+     ],
+     "move": "aproxima",
+     "why": "o foco muda na palavra morava",
+     "at": "morava",
+     "plus": -0.1
+    }
+   ],
+   "objetos": [
+    {
+     "nome": "cedula",
+     "at": "lá",
+     "plus": 0.45,
+     "ir": {
+      "em": "cadeira"
+     },
+     "dur": 0.7
+    }
+   ],
+   "ajuste": {
+    "evidence": "ilustracao",
+    "evidence_note": "o lugar é ilustração: ninguém documentou uma janela da Câmara com vista para o zoológico"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2275 @@
+{
+ "versao": 1,
+ "ideias": [
+  {
+   "id": "vendedora-de-hora",
+   "assunto": "gente pouco lembrada",
+   "familia": "gente_pouco_lembrada",
+   "formato": "caso_real",
+   "fila": "familiar",
+   "premissa": "Uma mulher viveu quase cinquenta anos vendendo a hora certa de porta em porta, em Londres, com um relógio na bolsa.",
+   "promessa": "Você vai entender como alguém vendia uma coisa que todo mundo tem.",
+   "angulo": "O produto era confiança, não a hora.",
+   "primeiro_quadro": "Senhora de chapéu abre a bolsa, mostra um relógio de bolso; o relojoeiro acerta o dele e paga.",
+   "lacuna": "Quem paga para saber as horas?",
+   "payoff_texto": "Um concorrente tentou humilhá-la em público, e a lista de clientes dela cresceu.",
+   "situacao_publico": "Hoje a hora certa está em todo bolso, de graça.",
+   "motivo_compartilhar": "História de teimosia elegante.",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "cidade dos relogios",
+    "elemento": "hora certa num relogio de bolsa",
+    "mecanismo": "servico-invisivel-que-todos-precisam",
+    "consequencia": "concorrente ataca",
+    "payoff": "ataque vira propaganda",
+    "estrutura": "rotina-ameacada"
+   },
+   "notas": {
+    "curiosidade": 5,
+    "abertura": 4,
+    "narrativa": 5,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 4,
+    "valor": 5
+   },
+   "por_que": {
+    "curiosidade": "vender a hora parece impossível e é verdade ao pé da letra",
+    "narrativa": "há rotina, ameaça, reação e consequência, tudo documentado",
+    "valor": "mostra um mundo em que a hora certa era difícil de conseguir"
+   },
+   "justificativa": {
+    "forte": "Personagem carismática, sem tragédia, com ironia documentada.",
+    "fraco": "A discussão de 1908 está em fontes secundárias.",
+    "incerteza": "A idade ao se aposentar varia entre 85 e 86."
+   },
+   "afeto": "surpresa",
+   "gancho_tipo": "resultado_parcial",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "verificada",
+    "fontes": [
+     {
+      "tipo": "museu",
+      "ref": "Royal Museums Greenwich: Who was the Greenwich Time Lady?",
+      "url": "https://www.rmg.co.uk/stories/blog/ruth-belville-greenwich-time-lady",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "making her way to the 30-40 customers who paid for a weekly visit"
+      }
+     }
+    ],
+    "nota": ""
+   },
+   "recomendacao": "roteirizar",
+   "content_type": "factual_documentary",
+   "estado": "approved",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "pesquisa registrada na ficha"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "brief_ready",
+     "por": "claude",
+     "motivo": "brief conferido sem bloqueio"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "brief_ready",
+     "para": "drafted",
+     "por": "claude",
+     "motivo": "roteiro escrito na Fase 9"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "drafted",
+     "para": "review_ready",
+     "por": "claude",
+     "motivo": "conferência automática sem bloqueio; espera o voto do dono"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "review_ready",
+     "para": "approved",
+     "por": "dono",
+     "motivo": "roteiro aprovado; vale só para a versão a29c17ea",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24",
+   "auto_check_passed": true,
+   "aprovacao_humana": {
+    "por": "dono",
+    "em": "2026-12-24",
+    "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+   }
+  },
+  {
+   "id": "vulcao-no-milharal",
+   "assunto": "natureza estranha",
+   "familia": "natureza_estranha",
+   "formato": "caso_real",
+   "fila": "familiar",
+   "premissa": "Um agricultor estava limpando a roça quando um vulcão nasceu na frente dele; no dia seguinte tinha cinquenta metros.",
+   "promessa": "Você vai ver um vulcão desde o primeiro minuto de vida.",
+   "angulo": "O vulcão como intruso na propriedade.",
+   "primeiro_quadro": "Homem com chapéu de palha olha uma rachadura no milharal. A terra sobe como massa de pão e solta fumaça.",
+   "lacuna": "O que se faz quando nasce um vulcão no seu terreno?",
+   "payoff_texto": "Contam que ele pôs uma placa no terreno: vulcão à venda.",
+   "situacao_publico": "Todo mundo imagina vulcão como coisa antiga.",
+   "motivo_compartilhar": "História que se conta na mesa.",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "roça mexicana",
+    "elemento": "vulcao nascendo",
+    "mecanismo": "fenomeno-gigante-no-quintal-de-alguem",
+    "consequencia": "vilarejo coberto",
+    "payoff": "placa de vende se",
+    "estrutura": "nascimento-e-crescimento"
+   },
+   "notas": {
+    "curiosidade": 5,
+    "abertura": 5,
+    "narrativa": 5,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 3,
+    "valor": 5
+   },
+   "por_que": {
+    "curiosidade": "quase ninguém imagina que alguém viu um vulcão nascer",
+    "abertura": "chão inchando na frente de uma pessoa comum dispensa legenda",
+    "narrativa": "rachadura, fumaça, fuga, crescimento, vilarejo, placa",
+    "valor": "primeira vez que a ciência acompanhou um vulcão do começo ao fim"
+   },
+   "justificativa": {
+    "forte": "Primeiro quadro fortíssimo, com testemunho do próprio agricultor.",
+    "fraco": "As versões da placa divergem; tem de ir com \"contam que\".",
+    "incerteza": "O que ele fazia na hora varia um pouco entre relatos."
+   },
+   "afeto": "surpresa",
+   "gancho_tipo": "acao",
+   "complexidade": "alta",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "verificada",
+    "fontes": [
+     {
+      "tipo": "academica",
+      "ref": "San Diego State University: The eruption of Paricutin",
+      "url": "https://volcanoes.sdsu.edu/Paricutin.html",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "Within 24 hours the eruption had generated a 50-m-high scoria cone."
+      }
+     }
+    ],
+    "nota": ""
+   },
+   "recomendacao": "roteirizar",
+   "content_type": "factual_documentary",
+   "estado": "rejected",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "pesquisa registrada na ficha"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "brief_ready",
+     "por": "claude",
+     "motivo": "brief conferido sem bloqueio"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "brief_ready",
+     "para": "drafted",
+     "por": "claude",
+     "motivo": "roteiro escrito na Fase 9"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "drafted",
+     "para": "review_ready",
+     "por": "claude",
+     "motivo": "conferência automática sem bloqueio; espera o voto do dono"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "review_ready",
+     "para": "rejected",
+     "por": "dono",
+     "motivo": "roteiro recusado",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24",
+   "auto_check_passed": true
+  },
+  {
+   "id": "trinta-de-fevereiro",
+   "assunto": "erro e conserto",
+   "familia": "erro_e_conserto",
+   "formato": "caso_real",
+   "fila": "familiar",
+   "premissa": "A Suécia teve um 30 de fevereiro, e um casal casou nesse dia: nunca mais existiu uma data para comemorar.",
+   "promessa": "Você vai entender como um país inventou um dia que não existe.",
+   "angulo": "Um país tenta corrigir o calendário aos pouquinhos e esquece.",
+   "primeiro_quadro": "Calendário com o número 30 escrito à mão em fevereiro; um casal de noivos aponta para ele.",
+   "lacuna": "Como sobra um dia?",
+   "payoff_texto": "O registro da igreja está lá: casados em 30 de fevereiro de 1712.",
+   "situacao_publico": "Quem faz aniversário em 29 de fevereiro vai gostar.",
+   "motivo_compartilhar": "Manda-se para quem nasceu em 29.",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "reino da suecia",
+    "elemento": "dia trinta de fevereiro",
+    "mecanismo": "conserto-lento-esquecido-no-meio",
+    "consequencia": "pais fica com calendario so dele",
+    "payoff": "casal sem aniversario",
+    "estrutura": "erro-e-remendo"
+   },
+   "notas": {
+    "curiosidade": 5,
+    "abertura": 3,
+    "narrativa": 5,
+    "originalidade": 5,
+    "identidade": 4,
+    "viabilidade": 3,
+    "valor": 4
+   },
+   "por_que": {
+    "curiosidade": "todo mundo sabe que essa data não existe, e existiu",
+    "narrativa": "plano, esquecimento, remendo, consequência humana",
+    "originalidade": "nenhum vídeo tratou de calendário ou medida de tempo"
+   },
+   "justificativa": {
+    "forte": "O registro do casamento é prova e punchline.",
+    "fraco": "A explicação do calendário precisa caber em duas falas.",
+    "incerteza": "O motivo do abandono (guerra) aparece em fonte de enciclopédia."
+   },
+   "afeto": "surpresa",
+   "gancho_tipo": "contraste",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "verificada",
+    "fontes": [
+     {
+      "tipo": "academica",
+      "ref": "C. Tøndering: 30 February (almanaque e registro de 1712)",
+      "url": "https://tondering.dk/article/en/calendar/60-30feb.php",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "February had 30 days in Sweden in 1712."
+      }
+     }
+    ],
+    "nota": ""
+   },
+   "recomendacao": "brief",
+   "content_type": "factual_documentary",
+   "estado": "rejected",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "pesquisa registrada na ficha"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "brief_ready",
+     "por": "claude",
+     "motivo": "brief conferido sem bloqueio"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "brief_ready",
+     "para": "rejected",
+     "por": "dono",
+     "motivo": "não quer esta ideia",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "ilha-que-nao-existia",
+   "assunto": "erro e conserto",
+   "familia": "erro_e_conserto",
+   "formato": "caso_real",
+   "fila": "familiar",
+   "premissa": "Uma ilha apareceu nos mapas por mais de cem anos, até um navio ir lá e só achar mar.",
+   "promessa": "Você vai ver como uma ilha desaparece sem nunca ter existido.",
+   "angulo": "Erro que se copia até virar fato.",
+   "primeiro_quadro": "Navio parado no meio do nada. No mapa, a bolinha do navio está em cima de uma ilha.",
+   "lacuna": "Quem pôs a ilha ali?",
+   "payoff_texto": "Copiaram o mapa, que copiou o mapa; em 2012 ela foi apagada.",
+   "situacao_publico": "Quem confia no aplicativo de mapa.",
+   "motivo_compartilhar": "\"Já procurei esse endereço.\"",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "mar aberto",
+    "elemento": "ilha fantasma",
+    "mecanismo": "erro-copiado-ate-virar-verdade",
+    "consequencia": "navio nao acha nada",
+    "payoff": "apagada do mapa",
+    "estrutura": "investigacao"
+   },
+   "notas": {
+    "curiosidade": 5,
+    "abertura": 4,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 3,
+    "valor": 5
+   },
+   "por_que": {
+    "curiosidade": "mapa e mar se contradizem no mesmo quadro",
+    "valor": "mostra como erro copiado vira verdade"
+   },
+   "justificativa": {
+    "forte": "Mistério com resposta e com prova recente.",
+    "fraco": "Cenário só de mar pede encenação.",
+    "incerteza": "A origem do erro é hipótese."
+   },
+   "afeto": "curiosidade",
+   "gancho_tipo": "contraste",
+   "complexidade": "baixa",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "verificada",
+    "fontes": [
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipedia: Sandy Island",
+      "url": "https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "The crew found no island; depths recorded were never less than 1,300 metres"
+      }
+     },
+     {
+      "tipo": "imprensa",
+      "ref": "BBC News: Sandy Island",
+      "url": "https://www.bbc.com/news/world-asia-20442487",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": ""
+      }
+     }
+    ],
+    "nota": "Wikipédia lida com trecho; falta copiar o trecho da BBC antes do roteiro."
+   },
+   "recomendacao": "guardar",
+   "content_type": "factual_documentary",
+   "estado": "rejected",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "pesquisa registrada na ficha"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "rejected",
+     "por": "dono",
+     "motivo": "não quer esta ideia",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "lampada-de-1901",
+   "assunto": "objeto com destino",
+   "familia": "objeto_com_destino",
+   "formato": "caso_real",
+   "fila": "familiar",
+   "premissa": "Uma lâmpada acesa em 1901, num quartel de bombeiros, continua acesa; ela já ganhou festa de aniversário.",
+   "promessa": "Você vai conhecer a lâmpada que ninguém tem coragem de trocar.",
+   "angulo": "Objeto comum tratado como celebridade.",
+   "primeiro_quadro": "Lâmpada fraquinha no teto do quartel, com chapéu de festa pendurado do lado.",
+   "lacuna": "Por que ela não queima?",
+   "payoff_texto": "Mudou de quartel com escolta do caminhão de bombeiros.",
+   "situacao_publico": "A sua queimou semana passada.",
+   "motivo_compartilhar": "\"E a minha dura três meses.\"",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "quartel de bombeiros",
+    "elemento": "lampada",
+    "mecanismo": "objeto-comum-vira-celebridade",
+    "consequencia": "todos tem medo de mexer",
+    "payoff": "mudança com escolta",
+    "estrutura": "biografia-de-objeto"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 4,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 3,
+    "valor": 5
+   },
+   "por_que": {
+    "valor": "objeto cotidiano com história real e lugar para visitar"
+   },
+   "justificativa": {
+    "forte": "Humor vem pronto dos fatos.",
+    "fraco": "Biografia de objeto pode virar lista.",
+    "incerteza": "O motivo da duração tem várias explicações."
+   },
+   "afeto": "surpresa",
+   "gancho_tipo": "contraste",
+   "complexidade": "baixa",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "parcial",
+    "fontes": [
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipedia: Centennial Light",
+      "url": "https://en.wikipedia.org/wiki/Centennial_Light",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "which was made in a specially designed box and with full firetruck escort"
+      }
+     }
+    ],
+    "nota": "Falta fonte forte além da enciclopédia."
+   },
+   "recomendacao": "guardar",
+   "content_type": "factual_documentary",
+   "estado": "research_pending",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "research_pending",
+     "por": "claude",
+     "motivo": "Falta fonte forte além da enciclopédia."
+    }
+   ],
+   "atualizado_em": "2026-12-24",
+   "interesse_do_dono": {
+    "decisao": "quero",
+    "em": "2026-12-24",
+    "quer_dizer": "pode planejar e escrever; não aprova texto"
+   }
+  },
+  {
+   "id": "crianca-no-correio",
+   "assunto": "decisao ruim com boa intencao",
+   "familia": "decisao_ruim_com_boa_intencao",
+   "formato": "caso_real",
+   "fila": "familiar",
+   "premissa": "Quando os Estados Unidos criaram a entrega de encomendas, alguns pais mandaram os filhos pelo correio, com selo.",
+   "promessa": "Você vai entender por que isso pareceu uma boa ideia.",
+   "angulo": "Brecha de regra usada com carinho.",
+   "primeiro_quadro": "Carteiro na porta com uma encomenda: um bebê tranquilo, com selos no casaco.",
+   "lacuna": "E o correio aceitou?",
+   "payoff_texto": "A regra só deixava mandar, de vivo, abelha e inseto.",
+   "situacao_publico": "Quem tem filho pequeno.",
+   "motivo_compartilhar": "Manda-se para pai e mãe cansados.",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "cidade pequena",
+    "elemento": "criança com selo",
+    "mecanismo": "brecha-em-regra-nova",
+    "consequencia": "carteiro entrega",
+    "payoff": "regra so aceitava abelha",
+    "estrutura": "regra-e-brecha"
+   },
+   "notas": {
+    "curiosidade": 5,
+    "abertura": 4,
+    "narrativa": 5,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 3,
+    "valor": 5
+   },
+   "por_que": {
+    "curiosidade": "bebê com selo é verdade e parece montagem",
+    "narrativa": "regra nova, brecha, casos e proibição formam causa e consequência"
+   },
+   "justificativa": {
+    "forte": "Fato documentado por historiadora do próprio correio.",
+    "fraco": "É história já conhecida em vídeos curtos.",
+    "incerteza": "Quantos casos houve não se sabe."
+   },
+   "afeto": "surpresa",
+   "gancho_tipo": "estranheza_visual",
+   "complexidade": "baixa",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "verificada",
+    "fontes": [
+     {
+      "tipo": "imprensa",
+      "ref": "Smithsonian Magazine: children sent through the mail",
+      "url": "https://www.smithsonianmag.com/smart-news/brief-history-children-sent-through-mail-180959372/",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "the only animals that were allowed in the mail were bees and bugs"
+      }
+     }
+    ],
+    "nota": ""
+   },
+   "recomendacao": "guardar",
+   "content_type": "factual_documentary",
+   "estado": "rejected",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "pesquisa registrada na ficha"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "rejected",
+     "por": "dono",
+     "motivo": "não quer esta ideia",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "despertador-humano",
+   "assunto": "gente pouco lembrada",
+   "familia": "gente_pouco_lembrada",
+   "formato": "caso_real",
+   "fila": "familiar",
+   "premissa": "Antes do despertador barato, havia gente paga para bater na sua janela de madrugada, e uma delas usava zarabatana de ervilha.",
+   "promessa": "Você vai conhecer quem acordava uma cidade.",
+   "angulo": "Profissão que o relógio engoliu.",
+   "primeiro_quadro": "Rua escura. Uma mulher mira um canudo para a janela do segundo andar e sopra.",
+   "lacuna": "E quem acordava o despertador?",
+   "payoff_texto": "A profissão durou, em alguns lugares, até o começo dos anos 1970.",
+   "situacao_publico": "Quem aperta soneca.",
+   "motivo_compartilhar": "Manda-se para quem não acorda.",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "bairro operario",
+    "elemento": "janela de madrugada",
+    "mecanismo": "profissao-que-a-maquina-engoliu",
+    "consequencia": "acorda a rua inteira",
+    "payoff": "durou ate os anos setenta",
+    "estrutura": "um-dia-de-trabalho"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 5,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 3,
+    "viabilidade": 3,
+    "valor": 5
+   },
+   "por_que": {
+    "abertura": "mulher soprando ervilha na janela intriga em um segundo",
+    "valor": "rotina de trabalho real que sumiu"
+   },
+   "justificativa": {
+    "forte": "Imagem da zarabatana é ótima.",
+    "fraco": "Irmã da vendedora de hora: não publicar perto.",
+    "incerteza": "Quem acordava a acordadora é piada antiga, sem fonte."
+   },
+   "afeto": "surpresa",
+   "gancho_tipo": "acao",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "parcial",
+    "fontes": [
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipedia: Knocker-up",
+      "url": "https://en.wikipedia.org/wiki/Knocker-up",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "One famous photograph shot in 1931 by John Topham shows Mary Smith in East London using a pea-shooter"
+      }
+     }
+    ],
+    "nota": "Falta fonte forte."
+   },
+   "recomendacao": "guardar",
+   "content_type": "factual_documentary",
+   "estado": "research_pending",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "research_pending",
+     "por": "claude",
+     "motivo": "Falta fonte forte."
+    }
+   ],
+   "atualizado_em": "2026-12-24",
+   "interesse_do_dono": {
+    "decisao": "quero",
+    "em": "2026-12-24",
+    "quer_dizer": "pode planejar e escrever; não aprova texto"
+   }
+  },
+  {
+   "id": "corrida-da-cegonha",
+   "assunto": "decisao ruim com boa intencao",
+   "familia": "decisao_ruim_com_boa_intencao",
+   "formato": "caso_real",
+   "fila": "familiar",
+   "premissa": "Um advogado brincalhão deixou a herança para a mulher de Toronto que tivesse mais filhos em dez anos.",
+   "promessa": "Você vai ver uma piada de testamento virar disputa de dez anos.",
+   "angulo": "Piada que a lei levou a sério.",
+   "primeiro_quadro": "Testamento aberto na mesa; todos na sala olham para ele e depois uns para os outros.",
+   "lacuna": "Isso vale na justiça?",
+   "payoff_texto": "Valeu: a Justiça aceitou a brincadeira, e a disputa terminou empatada.",
+   "situacao_publico": "Quem acha que herança dá briga.",
+   "motivo_compartilhar": "História de família no limite.",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "leitura de testamento",
+    "elemento": "herança e bebes",
+    "mecanismo": "piada-levada-a-serio-pela-lei",
+    "consequencia": "dez anos de disputa",
+    "payoff": "empate",
+    "estrutura": "prazo-e-placar"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 3,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 3,
+    "viabilidade": 3,
+    "valor": 4
+   },
+   "por_que": {},
+   "justificativa": {
+    "forte": "Tem prazo, regra e placar.",
+    "fraco": "Havia pobreza e crianças de verdade: pede cuidado.",
+    "incerteza": "Detalhes do resultado precisam de fonte forte."
+   },
+   "afeto": "ironia",
+   "gancho_tipo": "situacao_reconhecivel",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "parcial",
+    "fontes": [
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipedia: Great Stork Derby",
+      "url": "https://en.wikipedia.org/wiki/Great_Stork_Derby",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "bequeathed the residue of his significant estate to the woman in Toronto who could produce the most children in the decade following his death"
+      }
+     }
+    ],
+    "nota": "O empate ainda não foi conferido em fonte lida."
+   },
+   "recomendacao": "guardar",
+   "content_type": "factual_documentary",
+   "estado": "rejected",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "research_pending",
+     "por": "claude",
+     "motivo": "O empate ainda não foi conferido em fonte lida."
+    },
+    {
+     "em": "2026-12-24",
+     "de": "research_pending",
+     "para": "rejected",
+     "por": "dono",
+     "motivo": "não quer esta ideia",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "rinoceronte-vereador",
+   "assunto": "gente pouco lembrada",
+   "familia": "gente_pouco_lembrada",
+   "formato": "serie_tematica",
+   "fila": "serie",
+   "premissa": "Em 1959, uma rinoceronte do zoológico recebeu cerca de cem mil votos para vereadora em São Paulo.",
+   "promessa": "Você vai entender por que uma cidade votou num rinoceronte.",
+   "angulo": "Voto de protesto, não piada de zoológico.",
+   "primeiro_quadro": "Urna de papel transbordando; na cédula, escrito à mão, o nome Cacareco.",
+   "lacuna": "E ela assumiu?",
+   "payoff_texto": "Anularam todos os votos. E ela nem estava mais na cidade: tinha voltado para o Rio dias antes.",
+   "situacao_publico": "História brasileira que quase ninguém conta inteira.",
+   "motivo_compartilhar": "Ano de eleição ou não, dá conversa.",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "sao paulo",
+    "elemento": "rinoceronte",
+    "mecanismo": "animal-em-cargo-politico",
+    "consequencia": "mais votada que todos",
+    "payoff": "justiça nao aceita",
+    "estrutura": "voto-e-contagem"
+   },
+   "notas": {
+    "curiosidade": 5,
+    "abertura": 4,
+    "narrativa": 5,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 4,
+    "valor": 3
+   },
+   "por_que": {
+    "curiosidade": "rinoceronte eleita é verdade e aconteceu aqui",
+    "narrativa": "insatisfação, voto escrito à mão, contagem, recusa"
+   },
+   "justificativa": {
+    "forte": "É nosso, documentado e com ironia pronta.",
+    "fraco": "Mesmo motor do gato prefeito (ep16).",
+    "incerteza": "Número exato de votos varia."
+   },
+   "afeto": "surpresa",
+   "gancho_tipo": "resultado_parcial",
+   "complexidade": "media",
+   "riscos": [
+    {
+     "tipo": "politica",
+     "o_que": "assunto eleitoral",
+     "tratamento": "só os fatos de 1959, sem comparação com o presente"
+    }
+   ],
+   "pesquisa": {
+    "situacao": "verificada",
+    "fontes": [
+     {
+      "tipo": "jornal",
+      "ref": "g1 São Paulo, 4 out. 2019: \"Eleição\" da rinoceronte Cacareco completa 60 anos",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2019/10/04/eleicao-da-rinoceronte-cacareco-para-a-camara-municipal-de-sp-completa-60-anos.ghtml",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "Tribunal Regional Eleitoral não ter divulgado oficialmente o número de votos recebidos pela rinoceronte, por tê-los classificados como nulos"
+      }
+     },
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipédia: Cacareco",
+      "url": "https://pt.wikipedia.org/wiki/Cacareco",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "o partido mais votado não chegou a 95 000 votos"
+      }
+     }
+    ],
+    "nota": "O número é estimativa: os votos foram anulados e não houve total oficial. Falar \"cerca de cem mil\" ou \"uns cem mil\", nunca número exato. Ela não foi eleita: recebeu mais votos que qualquer candidato. As fontes citam a mesma cobertura da época; não contam como confirmações separadas."
+   },
+   "recomendacao": "guardar",
+   "content_type": "factual_documentary",
+   "serie_de": [
+    "ep16-gato-prefeito"
+   ],
+   "evolucao": {
+    "ep16-gato-prefeito": {
+     "tipo": "nova_informacao",
+     "o_que": "O gato foi título simbólico e turismo; Cacareco foi voto real de protesto, apurado e recusado pela Justiça."
+    }
+   },
+   "estado": "brief_ready",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "research_pending",
+     "por": "claude",
+     "motivo": "Falta fonte brasileira (Justiça Eleitoral ou jornal)."
+    },
+    {
+     "em": "2026-12-24",
+     "de": "research_pending",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "achada fonte brasileira de jornal, lida, com o limite do número"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "brief_ready",
+     "por": "claude",
+     "motivo": "brief conferido sem bloqueio; roteiro ainda não escrito"
+    }
+   ],
+   "atualizado_em": "2026-12-24",
+   "interesse_do_dono": {
+    "decisao": "quero",
+    "em": "2026-12-24",
+    "quer_dizer": "pode planejar e escrever; não aprova texto"
+   }
+  },
+  {
+   "id": "guerra-da-lagosta",
+   "assunto": "erro e conserto",
+   "familia": "erro_e_conserto",
+   "formato": "serie_tematica",
+   "fila": "serie",
+   "premissa": "Brasil e França mandaram navios de guerra para discutir se lagosta anda ou nada.",
+   "promessa": "Você vai entender por que a resposta valia muito dinheiro.",
+   "angulo": "Definição de palavra vira navio.",
+   "primeiro_quadro": "Uma lagosta no meio de uma mesa de negociação, com dois almirantes medindo os passos dela.",
+   "lacuna": "E lagosta nada?",
+   "payoff_texto": "Se lagosta que pula é peixe, então canguru é pássaro.",
+   "situacao_publico": "Orgulho nacional com humor.",
+   "motivo_compartilhar": "A frase do canguru.",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "litoral do nordeste",
+    "elemento": "lagosta",
+    "mecanismo": "guerra-por-motivo-bobo",
+    "consequencia": "navios se encaram",
+    "payoff": "canguru e passaro",
+    "estrutura": "disputa-e-argumento"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 4,
+    "narrativa": 5,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 3,
+    "valor": 3
+   },
+   "por_que": {
+    "narrativa": "a definição muda o dono da lagosta; cada lado precisa de um argumento"
+   },
+   "justificativa": {
+    "forte": "A melhor frase do banco é real e brasileira.",
+    "fraco": "Quarto vídeo de guerra por motivo bobo.",
+    "incerteza": "Quem disse a frase varia conforme a fonte."
+   },
+   "afeto": "ironia",
+   "gancho_tipo": "contraste",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "parcial",
+    "fontes": [
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipedia: Lobster War",
+      "url": "https://en.wikipedia.org/wiki/Lobster_War",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "then a kangaroo is a bird"
+      }
+     }
+    ],
+    "nota": "Falta fonte brasileira forte (Marinha, FGV ou jornal)."
+   },
+   "recomendacao": "guardar",
+   "content_type": "factual_documentary",
+   "serie_de": [
+    "ep06-guerra-porco",
+    "ep10-guerra-38-minutos",
+    "ep26-guerra-balde"
+   ],
+   "evolucao": {
+    "ep06-guerra-porco": {
+     "tipo": "novo_mecanismo",
+     "o_que": "Aqui ninguém briga por orgulho: a definição científica de um bicho decide quem pode pescar."
+    },
+    "ep10-guerra-38-minutos": {
+     "tipo": "novo_mecanismo",
+     "o_que": "Aqui ninguém briga por orgulho: a definição científica de um bicho decide quem pode pescar."
+    },
+    "ep26-guerra-balde": {
+     "tipo": "novo_mecanismo",
+     "o_que": "Aqui ninguém briga por orgulho: a definição científica de um bicho decide quem pode pescar."
+    }
+   },
+   "estado": "rejected",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "research_pending",
+     "por": "claude",
+     "motivo": "Falta fonte brasileira forte (Marinha, FGV ou jornal)."
+    },
+    {
+     "em": "2026-12-24",
+     "de": "research_pending",
+     "para": "rejected",
+     "por": "dono",
+     "motivo": "não quer esta ideia",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "trem-largo-demais",
+   "assunto": "erro e conserto",
+   "familia": "erro_e_conserto",
+   "formato": "caso_real",
+   "fila": "familiar",
+   "premissa": "A França encomendou dois mil trens novos e descobriu depois que eles eram largos demais para muitas plataformas.",
+   "promessa": "Você vai ver uma conta de cinquenta milhões por causa de uns centímetros.",
+   "angulo": "Medida não conferida, em escala nacional.",
+   "primeiro_quadro": "Trem novo se aproxima da estação. A plataforma começa a raspar.",
+   "lacuna": "Ninguém mediu?",
+   "payoff_texto": "Saiu mais barato lixar as estações do que mexer nos trens.",
+   "situacao_publico": "Quem já comprou sofá que não passou na porta.",
+   "motivo_compartilhar": "\"Eu com o sofá.\"",
+   "hipotese": "",
+   "conceito": {
+    "situacao": "ferrovia francesa",
+    "elemento": "trem largo",
+    "mecanismo": "medida-nao-conferida",
+    "consequencia": "raspa na plataforma",
+    "payoff": "mudam a estacao",
+    "estrutura": "erro-e-remendo"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 4,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 3,
+    "viabilidade": 3,
+    "valor": 4
+   },
+   "por_que": {},
+   "justificativa": {
+    "forte": "Comparação com o sofá é imediata.",
+    "fraco": "Próximo do Gimli (erro de medida).",
+    "incerteza": "O motivo exato do erro de medição precisa de mais fonte."
+   },
+   "afeto": "ironia",
+   "gancho_tipo": "contraste",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "parcial",
+    "fontes": [
+     {
+      "tipo": "imprensa",
+      "ref": "BBC News: French red faces over trains that are too wide",
+      "url": "https://www.bbc.com/news/world-europe-27497727",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "2,000 new trains it ordered at a cost of 15bn euros"
+      }
+     }
+    ],
+    "nota": "O \"mais barato\" ainda não tem fonte."
+   },
+   "recomendacao": "guardar",
+   "content_type": "factual_documentary",
+   "estado": "research_pending",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "research_pending",
+     "por": "claude",
+     "motivo": "O \"mais barato\" ainda não tem fonte."
+    }
+   ],
+   "atualizado_em": "2026-12-24",
+   "interesse_do_dono": {
+    "decisao": "quero",
+    "em": "2026-12-24",
+    "quer_dizer": "pode planejar e escrever; não aprova texto"
+   }
+  },
+  {
+   "id": "cafe-dos-gemeos",
+   "assunto": "decisao ruim com boa intencao",
+   "familia": "decisao_ruim_com_boa_intencao",
+   "formato": "caso_real",
+   "fila": "experimental",
+   "premissa": "Dizem que um rei sueco condenou dois gêmeos a beber café e chá todo dia para provar que café matava.",
+   "promessa": "Você vai saber o que há de verdade nessa história.",
+   "angulo": "Contar a lenda e mostrar o buraco nela.",
+   "primeiro_quadro": "Dois irmãos idênticos, uma xícara de cada; médicos com prancheta esperando.",
+   "lacuna": "Quem morreu primeiro?",
+   "payoff_texto": "Contam que os médicos morreram antes; o que falta é documento.",
+   "situacao_publico": "Quem não vive sem café.",
+   "motivo_compartilhar": "Manda-se de manhã.",
+   "hipotese": "Um vídeo que termina em \"não sabemos\" é aceito pelo público?",
+   "conceito": {
+    "situacao": "corte sueca",
+    "elemento": "cafe",
+    "mecanismo": "lenda-repetida-como-fato",
+    "consequencia": "ninguem acha o documento",
+    "payoff": "a duvida e o final",
+    "estrutura": "investigacao"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 4,
+    "narrativa": 4,
+    "originalidade": 3,
+    "identidade": 3,
+    "viabilidade": 3,
+    "valor": 3
+   },
+   "por_que": {},
+   "justificativa": {
+    "forte": "Investigação de lenda, estrutura B.",
+    "fraco": "Se não houver fonte, não há vídeo.",
+    "incerteza": "Pode não ter acontecido."
+   },
+   "afeto": "curiosidade",
+   "gancho_tipo": "pergunta",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "pendente",
+    "fontes": [],
+    "nota": "Não pesquisado nesta fase; historicidade contestada."
+   },
+   "recomendacao": "aguardar pesquisa",
+   "content_type": "factual_documentary",
+   "estado": "research_pending",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "research_pending",
+     "por": "claude",
+     "motivo": "Não pesquisado nesta fase; historicidade contestada."
+    }
+   ],
+   "atualizado_em": "2026-12-24",
+   "interesse_do_dono": {
+    "decisao": "quero",
+    "em": "2026-12-24",
+    "quer_dizer": "pode planejar e escrever; não aprova texto"
+   }
+  },
+  {
+   "id": "pegadas-do-avesso",
+   "assunto": "folclore brasileiro",
+   "familia": "folclore_brasileiro",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "Toda manhã há pegadas saindo da casa em direção à mata; o caçador segue até entender que os pés estavam virados.",
+   "promessa": "Você vai entender para que lado aquelas pegadas iam.",
+   "angulo": "A pista sempre disse a verdade; quem leu errado foi ele.",
+   "primeiro_quadro": "Lama em frente à casa. Pegadas de criança saem da porta e vão até a mata.",
+   "lacuna": "Quem sai da minha casa toda noite?",
+   "payoff_texto": "Ninguém saiu: toda noite alguém entrou.",
+   "situacao_publico": "Quem cresceu ouvindo que não se caça à toa.",
+   "motivo_compartilhar": "É a virada que se conta para outro na mesma noite.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "casa na beira da mata",
+    "elemento": "pegadas na lama",
+    "mecanismo": "pista-lida-ao-contrario",
+    "consequencia": "segue para longe do perigo",
+    "payoff": "o visitante ja esta dentro",
+    "estrutura": "pista-e-releitura"
+   },
+   "notas": {
+    "curiosidade": 5,
+    "abertura": 5,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 3,
+    "valor": 5
+   },
+   "por_que": {
+    "curiosidade": "pegada que só sai, nunca volta, é uma conta que não fecha",
+    "abertura": "uma imagem parada já faz a pergunta",
+    "narrativa": "pista, explicação errada, confirmação e releitura do primeiro quadro",
+    "originalidade": "usa o pé virado como engano do leitor, não como susto",
+    "valor": "reaproveita um motivo brasileiro com respeito"
+   },
+   "justificativa": {
+    "forte": "O primeiro quadro já contém o final; rever o vídeo muda tudo.",
+    "fraco": "Quem já conhece o Curupira pode adivinhar cedo.",
+    "incerteza": "A virada depende de a pegada estar bem desenhada."
+   },
+   "afeto": "inquietação",
+   "gancho_tipo": "estranheza_visual",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "verificada",
+    "fontes": [
+     {
+      "tipo": "academica",
+      "ref": "Revista de Letras (UFC): O Curupira, memória e identidade",
+      "url": "https://periodicos.ufc.br/revletras/article/download/92286/250594/362066",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "seus pés voltados para trás, de tal modo que suas pegadas ficam ao revés"
+      }
+     }
+    ],
+    "nota": "Só o motivo tradicional tem fonte; enredo e personagens são criação original."
+   },
+   "recomendacao": "roteirizar",
+   "content_type": "folklore_or_urban_legend",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "pista_invertida",
+   "desfecho_tipo": "releitura",
+   "grupo": "folclore",
+   "origem": "motivo_tradicional_com_enredo_original",
+   "estado": "archived",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "pesquisa registrada na ficha"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "brief_ready",
+     "por": "claude",
+     "motivo": "brief conferido sem bloqueio"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "brief_ready",
+     "para": "drafted",
+     "por": "claude",
+     "motivo": "roteiro escrito na Fase 9"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "drafted",
+     "para": "review_ready",
+     "por": "claude",
+     "motivo": "conferência automática sem bloqueio; espera o voto do dono"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "review_ready",
+     "para": "archived",
+     "por": "dono",
+     "motivo": "série recusada: guardado, não apagado; só volta com nova autorização",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24",
+   "auto_check_passed": true
+  },
+  {
+   "id": "crina-trancada",
+   "assunto": "folclore brasileiro",
+   "familia": "folclore_brasileiro",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "A égua amanhece com a crina trançada, e a trança está sempre mais longa que a crina.",
+   "promessa": "Você vai saber de quem é o cabelo a mais.",
+   "angulo": "A visita não é ameaça: é amizade que ninguém percebeu.",
+   "primeiro_quadro": "Mão levanta a crina da égua: trança perfeita, miúda, que desce até o chão.",
+   "lacuna": "Quem trança, e com que cabelo?",
+   "payoff_texto": "A menina da casa acorda com o cabelo curto, e contente: tinham combinado.",
+   "situacao_publico": "Quem teve avó que falava da dona da mata.",
+   "motivo_compartilhar": "História para mandar para a tia do interior.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "sitio com egua",
+    "elemento": "crina trançada",
+    "mecanismo": "detalhe-que-cresce-toda-noite",
+    "consequencia": "vigia dorme",
+    "payoff": "era combinado com a menina",
+    "estrutura": "vigilia"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 4,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 5,
+    "viabilidade": 4,
+    "valor": 4
+   },
+   "por_que": {
+    "identidade": "medo que termina em carinho combina com o canal"
+   },
+   "justificativa": {
+    "forte": "Final terno, raro em história de medo.",
+    "fraco": "A lenda varia muito de lugar para lugar.",
+    "incerteza": "Trança pede desenho novo."
+   },
+   "afeto": "ternura",
+   "gancho_tipo": "estranheza_visual",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "verificada",
+    "fontes": [
+     {
+      "tipo": "academica",
+      "ref": "CONIDIS 2019: Comadre Fulozinha",
+      "url": "https://editorarealize.com.br/editora/anais/conimas-e-conidis/2019/TRABALHO_EV133_MD1_SA42_ID427_14092019100436.pdf",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "Diverte-se em emaranhando a crina e cauda dos cavalos"
+      }
+     },
+     {
+      "tipo": "enciclopedia",
+      "ref": "Toda Matéria: lendas da região Nordeste",
+      "url": "https://www.todamateria.com.br/lendas-da-regiao-nordeste/",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "ela gosta de fazer nós nas crinas de cavalos e assustar as pessoas que não levam mingau para ela como oferenda"
+      }
+     }
+    ],
+    "nota": "Só o motivo tradicional tem fonte; enredo e personagens são criação original."
+   },
+   "recomendacao": "guardar",
+   "content_type": "folklore_or_urban_legend",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "detalhe_que_cresce",
+   "desfecho_tipo": "pacto",
+   "grupo": "folclore",
+   "origem": "motivo_tradicional_com_enredo_original",
+   "estado": "archived",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "pesquisa registrada na ficha"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "archived",
+     "por": "dono",
+     "motivo": "série recusada: guardado, não apagado; só volta com nova autorização",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "assobio-do-paiol",
+   "assunto": "folclore brasileiro",
+   "familia": "folclore_brasileiro",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "No paiol, quando o assobio está perto, ele parece longe; quando parece longe, melhor acender a luz.",
+   "promessa": "Você vai aprender a ouvir ao contrário.",
+   "angulo": "Distância que engana o ouvido.",
+   "primeiro_quadro": "Paiol escuro com espigas. Um redemoinho pequeno gira parado num canto.",
+   "lacuna": "De que lado vem?",
+   "payoff_texto": "O velho aprendeu a regra e passou a responder o assobio; hoje a palha dele amanhece arrumada.",
+   "situacao_publico": "Quem já ouviu barulho no quintal.",
+   "motivo_compartilhar": "Som que se imita na conversa.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "paiol a noite",
+    "elemento": "assobio",
+    "mecanismo": "som-que-engana-a-distancia",
+    "consequencia": "se aproxima quando some",
+    "payoff": "respeito vira ajuda",
+    "estrutura": "regra-e-aprendizado"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 3,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 5,
+    "viabilidade": 4,
+    "valor": 4
+   },
+   "por_que": {
+    "identidade": "personagem brasileiro sem virar vilão"
+   },
+   "justificativa": {
+    "forte": "A regra é sonora e o espectador participa.",
+    "fraco": "Depende de som bem feito.",
+    "incerteza": "O motivo do som ao contrário precisa de fonte melhor."
+   },
+   "afeto": "curiosidade",
+   "gancho_tipo": "regra",
+   "complexidade": "baixa",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "verificada",
+    "fontes": [
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipedia: Saci",
+      "url": "https://pt.wikipedia.org/wiki/Saci",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "ele assobia para assustar e confundir os viajantes noturnos"
+      }
+     }
+    ],
+    "nota": "Só o motivo tradicional tem fonte; enredo e personagens são criação original."
+   },
+   "recomendacao": "guardar",
+   "content_type": "folklore_or_urban_legend",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "sentido_enganado",
+   "desfecho_tipo": "convivencia",
+   "grupo": "folclore",
+   "origem": "motivo_tradicional_com_enredo_original",
+   "estado": "archived",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "pesquisa registrada na ficha"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "archived",
+     "por": "dono",
+     "motivo": "série recusada: guardado, não apagado; só volta com nova autorização",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "porteira-da-sexta",
+   "assunto": "folclore brasileiro",
+   "familia": "folclore_brasileiro",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "A mãe de sete filhos tranca a porteira toda sexta, por dentro; o filho mais novo é quem pede.",
+   "promessa": "Você vai saber quem está sendo protegido de quem.",
+   "angulo": "O monstro é quem pede ajuda.",
+   "primeiro_quadro": "Mãos pequenas entregam um cadeado para mãos grandes.",
+   "lacuna": "Por que ele pede para ser trancado?",
+   "payoff_texto": "A corrente estava do lado de dentro porque o perigo tinha medo de sair.",
+   "situacao_publico": "Quem tem irmão mais novo.",
+   "motivo_compartilhar": "Virada de família.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "sitio de familia",
+    "elemento": "porteira trancada",
+    "mecanismo": "protecao-invertida",
+    "consequencia": "filho pede o cadeado",
+    "payoff": "o perigo tem medo de si",
+    "estrutura": "ritual-semanal"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 4,
+    "narrativa": 5,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 4,
+    "valor": 4
+   },
+   "por_que": {
+    "narrativa": "o motivo do ritual só se entende no fim"
+   },
+   "justificativa": {
+    "forte": "Emoção sem sangue.",
+    "fraco": "Sétimo filho é muito conhecido.",
+    "incerteza": "Pode entregar cedo."
+   },
+   "afeto": "ternura",
+   "gancho_tipo": "estranheza_visual",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "verificada",
+    "fontes": [
+     {
+      "tipo": "enciclopedia",
+      "ref": "Wikipedia: Lobisomem",
+      "url": "https://pt.wikipedia.org/wiki/Lobisomem",
+      "consulta": {
+       "em": "2026-12-24",
+       "situacao": "lida",
+       "trecho": "o sétimo filho de um sétimo filho se tornará um lobisomem"
+      }
+     }
+    ],
+    "nota": "Só o motivo tradicional tem fonte; enredo e personagens são criação original."
+   },
+   "recomendacao": "guardar",
+   "content_type": "folklore_or_urban_legend",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "protecao_invertida",
+   "desfecho_tipo": "sacrificio",
+   "grupo": "folclore",
+   "origem": "motivo_tradicional_com_enredo_original",
+   "estado": "archived",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "pesquisa registrada na ficha"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "archived",
+     "por": "dono",
+     "motivo": "série recusada: guardado, não apagado; só volta com nova autorização",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "poco-que-responde",
+   "assunto": "conto rural",
+   "familia": "conto_rural",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "No sítio da Lurdes, o eco do poço vem antes do grito; um dia ele fala uma coisa que ela ainda não disse.",
+   "promessa": "Você vai saber quem estava avisando a Lurdes.",
+   "angulo": "O eco não é ameaça: é ela mesma, no dia seguinte.",
+   "primeiro_quadro": "Lurdes se inclina no poço, de boca fechada. De lá sobe a voz dela.",
+   "lacuna": "Como um eco chega antes?",
+   "payoff_texto": "Ela volta ao poço só para gritar o aviso: alguém, ontem, precisava ouvir.",
+   "situacao_publico": "Quem já gritou num poço ou numa caverna.",
+   "motivo_compartilhar": "Final que fecha no começo.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "sitio com poço",
+    "elemento": "eco adiantado",
+    "mecanismo": "aviso-de-si-mesmo-no-passado",
+    "consequencia": "a corda estava podre",
+    "payoff": "ela fecha o circulo",
+    "estrutura": "circulo"
+   },
+   "notas": {
+    "curiosidade": 5,
+    "abertura": 5,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 3,
+    "valor": 4
+   },
+   "por_que": {
+    "curiosidade": "eco antes do grito é impossível e se entende na hora",
+    "abertura": "boca fechada e voz subindo: a imagem contradiz o som",
+    "narrativa": "regra, uso, aviso, salvação e dívida com o próprio passado",
+    "originalidade": "o som estranho salva em vez de assustar",
+    "valor": "dá vontade de rever o começo"
+   },
+   "justificativa": {
+    "forte": "Regra simples, aviso útil e um círculo que fecha.",
+    "fraco": "Tempo circular precisa de frase muito clara no fim.",
+    "incerteza": "Eco adiantado depende de a voz do poço ser distinguível."
+   },
+   "afeto": "inquietação",
+   "gancho_tipo": "estranheza_visual",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "nao_se_aplica",
+    "fontes": [],
+    "nota": "Ficção: nada aqui é apresentado como acontecido."
+   },
+   "recomendacao": "roteirizar",
+   "content_type": "original_horror_fiction",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "tempo_circular",
+   "desfecho_tipo": "circulo_que_fecha",
+   "grupo": "rural",
+   "estado": "archived",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "ficção ou opinião: não há fato a verificar"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "brief_ready",
+     "por": "claude",
+     "motivo": "brief conferido sem bloqueio"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "brief_ready",
+     "para": "drafted",
+     "por": "claude",
+     "motivo": "roteiro escrito na Fase 9"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "drafted",
+     "para": "review_ready",
+     "por": "claude",
+     "motivo": "conferência automática sem bloqueio; espera o voto do dono"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "review_ready",
+     "para": "archived",
+     "por": "dono",
+     "motivo": "série recusada: guardado, não apagado; só volta com nova autorização",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24",
+   "auto_check_passed": true
+  },
+  {
+   "id": "cachorro-da-ponte",
+   "assunto": "conto rural",
+   "familia": "conto_rural",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "O cachorro do Tonho atravessa a ponte todo dia, menos quando alguém vai junto: aí ele senta e não deixa passar.",
+   "promessa": "Você vai saber o que o cachorro ouve.",
+   "angulo": "O sobrenatural era atenção.",
+   "primeiro_quadro": "Cachorro sentado no meio da ponte de madeira, encarando quem chega.",
+   "lacuna": "O que ele sabe da ponte?",
+   "payoff_texto": "A ponte aguentava um cachorro. Fazia tempo que não aguentava mais ninguém.",
+   "situacao_publico": "Quem confia no cachorro.",
+   "motivo_compartilhar": "Manda-se para dono de cachorro.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "estrada de terra",
+    "elemento": "cachorro e ponte",
+    "mecanismo": "comportamento-estranho-era-cuidado",
+    "consequencia": "dono teima",
+    "payoff": "a ponte cai vazia",
+    "estrutura": "teimosia-e-prova"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 4,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 5,
+    "viabilidade": 4,
+    "valor": 5
+   },
+   "por_que": {
+    "identidade": "mistério que se resolve com um fato, como os casos do canal",
+    "valor": "final que pede para ser contado"
+   },
+   "justificativa": {
+    "forte": "Explicação concreta e emocionante.",
+    "fraco": "Existe muita história de cachorro que salva.",
+    "incerteza": "Queda da ponte é a cena cara."
+   },
+   "afeto": "ternura",
+   "gancho_tipo": "estranheza_visual",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "nao_se_aplica",
+    "fontes": [],
+    "nota": "Ficção: nada aqui é apresentado como acontecido."
+   },
+   "recomendacao": "guardar",
+   "content_type": "original_horror_fiction",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "aviso_mal_entendido",
+   "desfecho_tipo": "explicacao_concreta",
+   "grupo": "rural",
+   "estado": "archived",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "ficção ou opinião: não há fato a verificar"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "archived",
+     "por": "dono",
+     "motivo": "série recusada: guardado, não apagado; só volta com nova autorização",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "lamparina-emprestada",
+   "assunto": "conto rural",
+   "familia": "conto_rural",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "A vizinha devolve a lamparina toda manhã; o problema é que a casa dela está vazia há anos.",
+   "promessa": "Você vai saber por que ela precisa de luz.",
+   "angulo": "A luz que ele emprestava era para ele.",
+   "primeiro_quadro": "Lamparina acesa na soleira, de dia, sem ninguém.",
+   "lacuna": "Para que ela usa?",
+   "payoff_texto": "Uma noite ele não empresta; e quem se perde no escuro da estrada é ele.",
+   "situacao_publico": "Quem mora em lugar sem poste.",
+   "motivo_compartilhar": "Lição sobre vizinho.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "estrada sem luz",
+    "elemento": "lamparina",
+    "mecanismo": "favor-que-volta",
+    "consequencia": "recusa e se perde",
+    "payoff": "a luz era pra ele",
+    "estrutura": "favor-e-falta"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 4,
+    "narrativa": 4,
+    "originalidade": 5,
+    "identidade": 4,
+    "viabilidade": 4,
+    "valor": 4
+   },
+   "por_que": {
+    "originalidade": "o assombro presta um serviço, e a falta dele é o susto"
+   },
+   "justificativa": {
+    "forte": "Moral embutida, sem sermão.",
+    "fraco": "Casa vazia é clichê do gênero.",
+    "incerteza": "A regra precisa caber em 45 s."
+   },
+   "afeto": "ternura",
+   "gancho_tipo": "estranheza_visual",
+   "complexidade": "baixa",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "nao_se_aplica",
+    "fontes": [],
+    "nota": "Ficção: nada aqui é apresentado como acontecido."
+   },
+   "recomendacao": "guardar",
+   "content_type": "original_horror_fiction",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "favor_estranho",
+   "desfecho_tipo": "falta_revela",
+   "grupo": "rural",
+   "estado": "archived",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "ficção ou opinião: não há fato a verificar"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "archived",
+     "por": "dono",
+     "motivo": "série recusada: guardado, não apagado; só volta com nova autorização",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "sino-da-capela",
+   "assunto": "conto rural",
+   "familia": "conto_rural",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "O sino da capela tem corda nova e nunca toca na hora; toca um minuto antes de alguém chegar no povoado.",
+   "promessa": "Você vai saber quem chega quando a estrada está vazia.",
+   "angulo": "Expectativa de susto que vira nascimento.",
+   "primeiro_quadro": "Sino balançando sozinho. Todos param e olham para a estrada vazia.",
+   "lacuna": "Quem o sino anunciou hoje?",
+   "payoff_texto": "Tocou, e ninguém veio. À noite nasceu uma criança.",
+   "situacao_publico": "Quem é de cidade pequena.",
+   "motivo_compartilhar": "Final bonito para grupo de família.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "povoado",
+    "elemento": "sino",
+    "mecanismo": "anuncio-antes-da-chegada",
+    "consequencia": "estrada vazia",
+    "payoff": "era um nascimento",
+    "estrutura": "regra-e-excecao"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 4,
+    "narrativa": 5,
+    "originalidade": 4,
+    "identidade": 5,
+    "viabilidade": 4,
+    "valor": 4
+   },
+   "por_que": {
+    "narrativa": "a exceção da regra é a revelação",
+    "identidade": "povoado, regra coletiva e desfecho humano"
+   },
+   "justificativa": {
+    "forte": "Vira o medo em alegria.",
+    "fraco": "Fim doce pode frustrar quem quer suspense.",
+    "incerteza": "Muita gente em cena."
+   },
+   "afeto": "ternura",
+   "gancho_tipo": "regra",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "nao_se_aplica",
+    "fontes": [],
+    "nota": "Ficção: nada aqui é apresentado como acontecido."
+   },
+   "recomendacao": "guardar",
+   "content_type": "original_horror_fiction",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "regra_coletiva",
+   "desfecho_tipo": "alegria",
+   "grupo": "rural",
+   "estado": "archived",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "ficção ou opinião: não há fato a verificar"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "archived",
+     "por": "dono",
+     "motivo": "série recusada: guardado, não apagado; só volta com nova autorização",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "onibus-da-chuva",
+   "assunto": "misterio urbano",
+   "familia": "misterio_urbano",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "Numa noite de chuva forte, todos no último ônibus estão encharcados, menos a Dalva; e ninguém responde quando ela fala.",
+   "promessa": "Você vai saber por que só a Dalva estava seca.",
+   "angulo": "A pessoa que observa é a estranha da história.",
+   "primeiro_quadro": "Ônibus cheio de gente pingando. No meio, uma mulher de vestido seco.",
+   "lacuna": "Por que ninguém responde?",
+   "payoff_texto": "O motorista para no ponto dela sem ninguém pedir e fala com o banco seco: faz isso há onze anos.",
+   "situacao_publico": "Quem pega o último ônibus.",
+   "motivo_compartilhar": "Virada curta, para mandar para quem volta tarde.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "onibus de madrugada",
+    "elemento": "vestido seco na chuva",
+    "mecanismo": "quem-observa-e-o-estranho",
+    "consequencia": "ninguem responde",
+    "payoff": "o motorista nunca esqueceu o ponto dela",
+    "estrutura": "pista-e-releitura"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 5,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 3,
+    "valor": 4
+   },
+   "por_que": {
+    "curiosidade": "uma pessoa seca entre dezenas molhadas pede explicação",
+    "abertura": "contraste único, legível em tela pequena",
+    "narrativa": "cada pista tem uma explicação boba antes da verdadeira",
+    "valor": "rever o vídeo mostra que ninguém falou com ela"
+   },
+   "justificativa": {
+    "forte": "Pista visual limpa e virada que relê a cena toda.",
+    "fraco": "\"Ela era o fantasma\" é virada conhecida; precisa de detalhe próprio.",
+    "incerteza": "Não sei se a pessoa adivinha antes da parada sem sinal."
+   },
+   "afeto": "inquietação",
+   "gancho_tipo": "estranheza_visual",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "nao_se_aplica",
+    "fontes": [],
+    "nota": "Ficção: nada aqui é apresentado como acontecido."
+   },
+   "recomendacao": "roteirizar",
+   "content_type": "original_horror_fiction",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "observador_e_o_estranho",
+   "desfecho_tipo": "identidade_revelada",
+   "grupo": "urbano",
+   "estado": "review_ready",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "ficção ou opinião: não há fato a verificar"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "brief_ready",
+     "por": "claude",
+     "motivo": "brief conferido sem bloqueio"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "brief_ready",
+     "para": "drafted",
+     "por": "claude",
+     "motivo": "roteiro escrito na Fase 9"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "drafted",
+     "para": "review_ready",
+     "por": "claude",
+     "motivo": "conferência automática sem bloqueio; espera o voto do dono"
+    }
+   ],
+   "atualizado_em": "2026-12-24",
+   "auto_check_passed": true
+  },
+  {
+   "id": "radio-da-avo",
+   "assunto": "misterio urbano",
+   "familia": "misterio_urbano",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "O rádio da avó só pega uma estação, e ela dá as notícias de amanhã da rua, nunca do mundo.",
+   "promessa": "Você vai saber por que a avó nunca usou isso para ficar rica.",
+   "angulo": "Previsão usada para cuidar.",
+   "primeiro_quadro": "Rádio velho aceso na cozinha; na janela, a rua que ele está descrevendo ainda não aconteceu.",
+   "lacuna": "O que ela faz com as notícias?",
+   "payoff_texto": "Ela usa para aparecer com um bolo antes da notícia ruim.",
+   "situacao_publico": "Quem tem avó que \"adivinha\".",
+   "motivo_compartilhar": "Manda-se para a avó.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "cozinha da avo",
+    "elemento": "radio velho",
+    "mecanismo": "previsao-usada-pra-cuidar",
+    "consequencia": "neto quer lucrar",
+    "payoff": "bolo antes da noticia",
+    "estrutura": "rotina-e-segredo"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 4,
+    "narrativa": 5,
+    "originalidade": 4,
+    "identidade": 5,
+    "viabilidade": 4,
+    "valor": 5
+   },
+   "por_que": {
+    "narrativa": "o segredo explica todos os bolos anteriores",
+    "valor": "dá motivo para ligar para a avó"
+   },
+   "justificativa": {
+    "forte": "Mistério com afeto e imagem simples.",
+    "fraco": "Notícias de amanhã já é ideia conhecida.",
+    "incerteza": "O tom pode sair do suspense."
+   },
+   "afeto": "ternura",
+   "gancho_tipo": "situacao_reconhecivel",
+   "complexidade": "baixa",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "nao_se_aplica",
+    "fontes": [],
+    "nota": "Ficção: nada aqui é apresentado como acontecido."
+   },
+   "recomendacao": "guardar",
+   "content_type": "original_horror_fiction",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "previsao",
+   "desfecho_tipo": "segredo_de_carinho",
+   "grupo": "urbano",
+   "estado": "archived",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "ficção ou opinião: não há fato a verificar"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "archived",
+     "por": "dono",
+     "motivo": "série recusada: guardado, não apagado; só volta com nova autorização",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "interfone-do-setenta",
+   "assunto": "misterio urbano",
+   "familia": "misterio_urbano",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "O interfone toca toda noite, do apartamento setenta; o prédio tem seis andares.",
+   "promessa": "Você vai saber quem mora no setenta.",
+   "angulo": "Um botão a mais.",
+   "primeiro_quadro": "Painel de interfone com um botão a mais, aceso.",
+   "lacuna": "Quem está chamando?",
+   "payoff_texto": "O porteiro novo atende e ouve o próprio bom-dia, do turno de amanhã.",
+   "situacao_publico": "Quem mora em prédio.",
+   "motivo_compartilhar": "Grupo do condomínio.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "predio de seis andares",
+    "elemento": "interfone",
+    "mecanismo": "lugar-que-nao-existe-chama",
+    "consequencia": "porteiro atende",
+    "payoff": "ouve a si mesmo",
+    "estrutura": "chamada"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 5,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 4,
+    "valor": 4
+   },
+   "por_que": {
+    "abertura": "um botão a mais no painel é entendido sem fala"
+   },
+   "justificativa": {
+    "forte": "Imagem do botão a mais é forte.",
+    "fraco": "Fim parecido com o do poço: não fazer os dois.",
+    "incerteza": "Prédio à noite pouco variado."
+   },
+   "afeto": "inquietação",
+   "gancho_tipo": "estranheza_visual",
+   "complexidade": "baixa",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "nao_se_aplica",
+    "fontes": [],
+    "nota": "Ficção: nada aqui é apresentado como acontecido."
+   },
+   "recomendacao": "rejeitar",
+   "content_type": "original_horror_fiction",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "lugar_inexistente",
+   "desfecho_tipo": "eco_de_si",
+   "grupo": "urbano",
+   "estado": "rejected",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "rejected",
+     "por": "claude",
+     "motivo": "ideia fraca ou repetida: Fim parecido com o do poço: não fazer os dois."
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "id": "elevador-do-espelho",
+   "assunto": "misterio urbano",
+   "familia": "misterio_urbano",
+   "formato": "conto_brasileiro",
+   "fila": "experimental",
+   "premissa": "No espelho do elevador antigo, a porta sempre abre um andar antes da porta de verdade.",
+   "promessa": "Você vai saber por que o zelador nunca trocou o espelho.",
+   "angulo": "O reflexo como quem vai na frente.",
+   "primeiro_quadro": "Espelho mostra a porta aberta; a porta real está fechada.",
+   "lacuna": "Quem desce no andar do espelho?",
+   "payoff_texto": "O reflexo desce primeiro para ver se é seguro.",
+   "situacao_publico": "Quem já evitou espelho de elevador.",
+   "motivo_compartilhar": "Medo cotidiano e curto.",
+   "hipotese": "Um conto brasileiro com medo leve segura tanto quanto um caso real do canal?",
+   "conceito": {
+    "situacao": "predio antigo",
+    "elemento": "espelho de elevador",
+    "mecanismo": "reflexo-adiantado",
+    "consequencia": "porta abre antes",
+    "payoff": "o reflexo protege",
+    "estrutura": "regra-e-prova"
+   },
+   "notas": {
+    "curiosidade": 4,
+    "abertura": 5,
+    "narrativa": 4,
+    "originalidade": 4,
+    "identidade": 4,
+    "viabilidade": 3,
+    "valor": 4
+   },
+   "por_que": {
+    "abertura": "porta aberta só no espelho é contradição imediata"
+   },
+   "justificativa": {
+    "forte": "Imagem precisa e barata.",
+    "fraco": "Espelho é lugar-comum do gênero.",
+    "incerteza": "Reflexo pede desenho duplo."
+   },
+   "afeto": "inquietação",
+   "gancho_tipo": "estranheza_visual",
+   "complexidade": "media",
+   "riscos": [],
+   "pesquisa": {
+    "situacao": "nao_se_aplica",
+    "fontes": [],
+    "nota": "Ficção: nada aqui é apresentado como acontecido."
+   },
+   "recomendacao": "guardar",
+   "content_type": "original_horror_fiction",
+   "editorial_series": "historias_dos_antigos",
+   "mecanismo": "reflexo",
+   "desfecho_tipo": "protecao",
+   "grupo": "urbano",
+   "estado": "archived",
+   "decisoes": [
+    {
+     "em": "2026-12-24",
+     "de": "seed",
+     "para": "candidate",
+     "por": "claude",
+     "motivo": "passou na conferência da ficha e na comparação com o histórico"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "candidate",
+     "para": "verified",
+     "por": "claude",
+     "motivo": "ficção ou opinião: não há fato a verificar"
+    },
+    {
+     "em": "2026-12-24",
+     "de": "verified",
+     "para": "archived",
+     "por": "dono",
+     "motivo": "série recusada: guardado, não apagado; só volta com nova autorização",
+     "prova": "voto do dono em 24/12/2026, formulário da Fase 9 (seção 2 do pedido da Fase 9.1)"
+    }
+   ],
+   "atualizado_em": "2026-12-24"
+  }
+ ]
+}

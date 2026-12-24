@@ -1,0 +1,812 @@
+{
+ "canal": "acontecidos",
+ "id": "rinoceronte-vereador",
+ "biblia": "17ffee5301",
+ "ideia": "rinoceronte-vereador",
+ "titulo": "A mais votada de São Paulo era uma rinoceronte",
+ "formato": "serie_tematica",
+ "tema": "Cacareco e a eleição municipal de 1959",
+ "promessa": "Você vai entender por que uma cidade votou numa rinoceronte.",
+ "objetivo": "retencao",
+ "dur_alvo": 47,
+ "conceito": {
+  "situacao": "sao paulo",
+  "elemento": "rinoceronte",
+  "mecanismo": "animal-em-cargo-politico",
+  "consequencia": "mais votada que todos",
+  "payoff": "ja tinha sido devolvida",
+  "estrutura": "voto-e-contagem"
+ },
+ "content_type": "factual_documentary",
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Cadeira vazia no plenário; na mesa, a plaquinha com o nome Cacareco e uma pilha de cédulas de papel.",
+  "pergunta": "Quem era ela, e por que nunca assumiu?",
+  "respondida_em": 8,
+  "entrega": "dias antes da votação, São Paulo tinha devolvido a rinoceronte",
+  "alternativas": [
+   {
+    "texto": "São Paulo, mil novecentos e cinquenta e nove. A mais votada para vereadora foi uma rinoceronte.",
+    "mecanismo": "afirmacao_surpreendente",
+    "por_que_nao": "Entrega a rinoceronte na primeira frase. O dono escolheu a outra abertura."
+   },
+   {
+    "texto": "O que você faz quando não gosta de nenhum candidato?",
+    "mecanismo": "pergunta_impossivel",
+    "por_que_nao": "Puxa para a política de hoje, que está proibida no plano."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Ela teve uns cem mil votos e nunca pisou na Câmara.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "seco, como quem lê a ata",
+   "visual": "Cadeira vazia no plenário, plaquinha com o nome Cacareco, pilha de cédulas ao lado",
+   "producao": {
+    "assets": [
+     "câmara vazia",
+     "carta"
+    ],
+    "complexidade": "baixa",
+    "essencial": "cadeira vazia e plaquinha"
+   }
+  },
+  {
+   "fala": "Cacareco era uma rinoceronte.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "sem levantar a voz",
+   "visual": "A cadeira é arrastada para o lado: não cabe. A rinoceronte olha para a câmera, mastigando",
+   "producao": {
+    "assets": [
+     "rinoceronte Cacareco",
+     "câmara vazia"
+    ],
+    "complexidade": "media",
+    "essencial": "rinoceronte maior que a cadeira",
+    "som": "uma mastigada"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "O Rio emprestou ela pra inaugurar o zoológico de São Paulo. São Paulo se apegou, e quis ficar com ela.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "contribui": [
+    "contexto",
+    "progressao",
+    "humor"
+   ],
+   "emocao": "explicando baixo, sorriso no fim",
+   "visual": "Fita de inauguração; duas pessoas puxam a mesma corda. No meio, ela come a corda",
+   "producao": {
+    "assets": [
+     "rinoceronte Cacareco",
+     "pessoa",
+     "ambiente cidade"
+    ],
+    "complexidade": "baixa",
+    "essencial": "cabo de guerra com ela no meio"
+   },
+   "recompensa": "virada",
+   "rehook": true
+  },
+  {
+   "fala": "Aí veio a eleição pra vereador. Mais de quatrocentos candidatos, e muita gente torcendo o nariz pra todos.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "contexto",
+    "expectativa",
+    "humor"
+   ],
+   "emocao": "cansado",
+   "visual": "Parede coberta de cartazes sem rosto; um eleitor olha, entorta a cabeça, e para num cartaz de zoológico",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "ambiente cidade"
+    ],
+    "complexidade": "baixa",
+    "essencial": "parede de cartazes sem nome nem partido"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "O voto era de papel. Estudantes imprimiram duzentas mil cédulas com o nome dela.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "acelerando de leve",
+   "visual": "Prensa solta cédulas; o nome aparece uma vez, legível, e a pilha cresce",
+   "producao": {
+    "assets": [
+     "carta",
+     "pessoa"
+    ],
+    "complexidade": "baixa",
+    "essencial": "cédula com o nome Cacareco",
+    "som": "prensa, três batidas"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "Na contagem, a rinoceronte passou todo mundo.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    4,
+    5
+   ],
+   "contribui": [
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "pausa antes",
+   "visual": "Plano único, sem corte: pilhas de cédulas lado a lado; a dela cresce até sair do quadro",
+   "producao": {
+    "assets": [
+     "carta",
+     "pessoa"
+    ],
+    "complexidade": "baixa",
+    "essencial": "uma pilha maior que todas"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "A Justiça Eleitoral anulou os votos dela e nem divulgou o total. Daí o \"uns\".",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    1,
+    6
+   ],
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "conferindo com você",
+   "visual": "Carimbo sobre a pilha; ao fundo, uma placa de total com um ponto de interrogação",
+   "producao": {
+    "assets": [
+     "carta"
+    ],
+    "complexidade": "baixa",
+    "essencial": "carimbo NULO sobre as cédulas",
+    "som": "carimbo, uma vez"
+   },
+   "recompensa": "callback"
+  },
+  {
+   "fala": "E tem um detalhe: dias antes da votação, São Paulo tinha devolvido a rinoceronte.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    3,
+    6
+   ],
+   "contribui": [
+    "informacao",
+    "expectativa"
+   ],
+   "emocao": "baixo",
+   "visual": "O mesmo caminhão, agora de ré; ela olha para trás com um resto de corda na boca",
+   "producao": {
+    "assets": [
+     "rinoceronte Cacareco",
+     "ambiente cidade"
+    ],
+    "complexidade": "baixa",
+    "essencial": "caminhão indo embora com ela"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "A mais votada da cidade nem morava mais lá.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    8
+   ],
+   "contribui": [
+    "payoff",
+    "humor"
+   ],
+   "emocao": "simples, sem sorrir",
+   "visual": "A cadeira vazia do começo; do lado de fora da janela, a jaula aberta e vazia",
+   "producao": {
+    "assets": [
+     "câmara vazia"
+    ],
+    "complexidade": "baixa",
+    "essencial": "cadeira vazia, igual à do começo"
+   },
+   "recompensa": "callback"
+  }
+ ],
+ "payoff": "Ela venceu numa cidade que já tinha mandado ela embora.",
+ "payoff_tipo": "ironia",
+ "cta": {
+  "forma": "sem_cta",
+  "por_que": "A cadeira vazia fecha o que a primeira frase abriu. Pedido depois disso quebraria a volta."
+ },
+ "humor": [
+  {
+   "linha": 2,
+   "mecanismo": "subestimacao",
+   "esperava": "uma política injustiçada",
+   "recebeu": "uma rinoceronte, dita sem espanto"
+  },
+  {
+   "linha": 3,
+   "mecanismo": "incongruencia",
+   "esperava": "alguém vence o cabo de guerra",
+   "recebeu": "ela come a corda"
+  },
+  {
+   "linha": 7,
+   "mecanismo": "callback",
+   "esperava": "um número oficial",
+   "recebeu": "a explicação da palavra \"uns\""
+  }
+ ],
+ "visual_novo": [
+  "rinoceronte Cacareco",
+  "câmara vazia"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Um jornalista teria lançado o nome dela.",
+   "problema": "As fontes divergem sobre de quem foi a ideia: jornalista, segundo as brasileiras; estudantes, segundo a Time de 1959.",
+   "mudou": "Ficou só o que a revista da época mostra: estudantes imprimiram as cédulas."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "Quatrocentos e cinquenta candidatos.",
+   "problema": "Uma fonte diz 450, outra 540.",
+   "mudou": "\"Mais de quatrocentos\" vale para as duas."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "A devolução ao Rio aparecia do nada no fim.",
+   "mudou": "L3 planta a disputa pela rinoceronte; L8 colhe."
+  },
+  {
+   "passada": "humor",
+   "trecho": "Pelo menos ela não prometeu nada.",
+   "problema": "Piada com político de hoje, proibida no plano.",
+   "mudou": "Saiu. O humor vem da imagem e do tom."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "Foi agraciada em pesquisa do periódico.",
+   "problema": "Ninguém fala assim.",
+   "mudou": "\"São Paulo se apegou.\" A enquete ficou só como fonte."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "Você votaria nela?",
+   "problema": "Pedido comum e aproxima da política atual.",
+   "mudou": "Termina na cadeira vazia."
+  }
+ ],
+ "ponto_mais_fraco": "L4 é a fala mais longa e cai entre 10 e 18 segundos, onde o canal costuma perder gente: a imagem precisa mudar no meio.",
+ "ciclos": 2,
+ "rubrica": {
+  "premissa": {
+   "nota": 5,
+   "por_que": "L1 e L2: verdade documentada que parece inventada."
+  },
+  "gancho": {
+   "nota": 4,
+   "por_que": "L1 é a frase que o dono escolheu; L2 responde em menos de seis segundos."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L3 planta a devolução que L8 usa; L5 causa L6."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L9 devolve a cadeira vazia de L1."
+  },
+  "originalidade": {
+   "nota": 3,
+   "por_que": "L6 lembra o gato prefeito do ep16; muda o motor: aqui houve contagem e anulação."
+  },
+  "falavel": {
+   "nota": 3,
+   "por_que": "L3 e L4 pedem duas respirações."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L7 tem a ironia documental e corrige o próprio narrador."
+  },
+  "integracao": {
+   "nota": 4,
+   "por_que": "L3: a corda comida não está na fala."
+  },
+  "viabilidade": {
+   "nota": 3,
+   "por_que": "L2 pede uma rinoceronte nova, de quatro poses."
+  },
+  "valor_canal": {
+   "nota": 4,
+   "por_que": "L5 mostra como se votava em 1959."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L5 e L6 têm revista da época; L7 vem de jornal de 2019; L3 vem de fonte secundária que cita o Estadão de 1958."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L1 diz \"uns\" porque não existe total oficial, e L7 explica isso."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L4 e L5 explicam L6 sem dizer o motivo de cada eleitor."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L5 explica que o voto era em papel."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L7 e L8 contam o que aconteceu com os votos e com ela."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L2 e L9 são os respiros."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L7 corrige o próprio narrador."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "A mais votada de São Paulo era uma rinoceronte",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "Por que ela nunca assumiu?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "Cem mil votos e uma cadeira vazia",
+    "enfoque": "contraste"
+   }
+  ],
+  "escolhido": "A mais votada de São Paulo era uma rinoceronte",
+  "por_que": "Diz o fato sem exagero; \"eleita\" seria falso.",
+  "primeiro_quadro": {
+   "quem": "cadeira vazia",
+   "acao": "plaquinha com o nome Cacareco",
+   "foco": "nome legível no centro"
+  },
+  "legenda": "São Paulo, 1959. O total nunca foi oficial: os votos foram anulados. Fontes: Time (19/10/1959), g1 (4/10/2019).",
+  "tags": [
+   "historia",
+   "sao paulo",
+   "cacareco",
+   "acontecidos"
+  ]
+ },
+ "revisao_humana": "pendente",
+ "versao": "11",
+ "tem_vitima": false,
+ "fatos": [
+  {
+   "afirmacao": "Cacareco recebeu cerca de cem mil votos para vereador em São Paulo em 1959",
+   "linhas": [
+    1,
+    4
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "jornal",
+     "ref": "Time, 19 out. 1959: Brazil: The Rhino Vote",
+     "url": "https://time.com/archive/6806890/brazil-the-rhino-vote",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Top vote-getter (100,000) among 540 candidates"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipédia: Cacareco",
+     "url": "https://pt.wikipedia.org/wiki/Cacareco",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "cerca de 100 mil votos para vereador"
+     }
+    }
+   ],
+   "incerteza": "Estimativa: não houve total oficial. \"Uns\" é obrigatório.",
+   "uso": "abertura",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  },
+  {
+   "afirmacao": "Não assumiu cadeira nenhuma na Câmara",
+   "linhas": [
+    1
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "jornal",
+     "ref": "g1 São Paulo, 4 out. 2019: \"Eleição\" da rinoceronte Cacareco completa 60 anos",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2019/10/04/eleicao-da-rinoceronte-cacareco-para-a-camara-municipal-de-sp-completa-60-anos.ghtml",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Tribunal Regional Eleitoral não ter divulgado oficialmente o número de votos recebidos pela rinoceronte, por tê-los classificados como nulos"
+     }
+    }
+   ],
+   "incerteza": "Consequência de os votos terem sido considerados nulos.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  },
+  {
+   "afirmacao": "Era uma rinoceronte fêmea nascida no zoológico do Rio e emprestada para a inauguração do zoológico de São Paulo, em março de 1958",
+   "linhas": [
+    2,
+    3
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "secundaria",
+     "ref": "História Mundi, 10 dez. 2018 (cópia no Rhino Resource Center), cita O Estado de S. Paulo",
+     "url": "https://rhinoresourcecenter.com/wp-content/uploads/2026/05/2018-Historia-M-undia-Cacareco.pdf",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "emprestado ao Zoológico de São Paulo (na Água Funda) para a inauguração deste, que ocorreu no dia 16 de março de 1958"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipédia: Cacareco",
+     "url": "https://pt.wikipedia.org/wiki/Cacareco",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "rinoceronte fêmea do Zoológico do Rio de Janeiro emprestada ao Zoológico de São Paulo"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  },
+  {
+   "afirmacao": "Foi escolhida numa enquete como o bicho mais popular do zoológico; o Rio pediu a devolução e São Paulo queria que ficasse",
+   "linhas": [
+    3
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "secundaria",
+     "ref": "História Mundi, 10 dez. 2018 (cópia no Rhino Resource Center), cita O Estado de S. Paulo",
+     "url": "https://rhinoresourcecenter.com/wp-content/uploads/2026/05/2018-Historia-M-undia-Cacareco.pdf",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "foi escolhido em uma enquete, como o bicho mais popular da instituição, entre mais de 300 outros animais"
+     }
+    }
+   ],
+   "incerteza": "Fonte secundária única, que cita O Estado de S. Paulo de 26/10/1958. Não consegui abrir o jornal original.",
+   "uso": "planta a devolução",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  },
+  {
+   "afirmacao": "Havia mais de quatrocentos candidatos",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "jornal",
+     "ref": "Time, 19 out. 1959: Brazil: The Rhino Vote",
+     "url": "https://time.com/archive/6806890/brazil-the-rhino-vote",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Top vote-getter (100,000) among 540 candidates"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipédia: Cacareco",
+     "url": "https://pt.wikipedia.org/wiki/Cacareco",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "outros 450 concorrentes"
+     }
+    }
+   ],
+   "incerteza": "540 numa fonte, 450 na outra: a fala vale para as duas.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  },
+  {
+   "afirmacao": "Parte do voto foi protesto por falta de candidato que agradasse",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipédia: Cacareco",
+     "url": "https://pt.wikipedia.org/wiki/Cacareco",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "em protesto contra o baixo nível dos outros 450 concorrentes"
+     }
+    },
+    {
+     "tipo": "jornal",
+     "ref": "Time, 19 out. 1959: Brazil: The Rhino Vote",
+     "url": "https://time.com/archive/6806890/brazil-the-rhino-vote",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Better to elect a rhino than an ass"
+     }
+    }
+   ],
+   "incerteza": "A fala diz \"muita gente\", não \"todo mundo\", e não dá o motivo de cada um.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  },
+  {
+   "afirmacao": "Estudantes imprimiram duzentas mil cédulas com o nome dela",
+   "linhas": [
+    5
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "jornal",
+     "ref": "Time, 19 out. 1959: Brazil: The Rhino Vote",
+     "url": "https://time.com/archive/6806890/brazil-the-rhino-vote",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "some prankish students who printed 200,000 ballots"
+     }
+    }
+   ],
+   "incerteza": "Revista da época. As fontes brasileiras dão a ideia a um jornalista, Itaboraí Martins; a fala não diz de quem foi a ideia.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  },
+  {
+   "afirmacao": "O voto era em papel",
+   "linhas": [
+    5
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipédia: Cacareco",
+     "url": "https://pt.wikipedia.org/wiki/Cacareco",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "a eleição era realizada com cédulas de papel e os eleitores escreviam o nome de seu candidato de preferência"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  },
+  {
+   "afirmacao": "Teve mais votos que qualquer candidato",
+   "linhas": [
+    6,
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "jornal",
+     "ref": "Time, 19 out. 1959: Brazil: The Rhino Vote",
+     "url": "https://time.com/archive/6806890/brazil-the-rhino-vote",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Top vote-getter (100,000) among 540 candidates"
+     }
+    }
+   ],
+   "incerteza": "Não dizer \"eleita\".",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  },
+  {
+   "afirmacao": "O Tribunal Regional Eleitoral considerou os votos nulos e não divulgou o total",
+   "linhas": [
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "jornal",
+     "ref": "g1 São Paulo, 4 out. 2019: \"Eleição\" da rinoceronte Cacareco completa 60 anos",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2019/10/04/eleicao-da-rinoceronte-cacareco-para-a-camara-municipal-de-sp-completa-60-anos.ghtml",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Tribunal Regional Eleitoral não ter divulgado oficialmente o número de votos recebidos pela rinoceronte, por tê-los classificados como nulos"
+     }
+    },
+    {
+     "tipo": "secundaria",
+     "ref": "História Mundi, 10 dez. 2018 (cópia no Rhino Resource Center), cita O Estado de S. Paulo",
+     "url": "https://rhinoresourcecenter.com/wp-content/uploads/2026/05/2018-Historia-M-undia-Cacareco.pdf",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "Claro, esses votos foram considerados nulos"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  },
+  {
+   "afirmacao": "Foi devolvida ao Rio dias antes da eleição",
+   "linhas": [
+    8,
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipédia: Cacareco",
+     "url": "https://pt.wikipedia.org/wiki/Cacareco",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "foi devolvida ao Zoológico do Rio de Janeiro no dia 1º de outubro de 1959, alguns dias antes da eleição"
+     }
+    },
+    {
+     "tipo": "secundaria",
+     "ref": "História Mundi, 10 dez. 2018 (cópia no Rhino Resource Center), cita O Estado de S. Paulo",
+     "url": "https://rhinoresourcecenter.com/wp-content/uploads/2026/05/2018-Historia-M-undia-Cacareco.pdf",
+     "consulta": {
+      "em": "2026-12-24",
+      "situacao": "lida",
+      "trecho": "devolvido ao Zoológico do Rio de Janeiro em outubro de 1959, dias antes da própria eleição"
+     }
+    }
+   ],
+   "incerteza": "A data exata diverge entre as fontes; a fala diz só \"dias antes\". A Time ainda a chama de moradora do zoológico paulista.",
+   "uso": "revelação final",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-24",
+    "resultado": "confere",
+    "como": "trecho lido e comparado com a fala; as fontes brasileiras repetem a mesma cobertura, não contam como confirmações separadas"
+   }
+  }
+ ],
+ "limites": [
+  "Nunca dizer \"eleita\" nem dar número exato de votos",
+  "Sem comparação com político, partido ou eleição atual, em fala, imagem ou legenda",
+  "Cartazes sem nome, sigla nem rosto",
+  "Não dizer de quem foi a ideia: as fontes divergem",
+  "Data da devolução: só \"dias antes\"",
+  "Antes da voz: tentar o arquivo do Estadão (26/10/1958 e outubro de 1959) numa leitura feita por gente; os sites recusaram a leitura automática"
+ ]
+}

@@ -20,6 +20,15 @@ const cr = (p0, p1, p2, p3, t) => { // Catmull-Rom
 };
 /** keys: [{f, pos, look, fov, roll, ease}] — eased glide key→key; `curve: true` on a key makes pos follow Catmull-Rom.
  *  kicks: [[frame, amp]] 7-frame flip-shake. Every hold should still move: give consecutive keys slightly different values. */
+// Ritmo "suave" (opt-in: ?ritmo=suave ou render.mjs --ritmo suave). A curva padrão freia até zero em cada chave, também logo depois do corte; aqui a câmera
+// entra andando, atravessa as chaves sem parar (cúbica monótona: nunca passa do ponto desenhado) e o tremor fica só nos impactos (intensidade ≥ 0,9).
+const SUAVE = typeof location !== 'undefined' && new URLSearchParams(location.search).get('ritmo') === 'suave', IMPACTO = 0.9;
+const passa = (fs, vs, f) => { // Fritsch–Carlson, com metade da velocidade média nas pontas
+  const n = fs.length; if (n < 2) return vs[0]; const h = [], d = []; for (let i = 0; i < n - 1; i++) { h.push(Math.max(1e-6, fs[i + 1] - fs[i])); d.push((vs[i + 1] - vs[i]) / h[i]); }
+  const m = vs.map((_, i) => (i === 0 ? d[0] / 2 : i === n - 1 ? d[n - 2] / 2 : d[i - 1] * d[i] <= 0 ? 0 : 2 * d[i - 1] * d[i] / (d[i - 1] + d[i])));
+  let i = 0; while (i < n - 2 && f >= fs[i + 1]) i++; const u = clamp((f - fs[i]) / h[i]), u2 = u * u, u3 = u2 * u;
+  return (2 * u3 - 3 * u2 + 1) * vs[i] + (u3 - 2 * u2 + u) * h[i] * m[i] + (3 * u2 - 2 * u3) * vs[i + 1] + (u3 - u2) * h[i] * m[i + 1];
+};
 export const camFromKeys = (keys, f, opts = {}) => {
   let i = 0;
   while (i < keys.length - 2 && f >= keys[i + 1].f) i++;
@@ -29,7 +38,12 @@ export const camFromKeys = (keys, f, opts = {}) => {
   if (B.curve) pos = cr((keys[i - 1] || A).pos, A.pos, B.pos, (keys[i + 2] || B).pos, t);
   const look = lerp3(A.look, B.look, t);
   let fov = lerp(A.fov ?? 40, B.fov ?? 40, t), roll = lerp(A.roll ?? 0, B.roll ?? 0, t);
+  if (SUAVE) {
+    const fs = keys.map((k) => k.f), por = (v) => passa(fs, keys.map(v), f);
+    pos = [0, 1, 2].map((e) => por((k) => k.pos[e])); for (const e of [0, 1, 2]) look[e] = por((k) => k.look[e]); fov = por((k) => k.fov ?? 40); roll = por((k) => k.roll ?? 0);
+  }
   for (const [kf, amp] of opts.kicks || []) {
+    if (SUAVE && amp < IMPACTO) continue;
     const n = f - kf;
     if (n >= 0 && n < 7) { const s = (n % 2 ? -1 : 1) * amp * (1 - n / 7); roll += s * 1.2; pos = [pos[0] + s * 0.03, pos[1] + s * 0.04, pos[2]]; }
   }

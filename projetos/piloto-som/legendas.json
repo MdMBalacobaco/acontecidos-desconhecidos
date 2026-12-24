@@ -1,0 +1,15 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "hud_ass": "work/hud.ass",
+ "assinatura": {"linhas": [["ACONTECIDOS","branco"],["DESCONHECIDOS","amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2},
+ "trocas": {"três mil": "3.000", "dois mil e doze": "2012", "dez mil": "10.000", "dezoito milhões": "18 milhões", "dezessete": "17", "oito anos": "8 anos"},
+ "destaques": ["3.000", "quebec", "alarme", "água", "diet", "ano", "caiu", "vazio", "10.000", "18 milhões", "17", "8 anos", "doce", "notaria"],
+ "juntar": ["três mil", "de xarope", "de bordo", "a reserva", "de quebec", "num galpão", "sem câmera", "sem alarme", "os ladrões", "os barris", "o xarope", "de água", "xarope diet", "ao galpão", "uma vez", "por ano", "em julho", "dois mil e doze", "um inspetor", "num barril", "quase caiu", "estava vazio", "dez mil", "dezoito milhões", "de dólares", "a polícia", "dezessete pessoas", "o chefe", "oito anos", "de cadeia", "uma multa", "de milhões", "doce vitória", "pra polícia", "você notaria", "um barril", "nos comentários"],
+ "selos": [
+  {"texto": "XAROPE ROUBADO", "cor": "amarelo", "t0": 1.25, "ate": "era", "y": 330, "tam": 96}
+ ]
+}

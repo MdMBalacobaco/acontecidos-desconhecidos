@@ -1,0 +1,149 @@
+{
+ "candidate_id": "vulcao-no-milharal",
+ "schema_version": 1,
+ "rubric_version": "9.1",
+ "scores": {
+  "premissa": 5,
+  "gancho": 5,
+  "progressao": 4,
+  "payoff": 4,
+  "originalidade": 4,
+  "falavel": 4,
+  "identidade": 4,
+  "integracao": 4,
+  "viabilidade": 3,
+  "valor_canal": 4
+ },
+ "scores_especiais": {
+  "fontes": 4,
+  "veracidade_da_promessa": 4,
+  "causalidade": 4,
+  "contexto": 4,
+  "desfecho": 4,
+  "ritmo_documental": 4,
+  "identidade": 4
+ },
+ "hard_failures": [],
+ "reviewer_findings": [
+  {
+   "severidade": "warning",
+   "codigo": "duracao",
+   "beat": null,
+   "trecho": null,
+   "motivo": "duração: entre 46 e 61 s; pode passar de 50 s no ritmo lento",
+   "sugestao": "corte texto"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "causalidade",
+   "beat": null,
+   "trecho": null,
+   "motivo": "causalidade: L[6, 9] podem ser cortadas sem a história mudar; a piada compensa?",
+   "sugestao": "ligue ao que veio antes ou corte"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "bordão",
+   "beat": null,
+   "trecho": null,
+   "motivo": "bordão do canal reaproveitado: \"mil novecentos e quarenta e\" (em 3 vídeos)",
+   "sugestao": null
+  },
+  {
+   "severidade": "info",
+   "codigo": "fato",
+   "beat": "L6",
+   "trecho": "Galopou até a vila. Estavam todos lá, achando que o morto era ele.",
+   "motivo": "L6: nenhum fato registrado cobre a linha (marque funcao \"piada\" ou \"reacao\" se não afirma nada)",
+   "sugestao": null,
+   "excecao": "L6 continua o relato que L5 abre com \"ele contou\"; está coberta pelo mesmo registro."
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R3 zona morta: 7.1 s sem recompensa entre frases 9 e 11",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "lint",
+   "beat": null,
+   "trecho": null,
+   "motivo": "lint R8 densidade (diagnóstico): 147 palavras para ~50 s (2.94/s): pouco acima da referência de 140",
+   "sugestao": "veja a regra em AVALIACAO_ROTEIRO.md"
+  },
+  {
+   "severidade": "warning",
+   "codigo": "diversidade",
+   "beat": null,
+   "trecho": null,
+   "motivo": "diversidade: mecanismo de humor \"ironia\" em 6 dos últimos 8 vídeos, contando este",
+   "sugestao": null
+  }
+ ],
+ "evidence": {
+  "palavras": 147,
+  "duracao_estimada_s": [
+   46.0,
+   61.0
+  ],
+  "pausas_s": 0,
+  "vizinhos": [
+   {
+    "id": "ep18-yamaguchi",
+    "sinal": "livre",
+    "texto": 0.13,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "cachorro-da-ponte",
+    "sinal": "livre",
+    "texto": 0.11,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep24-imperador-norton",
+    "sinal": "livre",
+    "texto": 0.1,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep04-guerra-emus",
+    "sinal": "livre",
+    "texto": 0.09,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   },
+   {
+    "id": "ep11-onda-melaco",
+    "sinal": "livre",
+    "texto": 0.09,
+    "trechos": 0.0,
+    "eixos": [],
+    "motivo": ""
+   }
+  ],
+  "causalidade": 1.0,
+  "densidade": 3.33
+ },
+ "repair_actions": [],
+ "pass_count": 2,
+ "decision": "auto_check_passed",
+ "comparability_notes": "notas dadas pelo mesmo modelo que escreveu; não é avaliação independente",
+ "source_access": {
+  "fontes": 3,
+  "lidas": 3,
+  "abertas": []
+ },
+ "human_feedback": null,
+ "roteiro": "roteiros_propostos/fase9/vulcao-no-milharal/roteiro_editorial.json"
+}

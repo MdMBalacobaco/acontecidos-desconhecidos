@@ -1,0 +1,444 @@
+{
+ "canal": "acontecidos",
+ "id": "fordlandia-panelas",
+ "biblia": "e0ce938806",
+ "titulo": "A cidade da Ford que perdeu para o almoço",
+ "formato": "caso_real",
+ "tema": "Fordlândia e a revolta das panelas",
+ "promessa": "Você vai entender como uma fila de almoço derrubou o plano de um bilionário.",
+ "objetivo": "comentario",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "cidade americana na amazonia",
+  "elemento": "bandejao",
+  "mecanismo": "controle-total-perde-pro-detalhe",
+  "consequencia": "revolta e praga",
+  "payoff": "nenhuma gota chegou ao carro",
+  "estrutura": "plano-perfeito-e-domino"
+ },
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Rua de casinhas brancas americanas no meio da floresta. Uma panela atravessa uma janela.",
+  "pergunta": "O que uma fila de almoço tem a ver com isso?",
+  "respondida_em": 5,
+  "alternativas": [
+   {
+    "texto": "Henry Ford proibiu cerveja no meio da Amazônia.",
+    "mecanismo": "afirmacao_surpreendente",
+    "por_que_nao": "Verdadeira e boa, mas é um detalhe da história."
+   },
+   {
+    "texto": "Uma revolta na selva começou por causa de um bandejão.",
+    "mecanismo": "consequencia_inesperada",
+    "por_que_nao": "Forte; perde o nome que todos conhecem."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Henry Ford construiu uma cidade americana no meio da Amazônia. E perdeu ela pra uma fila de almoço.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "recompensa": "surpresa",
+   "emocao": "intrigado",
+   "visual": "Casinhas brancas na floresta; panela voa pela janela"
+  },
+  {
+   "fala": "Ele queria borracha pros pneus sem depender de ninguém. Então mandou plantar a própria floresta.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "dado",
+   "emocao": "grandioso",
+   "visual": "Ford aponta um mapa; seringueiras surgem em fila",
+   "rehook": true
+  },
+  {
+   "fala": "E, junto, as próprias regras: nada de álcool, nem dentro de casa. E baile de quadrilha americana.",
+   "funcao": "regra",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "surpresa",
+   "emocao": "cara séria",
+   "visual": "Trabalhadores suados, de par em par, num baile duro",
+   "reacao": "um deles olha o relógio"
+  },
+  {
+   "fala": "No prato: aveia, pão integral e pêssego em lata. Na Amazônia.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "piada",
+   "emocao": "seco",
+   "visual": "Pêssego em lata; atrás, uma mangueira carregada"
+  },
+  {
+   "fala": "Até que, em mil novecentos e trinta, trocaram o garçom por uma fila de bandejão.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "virada",
+   "emocao": "calmo antes da tempestade",
+   "visual": "Bandeja vazia; fila que não acaba, sob o sol"
+  },
+  {
+   "fala": "Quebraram o refeitório inteiro. Os chefes americanos esperaram dentro dos barcos.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    5
+   ],
+   "recompensa": "escalada",
+   "emocao": "inevitável",
+   "visual": "Panelas voam; cabeças espiam de um barco"
+  },
+  {
+   "fala": "A revolta ganhou nome: Quebra-Panelas.",
+   "funcao": "dado",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "recompensa": "dado",
+   "emocao": "gostoso de dizer",
+   "visual": "Panela amassada vira letreiro"
+  },
+  {
+   "fala": "A fila acabou. A praga, não: plantaram as seringueiras coladinhas, e pra fungo e lagarta aquilo era um bufê.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    2,
+    6
+   ],
+   "recompensa": "virada",
+   "emocao": "irônico",
+   "visual": "Lagartas em fila, com bandeja"
+  },
+  {
+   "fala": "Foram os únicos que gostaram do cardápio.",
+   "funcao": "piada",
+   "liga": "entao",
+   "depende_de": [
+    4,
+    8
+   ],
+   "recompensa": "callback",
+   "emocao": "seco",
+   "visual": "Lagarta limpa a boca"
+  },
+  {
+   "fala": "Em mil novecentos e quarenta e cinco, a Ford devolveu tudo por duzentos e cinquenta mil dólares. Tinha gastado uns vinte milhões.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    8
+   ],
+   "recompensa": "dado",
+   "emocao": "preço na etiqueta",
+   "visual": "Recibo pequeno sobre uma pilha de contas"
+  },
+  {
+   "fala": "E os pneus? Segundo quem investigou a história, nenhuma gota de borracha de lá chegou a um carro da Ford.",
+   "funcao": "payoff",
+   "liga": "mas",
+   "depende_de": [
+    2,
+    10
+   ],
+   "recompensa": "revelação",
+   "emocao": "baixo",
+   "visual": "Um único Ford antigo parado na floresta, sem pneus"
+  },
+  {
+   "fala": "Qual dessas regras faria você jogar a primeira panela?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    3,
+    4,
+    6
+   ],
+   "recompensa": "pergunta",
+   "emocao": "cúmplice",
+   "visual": "Panela na mão do espectador"
+  }
+ ],
+ "payoff": "A cidade existia para fazer pneu, e a borracha dela não chegou a um carro.",
+ "cta": {
+  "tipo": "decisao",
+  "por_que": "As regras apareceram uma a uma; escolher é imediato."
+ },
+ "humor": [
+  {
+   "linha": 4,
+   "mecanismo": "contraste",
+   "esperava": "comida da região",
+   "recebeu": "pêssego em lata"
+  },
+  {
+   "linha": 8,
+   "mecanismo": "contraste",
+   "esperava": "um termo técnico",
+   "recebeu": "bufê"
+  },
+  {
+   "linha": 9,
+   "mecanismo": "callback",
+   "esperava": "outra praga",
+   "recebeu": "quem gostou do cardápio"
+  }
+ ],
+ "visual_novo": [
+  "cidade branca na floresta",
+  "refeitório",
+  "lagartas de bandeja"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "problema": "A versão antiga listava fatos.",
+   "mudou": "Cada regra leva à fila, e a fila leva às panelas."
+  },
+  {
+   "passada": "clareza",
+   "problema": "Havia duas datas seguidas.",
+   "mudou": "Só 1930 e 1945."
+  },
+  {
+   "passada": "causalidade",
+   "problema": "As pragas eram um item à parte.",
+   "mudou": "Ligam-se ao refeitório pela imagem do bufê."
+  },
+  {
+   "passada": "humor",
+   "problema": "\"Bandeja\" ficou só nas lagartas.",
+   "mudou": "Callback."
+  },
+  {
+   "passada": "naturalidade",
+   "problema": "Ok.",
+   "mudou": ""
+  },
+  {
+   "passada": "fecho",
+   "problema": "A gota era frase solta.",
+   "mudou": "Virou a resposta de \"e os pneus?\"."
+  }
+ ],
+ "ponto_mais_fraco": "A revolta teve outras causas (salário, chefia, moradia); a fila foi o estopim, e a fala simplifica.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 3,
+   "por_que": "L8 e L9 dão ângulo novo a um caso já feito no EP19"
+  },
+  "clareza": {
+   "nota": 4,
+   "por_que": "L2 e L3 explicam rápido, com muitos itens"
+  },
+  "hook": {
+   "nota": 5,
+   "por_que": "L1 junta um bilionário e uma fila de almoço"
+  },
+  "progressao": {
+   "nota": 5,
+   "por_que": "L3 a L6 são dominó: regra, comida, fila, panela"
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L9 é ironia tirada do fato"
+  },
+  "naturalidade": {
+   "nota": 4,
+   "por_que": "L10 é a mais dura de falar"
+  },
+  "visual": {
+   "nota": 5,
+   "por_que": "L4, L6 e L8 têm imagem forte"
+  },
+  "payoff": {
+   "nota": 5,
+   "por_que": "L11 responde ao motivo da cidade"
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L1 é boa de repetir numa conversa"
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L11 encerra o caso e não promete o próximo"
+  }
+ },
+ "revisao_humana": "pendente",
+ "fatos": [
+  {
+   "afirmacao": "Ford construiu cidade de estilo americano no Tapajós para produzir borracha própria",
+   "linhas": [
+    1,
+    2
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford, Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Álcool proibido, também nas casas; bailes de quadrilha",
+   "linhas": [
+    3
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford, Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Aveia, pão integral e pêssego enlatado",
+   "linhas": [
+    4,
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia"
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Greg Grandin, Fordlandia (livro), citado em resenhas",
+     "url": ""
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Revolta de 1930 começou com a troca do serviço de mesa por fila; refeitório destruído; americanos nos barcos; \"Quebra-Panelas\"",
+   "linhas": [
+    1,
+    5,
+    6,
+    7
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford, Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia"
+    }
+   ],
+   "incerteza": "a fila foi o estopim; havia outras queixas",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Árvores muito próximas favoreceram fungo e insetos",
+   "linhas": [
+    8
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford, Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Devolvida em 1945 por cerca de US$ 250 mil; investimento de ~US$ 20 milhões",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "The Henry Ford, Ford Rubber Plantations in Brazil",
+     "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rubber-plantations-in-brazil"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Nenhum látex de Fordlândia chegou a um carro da Ford",
+   "linhas": [
+    11
+   ],
+   "classe": "testemunho",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "NPR, via Wikipedia",
+     "url": ""
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Fordlândia",
+     "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia"
+    }
+   ],
+   "incerteza": "afirmação de reportagem, não verificada em arquivo da empresa",
+   "uso": "com \"segundo quem investigou\""
+  }
+ ],
+ "reescreve": "ep19-fordlandia"
+}

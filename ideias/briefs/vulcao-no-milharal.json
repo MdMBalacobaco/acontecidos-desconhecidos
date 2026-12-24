@@ -1,0 +1,75 @@
+{
+ "ideia": "vulcao-no-milharal",
+ "formato": "caso_real",
+ "promessa": "Você vai ver um vulcão desde o primeiro minuto de vida.",
+ "premissa": "Um agricultor estava limpando a roça quando um vulcão nasceu na frente dele; no dia seguinte tinha cinquenta metros.",
+ "angulo": "O vulcão como intruso na propriedade.",
+ "tom": "Espanto baixo e respeito.",
+ "atalhos_proibidos": [
+  "imagem de vítimas"
+ ],
+ "sabe_antes": "Vulcão é coisa antiga.",
+ "sabe_depois": "Um nasceu na roça de um homem, em 1943, e a ciência acompanhou.",
+ "aberturas": [
+  {
+   "tipo": "acao",
+   "texto": "Um homem saiu pra trabalhar na própria roça e viu nascer um vulcão.",
+   "imagem": "chão subindo"
+  },
+  {
+   "tipo": "contraste",
+   "texto": "De manhã era milho. No dia seguinte, um morro de cinquenta metros.",
+   "imagem": "árvore ao lado do cone"
+  },
+  {
+   "tipo": "estranheza_visual",
+   "texto": "Tem uma placa na cinza: esse vulcão tem dono.",
+   "imagem": "placa"
+  }
+ ],
+ "abertura_escolhida": 1,
+ "por_que_esta_abertura": "Pessoa comum e fato enorme na mesma frase.",
+ "estruturas": [
+  {
+   "id": "A",
+   "como": "Do estalo à placa, na ordem dos acontecimentos."
+  },
+  {
+   "id": "C",
+   "como": "Ele achou que era uma rachadura; era um vulcão."
+  }
+ ],
+ "estrutura_escolhida": "A",
+ "por_que_esta_estrutura": "A ordem natural já surpreende.",
+ "cadeia": [
+  "Trovão sem nuvem",
+  "Rachadura ignorada",
+  "A terra sobe",
+  "A fuga e o reencontro",
+  "O morro cresce",
+  "As vilas somem",
+  "A placa"
+ ],
+ "revelacao": "A família achava que ele tinha morrido.",
+ "payoff": "Contam que ele pôs uma placa no terreno: vulcão à venda.",
+ "cta": "silencio",
+ "duracao_s": [
+  46,
+  58
+ ],
+ "evidencias": [
+  "San Diego State University: The eruption of Paricutin"
+ ],
+ "nao_inventar": [
+  "texto literal da placa",
+  "fala da família"
+ ],
+ "reuso": [
+  "fazendeiro",
+  "ambiente campo",
+  "ambiente vila"
+ ],
+ "limites_de_producao": [
+  "cone em três tamanhos"
+ ]
+}

@@ -19,7 +19,7 @@ Foram lidas curvas de retenção do YouTube Studio dos 4 canais e as tabelas de 
 4. **No máximo 2 frases seguidas só explicando.** Toda explicação termina em recompensa. Se a explicação é necessária, quebre em duas falas com uma pergunta ou número no meio.
 5. **Humor na última palavra.** Preparação na frase anterior, desfecho no fim da fala (nunca a piada no meio, nem explicada depois). Mecanismos válidos: surpresa, incongruência, exagero, quebra de expectativa, callback. A fala precisa ser engraçada **sem** a imagem; a imagem só amplia.
 6. **Referência de densidade: diagnóstico, não limite** (≈125 palavras) para 36–44 s. Medido: acontecidos fala a ~3.4 palavras/s no canal. Em vídeos mais longos, o orçamento escala com a duração-alvo (≈2,8 palavras por segundo); rode o lint com `--dur-alvo` e `--min/--max` da duração pretendida. A densidade (palavras por segundo) é o que mais pesou nos dados, não o tamanho do vídeo. Confiança **baixa** (n=16, canais misturados): o lint avisa (R8) e nunca bloqueia; a duração (R7) é só informativa. Um roteiro mais longo que conta uma história melhor vale mais que um curto e vazio.
-7. **Uma CTA só**, em pergunta ligada ao conteúdo, depois de uma virada/piada. Nada de "marca um amigo" genérico como fecho.
+7. **CTA opcional, no máximo uma**, na forma que o payoff pede: explícita, implícita, pergunta contextual ou nenhuma (`REGRAS_COMUNS.md`, seção 3). Nada de "marca um amigo" genérico como fecho.
 8. **Quebra de ritmo.** Alterne frases longas (15+ palavras) com curtas (≤7). Frases todas do mesmo tamanho soam leitura.
 
 Os pontos 2 e 8 do checklist `virality` do CLAUDE.md (reconhecível na hora; fala da vida do espectador) vêm de uma conta de ferramentas de IA. Em roteiros de humor ou de história, cumpra a intenção (o espectador entende em 1 s) mas **não bloqueie** o roteiro só por esses dois pontos.
@@ -39,7 +39,7 @@ Os pontos 2 e 8 do checklist `virality` do CLAUDE.md (reconhecível na hora; fal
 - **Tentativas que escalam e falham** (ou revelações em degraus), sem 3 frases seguidas só de explicação. Nos Shorts do canal medidos, os roteiros eram longos e densos e perderam boa parte do público até os 10 s; menos palavras por segundo é a primeira correção a testar.
 - **Todo número tem fonte** na seção de fatos, e o que não for confirmado fica com `[a confirmar]` e bloqueia a voz.
 - **Humor só onde não há vítima.** Em histórias de guerra, doença ou morte, a graça vem da ironia dos fatos, não de piada sobre pessoas.
-- **Fecho com payoff** (o fato que fecha o paradoxo) e uma CTA em pergunta ligada ao tema.
+- **Fecho com payoff** (o fato que fecha o paradoxo). CTA só se acrescentar; o fato pode encerrar sozinho.
 
 Humor do canal: ironia do fato (o paradoxo real é a piada). Trocadilho só em histórias sem vítima.
 

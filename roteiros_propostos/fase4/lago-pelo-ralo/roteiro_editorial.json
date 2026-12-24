@@ -1,0 +1,452 @@
+{
+ "canal": "acontecidos",
+ "id": "lago-pelo-ralo",
+ "biblia": "e0ce938806",
+ "titulo": "O lago que sumiu pelo ralo",
+ "formato": "caso_real",
+ "tema": "lago Peigneur",
+ "promessa": "Você vai ver um buraco do tamanho de uma pizza engolir um lago.",
+ "objetivo": "comentario",
+ "dur_alvo": 45,
+ "conceito": {
+  "situacao": "perfuracao num lago raso",
+  "elemento": "furo na mina de sal",
+  "mecanismo": "furo-pequeno-que-cresce-sozinho",
+  "consequencia": "rio anda ao contrario",
+  "payoff": "o mar encheu o lago",
+  "estrutura": "domino"
+ },
+ "gancho": {
+  "mecanismo": "afirmacao_surpreendente",
+  "imagem": "Lago calmo visto de cima. No meio, a água começa a girar.",
+  "pergunta": "Para onde foi a água?",
+  "respondida_em": 4,
+  "alternativas": [
+   {
+    "texto": "Um rio correu ao contrário por causa de um furo.",
+    "mecanismo": "consequencia_inesperada",
+    "por_que_nao": "Excelente, porém é o terceiro ato."
+   },
+   {
+    "texto": "Alguém furou o teto de uma mina. Por cima, tinha um lago.",
+    "mecanismo": "acao_em_andamento",
+    "por_que_nao": "Explica a causa cedo demais."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Um lago inteiro sumiu pelo ralo. Em umas três horas.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "recompensa": "surpresa",
+   "emocao": "constatação",
+   "visual": "A água gira no meio do lago"
+  },
+  {
+   "fala": "Estados Unidos, mil novecentos e oitenta. Uma equipe procurava petróleo num lago com três metros de fundo.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "recompensa": "dado",
+   "emocao": "calmo",
+   "visual": "Torre de perfuração; pescador de galocha ao lado"
+  },
+  {
+   "fala": "A broca travou. Eles puxaram, e a torre começou a entortar.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    2
+   ],
+   "recompensa": "virada",
+   "emocao": "alerta",
+   "visual": "Metal range; café escorre na mesa",
+   "rehook": true
+  },
+  {
+   "fala": "Embaixo do lago tinha uma mina de sal, com cinquenta e cinco pessoas trabalhando.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "recompensa": "revelação",
+   "emocao": "gelado",
+   "visual": "Corte lateral: lago fininho, e embaixo uma cidade de sal"
+  },
+  {
+   "fala": "O furo tinha a largura de uma pizza. Só que água derrete sal. E o furo foi crescendo.",
+   "funcao": "escalada",
+   "liga": "mas",
+   "depende_de": [
+    4
+   ],
+   "recompensa": "escalada",
+   "emocao": "inevitável",
+   "visual": "Pizza, mesa, casa: o buraco cresce"
+  },
+  {
+   "fala": "Os mineiros saíram todos, a tempo.",
+   "funcao": "reacao",
+   "liga": "entao",
+   "depende_de": [
+    4,
+    5
+   ],
+   "recompensa": "surpresa",
+   "emocao": "alívio",
+   "visual": "Elevador sobe lotado; conta fecha em 55",
+   "reacao": "abraço"
+  },
+  {
+   "fala": "Aí o redemoinho engoliu a torre, onze barcaças e um pedaço da margem.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    5
+   ],
+   "recompensa": "escalada",
+   "emocao": "crescendo",
+   "visual": "Barcaças giram como brinquedo na banheira"
+  },
+  {
+   "fala": "O canal que levava o lago pro mar deu meia-volta e trouxe o mar pro lago. Com uma cachoeira de uns cinquenta metros.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    7
+   ],
+   "recompensa": "virada",
+   "emocao": "assombro",
+   "visual": "Barquinho de ré; cachoeira onde era o lago"
+  },
+  {
+   "fala": "Dias depois, o buraco encheu, e as barcaças pularam de volta. Nove das onze.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    7,
+    8
+   ],
+   "recompensa": "surpresa",
+   "emocao": "ploc",
+   "visual": "Ploc, ploc, ploc"
+  },
+  {
+   "fala": "Nenhuma pessoa morreu. E ninguém nunca cravou, oficialmente, de quem foi o erro.",
+   "funcao": "dado",
+   "liga": "mas",
+   "depende_de": [
+    6,
+    9
+   ],
+   "recompensa": "dado",
+   "emocao": "olhar de lado",
+   "visual": "Duas empresas apontam uma para a outra"
+  },
+  {
+   "fala": "Só o lago mudou: era raso e doce. Ficou fundo e salgado.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    2,
+    8
+   ],
+   "recompensa": "revelação",
+   "emocao": "quieto",
+   "visual": "O mesmo pescador, a mesma galocha; a linha desce, desce, desce"
+  },
+  {
+   "fala": "Se você visse a água girando, corria ou filmava?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    7
+   ],
+   "recompensa": "pergunta",
+   "emocao": "provocação",
+   "visual": "Celular na mão, pé já virado"
+  }
+ ],
+ "payoff": "O lago voltou, mas virou outro: fundo e salgado.",
+ "cta": {
+  "tipo": "decisao",
+  "por_que": "Pergunta de duas opções que todo mundo responde na hora."
+ },
+ "humor": [
+  {
+   "linha": 5,
+   "mecanismo": "subestimacao",
+   "esperava": "uma medida assustadora",
+   "recebeu": "pizza"
+  },
+  {
+   "linha": 9,
+   "mecanismo": "quebra_de_expectativa",
+   "esperava": "destroços",
+   "recebeu": "as barcaças pulam de volta"
+  },
+  {
+   "linha": 11,
+   "mecanismo": "contraste",
+   "esperava": "o lago de sempre",
+   "recebeu": "a galocha não serve mais"
+  }
+ ],
+ "visual_novo": [
+  "corte lateral da mina",
+  "redemoinho",
+  "cachoeira"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "problema": "A explicação vinha antes do desastre.",
+   "mudou": "A mina só aparece quando a torre entorta."
+  },
+  {
+   "passada": "clareza",
+   "problema": "36 centímetros não dizia nada.",
+   "mudou": "Pizza."
+  },
+  {
+   "passada": "causalidade",
+   "problema": "Ok: cada passo empurra o próximo.",
+   "mudou": ""
+  },
+  {
+   "passada": "humor",
+   "problema": "É um desastre sem mortes humanas.",
+   "mudou": "Brincar com objetos, não com pessoas."
+  },
+  {
+   "passada": "naturalidade",
+   "problema": "L8 é longa.",
+   "mudou": "Dividida em duas."
+  },
+  {
+   "passada": "fecho",
+   "problema": "Terminava nas barcaças.",
+   "mudou": "O lago mudado é mais bonito."
+  }
+ ],
+ "ponto_mais_fraco": "\"O furo atingiu a mina\" é a explicação aceita, mas o laudo não fixou culpa; L10 cobre só em parte.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 5,
+   "por_que": "L8 e L9 têm eventos que ninguém inventaria; fora do histórico do canal"
+  },
+  "clareza": {
+   "nota": 5,
+   "por_que": "L4 e L5 explicam com imagem comum"
+  },
+  "hook": {
+   "nota": 5,
+   "por_que": "L1 é absurda e literalmente verdadeira"
+  },
+  "progressao": {
+   "nota": 5,
+   "por_que": "L3 a L9: dominó sem folga"
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L9 e L11 têm o tom do canal"
+  },
+  "naturalidade": {
+   "nota": 4,
+   "por_que": "L8 precisa de fôlego do narrador"
+  },
+  "visual": {
+   "nota": 4,
+   "por_que": "L4, L7 e L8 são fortes, mas são a parte cara"
+  },
+  "payoff": {
+   "nota": 5,
+   "por_que": "L11 dá um fim que não é só susto"
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L12 divide a mesa em dois grupos"
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L11 encerra o caso e não promete o próximo"
+  }
+ },
+ "revisao_humana": "pendente",
+ "fatos": [
+  {
+   "afirmacao": "O lago drenou em cerca de três horas",
+   "linhas": [
+    1
+   ],
+   "classe": "divergente",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Amusing Planet, The Lake Peigneur Drilling Disaster",
+     "url": "https://www.amusingplanet.com/2022/04/the-lake-peigneur-drilling-disaster.html"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Lake Peigneur",
+     "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+    }
+   ],
+   "incerteza": "tempo relatado pela imprensa, não medido",
+   "uso": "com \"umas\""
+  },
+  {
+   "afirmacao": "20/11/1980, Louisiana; perfuração da Texaco; lago com ~3 m",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Amusing Planet, The Lake Peigneur Drilling Disaster",
+     "url": "https://www.amusingplanet.com/2022/04/the-lake-peigneur-drilling-disaster.html"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Lake Peigneur",
+     "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Broca de 14 polegadas (36 cm) presa; torre inclinou",
+   "linhas": [
+    3,
+    5
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Amusing Planet, The Lake Peigneur Drilling Disaster",
+     "url": "https://www.amusingplanet.com/2022/04/the-lake-peigneur-drilling-disaster.html"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Lake Peigneur",
+     "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Mina de sal sob o lago; 55 mineiros, todos saíram",
+   "linhas": [
+    4,
+    6
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Amusing Planet, The Lake Peigneur Drilling Disaster",
+     "url": "https://www.amusingplanet.com/2022/04/the-lake-peigneur-drilling-disaster.html"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Lake Peigneur",
+     "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+    }
+   ],
+   "incerteza": "Amusing Planet diz \"cerca de cinquenta\"; Wikipédia, 55",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Redemoinho levou torre, onze barcaças e 65 acres de margem",
+   "linhas": [
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Lake Peigneur",
+     "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Canal inverteu o fluxo; cachoeira de ~50 m por alguns dias",
+   "linhas": [
+    8
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Amusing Planet, The Lake Peigneur Drilling Disaster",
+     "url": "https://www.amusingplanet.com/2022/04/the-lake-peigneur-drilling-disaster.html"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Lake Peigneur",
+     "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "Nove das onze barcaças voltaram à superfície; nenhuma morte humana (três cães morreram); causa sem conclusão oficial",
+   "linhas": [
+    9,
+    10
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Lake Peigneur",
+     "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  },
+  {
+   "afirmacao": "De raso e doce a fundo e salgado",
+   "linhas": [
+    11
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Amusing Planet, The Lake Peigneur Drilling Disaster",
+     "url": "https://www.amusingplanet.com/2022/04/the-lake-peigneur-drilling-disaster.html"
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia, Lake Peigneur",
+     "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+    }
+   ],
+   "incerteza": "",
+   "uso": "direto na fala"
+  }
+ ]
+}

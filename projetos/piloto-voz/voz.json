@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "channel_id": "acontecidos",
+ "script_id": "balde-dirigido",
+ "voice_profile_id": "dirigida",
+ "beats": [
+  {
+   "id": "b01",
+   "purpose": "hook",
+   "spoken_text": "Bolonha tinha trinta e dois mil soldados e levou um balde.",
+   "style": "wry storyteller",
+   "emphasis": [
+    "um balde"
+   ],
+   "av": {
+    "relation": "complementar",
+    "said": "fato",
+    "seen": "a tropa inteira e um balde"
+   }
+  },
+  {
+   "id": "b02",
+   "purpose": "setup",
+   "spoken_text": "Do outro lado, Modena tinha sete mil.",
+   "av": {
+    "relation": "reforco_util",
+    "said": "fato",
+    "seen": "os dois exércitos, em escala",
+    "why": "fato histórico: o áudio precisa bastar sozinho"
+   }
+  },
+  {
+   "id": "b03",
+   "purpose": "revelation",
+   "spoken_text": "Pelas contas da época, Modena ganhou.",
+   "style": "surprised",
+   "av": {
+    "relation": "complementar",
+    "said": "fato",
+    "seen": "a vitória correndo pela tropa"
+   }
+  },
+  {
+   "id": "b04",
+   "purpose": "explanation",
+   "spoken_text": "Bolonha fugiu para dentro das muralhas.",
+   "pause_after": "curta",
+   "av": {
+    "relation": "reforco_util",
+    "said": "fato",
+    "seen": "os portões se fechando",
+    "why": "fato histórico: o áudio precisa bastar sozinho"
+   }
+  },
+  {
+   "id": "b05",
+   "purpose": "evidence",
+   "spoken_text": "Perto de dois mil homens morreram.",
+   "style": "sober, respectful",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "fato",
+    "seen": "campo vazio, sem ninguém fazendo graça"
+   }
+  },
+  {
+   "id": "b06",
+   "purpose": "revelation",
+   "spoken_text": "E a guerra de mil trezentos e vinte e cinco nem era por um balde.",
+   "style": "intrigued",
+   "av": {
+    "relation": "complementar",
+    "said": "fato",
+    "seen": "o balde sozinho"
+   }
+  },
+  {
+   "id": "b07",
+   "purpose": "explanation",
+   "spoken_text": "Modena tinha tomado um castelo de Bolonha.",
+   "av": {
+    "relation": "reforco_util",
+    "said": "fato",
+    "seen": "o castelo mudando de bandeira",
+    "why": "fato histórico: o áudio precisa bastar sozinho"
+   }
+  },
+  {
+   "id": "b08",
+   "purpose": "revelation",
+   "spoken_text": "O balde veio depois: diz a tradição que Modena o levou de um poço bolonhês.",
+   "av": {
+    "relation": "reforco_util",
+    "said": "fato",
+    "seen": "o poço e o balde",
+    "why": "fato histórico: o áudio precisa bastar sozinho"
+   }
+  },
+  {
+   "id": "b09",
+   "purpose": "explanation",
+   "spoken_text": "Trezentos anos depois, um poeta fez um poema cômico sobre isso.",
+   "style": "light, amused",
+   "av": {
+    "relation": "complementar",
+    "said": "fato",
+    "seen": "o poeta rindo do próprio verso"
+   }
+  },
+  {
+   "id": "b10",
+   "purpose": "evidence",
+   "spoken_text": "Hoje, uma réplica do balde fica na torre de Modena.",
+   "av": {
+    "relation": "reforco_util",
+    "said": "fato",
+    "seen": "a torre e a réplica",
+    "why": "fato histórico: o áudio precisa bastar sozinho"
+   }
+  },
+  {
+   "id": "b11",
+   "purpose": "punchline",
+   "spoken_text": "Bolonha perdeu a batalha, o balde e a pose.",
+   "style": "wry",
+   "av": {
+    "relation": "complementar",
+    "said": "fato",
+    "seen": "Bolonha de mãos vazias"
+   }
+  },
+  {
+   "id": "b12",
+   "purpose": "cta",
+   "spoken_text": "Você lutaria por um balde? Conta nos comentários.",
+   "style": "friendly, direct",
+   "av": {
+    "relation": "complementar",
+    "said": "fato",
+    "seen": "o balde e a pergunta"
+   }
+  }
+ ]
+}

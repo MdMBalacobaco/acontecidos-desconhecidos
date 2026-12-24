@@ -1,0 +1,157 @@
+{
+ "phrases": [
+  {
+   "text": "Bolonha tinha trinta e dois mil soldados e levou um balde.",
+   "start": 0.08,
+   "end": 5.36,
+   "f0": 2,
+   "f1": 161,
+   "stop": "."
+  },
+  {
+   "text": "Do outro lado,",
+   "start": 5.36,
+   "end": 6.24,
+   "f0": 161,
+   "f1": 187,
+   "stop": ","
+  },
+  {
+   "text": "Modena tinha sete mil.",
+   "start": 6.24,
+   "end": 8.48,
+   "f0": 187,
+   "f1": 254,
+   "stop": "."
+  },
+  {
+   "text": "Pelas contas da época,",
+   "start": 8.48,
+   "end": 10.16,
+   "f0": 254,
+   "f1": 305,
+   "stop": ","
+  },
+  {
+   "text": "Modena ganhou.",
+   "start": 10.16,
+   "end": 11.68,
+   "f0": 305,
+   "f1": 350,
+   "stop": "."
+  },
+  {
+   "text": "Bolonha fugiu para dentro das muralhas.",
+   "start": 11.68,
+   "end": 15.12,
+   "f0": 350,
+   "f1": 454,
+   "stop": "."
+  },
+  {
+   "text": "Perto de dois mil homens morreram.",
+   "start": 15.12,
+   "end": 17.76,
+   "f0": 454,
+   "f1": 533,
+   "stop": "."
+  },
+  {
+   "text": "E a guerra de mil trezentos e vinte e cinco nem era por um balde.",
+   "start": 17.76,
+   "end": 21.81,
+   "f0": 533,
+   "f1": 654,
+   "stop": "."
+  },
+  {
+   "text": "Modena tinha tomado um castelo de Bolonha.",
+   "start": 21.81,
+   "end": 25.09,
+   "f0": 654,
+   "f1": 753,
+   "stop": "."
+  },
+  {
+   "text": "O balde veio depois:",
+   "start": 25.09,
+   "end": 26.69,
+   "f0": 753,
+   "f1": 801,
+   "stop": ":"
+  },
+  {
+   "text": "diz a tradição que Modena o levou de um poço bolonhês.",
+   "start": 26.69,
+   "end": 30.21,
+   "f0": 801,
+   "f1": 906,
+   "stop": "."
+  },
+  {
+   "text": "Trezentos anos depois,",
+   "start": 30.21,
+   "end": 31.97,
+   "f0": 906,
+   "f1": 959,
+   "stop": ","
+  },
+  {
+   "text": "um poeta fez um poema cômico sobre isso.",
+   "start": 31.97,
+   "end": 34.93,
+   "f0": 959,
+   "f1": 1048,
+   "stop": "."
+  },
+  {
+   "text": "Hoje,",
+   "start": 34.93,
+   "end": 35.73,
+   "f0": 1048,
+   "f1": 1072,
+   "stop": ","
+  },
+  {
+   "text": "uma réplica do balde fica na torre de Modena.",
+   "start": 35.73,
+   "end": 38.77,
+   "f0": 1072,
+   "f1": 1163,
+   "stop": "."
+  },
+  {
+   "text": "Bolonha perdeu a batalha,",
+   "start": 38.77,
+   "end": 40.61,
+   "f0": 1163,
+   "f1": 1218,
+   "stop": ","
+  },
+  {
+   "text": "o balde e a pose.",
+   "start": 40.61,
+   "end": 43.01,
+   "f0": 1218,
+   "f1": 1290,
+   "stop": "."
+  },
+  {
+   "text": "Você lutaria por um balde?",
+   "start": 43.01,
+   "end": 45.01,
+   "f0": 1290,
+   "f1": 1350,
+   "stop": "?"
+  },
+  {
+   "text": "Conta nos comentários.",
+   "start": 45.01,
+   "end": 46.23,
+   "f0": 1350,
+   "f1": 1387,
+   "stop": "."
+  }
+ ],
+ "frames": 1414
+}

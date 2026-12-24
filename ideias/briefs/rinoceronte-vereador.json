@@ -1,0 +1,96 @@
+{
+ "ideia": "rinoceronte-vereador",
+ "formato": "serie_tematica",
+ "promessa": "Você vai entender por que uma cidade votou num rinoceronte.",
+ "premissa": "Em 1959, uma rinoceronte do zoológico recebeu cerca de cem mil votos para vereadora em São Paulo.",
+ "angulo": "Voto de protesto contado como fato, sem virar comentário sobre política de hoje.",
+ "tom": "Documental, ironia seca, sem lição no fim.",
+ "atalhos_proibidos": [
+  "comparar com eleição atual",
+  "piada com partido ou político",
+  "dizer que ela foi eleita",
+  "número exato de votos"
+ ],
+ "sabe_antes": "Um bicho já recebeu voto no Brasil.",
+ "sabe_depois": "Foi a mais votada da cidade, os votos não valeram e ela já tinha ido embora.",
+ "aberturas": [
+  {
+   "tipo": "acao",
+   "texto": "São Paulo, mil novecentos e cinquenta e nove. A mais votada para vereadora foi uma rinoceronte.",
+   "imagem": "mão escreve \"Cacareco\" numa cédula de papel"
+  },
+  {
+   "tipo": "pergunta",
+   "texto": "O que você faz quando não gosta de nenhum dos quatrocentos e cinquenta candidatos?",
+   "imagem": "parede de cartazes"
+  },
+  {
+   "tipo": "resultado_parcial",
+   "texto": "Ela teve uns cem mil votos e nunca pisou na Câmara.",
+   "imagem": "cadeira vazia"
+  }
+ ],
+ "abertura_escolhida": 3,
+ "por_que_esta_abertura": "Escolha do dono em 24/12/2026: \"Ela teve uns cem mil votos e nunca pisou na Câmara.\"",
+ "estruturas": [
+  {
+   "id": "A",
+   "como": "Fato estranho, por que ela era famosa, a ideia do jornalista, a contagem, a anulação, onde ela estava."
+  },
+  {
+   "id": "B",
+   "como": "Começa na pergunta \"ela assumiu?\" e volta."
+  }
+ ],
+ "estrutura_escolhida": "A",
+ "por_que_esta_estrutura": "É a do canal: fato, contexto, causa e consequência. A pergunta \"e ela assumiu?\" aparece sozinha.",
+ "cadeia": [
+  "A rinoceronte do zoo do Rio é emprestada para abrir o de São Paulo",
+  "Vira o bicho mais popular da cidade",
+  "Um jornalista, irritado com os candidatos, lança o nome dela",
+  "A cédula é de papel e se escreve o nome",
+  "Ela passa dos cem mil, mais que qualquer um dos 450",
+  "O tribunal anula",
+  "Ela já tinha voltado para o Rio, dias antes"
+ ],
+ "revelacao": "O número oficial não existe: anularam e não divulgaram.",
+ "payoff": "Anularam todos os votos. E ela nem estava mais na cidade: tinha voltado para o Rio dias antes.",
+ "cta": "silencio",
+ "duracao_s": [
+  42,
+  54
+ ],
+ "evidencias": [
+  "Time, 19 out. 1959 (revista da época)",
+  "g1 São Paulo, 4 out. 2019",
+  "História Mundi, 2018, citando O Estado de S. Paulo",
+  "Wikipédia: Cacareco"
+ ],
+ "nao_inventar": [
+  "fala do jornalista entre aspas",
+  "reação do tribunal",
+  "número exato",
+  "motivo de cada eleitor"
+ ],
+ "reuso": [
+  "ambiente cidade",
+  "pessoa",
+  "senhora"
+ ],
+ "limites_de_producao": [
+  "rinoceronte é personagem novo",
+  "cédula escrita à mão, sem partido nem rosto real"
+ ],
+ "ritmo_proposto": [
+  "fato em uma frase, dois segundos parado na cédula",
+  "contexto: três planos, um por informação",
+  "virada: a contagem num plano só, sem corte, para a pessoa ler",
+  "respiro de um segundo depois de \"anularam\"",
+  "fim: jaula vazia; corta seco"
+ ],
+ "checagens_abertas": [
+  "data exata da volta ao Rio diverge: usar \"dias antes\"",
+  "arquivo do Estadão (26/10/1958 e outubro de 1959) recusou a leitura automática: conferir à mão antes da voz",
+  "de quem foi a ideia diverge (jornalista ou estudantes): não afirmar"
+ ]
+}

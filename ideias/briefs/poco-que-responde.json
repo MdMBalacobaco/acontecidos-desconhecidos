@@ -1,0 +1,72 @@
+{
+ "ideia": "poco-que-responde",
+ "formato": "conto_brasileiro",
+ "promessa": "Você vai saber quem estava avisando a Lurdes.",
+ "premissa": "No sítio da Lurdes, o eco do poço vem antes do grito; um dia ele fala uma coisa que ela ainda não disse.",
+ "angulo": "O eco não é ameaça: é ela mesma, no dia seguinte.",
+ "tom": "Rotina tranquila que falha uma vez.",
+ "atalhos_proibidos": [
+  "criatura no fundo",
+  "explicar o tempo"
+ ],
+ "sabe_antes": "Eco repete.",
+ "sabe_depois": "Este eco se adianta, e o aviso dele precisa ser dado por ela.",
+ "aberturas": [
+  {
+   "tipo": "estranheza_visual",
+   "texto": "No sítio da Lurdes, o eco do poço chegava sempre antes do grito.",
+   "imagem": "boca fechada"
+  },
+  {
+   "tipo": "regra",
+   "texto": "Se o poço falar primeiro, preste atenção.",
+   "imagem": "balde parado"
+  },
+  {
+   "tipo": "acao",
+   "texto": "O poço falou, e ela soltou a corda.",
+   "imagem": "mão abrindo"
+  }
+ ],
+ "abertura_escolhida": 1,
+ "por_que_esta_abertura": "Regra impossível e clara em uma linha.",
+ "estruturas": [
+  {
+   "id": "H",
+   "como": "Regra útil, quebra, obediência e dívida."
+  },
+  {
+   "id": "C",
+   "como": "Achava que era o poço; era ela."
+  }
+ ],
+ "estrutura_escolhida": "H",
+ "por_que_esta_estrutura": "O círculo precisa da regra ensinada antes.",
+ "cadeia": [
+  "O eco chega antes",
+  "Ela se acostuma e usa",
+  "Vem uma frase estranha",
+  "Ela obedece e se salva",
+  "Falta alguém gritar",
+  "Ela grita"
+ ],
+ "revelacao": "Ela tem de gritar para que o aviso exista.",
+ "payoff": "Ela volta ao poço só para gritar o aviso: alguém, ontem, precisava ouvir.",
+ "cta": "silencio",
+ "duracao_s": [
+  44,
+  57
+ ],
+ "evidencias": [],
+ "nao_inventar": [
+  "caso parecido real"
+ ],
+ "reuso": [
+  "senhora",
+  "luz da noite",
+  "balde"
+ ],
+ "limites_de_producao": [
+  "um poço só"
+ ]
+}
