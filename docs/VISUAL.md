@@ -11,13 +11,14 @@ Quem decide: `kit/visual.json`. O que está em `legado` sai no visual antigo; o 
 ## Biblioteca (use antes de criar qualquer coisa)
 | Arquivo (`kit/web/`) | Tem |
 |---|---|
-| `paisagem.js` | `montarAmbiente({ pai, tipo })`: campo, toscana, medieval, vila, cidade, neve, deserto; `corDoChao(tipo)`; `andar(t)` |
+| `paisagem.js` | `montarAmbiente({ pai, tipo })`: campo, toscana, medieval, vila, cidade, neve, deserto; `corDoChao(tipo)`; `andar(t)`; `hastear(haste, 'bolonha'\|'modena')` troca o pano liso pela bandeira pintada |
 | `acabamento.js` | pintura, `tufos`, tipos de superfície (`userData.tipo`) |
 | `aderecos.js` | balde e objetos de mão |
 | `atuacao.js`, `luz.js`, `tomadas.js` | rosto, corpo, enquadramento, foco, clima, planos |
 | `noite.js` | `LUZES` (dia, entardecer, luar, assombro, lamparina, breu), `misturar`, `aplicarLuz`, `anoitece(grupo)`, `lua`, `nevoa`, `claroes` (vela e olho que acendem) |
 | `lendas.js` | `encapuzado`, `lobo`, `vela`, `maoPedinte`, `olhosNaMoita`, `xaleSolto`, `bocaDormindo`, `folhas`; objetos de mão `velaMao`, `velaApagada`, `lampiao`, `xicara` |
 | `roca.js` | casa colonial, igreja, `moitaViva` (balança), `arvoreTorta`, `estradaDeTerra`, `renque` (mata que fecha o horizonte), cômoda com gaveta, osso |
+| `medieval.js` | Itália medieval: `muralha` (portão com grade que cai), `casaPortico`, `torre` (com mirante), `poco`, `salaDePedra`, `pergaminho` (mapa), `ameias`, `paredeComArcos`, `aro` |
 
 Som de noite e de susto: `tools/som_terror.py` (grilo, vento, sino, coro, rangido, uivo, rosnado, `leito` com silêncio). Tomadas para o som: `node ../../kit/tools/tomadas.mjs`.
 
@@ -52,7 +53,8 @@ Quem atua, como e com que câmera: `BIBLIA_ATUACAO.md`, na mesma pasta deste arq
 - Por quadro (p50): perfil B 7,4 s; H **6,8 s**. Memória por processo: 1,2 GB → 1,47 GB.
 
 ## Pendente e limites conhecidos
-- Cena noturna: `noite.js`. Interior: só quarto simples montado nos EP27 e EP28; não há sala ou palácio prontos na biblioteca.
+- Cena noturna: `noite.js`. Interior: quarto simples nos EP27 e EP28 e `salaDePedra` (`medieval.js`); não há palácio pronto na biblioteca.
+- `pop_check.mjs` confere no mesmo visual do render e aceita `FAIXA=0-400` para rodar em partes.
 - Mar, navio e ambiente tropical ainda não existem.
 
 ## Voltar atrás

@@ -1,0 +1,18 @@
+R1: 2 quadros com mudança
+  938: -0 [] +1 [x_pl]
+  959: -1 [x_br] +0 []
+L1: 2 quadros com mudança
+  1058: -0 [] +1 [lad]
+  1059: -0 [] +2 [x_po0,x_po1]
+L2: 6 quadros com mudança
+  1072: -2 [x_po0,x_po1] +0 []
+  1076: -0 [] +2 [x_br,x_bo]
+  1088: -1 [x_br] +0 []
+  1102: -0 [] +1 [x_an]
+  1106: -3 [x_bk,lad,x_bo] +0 []
+  1114: -1 [x_an] +0 []
+Z2: 3 quadros com mudança
+  1183: -0 [] +1 [x_br]
+  1195: -1 [x_br] +0 []
+  1199: -1 [x_bk] +0 []
+congelados: nenhum cartão parado por mais de 2.0 s

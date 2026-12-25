@@ -1,0 +1,10 @@
+{
+ "voz": "Orus",
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "tempo": 0.88,
+ "cauda": 0.25,
+ "pausa_max": 0.6,
+ "estilo": "Em português do Brasil, narrador de YouTube Shorts de história real, ritmo firme e natural, cerca de três palavras por segundo, SEM pausas longas entre as frases. Comece a falar IMEDIATAMENTE, sem respiração nem silêncio no início. Tom de quem conta um caso real e divertido para um amigo. Tom maroto, com pausinha antes, em 'e levou um balde'. Surpresa em 'Modena ganhou'. Tom sério e sóbrio, sem ironia, em 'Perto de dois mil homens morreram'. Tom de revelação em 'nem era por um balde'. Leveza em 'um poema cômico'. Tom maroto em 'o balde e a pose'. Pergunta final rápida e direta."
+}
