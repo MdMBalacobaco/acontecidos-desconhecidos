@@ -1,0 +1,182 @@
+{
+ "phrases": [
+  {
+   "text": "O bicho pulou do mato direto nela.",
+   "start": 0.0,
+   "end": 2.88,
+   "f0": 0,
+   "f1": 86,
+   "stop": "."
+  },
+  {
+   "text": "E o que salvou a mulher foi um xale vermelho.",
+   "start": 2.88,
+   "end": 6.08,
+   "f0": 86,
+   "f1": 182,
+   "stop": "."
+  },
+  {
+   "text": "É causo do sertão.",
+   "start": 6.08,
+   "end": 7.6,
+   "f0": 182,
+   "f1": 228,
+   "stop": "."
+  },
+  {
+   "text": "Um casal ia a pé visitar um amigo que morava longe.",
+   "start": 7.6,
+   "end": 11.04,
+   "f0": 228,
+   "f1": 331,
+   "stop": "."
+  },
+  {
+   "text": "No meio da capoeira,",
+   "start": 11.04,
+   "end": 12.4,
+   "f0": 331,
+   "f1": 372,
+   "stop": ","
+  },
+  {
+   "text": "o marido falou:",
+   "start": 12.4,
+   "end": 13.52,
+   "f0": 372,
+   "f1": 406,
+   "stop": ":"
+  },
+  {
+   "text": "vou ali no mato rapidinho.",
+   "start": 13.52,
+   "end": 15.28,
+   "f0": 406,
+   "f1": 458,
+   "stop": "."
+  },
+  {
+   "text": "Ele entrou.",
+   "start": 15.28,
+   "end": 16.4,
+   "f0": 458,
+   "f1": 492,
+   "stop": "."
+  },
+  {
+   "text": "Quem saiu foi o bicho.",
+   "start": 16.4,
+   "end": 18.64,
+   "f0": 492,
+   "f1": 559,
+   "stop": "."
+  },
+  {
+   "text": "Ela sacudiu o xale na goela dele,",
+   "start": 18.64,
+   "end": 20.64,
+   "f0": 559,
+   "f1": 619,
+   "stop": ","
+  },
+  {
+   "text": "correu e trepou numa árvore.",
+   "start": 20.64,
+   "end": 22.48,
+   "f0": 619,
+   "f1": 674,
+   "stop": "."
+  },
+  {
+   "text": "O bicho sumiu.",
+   "start": 22.48,
+   "end": 23.521,
+   "f0": 674,
+   "f1": 706,
+   "stop": "."
+  },
+  {
+   "text": "Aí o marido voltou,",
+   "start": 23.521,
+   "end": 24.8,
+   "f0": 706,
+   "f1": 744,
+   "stop": ","
+  },
+  {
+   "text": "e perguntou o que ela estava fazendo lá em cima.",
+   "start": 24.8,
+   "end": 27.04,
+   "f0": 744,
+   "f1": 811,
+   "stop": "."
+  },
+  {
+   "text": "No outro dia,",
+   "start": 27.04,
+   "end": 28.0,
+   "f0": 811,
+   "f1": 840,
+   "stop": ","
+  },
+  {
+   "text": "ele dormia de boca aberta.",
+   "start": 28.0,
+   "end": 30.4,
+   "f0": 840,
+   "f1": 912,
+   "stop": "."
+  },
+  {
+   "text": "Ela foi chegando perto.",
+   "start": 30.4,
+   "end": 31.84,
+   "f0": 912,
+   "f1": 955,
+   "stop": "."
+  },
+  {
+   "text": "Tinha uma coisa presa nos dentes do marido.",
+   "start": 31.84,
+   "end": 35.42,
+   "f0": 955,
+   "f1": 1063,
+   "stop": "."
+  },
+  {
+   "text": "Era fiapo de lã.",
+   "start": 35.42,
+   "end": 37.02,
+   "f0": 1063,
+   "f1": 1111,
+   "stop": "."
+  },
+  {
+   "text": "Vermelha.",
+   "start": 37.02,
+   "end": 38.06,
+   "f0": 1111,
+   "f1": 1142,
+   "stop": "."
+  },
+  {
+   "text": "Conhece algum caso de lobisomem?",
+   "start": 38.06,
+   "end": 40.06,
+   "f0": 1142,
+   "f1": 1202,
+   "stop": "?"
+  },
+  {
+   "text": "Deixe nos comentários.",
+   "start": 40.06,
+   "end": 41.11,
+   "f0": 1202,
+   "f1": 1233,
+   "stop": "."
+  }
+ ],
+ "frames": 1260,
+ "duration": 42.0
+}
