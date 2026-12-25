@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}</style></head><body><canvas id=c width=1600 height=1600></canvas>
+<script type=module>
+// Foto de perfil 2026: o mascote de sempre, com a lupa, e alguém atrás dele diante da lua. Lê em 48 px: lua, chapéu, olho gigante, dois olhos no escuro.
+import * as K from './toon.js'; import * as D from './lendas.js'; import { MASCOT } from './mascote.js';
+const g = document.getElementById('c').getContext('2d'), S = 1600, C = 800, rad = (x, y, r0, r1, st) => { const q = g.createRadialGradient(x, y, r0, x, y, r1); st.forEach(([u, c]) => q.addColorStop(u, c)); return q; };
+g.fillStyle = rad(C, 700, 200, 1150, [[0, '#4a5cb4'], [.5, '#26307a'], [1, '#0e1238']]); g.fillRect(0, 0, S, S);
+for (let i = 0; i < 40; i++) { const a = i * 2.39996, r = 640 + (i * 53) % 200; g.globalAlpha = .75; g.fillStyle = i % 5 ? '#dfe6ff' : '#ffd84a'; g.beginPath(); g.arc(C + r * Math.cos(a), C + r * Math.sin(a), 4 + (i % 3) * 3, 0, 7); g.fill(); } g.globalAlpha = 1;
+// lua
+const MX = 800, MY = 690, MR = 590; g.fillStyle = rad(MX, MY, MR * .9, MR * 1.32, [[0, 'rgba(255,226,140,.6)'], [1, 'rgba(255,220,130,0)']]); g.fillRect(0, 0, S, S);
+g.fillStyle = rad(MX - 160, MY - 180, 60, MR * 1.4, [[0, '#fff4cc'], [.55, '#ffdf86'], [1, '#e8a94c']]); g.beginPath(); g.arc(MX, MY, MR, 0, 7); g.fill();
+for (const [x, y, r] of [[1130, 420, 70], [1230, 610, 44], [980, 250, 46], [360, 430, 56], [1010, 420, 26], [300, 690, 40]]) { g.fillStyle = 'rgba(190,120,40,.26)'; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.fillStyle = 'rgba(255,240,190,.4)'; g.beginPath(); g.arc(x + r * .1, y + r * .12, r * .82, 0, 7); g.fill(); }
+// quem está atrás
+const HX = -300, HY = -130, HS = 2.72; g.save(); g.translate(HX, HY); g.scale(HS, HS); D.encapuzado(new K.Pen(g), { giro: .75, lado: 1, vela: 0, olhos: 1, mao: [330, 900], cor: '#3b3158' }); g.restore();
+for (const k of [-1, 1]) { const ex = HX + HS * (314.5 + k * 27), ey = HY + HS * 268; g.fillStyle = rad(ex, ey, 0, 104, [[0, '#ffffff'], [.2, '#e6f6ff'], [.36, 'rgba(140,210,255,.7)'], [1, 'rgba(80,150,255,0)']]); g.fillRect(ex - 110, ey - 110, 220, 220); }
+// mascote
+const sc = 3.05, ox = 925 - 300 * sc, oy = 960 - 309 * sc; g.save(); g.translate(ox, oy); g.scale(sc, sc);
+const p = new K.Pen(g), r = K.person(p, MASCOT, { expr: 'smile_closed', noBrows: true, seed: 12, facing: 0, arms: [{ a: 8, e: 6 }, { a: 8, e: 6 }], headTilt: -4, light: -2.1 }); p.rot = null;
+const u = r.W / 100, R = 24 * u, lx = 300 + 24 * u, ly = r.hc - 6 * u;
+p.band([[lx + .72 * R, ly + .72 * R], [lx + 2.3 * R, ly + 3.0 * R]], '#8a5530', 10 * u, 2.8 * u, 'round');
+p.ell(lx, ly, R, R, '#d8f0fa', 0); p.ell(lx, ly, 19 * u, 21 * u, '#ffffff', 3.4 * u); p.dot(lx - 6 * u, ly - 1 * u, 10 * u); p.dot(lx - 2.6 * u, ly - 5.4 * u, 3.2 * u, '#ffffff');
+g.lineWidth = 13 * u; g.strokeStyle = K.INK; g.beginPath(); g.arc(lx, ly, R + 3 * u, 0, 7); g.stroke(); g.lineWidth = 7.5 * u; g.strokeStyle = '#f0b43c'; g.beginPath(); g.arc(lx, ly, R + 3 * u, 0, 7); g.stroke(); p.arc(lx, ly, R + 3 * u, R + 3 * u, 205, 250, 2.6 * u, '#fff3c4');
+g.restore();
+// clarão da lua no contorno de baixo e vinheta leve do círculo
+g.fillStyle = rad(C, C, 620, 860, [[0, 'rgba(8,8,34,0)'], [1, 'rgba(8,8,34,.55)']]); g.fillRect(0, 0, S, S);
+window.done = true;
+</script></body></html>
