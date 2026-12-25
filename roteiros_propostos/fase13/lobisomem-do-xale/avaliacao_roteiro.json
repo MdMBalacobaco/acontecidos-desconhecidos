@@ -1,0 +1,61 @@
+{
+ "canal": "acontecidos",
+ "video": "lobisomem-do-xale",
+ "formato": "conto_brasileiro",
+ "lint": "sem FAIL; avisos lidos",
+ "checklist": {
+  "ideia_interessante": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "gancho_imediato": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compreensivel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "pergunta_mantem": {
+   "estado": "fraco",
+   "comentario": "Quem conhece o causo adivinha em L4."
+  },
+  "narrativa_evolui": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "recompensas": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "momento_memoravel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "humor_ou_informacao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "final_entrega": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compartilhamento": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "discussao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "identidade": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "motivo_para_seguir": {
+   "estado": "ok",
+   "comentario": ""
+  }
+ },
+ "diagnostico": "Começa em ação e fecha na última palavra. O risco é o público já conhecer o final."
+}

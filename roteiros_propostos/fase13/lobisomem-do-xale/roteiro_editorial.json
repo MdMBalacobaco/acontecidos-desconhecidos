@@ -1,0 +1,600 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "formato": "conto_brasileiro",
+ "content_type": "folklore_or_urban_legend",
+ "editorial_series": "historias_dos_antigos",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "dur_alvo": 42,
+ "id": "lobisomem-do-xale",
+ "ideia": "lobisomem-do-xale",
+ "titulo": "Ele foi ali no mato e já voltava",
+ "tema": "Causo sertanejo do lobisomem registrado por Câmara Cascudo",
+ "objetivo": "compartilhamento",
+ "promessa": "Você vai saber para onde foi o marido enquanto o bicho atacava.",
+ "conceito": {
+  "situacao": "casal a pe na capoeira",
+  "elemento": "xale de la vermelha",
+  "mecanismo": "prova-escondida-em-quem-dorme-ao-lado",
+  "consequencia": "mulher descobre com quem casou",
+  "payoff": "fiapo vermelho no dente do marido",
+  "estrutura": "pista-e-releitura"
+ },
+ "gancho": {
+  "mecanismo": "acao_em_andamento",
+  "imagem": "Bicho enorme salta do mato; a mulher sacode um xale vermelho na boca dele.",
+  "pergunta": "Que bicho era aquele?",
+  "respondida_em": 9,
+  "entrega": "lã. Vermelha",
+  "alternativas": [
+   {
+    "texto": "Tinha um fiapo vermelho no dente do marido dela.",
+    "mecanismo": "curiosidade",
+    "por_que_nao": "É a imagem mais forte, mas entrega o final na primeira frase."
+   },
+   {
+    "texto": "O marido foi ali atrás da moita e demorou.",
+    "mecanismo": "situacao_reconhecivel",
+    "por_que_nao": "Engraçada, mas sem perigo no quadro 0."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "O bicho pulou do mato direto nela. E o que salvou a mulher foi um xale vermelho.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "baixo, já no perigo",
+   "visual": "Vulto grande salta da capoeira; a mulher sacode o xale vermelho na boca dele",
+   "producao": {
+    "assets": [
+     "senhora",
+     "lobisomem",
+     "xale",
+     "ambiente campo"
+    ],
+    "complexidade": "media",
+    "essencial": "bicho, mulher e xale vermelho",
+    "plano_b": "só a sombra do bicho e o xale"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "É causo do sertão. Um casal ia a pé visitar um amigo que morava longe.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "de quem conta na varanda",
+   "visual": "Estrada de terra ao luar; ele com a trouxa, ela com o xale no ombro",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pessoa",
+     "xale",
+     "ambiente campo"
+    ],
+    "complexidade": "baixa",
+    "essencial": "casal e xale"
+   },
+   "recompensa": "dado",
+   "rehook": true
+  },
+  {
+   "fala": "No meio da capoeira, o marido falou: vou ali no mato rapidinho.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    2
+   ],
+   "contribui": [
+    "informacao",
+    "humor",
+    "progressao"
+   ],
+   "emocao": "natural, inocente",
+   "visual": "Ele aponta para a moita, apressado; ela espera de braço cruzado",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pessoa",
+     "ambiente campo"
+    ],
+    "complexidade": "baixa",
+    "essencial": "marido entrando no mato"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Ele entrou. Quem saiu foi o bicho.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "seco",
+   "visual": "A mesma moita, o mesmo lugar: sai o bicho",
+   "producao": {
+    "assets": [
+     "lobisomem",
+     "ambiente campo"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a mesma moita nos dois momentos"
+   },
+   "recompensa": "virada",
+   "silencio": 0.4
+  },
+  {
+   "fala": "Ela sacudiu o xale na goela dele, correu e trepou numa árvore.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "rápido",
+   "visual": "O bicho morde a lã; ela larga e sobe na árvore de chinelo e tudo",
+   "producao": {
+    "assets": [
+     "senhora",
+     "lobisomem",
+     "xale",
+     "árvore"
+    ],
+    "complexidade": "media",
+    "essencial": "dentes na lã vermelha",
+    "plano_b": "close nos dentes e corte para ela no galho"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "O bicho sumiu. Aí o marido voltou, e perguntou o que ela estava fazendo lá em cima.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    5
+   ],
+   "contribui": [
+    "humor",
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "cara de pau",
+   "visual": "Ele olha para cima, ajeitando o cinto; ela abraçada no galho",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pessoa",
+     "árvore"
+    ],
+    "complexidade": "baixa",
+    "essencial": "ele embaixo, ela em cima"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "No outro dia, ele dormia de boca aberta. Ela foi chegando perto.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "quase sussurro",
+   "visual": "Quarto de roça, lamparina; ela se inclina devagar",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pessoa",
+     "quarto"
+    ],
+    "complexidade": "baixa",
+    "essencial": "lamparina chegando perto do rosto"
+   },
+   "recompensa": "pergunta"
+  },
+  {
+   "fala": "Tinha uma coisa presa nos dentes do marido.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    7
+   ],
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "parando",
+   "visual": "Close na boca, ainda fora de foco",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "quarto"
+    ],
+    "complexidade": "baixa",
+    "essencial": "boca fora de foco"
+   },
+   "recompensa": "escalada",
+   "silencio": 0.5
+  },
+  {
+   "fala": "Era fiapo de lã. Vermelha.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    5,
+    8
+   ],
+   "contribui": [
+    "payoff",
+    "informacao"
+   ],
+   "emocao": "última palavra limpa",
+   "visual": "O foco chega: fiapo vermelho no dente. O olho dele abre",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "quarto"
+    ],
+    "complexidade": "baixa",
+    "essencial": "fiapo vermelho no dente"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "E na sua família, quem é que contava causo de lobisomem?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    9
+   ],
+   "contribui": [
+    "expectativa"
+   ],
+   "emocao": "conversa",
+   "visual": "Ela recua com a lamparina; lá fora, a mesma moita balança",
+   "producao": {
+    "assets": [
+     "senhora",
+     "quarto"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a moita do começo"
+   },
+   "recompensa": "pergunta"
+  }
+ ],
+ "payoff": "O bicho era o próprio marido: a lã do xale ficou nos dentes dele.",
+ "payoff_tipo": "identidade_revelada",
+ "cta": {
+  "tipo": "comentario",
+  "forma": "pergunta",
+  "por_que": "Causo de família é o que faz a pessoa escrever; a pergunta vem depois da revelação e não a explica."
+ },
+ "humor": [
+  {
+   "linha": 3,
+   "mecanismo": "contraste",
+   "esperava": "perigo",
+   "recebeu": "uma parada para ir ao mato"
+  },
+  {
+   "linha": 6,
+   "mecanismo": "subestimacao",
+   "esperava": "ele assustado",
+   "recebeu": "ele pergunta o que ela faz na árvore"
+  }
+ ],
+ "visual_novo": [
+  "lobisomem",
+  "xale",
+  "árvore",
+  "quarto"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Tinha um fiapo vermelho no dente do marido dela.",
+   "problema": "Abria pelo fim.",
+   "mudou": "O xale abre e o fiapo fecha."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "saia de baeta",
+   "problema": "Quase ninguém sabe o que é baeta.",
+   "mudou": "Ficou o xale de lã, da versão de Cascudo."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "O xale entrava sem motivo.",
+   "mudou": "L1 planta, L5 usa, L9 cobra."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "Piada depois do fiapo matava o susto.",
+   "mudou": "O humor para em L6."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "pretextou ligeira necessidade",
+   "problema": "Linguagem de livro.",
+   "mudou": "Virou 'vou ali no mato rapidinho'."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "O marido era o lobisomem.",
+   "problema": "Explicava o que a imagem já diz.",
+   "mudou": "Termina em 'vermelha'."
+  }
+ ],
+ "ponto_mais_fraco": "Quem já conhece o causo adivinha em L4; o que segura é a cara de pau de L6.",
+ "rubrica": {
+  "premissa": {
+   "nota": 4,
+   "por_que": "L1 põe o perigo e a prova na mesma frase."
+  },
+  "gancho": {
+   "nota": 4,
+   "por_que": "L1 é ação que se entende no mudo."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L4, L6 e L8 mudam a situação."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L9 usa o xale de L1."
+  },
+  "originalidade": {
+   "nota": 3,
+   "por_que": "L4 permite adivinhar; o causo é conhecido."
+  },
+  "falavel": {
+   "nota": 4,
+   "por_que": "L4 e L9 são curtas."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L6 tem o humor seco do canal."
+  },
+  "integracao": {
+   "nota": 4,
+   "por_que": "L9 só fecha com o foco chegando no dente."
+  },
+  "viabilidade": {
+   "nota": 3,
+   "por_que": "L1 pede o lobisomem, que não existe na fábrica."
+  },
+  "valor_canal": {
+   "nota": 4,
+   "por_que": "L10 chama história de família."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L2 a L9 seguem o texto de Cascudo."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L9 responde onde estava o marido."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L5 causa L9."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 diz que é causo."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L9 não explica."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L4 e L8 têm silêncio."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L3 e L6."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Ele foi ali no mato e já voltava",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "O marido voltou. O xale, não.",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "Que bicho era aquele no mato?",
+    "enfoque": "pergunta"
+   }
+  ],
+  "escolhido": "Ele foi ali no mato e já voltava",
+  "por_que": "Frase de roça, engraçada, e só fica assustadora depois.",
+  "primeiro_quadro": {
+   "quem": "mulher e bicho",
+   "acao": "ela sacode o xale na boca dele",
+   "foco": "xale vermelho",
+   "texto": "lenda popular"
+  },
+  "legenda": "Relato folclórico documentado, recontado por nós. Fonte: Câmara Cascudo, Licantropia sertaneja.",
+  "tags": [
+   "folclore",
+   "lobisomem",
+   "causo",
+   "roca"
+  ]
+ },
+ "rotulo": {
+  "no_video": "Relato folclórico documentado",
+  "na_descricao": "Relato folclórico documentado por Câmara Cascudo, recontado com detalhes nossos. É lenda, não é fato."
+ },
+ "origem": "relato_tradicional",
+ "mecanica": {
+  "cenario_e_rotina": "Casal a pé pela capoeira para visitar um amigo",
+  "regra": "Quando o marido some, o bicho aparece; quando o bicho some, ele volta",
+  "primeira_pista": "O bicho sai da mesma moita em que o marido entrou",
+  "contradicao": "Ele volta sem ter visto nada",
+  "decisao": "Ela chega perto dele dormindo",
+  "revelacao": "A lã do xale está nos dentes dele",
+  "desfecho": "Ela sabe com quem casou"
+ },
+ "fatos": [
+  {
+   "afirmacao": "Um casal atravessava a capoeira para visitar um amigo distante",
+   "linhas": [
+    2
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Câmara Cascudo, Licantropia sertaneja (revista Imburana, UFRN)",
+     "url": "https://periodicos.ufrn.br/imburana/article/download/9914/7013",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "Um casal ia visitar um amigo que morava distante"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O marido entrou no mato por uma necessidade e a mulher foi atacada por um animal",
+   "linhas": [
+    1,
+    3,
+    4
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Câmara Cascudo, Licantropia sertaneja (revista Imburana, UFRN)",
+     "url": "https://periodicos.ufrn.br/imburana/article/download/9914/7013",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "marido pretextou ligeira necessidade e meteu-se pelo mato"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Ela sacudiu o xale de lã vermelha na goela da fera e subiu numa árvore",
+   "linhas": [
+    1,
+    5
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Câmara Cascudo, Licantropia sertaneja (revista Imburana, UFRN)",
+     "url": "https://periodicos.ufrn.br/imburana/article/download/9914/7013",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "sacudiu o xale de lã vermelha na goela da"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "No outro dia ela achou os fios do xale nos dentes do marido",
+   "linhas": [
+    7,
+    8,
+    9
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Câmara Cascudo, Licantropia sertaneja (revista Imburana, UFRN)",
+     "url": "https://periodicos.ufrn.br/imburana/article/download/9914/7013",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "encontrou nos dentes, as felpas do xale"
+     }
+    }
+   ],
+   "incerteza": "Há versões com saia no lugar do xale.",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "O marido perguntando o que ela fazia na árvore é detalhe nosso.",
+  "Cascudo conta a história a partir de Gustavo Barroso."
+ ]
+}

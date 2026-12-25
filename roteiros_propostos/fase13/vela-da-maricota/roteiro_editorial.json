@@ -1,0 +1,635 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "formato": "conto_brasileiro",
+ "content_type": "folklore_or_urban_legend",
+ "editorial_series": "historias_dos_antigos",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "dur_alvo": 42,
+ "id": "vela-da-maricota",
+ "ideia": "vela-da-maricota",
+ "titulo": "Ela guardou a vela errada",
+ "tema": "Lenda da procissão das almas de Mariana, Minas Gerais",
+ "objetivo": "compartilhamento",
+ "promessa": "Você vai saber o que a mulher guardou na gaveta achando que era uma vela.",
+ "conceito": {
+  "situacao": "fofoqueira na janela",
+  "elemento": "vela entregue por um encapuzado",
+  "mecanismo": "quem-vigia-passa-a-ser-visto",
+  "consequencia": "ela guarda o que nao devia",
+  "payoff": "a vela era um osso e ela entra na fila",
+  "estrutura": "regra-quebrada"
+ },
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Fileira de velas na rua escura; na janela, uma mulher espia. Um capuz vira para ela.",
+  "pergunta": "Quem olhou de volta, e o que queria?",
+  "respondida_em": 8,
+  "entrega": "tinha virado osso",
+  "alternativas": [
+   {
+    "texto": "Nunca guarde uma vela para um desconhecido.",
+    "mecanismo": "regra",
+    "por_que_nao": "Boa regra, mas soa como conselho e entrega o objeto."
+   },
+   {
+    "texto": "A procissão passou, e ninguém ali tinha rosto.",
+    "mecanismo": "fato_direto",
+    "por_que_nao": "Assusta, mas perde a fofoqueira, que é a graça."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Ela espiava todo mundo pela janela. Até a noite em que alguém olhou de volta.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "cúmplice, depois seco",
+   "visual": "Olho na fresta; na rua, uma fila de velas passa e um capuz vira para ela",
+   "producao": {
+    "assets": [
+     "senhora",
+     "encapuzado",
+     "vela",
+     "ambiente vila"
+    ],
+    "complexidade": "media",
+    "essencial": "capuz virando para a janela",
+    "plano_b": "um capuz só"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "Contam em Mariana, Minas Gerais, que a Maricota sabia da vida da cidade inteira.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "de quem também gosta de uma fofoca",
+   "visual": "De dia: a cabeça dela acompanha quem passa, da esquerda para a direita",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pessoa",
+     "ambiente vila"
+    ],
+    "complexidade": "baixa",
+    "essencial": "cabeça seguindo quem passa"
+   },
+   "recompensa": "dado",
+   "rehook": true
+  },
+  {
+   "fala": "De dia já não bastava. Ela passou a vigiar de noite também.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "contribui": [
+    "humor",
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "divertido",
+   "visual": "A mesma janela, agora de noite; ela puxa a cadeira e um café",
+   "producao": {
+    "assets": [
+     "senhora",
+     "ambiente vila"
+    ],
+    "complexidade": "baixa",
+    "essencial": "mesma janela de noite"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Numa Sexta-feira Santa, veio uma procissão. Todo mundo de capuz, e nenhum rosto conhecido.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "baixo",
+   "visual": "Fila de velas; ela espreme os olhos, conta nos dedos, desiste",
+   "producao": {
+    "assets": [
+     "senhora",
+     "encapuzado",
+     "vela",
+     "ambiente vila"
+    ],
+    "complexidade": "baixa",
+    "essencial": "capuzes sem rosto"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "Um deles veio até a janela e entregou uma vela: guarda pra mim. Na volta eu pego.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "voz calma",
+   "visual": "Mão de manga comprida estende a vela acesa",
+   "producao": {
+    "assets": [
+     "senhora",
+     "encapuzado",
+     "vela"
+    ],
+    "complexidade": "baixa",
+    "essencial": "vela mudando de mão"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "Maricota ficou toda feliz. Finalmente alguém confiava nela!",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    2,
+    5
+   ],
+   "contribui": [
+    "humor",
+    "informacao"
+   ],
+   "emocao": "orgulhosa",
+   "visual": "Ela guarda a vela na gaveta como quem guarda um segredo, e já quer contar",
+   "producao": {
+    "assets": [
+     "senhora",
+     "vela",
+     "gaveta"
+    ],
+    "complexidade": "baixa",
+    "essencial": "vela na gaveta"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "De madrugada, a procissão voltou. E a mesma mão parou na janela, esperando.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    6
+   ],
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "parando",
+   "visual": "A mão vazia, aberta, no parapeito",
+   "producao": {
+    "assets": [
+     "encapuzado",
+     "senhora",
+     "ambiente vila"
+    ],
+    "complexidade": "baixa",
+    "essencial": "mão aberta na janela"
+   },
+   "recompensa": "pergunta",
+   "silencio": 0.4
+  },
+  {
+   "fala": "Ela abriu a gaveta. A vela tinha virado osso. De gente.",
+   "funcao": "payoff",
+   "liga": "mas",
+   "depende_de": [
+    5,
+    7
+   ],
+   "contribui": [
+    "payoff",
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "três golpes secos",
+   "visual": "A gaveta abre; a luz acende o osso no mesmo lugar da vela",
+   "producao": {
+    "assets": [
+     "senhora",
+     "osso",
+     "gaveta"
+    ],
+    "complexidade": "baixa",
+    "essencial": "osso no lugar da vela"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "Tem quem conte que ela morreu do susto, e hoje anda naquela fila. Olhando as janelas.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    8
+   ],
+   "contribui": [
+    "payoff",
+    "humor",
+    "informacao"
+   ],
+   "emocao": "sereno, terrível",
+   "visual": "A fila passa de novo; um capuz vira para a câmera, com o jeito dela de olhar",
+   "producao": {
+    "assets": [
+     "encapuzado",
+     "vela",
+     "ambiente vila"
+    ],
+    "complexidade": "baixa",
+    "essencial": "capuz virando para nós"
+   },
+   "recompensa": "callback"
+  },
+  {
+   "fala": "Marca aí a Maricota da sua rua.",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    2,
+    9
+   ],
+   "contribui": [
+    "humor"
+   ],
+   "emocao": "maroto",
+   "visual": "Uma janela apaga depressa",
+   "producao": {
+    "assets": [
+     "ambiente vila"
+    ],
+    "complexidade": "baixa",
+    "essencial": "janela apagando"
+   },
+   "recompensa": "piada"
+  }
+ ],
+ "payoff": "A vela era um osso, e quem vigiava a rua passou a fazer parte dela.",
+ "payoff_tipo": "identidade_revelada",
+ "cta": {
+  "tipo": "compartilhamento",
+  "forma": "explicito",
+  "por_que": "Todo mundo conhece uma Maricota; a piada é o motivo de mandar e fecha com o personagem."
+ },
+ "humor": [
+  {
+   "linha": 3,
+   "mecanismo": "escalada",
+   "esperava": "ela para",
+   "recebeu": "turno da noite"
+  },
+  {
+   "linha": 6,
+   "mecanismo": "contraste",
+   "esperava": "medo",
+   "recebeu": "orgulho de alguém confiar nela"
+  },
+  {
+   "linha": 10,
+   "mecanismo": "callback",
+   "esperava": "susto final",
+   "recebeu": "a vizinha fofoqueira de verdade"
+  }
+ ],
+ "visual_novo": [
+  "encapuzado",
+  "vela",
+  "osso",
+  "gaveta"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Mariana tinha toque de recolher às nove.",
+   "problema": "Explicação que atrasava a procissão.",
+   "mudou": "Cortada."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "encomendação das almas",
+   "problema": "Pede aula.",
+   "mudou": "Só 'procissão'."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "A vela chegava sem motivo.",
+   "mudou": "L6 liga a vela ao defeito dela: ninguém confiava."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "Graça em cima do osso.",
+   "mudou": "O humor sai em L7 e só volta na CTA."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "osso de perna de defunto",
+   "problema": "Comprido.",
+   "mudou": "'Osso. De gente.'"
+  },
+  {
+   "passada": "fecho",
+   "trecho": "E ela nunca mais fofocou.",
+   "problema": "Moral.",
+   "mudou": "Ela entra na fila e olha as janelas, como em L1."
+  }
+ ],
+ "ponto_mais_fraco": "L9 é a fala mais longa e vem depois do osso: precisa de pausa antes de 'olhando as janelas'.",
+ "rubrica": {
+  "premissa": {
+   "nota": 4,
+   "por_que": "L1: quem vigia é visto."
+  },
+  "gancho": {
+   "nota": 4,
+   "por_que": "L1 mostra o capuz virando."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L5 e L7 mudam a situação."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L8 revela e L9 volta a L1."
+  },
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L6: ela fica feliz na pior hora."
+  },
+  "falavel": {
+   "nota": 4,
+   "por_que": "L8 são três frases curtas."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L3 e L6 têm o humor do canal."
+  },
+  "integracao": {
+   "nota": 4,
+   "por_que": "L8 depende da gaveta."
+  },
+  "viabilidade": {
+   "nota": 4,
+   "por_que": "L1 a L9 cabem em uma janela e uma rua."
+  },
+  "valor_canal": {
+   "nota": 4,
+   "por_que": "L10 dá motivo de mandar."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L2 a L9 seguem a lenda contada por Hebe Rola, de Mariana."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L8 responde."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L6 prepara L8."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 diz onde se conta."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L9 avisa que é uma das versões."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L7 tem silêncio."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L6."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Ela guardou a vela errada",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "Quem entregou essa vela?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "A fofoqueira e a procissão",
+    "enfoque": "contraste"
+   }
+  ],
+  "escolhido": "Ela guardou a vela errada",
+  "por_que": "Curto, concreto, e não entrega o osso.",
+  "primeiro_quadro": {
+   "quem": "Maricota",
+   "acao": "espia pela fresta",
+   "foco": "capuz virando",
+   "texto": "lenda popular"
+  },
+  "legenda": "Relato folclórico documentado de Mariana (MG), recontado por nós. Existem outras versões.",
+  "tags": [
+   "folclore",
+   "mariana",
+   "minas",
+   "lenda"
+  ]
+ },
+ "rotulo": {
+  "no_video": "Relato folclórico documentado",
+  "na_descricao": "Relato folclórico documentado de Mariana (MG), recontado com detalhes nossos. É lenda, não é fato."
+ },
+ "origem": "relato_tradicional",
+ "mecanica": {
+  "cenario_e_rotina": "Mulher que vigia a rua pela janela, de dia e de noite",
+  "regra": "A noite é dos mortos: quem espia pode ser visto",
+  "primeira_pista": "Procissão sem nenhum rosto conhecido",
+  "contradicao": "Alguém confia logo na fofoqueira",
+  "decisao": "Ela aceita guardar a vela",
+  "revelacao": "A vela virou osso de gente dentro da gaveta",
+  "desfecho": "Ela passa a andar na procissão, olhando as janelas"
+ },
+ "fatos": [
+  {
+   "afirmacao": "Maricota passava os dias na janela fiscalizando a vida alheia e passou a vigiar de noite",
+   "linhas": [
+    1,
+    2,
+    3
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal do Brasil, 26/03/2016: lendas de Mariana",
+     "url": "https://www.jb.com.br/cultura/noticias/2016/03/26/procissao-cultural-encena-lendas-do-folclore-popular-nas-ruas-de-mariana.html",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "uma senhora chamada Maricota passava seus dias na janela, fiscalizando a vida alheia"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Numa Sexta-feira Santa viu uma procissão de gente com o rosto escondido no capuz",
+   "linhas": [
+    4
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal do Brasil, 26/03/2016: lendas de Mariana",
+     "url": "https://www.jb.com.br/cultura/noticias/2016/03/26/procissao-cultural-encena-lendas-do-folclore-popular-nas-ruas-de-mariana.html",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "viu uma procissão se aproximar, mas as pessoas escondiam o rosto dentro do capuz"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Um dos integrantes pediu que ela guardasse a vela, e ela ficou feliz com a confiança",
+   "linhas": [
+    5,
+    6
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal do Brasil, 26/03/2016: lendas de Mariana",
+     "url": "https://www.jb.com.br/cultura/noticias/2016/03/26/procissao-cultural-encena-lendas-do-folclore-popular-nas-ruas-de-mariana.html",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "Maricota ficou feliz por ver que finalmente alguém lhe tinha confiança"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Na volta, a vela tinha virado osso",
+   "linhas": [
+    7,
+    8
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal do Brasil, 26/03/2016: lendas de Mariana",
+     "url": "https://www.jb.com.br/cultura/noticias/2016/03/26/procissao-cultural-encena-lendas-do-folclore-popular-nas-ruas-de-mariana.html",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "surpreendentemente havia se transformado em um osso de perna de defunto"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Em uma das versões ela morre de susto e passa a integrar a procissão",
+   "linhas": [
+    9
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal do Brasil, 26/03/2016: lendas de Mariana",
+     "url": "https://www.jb.com.br/cultura/noticias/2016/03/26/procissao-cultural-encena-lendas-do-folclore-popular-nas-ruas-de-mariana.html",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "a fofoqueira morre de susto e passa a integrar anualmente a procissão dos mortos"
+     }
+    }
+   ],
+   "incerteza": "O final muda conforme quem conta; a fala diz 'tem quem conte'.",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "Não confundir com a Encomendação das Almas, ritual católico real: nada de ridicularizar a fé.",
+  "A gaveta e o jeito dela de olhar as janelas no fim são detalhes nossos."
+ ]
+}

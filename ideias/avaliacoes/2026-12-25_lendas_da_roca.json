@@ -1,0 +1,242 @@
+{
+ "canal": "acontecidos",
+ "data": "2026-12-25",
+ "aprendizados_consultados": [
+  "APRENDIZADOS.md"
+ ],
+ "ideias": [
+  {
+   "id": "vela-da-maricota",
+   "titulo": "Ela guardou a vela errada",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "um capuz vira para a janela no primeiro quadro"
+    },
+    "curiosidade": {
+     "nota": 9,
+     "justificativa": "quem olhou de volta, e o que queria"
+    },
+    "identificacao": {
+     "nota": 9,
+     "justificativa": "todo mundo conhece a fofoqueira da rua"
+    },
+    "originalidade": {
+     "nota": 7,
+     "justificativa": "lenda conhecida em Minas, pouco vista fora"
+    },
+    "clareza": {
+     "nota": 9,
+     "justificativa": "uma janela, uma vela, um osso"
+    },
+    "retencao": {
+     "nota": 8,
+     "justificativa": "cada passagem da procissão muda a situação"
+    },
+    "recompensa": {
+     "nota": 9,
+     "justificativa": "a vela vira osso dentro da gaveta"
+    },
+    "surpresa": {
+     "nota": 8,
+     "justificativa": "ela fica feliz justamente na pior hora"
+    },
+    "compartilhamento": {
+     "nota": 9,
+     "justificativa": "marcar a Maricota da rua é piada pronta"
+    },
+    "discussao": {
+     "nota": 7,
+     "justificativa": "cada região conta um final diferente"
+    },
+    "conversao": {
+     "nota": 7,
+     "justificativa": "outras lendas de cidade podem vir depois"
+    },
+    "identidade": {
+     "nota": 8,
+     "justificativa": "humor seco ao lado do susto"
+    },
+    "transmissao_social": {
+     "nota": 9,
+     "justificativa": "a fofoqueira que todos têm por perto"
+    },
+    "verificabilidade": {
+     "nota": 7,
+     "justificativa": "uma reportagem com a guardiã da lenda, lida"
+    },
+    "pouco_conhecido": {
+     "nota": 7,
+     "justificativa": "conhecida em Mariana, pouco fora de Minas"
+    },
+    "revelacao_progressiva": {
+     "nota": 9,
+     "justificativa": "capuz, vela, volta, osso e a fila"
+    },
+    "vontade_de_contar": {
+     "nota": 8,
+     "justificativa": "dá para contar na varanda sem errar"
+    }
+   },
+   "riscos": "toca em procissão: respeito à fé; é a segunda lenda com aparição no banco",
+   "diagnostico": "O personagem carrega o vídeo e ainda dá o motivo de mandar. O ponto fraco é a fala 9, comprida depois da revelação."
+  },
+  {
+   "id": "lobisomem-do-xale",
+   "titulo": "Ele foi ali no mato e já voltava",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 9,
+     "justificativa": "bicho e xale vermelho em ação no quadro 0"
+    },
+    "curiosidade": {
+     "nota": 8,
+     "justificativa": "que bicho era aquele, e onde foi o marido"
+    },
+    "identificacao": {
+     "nota": 8,
+     "justificativa": "casal na estrada e parada no mato"
+    },
+    "originalidade": {
+     "nota": 6,
+     "justificativa": "causo clássico, muita gente já ouviu"
+    },
+    "clareza": {
+     "nota": 9,
+     "justificativa": "uma prova simples: fiapo no dente"
+    },
+    "retencao": {
+     "nota": 8,
+     "justificativa": "perigo, piada, sussurro e prova"
+    },
+    "recompensa": {
+     "nota": 9,
+     "justificativa": "o xale do começo volta no dente dele"
+    },
+    "surpresa": {
+     "nota": 7,
+     "justificativa": "quem conhece o causo adivinha antes"
+    },
+    "compartilhamento": {
+     "nota": 8,
+     "justificativa": "causo que se conta em família"
+    },
+    "discussao": {
+     "nota": 8,
+     "justificativa": "cada família tem a sua versão"
+    },
+    "conversao": {
+     "nota": 7,
+     "justificativa": "outros causos de roça podem vir depois"
+    },
+    "identidade": {
+     "nota": 8,
+     "justificativa": "cara de pau do marido na árvore"
+    },
+    "transmissao_social": {
+     "nota": 8,
+     "justificativa": "manda-se para o tio que contava essas histórias"
+    },
+    "verificabilidade": {
+     "nota": 8,
+     "justificativa": "texto de Câmara Cascudo lido na revista da UFRN"
+    },
+    "pouco_conhecido": {
+     "nota": 5,
+     "justificativa": "é um dos causos mais repetidos do país"
+    },
+    "revelacao_progressiva": {
+     "nota": 8,
+     "justificativa": "moita, árvore, sono e fiapo"
+    },
+    "vontade_de_contar": {
+     "nota": 9,
+     "justificativa": "é feito para ser contado em voz alta"
+    }
+   },
+   "riscos": "desfecho conhecido por parte do público; o lobisomem precisa ser construído",
+   "diagnostico": "Tem a melhor imagem inicial e o fecho mais limpo. O ponto fraco é ser conhecido por muita gente."
+  },
+  {
+   "id": "pisadeira-do-telhado",
+   "titulo": "A velha que pisa em quem dorme de barriga cheia",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 7,
+     "justificativa": "velha no telhado olhando quem janta"
+    },
+    "curiosidade": {
+     "nota": 6,
+     "justificativa": "o que ela faz com quem dorme cheio"
+    },
+    "identificacao": {
+     "nota": 8,
+     "justificativa": "todo mundo já dormiu depois de comer demais"
+    },
+    "originalidade": {
+     "nota": 6,
+     "justificativa": "lenda conhecida em São Paulo e Minas"
+    },
+    "clareza": {
+     "nota": 8,
+     "justificativa": "ideia simples de explicar"
+    },
+    "retencao": {
+     "nota": 5,
+     "justificativa": "não tem história, só descrição"
+    },
+    "recompensa": {
+     "nota": 5,
+     "justificativa": "falta um acontecimento que feche"
+    },
+    "surpresa": {
+     "nota": 5,
+     "justificativa": "não há virada de verdade"
+    },
+    "compartilhamento": {
+     "nota": 7,
+     "justificativa": "boa para quem janta tarde"
+    },
+    "discussao": {
+     "nota": 5,
+     "justificativa": "pouco a discutir depois do fim"
+    },
+    "conversao": {
+     "nota": 6,
+     "justificativa": "caso único, não puxa uma série"
+    },
+    "identidade": {
+     "nota": 7,
+     "justificativa": "humor de roça combina com o canal"
+    },
+    "transmissao_social": {
+     "nota": 8,
+     "justificativa": "manda-se para quem janta tarde demais"
+    },
+    "verificabilidade": {
+     "nota": 4,
+     "justificativa": "nenhuma página lida até agora"
+    },
+    "pouco_conhecido": {
+     "nota": 6,
+     "justificativa": "meio conhecida no interior paulista"
+    },
+    "revelacao_progressiva": {
+     "nota": 4,
+     "justificativa": "uma camada só, sem revelação"
+    },
+    "vontade_de_contar": {
+     "nota": 7,
+     "justificativa": "conta-se fácil, mas sem final"
+    }
+   },
+   "riscos": "sem enredo; ainda sem fonte lida",
+   "diagnostico": "Personagem ótimo sem história em volta. Ficaria uma lista de características, que é o que o canal quer evitar."
+  }
+ ],
+ "escolhida": "vela-da-maricota",
+ "motivo": "Foram pedidas duas lendas de roça: vão as duas que têm enredo com virada e fonte lida. A pisadeira ficou de fora por não ter história."
+}
