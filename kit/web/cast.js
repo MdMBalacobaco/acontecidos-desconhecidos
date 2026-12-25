@@ -101,6 +101,12 @@ const hat1518 = (p, o, hp, H, cx, hc, light, seed, facing) => {
     const pts = R([[cx - 0.8 * H.a, yb], [cx - 1.0 * H.a, yb - 0.3 * HH], [cx - 0.7 * H.a, yb - 0.55 * HH], [cx, yb - 0.62 * HH], [cx + 0.7 * H.a, yb - 0.55 * HH], [cx + 1.0 * H.a, yb - 0.3 * HH], [cx + 0.8 * H.a, yb]]);
     p.shadedFill(pts, "#fbf8f0", "#d8d2c4", light, H.a, 0.4); p.poly(pts, null, ow);
     p.band(R([[cx - 0.82 * H.a, yb - 0.02 * HH], [cx + 0.82 * H.a, yb - 0.02 * HH]]), "#efe9dc", 0.08 * HH, 1.2 * u, "round");
+  } else if (o.hat === "bob") { // risca de lado e onda sobre a testa
+    const at = (x, y) => [cx + x * H.a, hc + y * H.b], onda = (P) => p.poly(R(P.map(([x, y]) => at(x, y))), o.hair, ow * 0.8);
+    const cc = (P) => { const q = []; for (let i = 0; i < P.length - 1; i++) { const A = P[Math.max(0, i - 1)], B = P[i], C = P[i + 1], D = P[Math.min(P.length - 1, i + 2)]; for (let j = 0; j < 6; j++) { const t = j / 6, m = (k) => 0.5 * (2 * B[k] + (C[k] - A[k]) * t + (2 * A[k] - 5 * B[k] + 4 * C[k] - D[k]) * t * t + (3 * B[k] - A[k] - 3 * C[k] + D[k]) * t * t * t); q.push([m(0), m(1)]); } } q.push(P[P.length - 1]); return q; };
+    onda(cc([[-0.34, -1.04], [0.2, -1.12], [0.72, -0.9], [1.08, -0.36], [1.14, 0.2], [1.0, 0.44], [0.9, 0.1], [0.72, -0.26], [0.3, -0.44], [-0.1, -0.62], [-0.34, -1.04]]));
+    onda(cc([[-0.3, -1.04], [-0.72, -0.9], [-1.08, -0.36], [-1.14, 0.2], [-1.0, 0.44], [-0.92, 0.06], [-0.74, -0.34], [-0.44, -0.66], [-0.3, -1.04]]));
+    for (const q of [[[0.0, -0.94], [0.5, -0.74], [0.9, -0.26]], [[-0.5, -0.86], [-0.84, -0.5], [-0.98, -0.02]]]) p.stroke(R(cc(q.map(([x, y]) => at(x, y)))), 1.8 * u, mix(o.hair, "#ffffff", 0.28));
   } else if (o.hat === "wig") { // peruca egípcia preta (franja na frente; as laterais são desenhadas atrás da cabeça)
     const cut = cap(0.4, o.wig || "#1b1512", 1.06, false);
     if (cut) for (let i = -3; i <= 3; i++) p.stroke([[cx + i * 0.26 * H.a, cut - 0.12 * HH], [cx + i * 0.26 * H.a, cut - 2 * u]], 1.4 * u, "#3a2e28");
@@ -397,6 +403,7 @@ export const person = (p, o, opts = {}) => {
   const Ah = A + headTilt, [cpx, cpy] = rotAbout([300, chin], rad(A), [300, hipY]);
   p.rot = Ah ? [rad(Ah), 300, chin, cpx - 300, cpy - chin] : null;
   if (o.hat === "hood") { const hb = blobPts(300, hc + 0.1 * H.b, { ...H, a: H.a * 1.22, b: H.b * 1.18, asym: 0, seed: H.seed + 3 }); p.shadedFill(hb, o.hood, mul(o.hood, SH_CLOTH), light, H.a * 1.2); p.inkRing(hb, ow * 0.85, thick); }
+  if (o.hat === "bob") { const bp = blobPts(300, hc + 0.16 * H.b, { ...H, a: H.a * 1.15, b: H.b * 1.0, asym: 0, egg: 0.14, seed: H.seed + 3 }); p.shadedFill(bp, o.hair, mul(o.hair, SH_FELT), light, H.a * 1.2); p.inkRing(bp, ow * 0.85, thick); }   // cabelo curto de 1930 (belem.js): volume atrás da cabeça
   if (o.hat === "wig") p.poly(rrect(300 - 1.16 * H.a, hc - 0.9 * H.b, 300 + 1.16 * H.a, hc + 0.78 * H.b, 22 * u), o.wig || "#1b1512", ow * 0.85);
   if (o.hat === "coif") { const hb = blobPts(300, hc + 0.06 * H.b, { ...H, a: H.a * 1.1, b: H.b * 1.1, asym: 0, seed: H.seed + 3 }); p.shadedFill(hb, "#f6f2e8", "#d9d3c6", light, H.a * 1.1); p.inkRing(hb, ow * 0.85, thick); }
   const hp = blobPts(300, hc, H);

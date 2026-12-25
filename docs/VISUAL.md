@@ -19,6 +19,7 @@ Quem decide: `kit/visual.json`. O que está em `legado` sai no visual antigo; o 
 | `lendas.js` | `encapuzado`, `lobo`, `vela`, `maoPedinte`, `olhosNaMoita`, `xaleSolto`, `bocaDormindo`, `folhas`; objetos de mão `velaMao`, `velaApagada`, `lampiao`, `xicara` |
 | `roca.js` | casa colonial, igreja, `moitaViva` (balança), `arvoreTorta`, `estradaDeTerra`, `renque` (mata que fecha o horizonte), cômoda com gaveta, osso |
 | `sertao.js` | sertão: `arvoreSeca` (galhos que se torcem e apontam), `casaDeTaipa`, `mandacaru`, `terraBatida`, `cova` (panela com bolsa de dinheiro), `corteDeTerra`, `rede`, `folheto` de cordel, `moedaDita`, `chapeuDePalha`, enxada na mão e solta; olho `fundo` e pose `tapa` (mão na boca) no personagem |
+| `belem.js` | cidade antiga e assombração urbana: `taxi` (porta que abre, faróis, passageiros à janela), `facho`, `portaoDeCemiterio`, `tumulo`, `mangueira`, `paredeAzulejo`, `mesaPosta`, `relogio`, `quadro` (retrato que muda o olhar), `foto`, `marmore`, `brocheCarro` e `raio`, `celularCorrida`, `envelope`, `cartaDeRota`, `cinzel`, `flor`, `ruaDeDia`; cabelo curto `bob` no personagem |
 | `medieval.js` | Itália medieval: `muralha` (portão com grade que cai), `casaPortico`, `torre` (com mirante), `poco`, `salaDePedra`, `pergaminho` (mapa), `ameias`, `paredeComArcos`, `aro` |
 
 Som de noite e de susto: `tools/som_terror.py` (grilo, vento, sino, coro, rangido, uivo, rosnado, `leito` com silêncio). Tomadas para o som: `node ../../kit/tools/tomadas.mjs`.

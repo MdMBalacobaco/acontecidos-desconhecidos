@@ -110,3 +110,17 @@ def estalos(dur=1.6, vel=1., sem=4, acelera=1.):   # madeira grossa se torcendo,
     L.append((rangido(dur, .8, 82), 0.)); return somar(L) * vel
 def folheto(vel=1.): t = t_(.18); return highpass(ruido(len(t)), 1500) * np.exp(-t * 26) * np.minimum(1, t / .004) * vel * .6
 def psiu(vel=1.): t = t_(.42); return highpass(ruido(len(t)), 3400) * np.sin(np.pi * t / .42) ** .8 * vel * .5
+
+# ---------- moça do táxi (EP30) ----------
+def motor(dur, vel=1., giro=(26, 34), sem=5):   # motor antigo: pulsos graves com batida irregular; giro = (início, fim) em Hz
+    t = t_(dur); n = len(t); f = np.linspace(giro[0], giro[1], n) * (1 + .03 * lento(n, 3, sem)); ph = np.cumsum(f) / SR; x = np.exp(-(ph % 1) * 7) * (.8 + .2 * np.sin(2 * np.pi * ph / 4)); return borda(lowpass(x - x.mean(), 420) + .25 * bandpass(ruido(n), 200, 900) * np.exp(-(ph % 1) * 5), .06, .12) * vel * .6
+def porta_carro(vel=1.): t = t_(.5); return (baque(1., 92)[:len(t)] if len(baque(1., 92)) >= len(t) else np.pad(baque(1., 92), (0, len(t) - len(baque(1., 92))))) * vel + (bandpass(ruido(len(t)), 900, 3600) * np.exp(-t * 60) * .7 + np.sin(2 * np.pi * 310 * t) * np.exp(-t * 30) * .25) * vel
+def batida_porta(vel=1.): return somar([(baque(.9, 190), 0), (baque(1., 180), .17), (baque(.85, 195), .34)]) * vel
+def talher(vel=1., f=3300): t = t_(.35); return sum(a * np.sin(2 * np.pi * f * r * t) * np.exp(-t * d) for r, a, d in [(1, 1., 26), (1.72, .5, 34), (2.6, .3, 46)]) * vel * .18
+def tique(vel=1.): t = t_(.05); return (bandpass(ruido(len(t)), 1800, 5200) * np.exp(-t * 180) + np.sin(2 * np.pi * 1200 * t) * np.exp(-t * 140) * .5) * vel * .5
+def cinzelada(vel=1.): t = t_(.3); return (np.sin(2 * np.pi * 2350 * t) * np.exp(-t * 34) * .5 + highpass(ruido(len(t)), 2400) * np.exp(-t * 90)) * vel * .55
+def toque_app(vel=1.):                            # chamada de corrida: três notas de sino digital, sem melodia conhecida
+    L = []; 
+    for i, nt in enumerate(('E5', 'B5', 'G#5')): t = t_(.32); L.append((sum(a * np.sin(2 * np.pi * hz(nt) * r * t) for r, a in [(1, 1.), (2, .35), (3, .12)]) * np.exp(-t * 9) * np.minimum(1, t / .004), i * .13))
+    return somar(L) * vel * .24
+def vibra(dur=.4, vel=1.): t = t_(dur); return borda(np.sign(np.sin(2 * np.pi * 155 * t)) * .3 + np.sin(2 * np.pi * 78 * t) * .6, .01, .03) * vel * .35

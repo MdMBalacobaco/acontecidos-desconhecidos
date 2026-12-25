@@ -26,7 +26,7 @@ export const build = async () => {
   const L = [['H1a', 0], ['H1b', 15], ['H1c', F.sextas - 7], ['H1d', F.t1 - 7], ['H2', F.vo1 - 2], ['H3', F.ela1 - 2], ['C1', F.c0 - 2], ['R1', F.d2 - 2], ['R2', F.só - 4], ['T1', F.a1 - 2], ['T2', F.e1 - 2], ['E1', F.ele1 - 2], ['E2', F.já - 2], ['P1', F.lá - 2], ['P2', F.com - 2],
     ['G1', F.ele2 - 2], ['G2', F.nós - 2], ['B1', F.a2 - 2], ['B2', F.e3 - 2], ['V1', F.ele3 - 2], ['V2', F.não - 2], ['V3', F.era2 - 2], ['S1', F.ele4 - 2], ['S2', F.quando - 2], ['F1', F.a3 - 2], ['Z1', F.e5 - 2], ['Z2', F.quê + 4]];
   SHOTS = L.map(([id, a], i) => ({ id, a, b: i + 1 < L.length ? L[i + 1][1] : 99999 })); buildWorld(); window.F = F; window.SHOTS = SHOTS;
-  try { const ff = new FontFace('Luckiest Guy', 'url(../../../kit/fonts/LuckiestGuy.ttf)'); await ff.load(); document.fonts.add(ff); } catch (e) { console.warn('fonte', e); } };
+  try { const ff = new FontFace('Luckiest Guy', 'url(LuckiestGuy.ttf)'); await ff.load(); document.fonts.add(ff); } catch (e) { console.warn('fonte', e); } };
 const shotAt = (f) => SHOTS.find((s) => f >= s.a && f < s.b) || SHOTS[0];
 export const shotId = (f) => shotAt(f).id;
 
