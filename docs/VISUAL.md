@@ -47,7 +47,8 @@ Quem atua, como e com que câmera: `BIBLIA_ATUACAO.md`, na mesma pasta deste arq
 | Visual automático | sim | EP24 e EP26 (cópias) | pendente |
 | Paisagem da estrada e da colina | sim | não (só piloto) | sim |
 | `montarAmbiente` (7 ambientes) | sim | projeto novo criado do zero | pendente |
-| Noite, lendas, roça e `som_terror.py` | sim | EP27 e EP28 | pendente (voto do vídeo) |
+| Noite, lendas, roça e `som_terror.py` | sim | EP27 e EP28 | aprovado (votos de 25/12/2026) |
+| Itália medieval (`medieval.js`) | sim | EP26 v2 | aprovado (voto de 25/12/2026) |
 
 ## Custo medido (máquina sem placa de vídeo, 1080x1920)
 - Por quadro (p50): perfil B 7,4 s; H **6,8 s**. Memória por processo: 1,2 GB → 1,47 GB.
