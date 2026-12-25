@@ -80,7 +80,7 @@
   "conto_brasileiro": {
    "papel": "experimental",
    "proporcao_inicial": 0,
-   "descricao": "Lenda popular ou conto de ficção da série \"Histórias que os antigos contam\". Desligado: só entra na fila com o voto do dono (editorial/perfil.json, series.historias_dos_antigos.ativa).",
+   "descricao": "Lenda popular ou conto de ficção da série \"Histórias que os antigos contam\". Ligado pelo dono em 25/12/2026 (editorial/perfil.json, series.historias_dos_antigos.ativa); cada vídeo só entra na fila com o voto do dono.",
    "estrutura": [
     "Rótulo discreto no vídeo e na descrição (lenda popular, conto fictício ou inspirado no folclore).",
     "Rotina e detalhe estranho.",

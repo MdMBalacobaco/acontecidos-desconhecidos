@@ -35,7 +35,7 @@
 | `caso_real` | principal | 80% | Um acontecimento real com revelação progressiva. |
 | `serie_tematica` | experimental | 10% | Episódios ligados por tema (guerras absurdas, cidades estranhas) com referência ao anterior. |
 | `caso_seguidor_ficcao` | experimental | 10% | Ficção a partir de ideia de seguidor, marcada como ficção (no máximo 1 a cada 5 vídeos). |
-| `conto_brasileiro` | experimental | 0% | Lenda popular ou conto de ficção da série "Histórias que os antigos contam". Desligado: só entra na fila com o voto do dono (editorial/perfil.json, series.historias_dos_antigos.ativa). |
+| `conto_brasileiro` | experimental | 0% | Lenda popular ou conto de ficção da série "Histórias que os antigos contam". Ligado pelo dono em 25/12/2026 (editorial/perfil.json, series.historias_dos_antigos.ativa); cada vídeo só entra na fila com o voto do dono. |
 | `legado` | legado | — | Vídeos anteriores ao núcleo (até dez/2026). Linha de base do canal; fora da comparação entre formatos. |
 
 As proporções são hipótese inicial, ajustadas pelos dados (nucleo/DADOS_E_CONFIANCA.md), não regra fixa.

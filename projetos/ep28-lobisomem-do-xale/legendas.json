@@ -88,7 +88,7 @@
    "cor": "amarelo",
    "palavra": "causo",
    "antes": 0.3,
-   "ate": "casal",
+   "ate": "amigo",
    "y": 300,
    "tam": 92
   },
@@ -97,7 +97,7 @@
    "cor": "branco",
    "palavra": "causo",
    "antes": 0.18,
-   "ate": "casal",
+   "ate": "amigo",
    "y": 392,
    "tam": 48
   }

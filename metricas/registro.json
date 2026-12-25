@@ -129,6 +129,11 @@
    "formato": "caso_real",
    "classificacao": "manual",
    "registrado_em": "2026-12-22"
+  },
+  "ep27-vela-da-maricota": {
+   "formato": "conto_brasileiro",
+   "classificacao": "manual",
+   "registrado_em": "2026-12-25"
   }
  },
  "experimentos": {}

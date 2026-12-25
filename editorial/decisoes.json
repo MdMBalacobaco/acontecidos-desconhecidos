@@ -222,6 +222,14 @@
    "prova": "voto do dono em 25/12/2026: texto aprovado com a CTA trocada; libera só este vídeo, a série continua desligada",
    "sha256": "2a2fa66488cd946d4d4f0a52362d5a61763c2c61ee4cc9e4a8722a42868a0354",
    "texto_sha256": "473c7a030e5b6a16364f207e026d0eba0ba975204f71c413b40b00d131fd5f4c"
+  },
+  {
+   "em": "2026-12-25",
+   "tipo": "serie",
+   "alvo": "historias_dos_antigos",
+   "decisao": "ligar",
+   "por": "dono",
+   "prova": "mensagem do dono em 25/12/2026: 'Pode liberar a publicação de lendas sim.'"
   }
  ]
 }

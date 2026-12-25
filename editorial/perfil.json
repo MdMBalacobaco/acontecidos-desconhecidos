@@ -229,9 +229,14 @@
  },
  "series": {
   "historias_dos_antigos": {
-   "ativa": false,
+   "ativa": true,
+   "aprovacao_humana": {
+    "por": "dono",
+    "em": "2026-12-25",
+    "prova": "mensagem do dono em 25/12/2026: 'Pode liberar a publicação de lendas sim.'"
+   },
    "nome_publico": "Histórias que os antigos contam",
-   "nota": "Série recusada pelo dono em 24/12/2026: guardada, não apagada. Não programar, não produzir, não publicar.",
+   "nota": "Ligada pelo dono em 25/12/2026 (\"Pode liberar a publicação de lendas sim.\"). Tinha sido desligada em 24/12. Cada vídeo continua precisando dos três votos: texto, voz e vídeo pronto.",
    "rotulos": {
     "folklore_or_urban_legend": [
      "relato folclórico documentado",
