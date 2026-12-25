@@ -1,0 +1,105 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ },
+ "destaques": [
+  "pulou",
+  "xale vermelho",
+  "casal",
+  "rapidinho",
+  "bicho#1",
+  "goela",
+  "árvore",
+  "sumiu",
+  "lá em cima",
+  "boca aberta",
+  "dentes",
+  "vermelha",
+  "lobisomem"
+ ],
+ "juntar": [
+  "o bicho",
+  "do mato",
+  "direto nela",
+  "o que",
+  "a mulher",
+  "um xale",
+  "xale vermelho",
+  "é causo",
+  "do sertão",
+  "um casal",
+  "a pé",
+  "um amigo",
+  "morava longe",
+  "no meio",
+  "da capoeira",
+  "o marido",
+  "vou ali",
+  "no mato",
+  "ele entrou",
+  "quem saiu",
+  "foi o bicho",
+  "ela sacudiu",
+  "o xale",
+  "na goela",
+  "goela dele",
+  "e trepou",
+  "numa árvore",
+  "ela estava",
+  "estava fazendo",
+  "lá em cima",
+  "no outro",
+  "outro dia",
+  "ele dormia",
+  "boca aberta",
+  "ela foi",
+  "chegando perto",
+  "uma coisa",
+  "presa nos",
+  "nos dentes",
+  "do marido",
+  "era fiapo",
+  "de lã",
+  "algum caso",
+  "de lobisomem",
+  "nos comentários"
+ ],
+ "selos": [
+  {
+   "texto": "CAUSO DO SERTÃO",
+   "cor": "amarelo",
+   "palavra": "é",
+   "antes": 0.02,
+   "ate": "casal",
+   "y": 300,
+   "tam": 92
+  },
+  {
+   "texto": "RELATO FOLCLÓRICO DOCUMENTADO",
+   "cor": "branco",
+   "palavra": "é",
+   "antes": -0.1,
+   "ate": "casal",
+   "y": 392,
+   "tam": 48
+  }
+ ]
+}

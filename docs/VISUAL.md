@@ -15,9 +15,16 @@ Quem decide: `kit/visual.json`. O que está em `legado` sai no visual antigo; o 
 | `acabamento.js` | pintura, `tufos`, tipos de superfície (`userData.tipo`) |
 | `aderecos.js` | balde e objetos de mão |
 | `atuacao.js`, `luz.js`, `tomadas.js` | rosto, corpo, enquadramento, foco, clima, planos |
+| `noite.js` | `LUZES` (dia, entardecer, luar, assombro, lamparina, breu), `misturar`, `aplicarLuz`, `anoitece(grupo)`, `lua`, `nevoa`, `claroes` (vela e olho que acendem) |
+| `lendas.js` | `encapuzado`, `lobo`, `vela`, `maoPedinte`, `olhosNaMoita`, `xaleSolto`, `bocaDormindo`, `folhas`; objetos de mão `velaMao`, `velaApagada`, `lampiao`, `xicara` |
+| `roca.js` | casa colonial, igreja, `moitaViva` (balança), `arvoreTorta`, `estradaDeTerra`, `renque` (mata que fecha o horizonte), cômoda com gaveta, osso |
+
+Som de noite e de susto: `tools/som_terror.py` (grilo, vento, sino, coro, rangido, uivo, rosnado, `leito` com silêncio). Tomadas para o som: `node ../../kit/tools/tomadas.mjs`.
 
 ## Como usar numa cena nova
 - No `build` da história: `montarAmbiente({ pai: scene, tipo: 'vila', x: 0, livre: (x, z) => Math.abs(x) > 3 })`; por quadro, `andar(f / 30)`.
+- **Cena de medo:** escolha a luz por tomada (`misturar(LUZES.luar, LUZES.assombro, k)`), deixe um único ponto quente no quadro e guarde o silêncio para logo antes da revelação. Medo vem de olho, mão e sombra; sangue, não.
+- Chão comprido precisa de `renque` no fundo: sem ele, o traço de tinta vira uma linha preta no horizonte.
 - **A época manda no cenário:** torre só em `toscana` e `medieval`; `vila` de 1700 a 1930; `cidade` do século XX em diante.
 - Chão grande com textura verde vira grama; pedra, areia e neve continuam o que são. Para forçar: `mesh.userData.tipo = 'pedra'`.
 
@@ -39,12 +46,13 @@ Quem atua, como e com que câmera: `BIBLIA_ATUACAO.md`, na mesma pasta deste arq
 | Visual automático | sim | EP24 e EP26 (cópias) | pendente |
 | Paisagem da estrada e da colina | sim | não (só piloto) | sim |
 | `montarAmbiente` (7 ambientes) | sim | projeto novo criado do zero | pendente |
+| Noite, lendas, roça e `som_terror.py` | sim | EP27 e EP28 | pendente (voto do vídeo) |
 
 ## Custo medido (máquina sem placa de vídeo, 1080x1920)
 - Por quadro (p50): perfil B 7,4 s; H **6,8 s**. Memória por processo: 1,2 GB → 1,47 GB.
 
 ## Pendente e limites conhecidos
-- Interior e cena noturna usam só o acabamento; não há sala ou palácio prontos na biblioteca.
+- Cena noturna: `noite.js`. Interior: só quarto simples montado nos EP27 e EP28; não há sala ou palácio prontos na biblioteca.
 - Mar, navio e ambiente tropical ainda não existem.
 
 ## Voltar atrás

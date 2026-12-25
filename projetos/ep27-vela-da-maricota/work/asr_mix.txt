@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/user/desenho-curto/projetos/ep27-vela-da-maricota/../../tools/asr_palavras.py", line 33, in <module>
+    W = words(sys.argv[1]); json.dump(W, open(sys.argv[2], 'w'), ensure_ascii=False, indent=0)
+                                              ~~~~~~~~^^^
+IndexError: list index out of range

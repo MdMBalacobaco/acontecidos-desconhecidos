@@ -1,0 +1,106 @@
+{
+ "fonte": "Luckiest Guy",
+ "tamanho": 94,
+ "altura": 1500,
+ "max_letras": 17,
+ "max_palavras": 4,
+ "assinatura": {
+  "linhas": [
+   [
+    "ACONTECIDOS",
+    "branco"
+   ],
+   [
+    "DESCONHECIDOS",
+    "amarelo"
+   ]
+  ],
+  "tamanho": 70,
+  "y": 300,
+  "duracao": 1.8,
+  "cauda": 0.2
+ },
+ "destaques": [
+  "olhou de volta",
+  "Maricota#0",
+  "noite#1",
+  "procissão#0",
+  "nenhum rosto",
+  "vela#0",
+  "na volta",
+  "confiava",
+  "voltou",
+  "esperando",
+  "gaveta",
+  "osso",
+  "gente",
+  "susto",
+  "naquela fila",
+  "fofoqueira"
+ ],
+ "juntar": [
+  "ela espiava",
+  "todo mundo",
+  "pela janela",
+  "até a noite",
+  "em que alguém",
+  "olhou de volta",
+  "contam em",
+  "Minas Gerais",
+  "que a Maricota",
+  "da vida",
+  "da cidade",
+  "não bastava",
+  "a vigiar",
+  "de noite",
+  "uma procissão",
+  "de capuz",
+  "nenhum rosto",
+  "um deles",
+  "a janela",
+  "uma vela",
+  "pra mim",
+  "na volta",
+  "eu pego",
+  "toda feliz",
+  "confiava nela",
+  "de madrugada",
+  "a procissão",
+  "mesma mão",
+  "na janela",
+  "a gaveta",
+  "a vela",
+  "tinha virado",
+  "de gente",
+  "tem quem",
+  "do susto",
+  "naquela fila",
+  "as janelas",
+  "alguma fofoqueira",
+  "na sua",
+  "sua rua",
+  "comenta aí",
+  "Sexta-feira Santa",
+  "veio uma"
+ ],
+ "selos": [
+  {
+   "texto": "MARIANA, MG",
+   "cor": "amarelo",
+   "palavra": "contam",
+   "antes": 0.02,
+   "ate": "sabia",
+   "y": 300,
+   "tam": 96
+  },
+  {
+   "texto": "RELATO FOLCLÓRICO DOCUMENTADO",
+   "cor": "branco",
+   "palavra": "contam",
+   "antes": -0.1,
+   "ate": "sabia",
+   "y": 392,
+   "tam": 48
+  }
+ ]
+}
