@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "channel_id": "acontecidos",
+ "script_id": "vela-da-maricota",
+ "voice_profile_id": "dirigida",
+ "beats": [
+  {
+   "id": "b01",
+   "purpose": "hook",
+   "spoken_text": "Ela espiava todo mundo pela janela.",
+   "style": "hushed, eerie storyteller by a campfire",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "olho na fresta"
+   }
+  },
+  {
+   "id": "b02",
+   "purpose": "hook",
+   "spoken_text": "Até a noite em que alguém olhou de volta.",
+   "style": "ominous, slower",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "um capuz vira para ela"
+   }
+  },
+  {
+   "id": "b03",
+   "purpose": "setup",
+   "spoken_text": "Contam em Mariana, Minas Gerais, que a Maricota sabia da vida da cidade inteira.",
+   "style": "confiding, gossipy",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a cabeça dela segue quem passa"
+   }
+  },
+  {
+   "id": "b04",
+   "purpose": "setup",
+   "spoken_text": "De dia já não bastava. Ela passou a vigiar de noite também.",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a mesma janela, agora no escuro"
+   }
+  },
+  {
+   "id": "b05",
+   "purpose": "reaction",
+   "spoken_text": "Numa Sexta-feira Santa, veio uma procissão.",
+   "style": "hushed, suspenseful",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "velas subindo a ladeira na névoa"
+   }
+  },
+  {
+   "id": "b06",
+   "purpose": "reaction",
+   "spoken_text": "Todo mundo de capuz, e nenhum rosto conhecido.",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "capuzes vazios"
+   }
+  },
+  {
+   "id": "b07",
+   "purpose": "reaction",
+   "spoken_text": "Um deles veio até a janela e entregou uma vela:",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a manga comprida estende a vela"
+   }
+  },
+  {
+   "id": "b08",
+   "purpose": "revelation",
+   "spoken_text": "guarda pra mim. Na volta eu pego.",
+   "style": "cold, ghostly whisper",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a vela muda de mão"
+   }
+  },
+  {
+   "id": "b09",
+   "purpose": "punchline",
+   "spoken_text": "Maricota ficou toda feliz. Finalmente alguém confiava nela!",
+   "style": "naive, pleased",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ela guarda a vela na gaveta"
+   }
+  },
+  {
+   "id": "b10",
+   "purpose": "reaction",
+   "spoken_text": "De madrugada, a procissão voltou.",
+   "style": "hushed, tense",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "as velas de novo"
+   }
+  },
+  {
+   "id": "b11",
+   "purpose": "reaction",
+   "spoken_text": "E a mesma mão parou na janela, esperando.",
+   "style": "hushed, slow, tense",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "mão aberta no parapeito"
+   }
+  },
+  {
+   "id": "b12",
+   "purpose": "reaction",
+   "visual_only": true,
+   "duration_s": 1.1,
+   "visual_events": [
+    "ela olha a mão",
+    "ela olha a gaveta"
+   ]
+  },
+  {
+   "id": "b13",
+   "purpose": "revelation",
+   "spoken_text": "Ela abriu a gaveta.",
+   "style": "barely breathing, tense",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "gaveta abrindo"
+   }
+  },
+  {
+   "id": "b14",
+   "purpose": "revelation",
+   "spoken_text": "A vela tinha virado osso. De gente.",
+   "style": "horrified, slow",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o osso no lugar da vela"
+   }
+  },
+  {
+   "id": "b15",
+   "purpose": "conclusion",
+   "spoken_text": "Tem quem conte que ela morreu do susto, e hoje anda naquela fila.",
+   "style": "grave, eerie",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a fila passa de novo"
+   }
+  },
+  {
+   "id": "b16",
+   "purpose": "conclusion",
+   "spoken_text": "Olhando as janelas.",
+   "style": "chilling whisper",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "um capuz vira para nós"
+   }
+  },
+  {
+   "id": "b17",
+   "purpose": "cta",
+   "spoken_text": "Tem alguma fofoqueira na sua rua? Comenta aí.",
+   "style": "sly, inviting",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "uma janela apaga"
+   }
+  }
+ ]
+}

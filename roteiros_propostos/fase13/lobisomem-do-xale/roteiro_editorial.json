@@ -5,7 +5,7 @@
  "content_type": "folklore_or_urban_legend",
  "editorial_series": "historias_dos_antigos",
  "ciclos": 2,
- "revisao_humana": "pendente",
+ "revisao_humana": "aprovada",
  "versao": "1",
  "tem_vitima": false,
  "dur_alvo": 42,
@@ -269,7 +269,7 @@
    "recompensa": "revelação"
   },
   {
-   "fala": "E na sua família, quem é que contava causo de lobisomem?",
+   "fala": "Conhece algum caso de lobisomem? Deixe nos comentários.",
    "funcao": "cta",
    "liga": "entao",
    "depende_de": [
@@ -296,7 +296,7 @@
  "cta": {
   "tipo": "comentario",
   "forma": "pergunta",
-  "por_que": "Causo de família é o que faz a pessoa escrever; a pergunta vem depois da revelação e não a explica."
+  "por_que": "Texto escolhido pelo dono: chama o causo de quem assiste."
  },
  "humor": [
   {

@@ -5,7 +5,7 @@
  "content_type": "folklore_or_urban_legend",
  "editorial_series": "historias_dos_antigos",
  "ciclos": 2,
- "revisao_humana": "pendente",
+ "revisao_humana": "aprovada",
  "versao": "1",
  "tem_vitima": false,
  "dur_alvo": 42,
@@ -271,7 +271,7 @@
    "recompensa": "callback"
   },
   {
-   "fala": "Marca aí a Maricota da sua rua.",
+   "fala": "Tem alguma fofoqueira na sua rua? Comenta aí.",
    "funcao": "cta",
    "liga": "entao",
    "depende_de": [
@@ -296,9 +296,9 @@
  "payoff": "A vela era um osso, e quem vigiava a rua passou a fazer parte dela.",
  "payoff_tipo": "identidade_revelada",
  "cta": {
-  "tipo": "compartilhamento",
-  "forma": "explicito",
-  "por_que": "Todo mundo conhece uma Maricota; a piada é o motivo de mandar e fecha com o personagem."
+  "tipo": "comentario",
+  "forma": "pergunta",
+  "por_que": "Texto escolhido pelo dono: a pergunta retoma a personagem e chama comentário."
  },
  "humor": [
   {

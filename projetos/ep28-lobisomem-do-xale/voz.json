@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "channel_id": "acontecidos",
+ "script_id": "lobisomem-do-xale",
+ "voice_profile_id": "dirigida",
+ "beats": [
+  {
+   "id": "b01",
+   "purpose": "hook",
+   "spoken_text": "O bicho pulou do mato direto nela.",
+   "style": "urgent, frightened storyteller",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "vulto salta"
+   }
+  },
+  {
+   "id": "b02",
+   "purpose": "hook",
+   "spoken_text": "E o que salvou a mulher foi um xale vermelho.",
+   "style": "ominous",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "xale na boca do bicho"
+   }
+  },
+  {
+   "id": "b03",
+   "purpose": "setup",
+   "spoken_text": "É causo do sertão. Um casal ia a pé visitar um amigo que morava longe.",
+   "style": "old countryman telling a ghost story",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "estrada ao luar"
+   }
+  },
+  {
+   "id": "b04",
+   "purpose": "setup",
+   "spoken_text": "No meio da capoeira, o marido falou: vou ali no mato rapidinho.",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ele some na moita"
+   }
+  },
+  {
+   "id": "b05",
+   "purpose": "reaction",
+   "spoken_text": "Ele entrou.",
+   "style": "hushed, suspenseful",
+   "pause_after": "longa",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a moita fecha"
+   }
+  },
+  {
+   "id": "b06",
+   "purpose": "revelation",
+   "spoken_text": "Quem saiu foi o bicho.",
+   "style": "menacing, slow",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "olhos acesos na moita"
+   }
+  },
+  {
+   "id": "b07",
+   "purpose": "reaction",
+   "spoken_text": "Ela sacudiu o xale na goela dele, correu e trepou numa árvore.",
+   "style": "breathless, fast",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "dentes na lã; ela sobe"
+   }
+  },
+  {
+   "id": "b08",
+   "purpose": "reaction",
+   "spoken_text": "O bicho sumiu.",
+   "style": "hushed",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "mato vazio"
+   }
+  },
+  {
+   "id": "b09",
+   "purpose": "punchline",
+   "spoken_text": "Aí o marido voltou, e perguntou o que ela estava fazendo lá em cima.",
+   "style": "suspicious, dry",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ele embaixo, ela em cima"
+   }
+  },
+  {
+   "id": "b10",
+   "purpose": "reaction",
+   "spoken_text": "No outro dia, ele dormia de boca aberta.",
+   "style": "hushed, tense",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "lamparina no quarto"
+   }
+  },
+  {
+   "id": "b11",
+   "purpose": "reaction",
+   "spoken_text": "Ela foi chegando perto.",
+   "style": "hushed, slow, tense",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a lamparina se aproxima"
+   }
+  },
+  {
+   "id": "b12",
+   "purpose": "reaction",
+   "spoken_text": "Tinha uma coisa presa nos dentes do marido.",
+   "style": "barely breathing, tense",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "boca fora de foco"
+   }
+  },
+  {
+   "id": "b13",
+   "purpose": "reaction",
+   "visual_only": true,
+   "duration_s": 1.1,
+   "visual_events": [
+    "o foco chega no dente"
+   ]
+  },
+  {
+   "id": "b14",
+   "purpose": "revelation",
+   "spoken_text": "Era fiapo de lã. Vermelha.",
+   "style": "horrified, slow",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "fiapo no dente; o olho dele abre"
+   }
+  },
+  {
+   "id": "b15",
+   "purpose": "cta",
+   "spoken_text": "Conhece algum caso de lobisomem? Deixe nos comentários.",
+   "style": "sly, inviting",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a moita balança"
+   }
+  }
+ ]
+}
