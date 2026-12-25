@@ -1,0 +1,242 @@
+{
+ "canal": "acontecidos",
+ "data": "2026-12-25",
+ "aprendizados_consultados": [
+  "APRENDIZADOS.md"
+ ],
+ "ideias": [
+  {
+   "id": "botija-da-tia",
+   "titulo": "Ele só precisava ficar calado",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "alma da tia aponta o chão já no primeiro quadro"
+    },
+    "curiosidade": {
+     "nota": 9,
+     "justificativa": "dinheiro enterrado e uma morta que insiste"
+    },
+    "identificacao": {
+     "nota": 9,
+     "justificativa": "quem nunca pensou no que faria com dinheiro achado"
+    },
+    "originalidade": {
+     "nota": 8,
+     "justificativa": "no Nordeste é conhecida, em vídeo curto quase não aparece"
+    },
+    "clareza": {
+     "nota": 8,
+     "justificativa": "três regras simples e uma delas quebrada"
+    },
+    "retencao": {
+     "nota": 9,
+     "justificativa": "sonho, regra, amigo, panela, grito, alma"
+    },
+    "recompensa": {
+     "nota": 9,
+     "justificativa": "o tesouro some por causa da fala dele"
+    },
+    "surpresa": {
+     "nota": 8,
+     "justificativa": "a alegria é o que estraga tudo"
+    },
+    "compartilhamento": {
+     "nota": 8,
+     "justificativa": "frase para repetir com os amigos"
+    },
+    "discussao": {
+     "nota": 9,
+     "justificativa": "cada um tem a sua frase de comemorar"
+    },
+    "conversao": {
+     "nota": 7,
+     "justificativa": "outras histórias de botija podem vir depois"
+    },
+    "identidade": {
+     "nota": 9,
+     "justificativa": "a fala engraçada é do próprio relato"
+    },
+    "transmissao_social": {
+     "nota": 8,
+     "justificativa": "manda-se para quem não sabe guardar segredo"
+    },
+    "verificabilidade": {
+     "nota": 8,
+     "justificativa": "depoimento gravado e publicado em revista da UFRN"
+    },
+    "pouco_conhecido": {
+     "nota": 8,
+     "justificativa": "fora do Nordeste quase ninguém sabe o que é botija"
+    },
+    "revelacao_progressiva": {
+     "nota": 9,
+     "justificativa": "as regras vêm antes e são cobradas uma a uma"
+    },
+    "vontade_de_contar": {
+     "nota": 9,
+     "justificativa": "dá para contar imitando o grito"
+    }
+   },
+   "riscos": "a ligação entre o grito e o sumiço vem das regras da tradição, não do depoimento",
+   "diagnostico": "Melhor mistura de susto e graça. O ponto fraco é a palavra braúna, que a imagem precisa explicar."
+  },
+  {
+   "id": "passageira-do-retrato",
+   "titulo": "Ela mandou cobrar do pai",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "moça de branco faz sinal na porta do cemitério"
+    },
+    "curiosidade": {
+     "nota": 9,
+     "justificativa": "por que ela mandou cobrar de outra pessoa"
+    },
+    "identificacao": {
+     "nota": 8,
+     "justificativa": "todo mundo já pegou corrida e já foi cobrado"
+    },
+    "originalidade": {
+     "nota": 6,
+     "justificativa": "lenda famosa em Belém e com parentes no mundo todo"
+    },
+    "clareza": {
+     "nota": 9,
+     "justificativa": "corrida, cobrança e retrato na parede"
+    },
+    "retencao": {
+     "nota": 9,
+     "justificativa": "o quadro resolve e o broche reabre"
+    },
+    "recompensa": {
+     "nota": 9,
+     "justificativa": "duas revelações, a segunda mais estranha"
+    },
+    "surpresa": {
+     "nota": 8,
+     "justificativa": "quem conhece a lenda não espera o broche"
+    },
+    "compartilhamento": {
+     "nota": 9,
+     "justificativa": "motorista de aplicativo manda para outro motorista"
+    },
+    "discussao": {
+     "nota": 8,
+     "justificativa": "aceitar ou cancelar divide opinião"
+    },
+    "conversao": {
+     "nota": 7,
+     "justificativa": "outras lendas de capital podem vir depois"
+    },
+    "identidade": {
+     "nota": 8,
+     "justificativa": "humor seco na cobrança e respeito com a moça"
+    },
+    "transmissao_social": {
+     "nota": 9,
+     "justificativa": "grupo de motorista é o destino natural"
+    },
+    "verificabilidade": {
+     "nota": 8,
+     "justificativa": "duas reportagens lidas, com o livro que recolheu a lenda"
+    },
+    "pouco_conhecido": {
+     "nota": 6,
+     "justificativa": "muito conhecida no Pará, menos no resto do país"
+    },
+    "revelacao_progressiva": {
+     "nota": 9,
+     "justificativa": "cemitério, almoço, quadro, aniversário e broche"
+    },
+    "vontade_de_contar": {
+     "nota": 9,
+     "justificativa": "a última frase é a melhor de contar"
+    }
+   },
+   "riscos": "a lenda usa uma jovem que existiu e morreu doente: sem piada com a morte e sem dizer o nome na fala",
+   "diagnostico": "O final com o broche salva quem já conhece a história. O ponto fraco é ser lenda famosa."
+  },
+  {
+   "id": "fulozinha-do-fumo",
+   "titulo": "O assobio que esvazia a mata",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 7,
+     "justificativa": "assobio no escuro funciona, mas é só som"
+    },
+    "curiosidade": {
+     "nota": 7,
+     "justificativa": "quem está assobiando ali, e por quê"
+    },
+    "identificacao": {
+     "nota": 6,
+     "justificativa": "pouca gente caça hoje em dia"
+    },
+    "originalidade": {
+     "nota": 6,
+     "justificativa": "muito vista em desenho e vídeo"
+    },
+    "clareza": {
+     "nota": 7,
+     "justificativa": "precisa explicar a oferenda antes"
+    },
+    "retencao": {
+     "nota": 5,
+     "justificativa": "os relatos são curtos, sem enredo"
+    },
+    "recompensa": {
+     "nota": 5,
+     "justificativa": "o caçador só volta de mãos vazias"
+    },
+    "surpresa": {
+     "nota": 5,
+     "justificativa": "não há virada nos relatos lidos"
+    },
+    "compartilhamento": {
+     "nota": 6,
+     "justificativa": "interessa mais a quem é da região"
+    },
+    "discussao": {
+     "nota": 6,
+     "justificativa": "gente que já ouviu o assobio"
+    },
+    "conversao": {
+     "nota": 6,
+     "justificativa": "abre assunto de outras matas"
+    },
+    "identidade": {
+     "nota": 6,
+     "justificativa": "personagem de fé viva pede outro tom"
+    },
+    "transmissao_social": {
+     "nota": 6,
+     "justificativa": "menos gente se reconhece na cena"
+    },
+    "verificabilidade": {
+     "nota": 8,
+     "justificativa": "estudo com moradores de Salgadinho lido inteiro"
+    },
+    "pouco_conhecido": {
+     "nota": 6,
+     "justificativa": "é das mais conhecidas do Nordeste"
+    },
+    "revelacao_progressiva": {
+     "nota": 5,
+     "justificativa": "não há pista que releia o começo"
+    },
+    "vontade_de_contar": {
+     "nota": 6,
+     "justificativa": "boa imagem inicial, mas o final é fraco"
+    }
+   },
+   "riscos": "o estudo trata a figura como entidade da jurema: religião viva não vira monstro na série",
+   "diagnostico": "Descartada por respeito à fé viva da jurema e porque os relatos lidos são curtos, sem um acontecimento que feche."
+  }
+ ],
+ "escolhida": "botija-da-tia",
+ "motivo": "O dono pediu dois roteiros: vão as duas ideias com enredo, virada e fonte lida, uma de roça e uma de cidade. A Fulozinha ficou de fora por ser entidade de religião viva."
+}

@@ -1,0 +1,681 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "formato": "conto_brasileiro",
+ "content_type": "folklore_or_urban_legend",
+ "editorial_series": "historias_dos_antigos",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": true,
+ "dur_alvo": 43,
+ "id": "passageira-do-retrato",
+ "ideia": "passageira-do-retrato",
+ "titulo": "Ela mandou cobrar do pai",
+ "tema": "Lenda da moça do táxi, de Belém do Pará",
+ "objetivo": "comentario",
+ "promessa": "Você vai saber por que uma moça pegou um táxi no cemitério e mandou o pai pagar.",
+ "conceito": {
+  "situacao": "corrida de taxi para cobrar",
+  "elemento": "passageira",
+  "mecanismo": "cobranca-a-quem-ja-morreu",
+  "consequencia": "familia reconhece o retrato",
+  "payoff": "broche de carro no retrato do tumulo",
+  "estrutura": "revelacao-e-prova-extra"
+ },
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Farol de táxi antigo ilumina o portão do cemitério; uma moça de branco já está fazendo sinal.",
+  "pergunta": "Por que ela pegou um táxi ali, e por que o pai paga?",
+  "respondida_em": 7,
+  "entrega": "passeio de táxi",
+  "alternativas": [
+   {
+    "texto": "O taxista foi cobrar uma corrida de quem já tinha morrido.",
+    "mecanismo": "afirmacao_surpreendente",
+    "por_que_nao": "Impacto alto, mas entrega a primeira revelação."
+   },
+   {
+    "texto": "Apareceu um broche na foto de uma moça morta.",
+    "mecanismo": "curiosidade",
+    "por_que_nao": "Queima o final, que é a parte menos conhecida."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "A moça pegou um táxi na porta do cemitério. E mandou cobrar do pai dela.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "natural, com um pé atrás",
+   "visual": "Farol acende o portão; ela já faz sinal; a porta do carro bate",
+   "producao": {
+    "assets": [
+     "moça",
+     "táxi antigo",
+     "portão"
+    ],
+    "complexidade": "media",
+    "essencial": "moça no farol",
+    "plano_b": "só a mão no farol"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "É lenda de Belém do Pará.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "de quem conta na calçada",
+   "visual": "O táxi corta a rua de mangueiras, molhada de chuva",
+   "producao": {
+    "assets": [
+     "táxi antigo",
+     "rua"
+    ],
+    "complexidade": "baixa",
+    "essencial": "táxi e mangueiras"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "O motorista foi cobrar bem na hora do almoço, e a família estranhou.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "natural",
+   "visual": "Três batidas na porta; todos os garfos param",
+   "producao": {
+    "assets": [
+     "família",
+     "mesa",
+     "motorista"
+    ],
+    "complexidade": "media",
+    "essencial": "garfos parando",
+    "plano_b": "só o pai e duas filhas"
+   },
+   "recompensa": "virada",
+   "rehook": true
+  },
+  {
+   "fala": "Só podia ser arte de uma das filhas.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "pai desconfiado",
+   "visual": "O pai olha para as filhas; as duas negam com a cabeça ao mesmo tempo",
+   "producao": {
+    "assets": [
+     "pai",
+     "família"
+    ],
+    "complexidade": "baixa",
+    "essencial": "as duas negando"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Até ele apontar para um quadro na parede: foi aquela ali.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    3,
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "simples, sem saber",
+   "visual": "A mão dele sobe; a câmera segue o dedo até o retrato",
+   "producao": {
+    "assets": [
+     "motorista",
+     "retrato"
+    ],
+    "complexidade": "baixa",
+    "essencial": "dedo no retrato"
+   },
+   "recompensa": "virada",
+   "silencio": 0.5
+  },
+  {
+   "fala": "Silêncio na mesa. A moça do quadro tinha morrido fazia cinco anos.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    5
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "baixo, com respeito",
+   "visual": "O quepe dele cai; a cadeira vazia na mesa",
+   "producao": {
+    "assets": [
+     "motorista",
+     "retrato",
+     "mesa"
+    ],
+    "complexidade": "baixa",
+    "essencial": "cadeira vazia"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "Quando era viva, todo aniversário ela ganhava o mesmo presente: um passeio de táxi.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    6
+   ],
+   "contribui": [
+    "payoff",
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "carinho",
+   "visual": "Lembrança clara: ela de dia, feliz, na janela do táxi; a mesma janela, de noite, vazia",
+   "producao": {
+    "assets": [
+     "moça",
+     "táxi antigo",
+     "rua"
+    ],
+    "complexidade": "media",
+    "essencial": "ela feliz na janela",
+    "plano_b": "só a janela do carro"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "E tem o retrato do túmulo. O pai mandou gravar no mármore, lá na Itália.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    5,
+    6
+   ],
+   "contribui": [
+    "informacao",
+    "expectativa",
+    "progressao"
+   ],
+   "emocao": "mais perto",
+   "visual": "A foto viaja num envelope; um cinzel trabalha na pedra",
+   "producao": {
+    "assets": [
+     "retrato",
+     "mármore"
+    ],
+    "complexidade": "baixa",
+    "essencial": "foto virando pedra"
+   },
+   "recompensa": "pergunta"
+  },
+  {
+   "fala": "Contam que voltou com um broche na blusa. Na foto, não tinha broche nenhum.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    8
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "parando",
+   "visual": "As duas imagens lado a lado; a vela chega perto da blusa",
+   "producao": {
+    "assets": [
+     "retrato",
+     "vela"
+    ],
+    "complexidade": "baixa",
+    "essencial": "antes e depois"
+   },
+   "recompensa": "virada",
+   "silencio": 0.4
+  },
+  {
+   "fala": "O broche era um carro.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    7,
+    9
+   ],
+   "contribui": [
+    "payoff",
+    "informacao"
+   ],
+   "emocao": "última palavra limpa",
+   "visual": "O foco chega: um carrinho de metal. O farol dele acende",
+   "producao": {
+    "assets": [
+     "retrato",
+     "broche"
+    ],
+    "complexidade": "baixa",
+    "essencial": "carrinho na blusa"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "Motorista, essa corrida você aceita ou cancela? Responde aqui embaixo.",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    10
+   ],
+   "contribui": [
+    "humor",
+    "expectativa"
+   ],
+   "emocao": "conversa",
+   "visual": "Celular no painel, corrida chamando: partida, cemitério",
+   "producao": {
+    "assets": [
+     "celular",
+     "táxi"
+    ],
+    "complexidade": "baixa",
+    "essencial": "ponto de partida na tela"
+   },
+   "recompensa": "pergunta"
+  }
+ ],
+ "payoff": "O táxi era o presente de aniversário da filha morta, e o retrato do túmulo ganhou um broche de carro.",
+ "payoff_tipo": "prova_extra",
+ "cta": {
+  "tipo": "comentario",
+  "forma": "pergunta",
+  "por_que": "Duas respostas na ponta da língua, e todo mundo conhece um motorista para marcar."
+ },
+ "humor": [
+  {
+   "linha": 4,
+   "mecanismo": "contraste",
+   "esperava": "medo",
+   "recebeu": "bronca nas filhas erradas"
+  },
+  {
+   "linha": 11,
+   "mecanismo": "contraste",
+   "esperava": "susto final",
+   "recebeu": "a corrida no aplicativo de hoje"
+  }
+ ],
+ "visual_novo": [
+  "táxi antigo",
+  "retrato na parede",
+  "lápide com foto"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "",
+   "problema": "A lenda acabava no quadro, que muita gente já conhece.",
+   "mudou": "O broche virou o segundo final."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "incrustada no mármore",
+   "problema": "Linguagem de reportagem.",
+   "mudou": "Gravada no mármore."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "O táxi parecia acaso.",
+   "mudou": "L7 dá o motivo do táxi e L10 confirma."
+  },
+  {
+   "passada": "humor",
+   "trecho": "Fantasma não paga corrida.",
+   "problema": "Piada com a morte de uma jovem que existiu.",
+   "mudou": "A graça fica na família e no motorista."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "Aquela jovem faleceu há um lustro.",
+   "problema": "Formal.",
+   "mudou": "Tinha morrido fazia cinco anos."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "E até hoje os taxistas têm medo.",
+   "problema": "Muleta de lenda.",
+   "mudou": "O broche era um carro."
+  }
+ ],
+ "ponto_mais_fraco": "A primeira revelação é famosa no Pará; quem segura esse público é o retrato, a partir de L8.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 3,
+   "por_que": "L6 é o final que muita gente conhece; L10 é o menos contado."
+  },
+  "clareza": {
+   "nota": 4,
+   "por_que": "L5 resolve tudo com um dedo apontado."
+  },
+  "hook": {
+   "nota": 4,
+   "por_que": "L1 junta cemitério e cobrança, e se entende no mudo."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L5, L7 e L9 mudam a situação."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L4 tem o humor de cara séria do canal."
+  },
+  "naturalidade": {
+   "nota": 4,
+   "por_que": "L5 é o jeito de um motorista falar."
+  },
+  "visual": {
+   "nota": 4,
+   "por_que": "L10 depende do foco chegando no broche."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L10 volta ao táxi de L1 e de L7."
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L11 dá motivo de mandar a um motorista."
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L2 abre espaço para lendas de outras capitais."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L1 a L10 estão em reportagens lidas."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L7 responde por que ela pegou o táxi."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L7 explica o táxi e o pai de L1."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 diz que é lenda e de onde."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L10 termina sem explicar."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L5 e L9 têm silêncio marcado."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L4 tem a graça sem tocar na morte."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Ela mandou cobrar do pai",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "A corrida que ninguém pediu",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "Quem era a passageira?",
+    "enfoque": "pergunta"
+   }
+  ],
+  "escolhido": "Ela mandou cobrar do pai",
+  "por_que": "Frase comum que só fica estranha depois.",
+  "primeiro_quadro": {
+   "quem": "moça de branco",
+   "acao": "faz sinal para o táxi",
+   "foco": "moça no farol",
+   "texto": "lenda popular"
+  },
+  "legenda": "Relato folclórico documentado de Belém (PA), recontado por nós. Existem outras versões.",
+  "tags": [
+   "folclore",
+   "belem",
+   "para",
+   "lenda"
+  ]
+ },
+ "rotulo": {
+  "no_video": "Relato folclórico documentado",
+  "na_descricao": "Relato folclórico documentado de Belém (PA), recontado com detalhes nossos. É lenda, não é fato."
+ },
+ "origem": "relato_tradicional",
+ "mecanica": {
+  "cenario_e_rotina": "Taxista pega uma passageira e vai cobrar na casa",
+  "regra": "O presente de aniversário dela era andar de táxi",
+  "primeira_pista": "A corrida começa no cemitério",
+  "contradicao": "Ninguém da casa andou de táxi",
+  "decisao": "O motorista aponta para o quadro",
+  "revelacao": "A passageira tinha morrido fazia cinco anos",
+  "desfecho": "O retrato do túmulo aparece com um broche de carro"
+ },
+ "fatos": [
+  {
+   "afirmacao": "Um taxista cobrou da família, na hora do almoço, a corrida de uma jovem que saiu do cemitério",
+   "linhas": [
+    1,
+    3
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Portal Amazônia: Josephina Conte e sua história com os taxistas de Belém",
+     "url": "https://portalamazonia.com/estados/para/josephina-conte-e-sua-historia-com-os-taxistas-de-belem",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "cobrou uma corrida feita por uma jovem do cemitério até a residência"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Os pais pagavam a corrida como presente de aniversário, e ela mandava o motorista cobrar deles",
+   "linhas": [
+    1
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "DOL: Moça do táxi faz 106 anos",
+     "url": "https://dol.com.br/noticias/para/649423/moca-do-taxi-faz-106-anos-e-ainda-fascina-na-era-uber",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "a corrida era paga pelos seus pais"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A família pensou que fossem as outras filhas, até o motorista apontar o quadro",
+   "linhas": [
+    4,
+    5
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Portal Amazônia: Josephina Conte e sua história com os taxistas de Belém",
+     "url": "https://portalamazonia.com/estados/para/josephina-conte-e-sua-historia-com-os-taxistas-de-belem",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "o motorista apontou para um quadro de Josephina"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A história teria começado cinco anos depois da morte da jovem",
+   "linhas": [
+    6
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Portal Amazônia: Josephina Conte e sua história com os taxistas de Belém",
+     "url": "https://portalamazonia.com/estados/para/josephina-conte-e-sua-historia-com-os-taxistas-de-belem",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "a história iniciou cinco anos após a morte da jovem"
+     }
+    }
+   ],
+   "incerteza": "Há muitas versões, com datas diferentes.",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Em vida, ela ganhava de aniversário um passeio de táxi",
+   "linhas": [
+    7
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Portal Amazônia: Josephina Conte e sua história com os taxistas de Belém",
+     "url": "https://portalamazonia.com/estados/para/josephina-conte-e-sua-historia-com-os-taxistas-de-belem",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "presenteada em seu aniversário com uma viagem de táxi"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A foto foi enviada à Itália para o mármore da lápide e voltou com um broche que não estava na original",
+   "linhas": [
+    8,
+    9,
+    10
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Portal Amazônia: Josephina Conte e sua história com os taxistas de Belém",
+     "url": "https://portalamazonia.com/estados/para/josephina-conte-e-sua-historia-com-os-taxistas-de-belem",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "Josephina estava com o broche de um carro na blusa"
+     }
+    }
+   ],
+   "incerteza": "O broche aparece no retrato do túmulo; que ele não existia na foto original é parte da lenda.",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "A lenda usa uma jovem que existiu e morreu doente em 1931: o nome não é dito, e não há piada com a morte.",
+  "O túmulo recebe visitas de devotos: nada de ridicularizar a fé.",
+  "O farol, a cadeira vazia e a tela do aplicativo são encenação nossa."
+ ]
+}

@@ -1,0 +1,719 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "formato": "conto_brasileiro",
+ "content_type": "folklore_or_urban_legend",
+ "editorial_series": "historias_dos_antigos",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "dur_alvo": 44,
+ "id": "botija-da-tia",
+ "ideia": "botija-da-tia",
+ "titulo": "Ele só precisava ficar calado",
+ "tema": "Causo de botija recolhido em Carnaúba dos Dantas, Rio Grande do Norte",
+ "objetivo": "comentario",
+ "promessa": "Você vai saber se ele ficou com o dinheiro que a tia morta deu em sonho.",
+ "conceito": {
+  "situacao": "heranca prometida em sonho",
+  "elemento": "dinheiro enterrado",
+  "mecanismo": "fala-na-hora-errada",
+  "consequencia": "perde tudo na hora de ganhar",
+  "payoff": "tres palavras custam o tesouro",
+  "estrutura": "regra-plantada-e-cobrada"
+ },
+ "gancho": {
+  "mecanismo": "curiosidade",
+  "imagem": "A tia, pálida, sentada na beira da rede dele, aponta para fora da janela, onde a árvore balança.",
+  "pergunta": "Ele vai conseguir pegar o dinheiro?",
+  "respondida_em": 10,
+  "entrega": "sumido tudo",
+  "alternativas": [
+   {
+    "texto": "Ele achou o dinheiro enterrado. E perdeu tudo por causa de três palavras.",
+    "mecanismo": "contradicao",
+    "por_que_nao": "Forte, mas entrega o final e tira o susto da tia."
+   },
+   {
+    "texto": "Se uma alma te oferecer dinheiro, não grite.",
+    "mecanismo": "problema_urgente",
+    "por_que_nao": "Boa graça, mas avisa cedo qual regra ele vai quebrar."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Por três sextas-feiras, a tia morta voltou no sonho dele. Ela queria entregar um dinheiro.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "baixo, perto do ouvido",
+   "visual": "A tia na beira da rede, já apontando; a árvore balança na janela",
+   "producao": {
+    "assets": [
+     "senhora",
+     "rede",
+     "quarto de roça"
+    ],
+    "complexidade": "media",
+    "essencial": "a tia apontando",
+    "plano_b": "só a mão dela apontando"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "É causo do sertão do Rio Grande do Norte.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "de quem conta na varanda",
+   "visual": "Casa de taipa ao luar, a árvore sozinha no terreiro",
+   "producao": {
+    "assets": [
+     "sertão",
+     "casa de roça",
+     "árvore"
+    ],
+    "complexidade": "baixa",
+    "essencial": "casa e árvore juntas"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "Dinheiro enterrado se chama botija, e tem regra: só se arranca de noite, sozinho e calado.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "informacao",
+    "expectativa",
+    "progressao"
+   ],
+   "emocao": "contando nos dedos",
+   "visual": "Corte da terra com a panela no fundo; três dedos sobem: lua, um homem só, dedo na boca",
+   "producao": {
+    "assets": [
+     "panela",
+     "vela",
+     "lua"
+    ],
+    "complexidade": "baixa",
+    "essencial": "dedo na boca"
+   },
+   "recompensa": "dado",
+   "rehook": true
+  },
+  {
+   "fala": "A tia mostrou a árvore certa. E mandou levar uma vela acesa.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    3
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "voz de velha, calma",
+   "visual": "No sonho, ela anda da cozinha até a árvore e para no lugar exato",
+   "producao": {
+    "assets": [
+     "senhora",
+     "árvore",
+     "vela"
+    ],
+    "complexidade": "media",
+    "essencial": "ela para no lugar exato",
+    "plano_b": "pegadas até a árvore"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "Ele levou a vela. E um amigo. Já começou errado.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    3,
+    4
+   ],
+   "contribui": [
+    "humor",
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "seco",
+   "visual": "Os dois na ponta do pé; o amigo tropeça e a enxada bate no balde",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "enxada",
+     "vela"
+    ],
+    "complexidade": "baixa",
+    "essencial": "dois onde era para ter um"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Lá estava a panela velha, com uma bolsa cheia de dinheiro.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    3,
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "quase sem voz",
+   "visual": "A vela desce até o buraco; o brilho sobe no rosto dos dois",
+   "producao": {
+    "assets": [
+     "panela",
+     "moedas",
+     "pessoa",
+     "vela"
+    ],
+    "complexidade": "baixa",
+    "essencial": "brilho no rosto"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "Ele não aguentou: nós agora enrica!",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    3,
+    6
+   ],
+   "contribui": [
+    "humor",
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "grito de alegria",
+   "visual": "Ele pula de braço aberto; o amigo tapa a boca dele tarde demais",
+   "producao": {
+    "assets": [
+     "pessoa"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a mão chega atrasada"
+   },
+   "recompensa": "piada",
+   "silencio": 0.5
+  },
+  {
+   "fala": "A enxada bateu na panela, e a árvore inteira começou a estalar.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    7
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "subindo",
+   "visual": "Galhos se torcem, casca racha, a vela apaga",
+   "producao": {
+    "assets": [
+     "árvore",
+     "enxada",
+     "panela"
+    ],
+    "complexidade": "media",
+    "essencial": "árvore se mexendo sem vento",
+    "plano_b": "só a vela apagando e o som"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "Ele olhou para o lado. Não era mais o amigo. Era a tia.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    1,
+    5,
+    8
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "parando",
+   "visual": "Ele fala com o lado sem olhar; vira a cabeça devagar; é ela",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "senhora",
+     "vela"
+    ],
+    "complexidade": "baixa",
+    "essencial": "ela onde estava o amigo"
+   },
+   "recompensa": "surpresa",
+   "silencio": 0.4
+  },
+  {
+   "fala": "Ele saiu de perto. Quando voltou, tinha sumido tudo.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    6,
+    9
+   ],
+   "contribui": [
+    "payoff",
+    "informacao"
+   ],
+   "emocao": "vazio",
+   "visual": "O chão liso, sem buraco; só a vela apagada",
+   "producao": {
+    "assets": [
+     "árvore",
+     "vela"
+    ],
+    "complexidade": "baixa",
+    "essencial": "chão liso"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "A frase mais cara do sertão tem três palavras.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    3,
+    7,
+    10
+   ],
+   "contribui": [
+    "payoff",
+    "humor"
+   ],
+   "emocao": "sério, de propósito",
+   "visual": "Ele sentado, de mão na própria boca; o amigo olha para ele",
+   "producao": {
+    "assets": [
+     "pessoa"
+    ],
+    "complexidade": "baixa",
+    "essencial": "mão na boca, tarde"
+   },
+   "recompensa": "callback"
+  },
+  {
+   "fala": "E você, ia gritar o quê? Escreve aí.",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    7,
+    11
+   ],
+   "contribui": [
+    "humor",
+    "expectativa"
+   ],
+   "emocao": "conversa",
+   "visual": "No fundo, a tia balança a cabeça e entra na árvore",
+   "producao": {
+    "assets": [
+     "senhora",
+     "árvore"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a tia indo embora"
+   },
+   "recompensa": "pergunta"
+  }
+ ],
+ "payoff": "O dinheiro sumiu porque ele gritou de alegria.",
+ "payoff_tipo": "regra_cobrada",
+ "cta": {
+  "tipo": "comentario",
+  "forma": "pergunta",
+  "por_que": "Retoma o grito e cada pessoa responde com a própria frase."
+ },
+ "humor": [
+  {
+   "linha": 5,
+   "mecanismo": "subestimacao",
+   "esperava": "ele seguir a regra",
+   "recebeu": "quebrou uma antes de sair de casa"
+  },
+  {
+   "linha": 7,
+   "mecanismo": "contraste",
+   "esperava": "silêncio",
+   "recebeu": "o grito mais alto da noite"
+  },
+  {
+   "linha": 11,
+   "mecanismo": "callback",
+   "esperava": "lição de moral",
+   "recebeu": "a conta das palavras"
+  }
+ ],
+ "visual_novo": [
+  "rede",
+  "árvore que estala",
+  "panela de botija"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Ele perdeu tudo por causa de três palavras.",
+   "problema": "Abria pelo fim.",
+   "mudou": "A tia abre e a conta das palavras fecha."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "debaixo da braúna, perto da porta da cozinha",
+   "problema": "Palavra pouco conhecida e endereço comprido.",
+   "mudou": "L4 diz só a árvore certa."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "O dinheiro sumia sem motivo.",
+   "mudou": "L3 planta a regra, L7 quebra, L11 cobra."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "Piada em cima da aparição.",
+   "mudou": "L8 a L10 ficam sérias."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "estraladeira na braúna",
+   "problema": "Difícil de entender ouvindo.",
+   "mudou": "A árvore começou a estalar."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "Moral: segredo bom é segredo guardado.",
+   "problema": "Moral.",
+   "mudou": "A frase mais cara tem três palavras."
+  }
+ ],
+ "ponto_mais_fraco": "L3 é a fala mais longa e leva a história nas costas: precisa sair clara na voz.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L3 apresenta a botija a quem não é do Nordeste."
+  },
+  "clareza": {
+   "nota": 4,
+   "por_que": "L3 diz as regras antes de L5 e L7 quebrarem."
+  },
+  "hook": {
+   "nota": 4,
+   "por_que": "L1 mostra a tia morta já apontando o lugar."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L5, L7 e L9 mudam a situação de verdade."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L5 e L11 têm o humor seco do canal."
+  },
+  "naturalidade": {
+   "nota": 4,
+   "por_que": "L7 é a fala do próprio relato, sem retoque."
+  },
+  "visual": {
+   "nota": 4,
+   "por_que": "L9 só assusta porque a cena mostra a troca."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L11 cobra a regra que L3 plantou."
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L11 é frase pronta para quem não guarda segredo."
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L12 abre assunto para outras botijas."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L1 e L4 a L10 seguem o depoimento; L3 segue o segundo estudo."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L10 responde o que L1 promete."
+  },
+  "causalidade": {
+   "nota": 3,
+   "por_que": "L11 liga grito e perda pela tradição, não pelo depoimento."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 diz de onde é e que é causo."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L10 e L11 fecham sem explicar."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L7 e L9 têm silêncio marcado."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L5 tem a cara séria do canal."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Ele só precisava ficar calado",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "A tia morta veio pagar",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "Quem enterrou esse dinheiro?",
+    "enfoque": "pergunta"
+   }
+  ],
+  "escolhido": "Ele só precisava ficar calado",
+  "por_que": "Curto, engraçado, e não conta o que aconteceu.",
+  "primeiro_quadro": {
+   "quem": "tia",
+   "acao": "aponta para fora",
+   "foco": "mão da tia",
+   "texto": "lenda popular"
+  },
+  "legenda": "Relato folclórico documentado em Carnaúba dos Dantas (RN), recontado por nós.",
+  "tags": [
+   "folclore",
+   "botija",
+   "sertao",
+   "causo"
+  ]
+ },
+ "rotulo": {
+  "no_video": "Relato folclórico documentado",
+  "na_descricao": "Relato folclórico documentado em Carnaúba dos Dantas (RN), recontado com detalhes nossos. É lenda, não é fato."
+ },
+ "origem": "relato_tradicional",
+ "mecanica": {
+  "cenario_e_rotina": "Homem do sertão sonha com a tia toda sexta-feira",
+  "regra": "Botija se arranca de noite, sozinho e calado",
+  "primeira_pista": "O sonho se repete igual",
+  "contradicao": "Ele leva um amigo",
+  "decisao": "Ele grita quando vê o dinheiro",
+  "revelacao": "A tia está do lado dele",
+  "desfecho": "Tudo some"
+ },
+ "fatos": [
+  {
+   "afirmacao": "Um homem sonhou três sextas-feiras com a botija de uma tia rica, que indicou o lugar e pediu uma vela acesa",
+   "linhas": [
+    1,
+    4
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Dantas, Desvendando o saber popular (revista Mneme, UFRN, 2005)",
+     "url": "https://periodicos.ufrn.br/mneme/article/download/326/299/933",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "Sonhou três sextas-feiras"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Botija é dinheiro ou joia enterrada, oferecida em sonho por almas",
+   "linhas": [
+    1,
+    3
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Macedo e Lopes, A botija da Serra da Rajada (revista Inter-Legere, UFRN, 2012)",
+     "url": "https://periodicos.ufrn.br/interlegere/article/download/4210/3446/9565",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "as botijas são tesouros em forma de moedas"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A tradição manda arrancar à noite, sozinho e em silêncio",
+   "linhas": [
+    3
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Macedo e Lopes, A botija da Serra da Rajada (revista Inter-Legere, UFRN, 2012)",
+     "url": "https://periodicos.ufrn.br/interlegere/article/download/4210/3446/9565",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "Trabalhar à noite, ir sozinho, em silêncio"
+     }
+    }
+   ],
+   "incerteza": "As regras variam de lugar para lugar.",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Ele foi com outro homem e achou a panela com a bolsa cheia de dinheiro",
+   "linhas": [
+    5,
+    6
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Dantas, Desvendando o saber popular (revista Mneme, UFRN, 2005)",
+     "url": "https://periodicos.ufrn.br/mneme/article/download/326/299/933",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "com uma bolsa cheia de dinheiro"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Ele comemorou dizendo que agora enricavam",
+   "linhas": [
+    7,
+    11
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Dantas, Desvendando o saber popular (revista Mneme, UFRN, 2005)",
+     "url": "https://periodicos.ufrn.br/mneme/article/download/326/299/933",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "Nós agora enrica"
+     }
+    }
+   ],
+   "incerteza": "O depoimento não diz que a perda foi por causa da fala; a ligação vem das regras da tradição.",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Quando bateu na panela, a árvore estalou e ele viu a alma ao lado; ao voltar, tudo tinha sumido",
+   "linhas": [
+    8,
+    9,
+    10
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Dantas, Desvendando o saber popular (revista Mneme, UFRN, 2005)",
+     "url": "https://periodicos.ufrn.br/mneme/article/download/326/299/933",
+     "consulta": {
+      "em": "2026-12-25",
+      "situacao": "lida",
+      "trecho": "começou uma estraladeira na braúna"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-25",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "O depoimento cita nomes de família: nenhum nome entra na fala, na tela ou na descrição.",
+  "Ser noite, o grito alto e o amigo trocado pela tia no quadro são encenação nossa.",
+  "L11 é brincadeira do narrador, apoiada na regra de L3."
+ ]
+}
