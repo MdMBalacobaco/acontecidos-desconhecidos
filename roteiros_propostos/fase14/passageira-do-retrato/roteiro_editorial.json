@@ -5,7 +5,7 @@
  "content_type": "folklore_or_urban_legend",
  "editorial_series": "historias_dos_antigos",
  "ciclos": 2,
- "revisao_humana": "pendente",
+ "revisao_humana": "aprovada",
  "versao": "1",
  "tem_vitima": true,
  "dur_alvo": 43,
@@ -293,7 +293,7 @@
    "recompensa": "revelação"
   },
   {
-   "fala": "Motorista, essa corrida você aceita ou cancela? Responde aqui embaixo.",
+   "fala": "Essa corrida você aceita ou cancela? Responde aqui embaixo.",
    "funcao": "cta",
    "liga": "entao",
    "depende_de": [
@@ -322,7 +322,7 @@
  "cta": {
   "tipo": "comentario",
   "forma": "pergunta",
-  "por_que": "Duas respostas na ponta da língua, e todo mundo conhece um motorista para marcar."
+  "por_que": "Texto ajustado pelo dono: vale para qualquer pessoa, não só motorista."
  },
  "humor": [
   {
@@ -417,7 +417,7 @@
   },
   "compartilhamento": {
    "nota": 4,
-   "por_que": "L11 dá motivo de mandar a um motorista."
+   "por_que": "L11 é uma escolha que qualquer um responde."
   },
   "conversao": {
    "nota": 3,

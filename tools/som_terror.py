@@ -96,3 +96,17 @@ def leito(dur, tensao, calar=(), tom='A1', pulso=None):
     for a, z in calar: g *= 1 - np.clip((t - a) / .10, 0, 1) * np.clip((z - t) / .02, 0, 1)
     x *= g; st = reverb(np.stack([x, x], 1), .22, 1.8)[:n]; st *= (.06 + .94 * g)[:, None]
     i, j = int(.03 * SR), int(.22 * SR); st[:i] *= np.linspace(0, 1, i)[:, None]; st[-j:] *= np.linspace(1, 0, j)[:, None] ** 2; return st
+
+# ---------- botija (EP29) ----------
+def moeda(vel=1., f=2900):           # moeda batendo: parciais metálicos curtos
+    t = t_(.5); return sum(a * np.sin(2 * np.pi * f * r * t) * np.exp(-t * d) for r, a, d in [(1, 1., 11), (1.51, .6, 15), (2.37, .4, 20), (3.1, .2, 28)]) * np.minimum(1, t / .001) * vel * .22
+def punhado(n=7, dur=.6, vel=1., sem=1):  # várias moedas caindo
+    r = np.random.default_rng(sem); return somar([(moeda(.5 + .5 * r.uniform(), r.uniform(2300, 3900)), float(x)) for x in np.sort(r.uniform(0, dur, n))]) * vel
+def barro(vel=1.):                   # enxada na panela: choque metálico seco + ronco oco do barro
+    t = t_(.9); x = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, a, d in [(212, 1., 9), (431, .6, 12), (668, .35, 16), (1740, .5, 26), (2510, .35, 34)]); return (x + highpass(ruido(len(t)), 1800) * np.exp(-t * 60) * .8) * vel * .6
+def estalos(dur=1.6, vel=1., sem=4, acelera=1.):   # madeira grossa se torcendo, estalo por estalo
+    r = np.random.default_rng(sem); L, t0 = [], 0.
+    while t0 < dur: L.append((galho(.5 + .7 * r.uniform()) if r.uniform() < .7 else baque(.55, 120 + 80 * r.uniform()), t0)); t0 += r.uniform(.05, .22) * (1 - .5 * acelera * t0 / dur)
+    L.append((rangido(dur, .8, 82), 0.)); return somar(L) * vel
+def folheto(vel=1.): t = t_(.18); return highpass(ruido(len(t)), 1500) * np.exp(-t * 26) * np.minimum(1, t / .004) * vel * .6
+def psiu(vel=1.): t = t_(.42); return highpass(ruido(len(t)), 3400) * np.sin(np.pi * t / .42) ** .8 * vel * .5

@@ -1,0 +1,10 @@
+{
+ "fonte": "Luckiest Guy", "tamanho": 94, "altura": 1500, "max_letras": 17, "max_palavras": 4,
+ "assinatura": { "linhas": [["ACONTECIDOS", "branco"], ["DESCONHECIDOS", "amarelo"]], "tamanho": 70, "y": 300, "duracao": 1.8, "cauda": 0.2 },
+ "destaques": ["tia morta", "dinheiro#1", "causo", "botija", "noite", "sozinho", "calado", "árvore", "vela acesa", "um amigo", "errado", "panela velha", "nós agora", "enrica", "estalar", "era a tia", "sumido", "três palavras", "gritar"],
+ "juntar": ["por três", "a tia", "tia morta", "no sonho", "sonho dele", "ela queria", "um dinheiro", "é causo", "do sertão", "do rio grande", "do norte", "se chama", "tem regra", "só se", "de noite", "e calado", "árvore certa", "e mandou", "uma vela", "vela acesa", "a vela", "e um amigo", "um amigo", "já começou", "lá estava", "panela velha", "uma bolsa", "de dinheiro", "ele não", "nós agora", "a enxada", "na panela", "a árvore", "começou a", "a estalar", "para o lado", "o amigo", "era a tia", "a tia", "de perto", "tinha sumido", "sumido tudo", "mais cara", "três palavras", "e você", "ia gritar", "o quê", "escreve aí"],
+ "selos": [
+  { "texto": "CAUSO DO SERTÃO DO RN", "cor": "amarelo", "palavra": "causo", "antes": 0.3, "ate": "chama", "y": 300, "tam": 80 },
+  { "texto": "RELATO FOLCLÓRICO DOCUMENTADO", "cor": "branco", "palavra": "causo", "antes": 0.18, "ate": "chama", "y": 392, "tam": 48 }
+ ]
+}

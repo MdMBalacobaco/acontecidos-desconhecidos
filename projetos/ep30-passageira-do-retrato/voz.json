@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "channel_id": "acontecidos",
+ "script_id": "passageira-do-retrato",
+ "voice_profile_id": "dirigida",
+ "beats": [
+  {
+   "id": "b01",
+   "purpose": "hook",
+   "spoken_text": "A moça pegou um táxi na porta do cemitério.",
+   "style": "hushed, eerie storyteller",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o farol acende a moça"
+   }
+  },
+  {
+   "id": "b02",
+   "purpose": "hook",
+   "spoken_text": "E mandou cobrar do pai dela.",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a porta do carro bate"
+   }
+  },
+  {
+   "id": "b03",
+   "purpose": "setup",
+   "spoken_text": "É lenda de Belém do Pará.",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "táxi na rua de mangueiras"
+   }
+  },
+  {
+   "id": "b04",
+   "purpose": "reaction",
+   "spoken_text": "O motorista foi cobrar bem na hora do almoço, e a família estranhou.",
+   "style": "natural, confiding",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "os garfos param"
+   }
+  },
+  {
+   "id": "b05",
+   "purpose": "punchline",
+   "spoken_text": "Só podia ser arte de uma das filhas.",
+   "style": "grumpy father, amused",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "as filhas negam com a cabeça"
+   }
+  },
+  {
+   "id": "b06",
+   "purpose": "reaction",
+   "spoken_text": "Até ele apontar para um quadro na parede:",
+   "style": "hushed, tense",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a mão sobe até o retrato"
+   }
+  },
+  {
+   "id": "b07",
+   "purpose": "revelation",
+   "spoken_text": "foi aquela ali.",
+   "style": "innocent, matter-of-fact",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "dedo no retrato"
+   }
+  },
+  {
+   "id": "b08",
+   "purpose": "revelation",
+   "spoken_text": "Silêncio na mesa. A moça do quadro tinha morrido fazia cinco anos.",
+   "style": "low, respectful, slow",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a cadeira vazia"
+   }
+  },
+  {
+   "id": "b09",
+   "purpose": "explanation",
+   "spoken_text": "Quando era viva, todo aniversário ela ganhava o mesmo presente: um passeio de táxi.",
+   "style": "tender",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ela feliz na janela"
+   }
+  },
+  {
+   "id": "b10",
+   "purpose": "setup",
+   "spoken_text": "E tem o retrato do túmulo. O pai mandou gravar no mármore, lá na Itália.",
+   "style": "hushed, suspenseful",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a foto vira pedra"
+   }
+  },
+  {
+   "id": "b11",
+   "purpose": "reaction",
+   "spoken_text": "Contam que voltou com um broche na blusa.",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a vela chega perto da blusa"
+   }
+  },
+  {
+   "id": "b12",
+   "purpose": "reaction",
+   "spoken_text": "Na foto, não tinha broche nenhum.",
+   "style": "hushed, tense",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "as duas imagens lado a lado"
+   }
+  },
+  {
+   "id": "b13",
+   "purpose": "revelation",
+   "spoken_text": "O broche era um carro.",
+   "style": "cold, slow",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o carrinho entra em foco"
+   }
+  },
+  {
+   "id": "b14",
+   "purpose": "cta",
+   "spoken_text": "Essa corrida você aceita ou cancela? Responde aqui embaixo.",
+   "style": "friendly, teasing",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a corrida chama no celular"
+   }
+  }
+ ]
+}

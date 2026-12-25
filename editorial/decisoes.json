@@ -230,6 +230,26 @@
    "decisao": "ligar",
    "por": "dono",
    "prova": "mensagem do dono em 25/12/2026: 'Pode liberar a publicação de lendas sim.'"
+  },
+  {
+   "em": "2026-12-25",
+   "tipo": "roteiro",
+   "alvo": "botija-da-tia",
+   "decisao": "aprovar",
+   "por": "dono",
+   "prova": "voto do dono em 25/12/2026: 'Roteiros aprovados, desenvolva os vídeos.' (CTA do vídeo 2 sem a palavra motorista, a pedido dele)",
+   "sha256": "a7e2ca56cfb53ce28ef80890fb8884a4c97ec8c2e80704e735f6d2e55d6f9c1b",
+   "texto_sha256": "a1a14e94b4efeae42406b8ab8dd2a3c1ecad806cb8076ccabd3255e8464b35f7"
+  },
+  {
+   "em": "2026-12-25",
+   "tipo": "roteiro",
+   "alvo": "passageira-do-retrato",
+   "decisao": "aprovar",
+   "por": "dono",
+   "prova": "voto do dono em 25/12/2026: 'Roteiros aprovados, desenvolva os vídeos.' (CTA do vídeo 2 sem a palavra motorista, a pedido dele)",
+   "sha256": "c274dcc1964eca82057bb3737d9e42b1af84edecd96d85c417d1a247ce5bec14",
+   "texto_sha256": "a73685a73b30c76f7e579909d16ad2efbcfd36287e8e47db2ad29aa6da475737"
   }
  ]
 }

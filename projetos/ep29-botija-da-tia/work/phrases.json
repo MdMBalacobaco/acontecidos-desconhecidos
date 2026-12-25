@@ -1,0 +1,238 @@
+{
+ "phrases": [
+  {
+   "text": "Por três sextas-feiras,",
+   "start": 0.0,
+   "end": 2.0,
+   "f0": 0,
+   "f1": 60,
+   "stop": ","
+  },
+  {
+   "text": "a tia morta voltou no sonho dele.",
+   "start": 2.0,
+   "end": 4.64,
+   "f0": 60,
+   "f1": 139,
+   "stop": "."
+  },
+  {
+   "text": "Ela queria entregar um dinheiro.",
+   "start": 4.64,
+   "end": 6.56,
+   "f0": 139,
+   "f1": 197,
+   "stop": "."
+  },
+  {
+   "text": "É causo do sertão do Rio Grande do Norte.",
+   "start": 6.56,
+   "end": 8.96,
+   "f0": 197,
+   "f1": 269,
+   "stop": "."
+  },
+  {
+   "text": "Dinheiro enterrado se chama botija,",
+   "start": 8.96,
+   "end": 11.36,
+   "f0": 269,
+   "f1": 341,
+   "stop": ","
+  },
+  {
+   "text": "e tem regra:",
+   "start": 11.36,
+   "end": 12.32,
+   "f0": 341,
+   "f1": 370,
+   "stop": ":"
+  },
+  {
+   "text": "só se arranca de noite,",
+   "start": 12.32,
+   "end": 14.08,
+   "f0": 370,
+   "f1": 422,
+   "stop": ","
+  },
+  {
+   "text": "sozinho e calado.",
+   "start": 14.08,
+   "end": 15.68,
+   "f0": 422,
+   "f1": 470,
+   "stop": "."
+  },
+  {
+   "text": "A tia mostrou a árvore certa.",
+   "start": 15.68,
+   "end": 17.52,
+   "f0": 470,
+   "f1": 526,
+   "stop": "."
+  },
+  {
+   "text": "E mandou levar uma vela acesa.",
+   "start": 17.52,
+   "end": 19.44,
+   "f0": 526,
+   "f1": 583,
+   "stop": "."
+  },
+  {
+   "text": "Ele levou a vela.",
+   "start": 19.44,
+   "end": 20.4,
+   "f0": 583,
+   "f1": 612,
+   "stop": "."
+  },
+  {
+   "text": "E um amigo.",
+   "start": 20.4,
+   "end": 21.28,
+   "f0": 612,
+   "f1": 638,
+   "stop": "."
+  },
+  {
+   "text": "Já começou errado.",
+   "start": 21.28,
+   "end": 22.56,
+   "f0": 638,
+   "f1": 677,
+   "stop": "."
+  },
+  {
+   "text": "Lá estava a panela velha,",
+   "start": 22.56,
+   "end": 24.56,
+   "f0": 677,
+   "f1": 737,
+   "stop": ","
+  },
+  {
+   "text": "com uma bolsa cheia de dinheiro.",
+   "start": 24.56,
+   "end": 26.88,
+   "f0": 737,
+   "f1": 806,
+   "stop": "."
+  },
+  {
+   "text": "Ele não aguentou:",
+   "start": 26.88,
+   "end": 28.16,
+   "f0": 806,
+   "f1": 845,
+   "stop": ":"
+  },
+  {
+   "text": "nós agora enrica!",
+   "start": 28.16,
+   "end": 29.68,
+   "f0": 845,
+   "f1": 890,
+   "stop": "!"
+  },
+  {
+   "text": "A enxada bateu na panela,",
+   "start": 29.68,
+   "end": 31.52,
+   "f0": 890,
+   "f1": 946,
+   "stop": ","
+  },
+  {
+   "text": "e a árvore inteira começou a estalar.",
+   "start": 31.52,
+   "end": 33.84,
+   "f0": 946,
+   "f1": 1015,
+   "stop": "."
+  },
+  {
+   "text": "Ele olhou para o lado.",
+   "start": 33.84,
+   "end": 34.88,
+   "f0": 1015,
+   "f1": 1046,
+   "stop": "."
+  },
+  {
+   "text": "Não era mais o amigo.",
+   "start": 34.88,
+   "end": 36.32,
+   "f0": 1046,
+   "f1": 1090,
+   "stop": "."
+  },
+  {
+   "text": "Era a tia.",
+   "start": 36.32,
+   "end": 37.6,
+   "f0": 1090,
+   "f1": 1128,
+   "stop": "."
+  },
+  {
+   "text": "Ele saiu de perto.",
+   "start": 37.6,
+   "end": 38.88,
+   "f0": 1128,
+   "f1": 1166,
+   "stop": "."
+  },
+  {
+   "text": "Quando voltou,",
+   "start": 38.88,
+   "end": 39.6,
+   "f0": 1166,
+   "f1": 1188,
+   "stop": ","
+  },
+  {
+   "text": "tinha sumido tudo.",
+   "start": 39.6,
+   "end": 40.96,
+   "f0": 1188,
+   "f1": 1229,
+   "stop": "."
+  },
+  {
+   "text": "A frase mais cara do sertão tem três palavras.",
+   "start": 40.96,
+   "end": 44.72,
+   "f0": 1229,
+   "f1": 1342,
+   "stop": "."
+  },
+  {
+   "text": "E você,",
+   "start": 44.72,
+   "end": 45.52,
+   "f0": 1342,
+   "f1": 1366,
+   "stop": ","
+  },
+  {
+   "text": "ia gritar o quê?",
+   "start": 45.52,
+   "end": 46.24,
+   "f0": 1366,
+   "f1": 1387,
+   "stop": "?"
+  },
+  {
+   "text": "Escreve aí.",
+   "start": 46.24,
+   "end": 46.802,
+   "f0": 1387,
+   "f1": 1404,
+   "stop": "."
+  }
+ ],
+ "frames": 1431,
+ "duration": 47.7
+}

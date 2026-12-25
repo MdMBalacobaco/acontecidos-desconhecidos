@@ -336,7 +336,7 @@ export const person = (p, o, opts = {}) => {
   const drawArm = (pts) => { p.stroke(curve(pts[0], pts[1], pts[2]), 5.2 * u, armCol); p.dot(pts[2][0], pts[2][1], 5.5 * u); };
   const armList = [-1, 1].map((side, i) => ({ side, pts: armPts(side, arms[i]), front: !!arms[i].front }));
   const hkSide = opts.hanky ? (opts.hanky.side ?? 1) : 0;
-  for (const a of armList) if (!a.front && !instr && a.side !== hkSide) drawArm(a.pts);
+  for (const a of armList) if (!a.front && !instr && a.side !== hkSide && !(opts.tapa && (opts.tapa.lados || [1]).includes(a.side))) drawArm(a.pts);
   // ---- roupa ----
   const skirt = () => {
     const D = { a: 0.5 * W * 1.0, b: 0.5 * ((sole - 0.36 * HH) - (chin - 0.2 * HH)), nTop: 2.0, nBot: 3.0, egg: 0.38, asym: 0.03 * facing, rot: rad(skirtSwish), noise: 0.006, seed: seed + 9 };
@@ -388,7 +388,7 @@ export const person = (p, o, opts = {}) => {
     for (const a of armList) drawArm(reach(a.side, a.side < 0 ? instrHands.left : instrHands.right));
     if (instr === "drum") for (const [side, hd] of [[-1, instrHands.left], [1, instrHands.right]]) p.band([hd, [hd[0] - side * 18 * u, hd[1] - 30 * u]], "#d8b07a", 3 * u, 1.2 * u, "round");
   }
-  for (const a of armList) if (a.front && !instr && a.side !== hkSide) drawArm(a.pts);
+  for (const a of armList) if (a.front && !instr && a.side !== hkSide && !(opts.tapa && (opts.tapa.lados || [1]).includes(a.side))) drawArm(a.pts);
   if (prop) {
     const hand = armList[prop.side > 0 ? 1 : 0].pts[2];
     PROP[prop.kind](p, hand, u, prop.ang || 0, prop.heat ?? t);
@@ -423,6 +423,9 @@ export const person = (p, o, opts = {}) => {
   if (opts.tear) p.ell(300 + 22 * u, hc + 12 * u + (opts.tear % 1) * 14 * u, 3 * u, 4.4 * u, "#9fd4ff", 1.8 * u);
   if (opts.sobre) { const r0 = p.rot; p.rot = A ? [rad(A), 300, hipY] : null; for (const a of armList) if (opts.sobre.includes(a.side)) drawArm(a.pts); p.rot = r0; }   // mão que chega ao rosto passa na frente dele (direcao.js)
   if (opts.pin) noseClip(p, 300 + 7 * u * facing, hc + 9 * u, u, opts.pin);
+  if (opts.tapa) { // mão(s) tapando a própria boca, por cima do rosto: tapa = { lados: [-1, 1], k 0..1 } (o braço de sempre desse lado deve ficar escondido atrás)
+    const kk = opts.tapa.k ?? 1; for (const side of opts.tapa.lados || [1]) { const alvo = [300 + 7 * u * facing + side * (4 + 40 * (1 - kk)) * u, hc + (21 + 46 * (1 - kk)) * u], S = [300 + side * 0.85 * T.a, chin + 0.12 * HH], E = [300 + side * (0.85 * T.a + 0.30 * HH), chin + 0.16 * HH];
+      p.stroke(curve(S, E, alvo), 5.2 * u, armCol); p.ell(alvo[0], alvo[1], 10.5 * u, 7 * u, skin, 3 * u); for (const j of [-1, 0, 1]) p.stroke([[alvo[0] - side * 9 * u, alvo[1] + j * 3.2 * u], [alvo[0] - side * 1 * u, alvo[1] + j * 3.6 * u]], 1.7 * u); } }
   if (opts.hanky) { // mão com lenço apertando o nariz (desenhada por cima do rosto)
     const hk = opts.hanky, side = hk.side ?? 1, k = hk.k ?? 1, nose = [300 + 7 * u * facing + side * 4 * u, hc + (12 + 30 * (1 - k)) * u + 0.5 * HH * (1 - k)];
     const pts = reach(side, nose); p.stroke(curve(pts[0], pts[1], pts[2]), 5.2 * u, armCol);

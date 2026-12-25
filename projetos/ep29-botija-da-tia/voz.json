@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "channel_id": "acontecidos",
+ "script_id": "botija-da-tia",
+ "voice_profile_id": "dirigida",
+ "beats": [
+  {
+   "id": "b01",
+   "purpose": "hook",
+   "spoken_text": "Por três sextas-feiras, a tia morta voltou no sonho dele.",
+   "style": "hushed, eerie storyteller by a campfire",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a tia na beira da rede"
+   }
+  },
+  {
+   "id": "b02",
+   "purpose": "hook",
+   "spoken_text": "Ela queria entregar um dinheiro.",
+   "style": "ominous, slower",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a mão dela aponta a árvore"
+   }
+  },
+  {
+   "id": "b03",
+   "purpose": "setup",
+   "spoken_text": "É causo do sertão do Rio Grande do Norte.",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "casa e árvore ao luar"
+   }
+  },
+  {
+   "id": "b04",
+   "purpose": "setup",
+   "spoken_text": "Dinheiro enterrado se chama botija, e tem regra: só se arranca de noite, sozinho e calado.",
+   "style": "confiding a secret, clear",
+   "emphasis": [
+    "sozinho",
+    "calado"
+   ],
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a panela dentro da terra e três dedos"
+   }
+  },
+  {
+   "id": "b05",
+   "purpose": "reaction",
+   "spoken_text": "A tia mostrou a árvore certa. E mandou levar uma vela acesa.",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ela para no lugar exato"
+   }
+  },
+  {
+   "id": "b06",
+   "purpose": "punchline",
+   "spoken_text": "Ele levou a vela. E um amigo. Já começou errado.",
+   "style": "dry, amused",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "os dois na ponta do pé"
+   }
+  },
+  {
+   "id": "b07",
+   "purpose": "reaction",
+   "spoken_text": "Lá estava a panela velha, com uma bolsa cheia de dinheiro.",
+   "style": "hushed, amazed",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o brilho sobe no rosto"
+   }
+  },
+  {
+   "id": "b08",
+   "purpose": "punchline",
+   "spoken_text": "Ele não aguentou: nós agora enrica!",
+   "style": "bursting with joy, loud",
+   "emphasis": [
+    "nós agora enrica"
+   ],
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ele pula de braço aberto"
+   }
+  },
+  {
+   "id": "b09",
+   "purpose": "reaction",
+   "spoken_text": "A enxada bateu na panela, e a árvore inteira começou a estalar.",
+   "style": "tense, rising",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "galhos se torcem"
+   }
+  },
+  {
+   "id": "b10",
+   "purpose": "reaction",
+   "spoken_text": "Ele olhou para o lado. Não era mais o amigo.",
+   "style": "barely breathing, slow",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ele vira a cabeça devagar"
+   }
+  },
+  {
+   "id": "b11",
+   "purpose": "revelation",
+   "spoken_text": "Era a tia.",
+   "style": "cold whisper",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ela onde estava o amigo"
+   }
+  },
+  {
+   "id": "b12",
+   "purpose": "conclusion",
+   "spoken_text": "Ele saiu de perto. Quando voltou, tinha sumido tudo.",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o chão liso"
+   }
+  },
+  {
+   "id": "b13",
+   "purpose": "punchline",
+   "spoken_text": "A frase mais cara do sertão tem três palavras.",
+   "style": "dry, deliberate",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a mão na própria boca"
+   }
+  },
+  {
+   "id": "b14",
+   "purpose": "cta",
+   "spoken_text": "E você, ia gritar o quê? Escreve aí.",
+   "style": "friendly, teasing",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a tia volta para a árvore"
+   }
+  }
+ ]
+}
