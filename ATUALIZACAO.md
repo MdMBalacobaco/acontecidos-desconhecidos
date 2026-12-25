@@ -24,7 +24,7 @@ Memória menor que 16 GB: `export ESTEIRA_TRABALHADORES=1`.
 
 ## Este canal
 - **Repositório público:** nunca grave números de público, notas do dono, comentários ou e-mails. Sem sons Mixkit e sem vozes de teste.
-- Voz Orus, até 2 pedidos por dia. Contos desligados.
+- Voz Orus, até 2 pedidos por dia. Lendas liberadas pelo dono em 25/12/2026 (série "Histórias que os antigos contam"); cada uma ainda precisa dos três votos.
 - Roteiro aprovado esperando voz e cena: `vendedora-de-hora`. Faltam pelo menos 2 roteiros.
 - Cacareco (`rinoceronte-vereador`): texto e final por montagem aprovados. **Voz bloqueada** até uma pessoa conferir o arquivo do Estadão (26/10/1958 e outubro de 1959).
 - Teste de público aprovado: abrir pelo fato × abrir por uma consequência estranha e verdadeira (6 de cada lado).
