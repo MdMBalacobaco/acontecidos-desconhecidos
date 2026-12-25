@@ -1,4 +1,4 @@
-# Camada editorial (núcleo 1.13.0)
+# Camada editorial (núcleo 1.13.1)
 
 Da ideia ao roteiro final. O código confere o que dá para conferir; quem escreve e quem aprova continuam sendo o roteirista e o dono.
 Passar em tudo significa **"pronto para revisão humana"**, nunca "aprovado" nem "vai reter".
