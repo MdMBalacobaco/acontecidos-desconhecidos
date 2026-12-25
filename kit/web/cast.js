@@ -362,6 +362,10 @@ export const person = (p, o, opts = {}) => {
   if (o.sash) p.clip(tp, () => p.band([[tcx - 0.95 * T.a, chin + 0.02 * HH], [tcx + 1.0 * T.a, torsoBot - 0.02 * HH]], o.sash, 0.1 * HH, 1.3 * u));
   if (o.buttons2) for (let i = 0; i < 4; i++) for (const s of [-1, 1]) p.dot(tcx + s * 0.22 * T.a, chin + 0.22 * HH + i * 0.16 * HH, 2.6 * u, o.buttons2);
   if (o.collar) p.poly(ellPts(tcx, chin + 0.03 * HH, 0.62 * T.a, 0.07 * HH, 0, 180), o.collar, 2.4 * u);
+  if (o.xale) { // xale de lã sobre os ombros, com franja (lendas da roça)
+    const xp = [[tcx - 1.16 * T.a, chin + 0.16 * HH], [tcx - 0.55 * T.a, chin - 0.03 * HH], [tcx + 0.55 * T.a, chin - 0.03 * HH], [tcx + 1.16 * T.a, chin + 0.16 * HH], [tcx + 1.02 * T.a, chin + 0.44 * HH], [tcx + 0.1 * T.a, chin + 0.78 * HH], [tcx - 0.1 * T.a, chin + 0.78 * HH], [tcx - 1.02 * T.a, chin + 0.44 * HH]];
+    for (let i = 0; i <= 14; i++) { const k = i / 14, x = tcx + (k - 0.5) * 2.0 * T.a, y = chin + (0.44 + 0.34 * (1 - Math.abs(2 * k - 1))) * HH; p.stroke([[x, y - 4 * u], [x + 1.5 * u * Math.sin(t * 3 + i), y + 9 * u]], 2.6 * u, shade(o.xale, 0.7)); }
+    p.gradFill(xp, o.xale, mul(o.xale, SH_CLOTH), light); p.clip(xp, () => { for (let i = 0; i < 4; i++) p.stroke([[tcx - 1.2 * T.a, chin + (0.2 + 0.13 * i) * HH], [tcx, chin + (0.42 + 0.13 * i) * HH], [tcx + 1.2 * T.a, chin + (0.2 + 0.13 * i) * HH]], 2 * u, i % 2 ? shade(o.xale, 0.72) : "#f0a08a"); }); p.poly(xp, null, ow * 0.8); }
   if (o.epaul) for (const s of [-1, 1]) { const [sx, sy] = shoulder(s); p.ell(sx - s * 3 * u, sy - 3 * u, 15 * u, 7 * u, o.epaul, 2 * u);
     for (let i = -2; i <= 2; i++) p.stroke([[sx - s * 3 * u + i * 5 * u, sy + 3 * u], [sx - s * 3 * u + i * 5 * u, sy + 12 * u]], 2.4 * u, o.epaul); }
   if (o.bow) { const by = chin + 0.07 * HH; for (const s of [-1, 1]) p.poly([[tcx, by], [tcx + s * 13 * u, by - 8 * u], [tcx + s * 13 * u, by + 8 * u]], o.bow, 1.8 * u); p.ell(tcx, by, 4 * u, 4 * u, o.bow, 1.6 * u); }

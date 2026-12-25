@@ -1,0 +1,230 @@
+{
+ "phrases": [
+  {
+   "text": "Ela espiava todo mundo pela janela.",
+   "start": 0.0,
+   "end": 2.96,
+   "f0": 0,
+   "f1": 89,
+   "stop": "."
+  },
+  {
+   "text": "Até a noite em que alguém olhou de volta.",
+   "start": 2.96,
+   "end": 6.4,
+   "f0": 89,
+   "f1": 192,
+   "stop": "."
+  },
+  {
+   "text": "Contam em Mariana,",
+   "start": 6.4,
+   "end": 7.76,
+   "f0": 192,
+   "f1": 233,
+   "stop": ","
+  },
+  {
+   "text": "Minas Gerais,",
+   "start": 7.76,
+   "end": 8.72,
+   "f0": 233,
+   "f1": 262,
+   "stop": ","
+  },
+  {
+   "text": "que a Maricota sabia da vida da cidade inteira.",
+   "start": 8.72,
+   "end": 11.6,
+   "f0": 262,
+   "f1": 348,
+   "stop": "."
+  },
+  {
+   "text": "De dia já não bastava.",
+   "start": 11.6,
+   "end": 13.2,
+   "f0": 348,
+   "f1": 396,
+   "stop": "."
+  },
+  {
+   "text": "Ela passou a vigiar de noite também.",
+   "start": 13.2,
+   "end": 15.44,
+   "f0": 396,
+   "f1": 463,
+   "stop": "."
+  },
+  {
+   "text": "Numa Sexta-feira Santa,",
+   "start": 15.44,
+   "end": 17.12,
+   "f0": 463,
+   "f1": 514,
+   "stop": ","
+  },
+  {
+   "text": "veio uma procissão.",
+   "start": 17.12,
+   "end": 18.32,
+   "f0": 514,
+   "f1": 550,
+   "stop": "."
+  },
+  {
+   "text": "Todo mundo de capuz,",
+   "start": 18.32,
+   "end": 19.52,
+   "f0": 550,
+   "f1": 586,
+   "stop": ","
+  },
+  {
+   "text": "e nenhum rosto conhecido.",
+   "start": 19.52,
+   "end": 21.16,
+   "f0": 586,
+   "f1": 635,
+   "stop": "."
+  },
+  {
+   "text": "Um deles veio até a janela e entregou uma vela:",
+   "start": 21.16,
+   "end": 24.28,
+   "f0": 635,
+   "f1": 728,
+   "stop": ":"
+  },
+  {
+   "text": "guarda pra mim.",
+   "start": 24.28,
+   "end": 25.08,
+   "f0": 728,
+   "f1": 752,
+   "stop": "."
+  },
+  {
+   "text": "Na volta eu pego.",
+   "start": 25.08,
+   "end": 26.44,
+   "f0": 752,
+   "f1": 793,
+   "stop": "."
+  },
+  {
+   "text": "Maricota ficou toda feliz.",
+   "start": 26.44,
+   "end": 28.12,
+   "f0": 793,
+   "f1": 844,
+   "stop": "."
+  },
+  {
+   "text": "Finalmente alguém confiava nela!",
+   "start": 28.12,
+   "end": 29.56,
+   "f0": 844,
+   "f1": 887,
+   "stop": "!"
+  },
+  {
+   "text": "De madrugada,",
+   "start": 29.56,
+   "end": 30.52,
+   "f0": 887,
+   "f1": 916,
+   "stop": ","
+  },
+  {
+   "text": "a procissão voltou.",
+   "start": 30.52,
+   "end": 31.64,
+   "f0": 916,
+   "f1": 949,
+   "stop": "."
+  },
+  {
+   "text": "E a mesma mão parou na janela,",
+   "start": 31.64,
+   "end": 33.72,
+   "f0": 949,
+   "f1": 1012,
+   "stop": ","
+  },
+  {
+   "text": "esperando.",
+   "start": 33.72,
+   "end": 35.38,
+   "f0": 1012,
+   "f1": 1061,
+   "stop": "."
+  },
+  {
+   "text": "Ela abriu a gaveta.",
+   "start": 35.38,
+   "end": 36.98,
+   "f0": 1061,
+   "f1": 1109,
+   "stop": "."
+  },
+  {
+   "text": "A vela tinha virado osso.",
+   "start": 36.98,
+   "end": 39.14,
+   "f0": 1109,
+   "f1": 1174,
+   "stop": "."
+  },
+  {
+   "text": "De gente.",
+   "start": 39.14,
+   "end": 40.1,
+   "f0": 1174,
+   "f1": 1203,
+   "stop": "."
+  },
+  {
+   "text": "Tem quem conte que ela morreu do susto,",
+   "start": 40.1,
+   "end": 42.26,
+   "f0": 1203,
+   "f1": 1268,
+   "stop": ","
+  },
+  {
+   "text": "e hoje anda naquela fila.",
+   "start": 42.26,
+   "end": 44.1,
+   "f0": 1268,
+   "f1": 1323,
+   "stop": "."
+  },
+  {
+   "text": "Olhando as janelas.",
+   "start": 44.1,
+   "end": 45.95,
+   "f0": 1323,
+   "f1": 1378,
+   "stop": "."
+  },
+  {
+   "text": "Tem alguma fofoqueira na sua rua?",
+   "start": 45.95,
+   "end": 47.95,
+   "f0": 1378,
+   "f1": 1438,
+   "stop": "?"
+  },
+  {
+   "text": "Comenta aí.",
+   "start": 47.95,
+   "end": 48.513,
+   "f0": 1438,
+   "f1": 1455,
+   "stop": "."
+  }
+ ],
+ "frames": 1482,
+ "duration": 49.4
+}

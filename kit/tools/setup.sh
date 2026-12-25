@@ -3,7 +3,7 @@
 # Copia motor (web/), three.js r160 (vendor/) e ferramentas; regenera web/toon.js. Sem rede.
 set -euo pipefail
 KIT="$(cd "$(dirname "$0")/.." && pwd)"; P="$1"; mkdir -p "$P/web" "$P/vendor" "$P/work" "$P/out"
-for f in engine.js luz.js atuacao.js motion.js paint.js toonbase.js cast.js main.js index.html acabamento.js paisagem.js aderecos.js tomadas.js direcao.js; do cp -n "$KIT/web/$f" "$P/web/" 2>/dev/null || true; done
+for f in engine.js luz.js atuacao.js motion.js paint.js toonbase.js cast.js main.js index.html acabamento.js paisagem.js aderecos.js tomadas.js direcao.js noite.js roca.js lendas.js; do cp -n "$KIT/web/$f" "$P/web/" 2>/dev/null || true; done
 cp -n "$KIT/../nucleo/direcao/diretor.js" "$P/web/" 2>/dev/null || true   # núcleo da direção de animação (usado só por direcao.js)
 cp -n "$KIT/../nucleo/direcao/camera.js" "$P/web/" 2>/dev/null || true    # câmera por intenção (usada só por camera_plano.js)
 cp -f "$KIT/../editorial/atuacao.json" "$P/work/atuacao.json"   # planos de câmera e nomes que o plano de direção pode usar
