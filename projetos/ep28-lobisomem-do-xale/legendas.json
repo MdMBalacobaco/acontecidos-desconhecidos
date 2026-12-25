@@ -86,8 +86,8 @@
   {
    "texto": "CAUSO DO SERTÃO",
    "cor": "amarelo",
-   "palavra": "é",
-   "antes": 0.02,
+   "palavra": "causo",
+   "antes": 0.3,
    "ate": "casal",
    "y": 300,
    "tam": 92
@@ -95,8 +95,8 @@
   {
    "texto": "RELATO FOLCLÓRICO DOCUMENTADO",
    "cor": "branco",
-   "palavra": "é",
-   "antes": -0.1,
+   "palavra": "causo",
+   "antes": 0.18,
    "ate": "casal",
    "y": 392,
    "tam": 48
