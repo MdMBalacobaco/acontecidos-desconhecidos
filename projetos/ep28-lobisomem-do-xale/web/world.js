@@ -36,5 +36,5 @@ export const build = () => {
   const ba = tbox(.55, .6, .5, M('#7a5034')); ba.position.set(-2.35, .3, -1.5); Q.add(ba);
   add(Q); WORLD.quarto = Q; prepararClaroes(30, 4);
 };
-/** st = { quarto, sacode 0..1, lua: 0 | 1 (uma lua só no céu: a da esquerda ou a que fica atrás da moita) } */
-export const worldAt = (st, t) => { WORLD.estrada.visible = WORLD.mata.visible = !st.quarto; WORLD.quarto.visible = !!st.quarto; WORLD.luas.forEach((l, i) => { l.visible = i === (st.lua || 0); }); WORLD.moita.userData.balanca(st.sacode || 0, t); WORLD.vento.forEach((m, i) => m.userData.balanca(0, t + i * 2)); WORLD.coberta.scale.z = 1.45 + .06 * Math.sin(t * 2.2); WORLD.coberta.scale.x = 1.36 + .06 * Math.sin(t * 2.2); };
+/** st = { quarto, sacode 0..1, lua: 0 | 1 (uma lua só no céu: a da esquerda ou a que fica atrás da moita), pe: moita baixa no pé da árvore } */
+export const worldAt = (st, t) => { WORLD.estrada.visible = WORLD.mata.visible = !st.quarto; WORLD.quarto.visible = !!st.quarto; WORLD.luas.forEach((l, i) => { l.visible = i === (st.lua || 0); }); WORLD.moita.userData.balanca(st.sacode || 0, t); WORLD.vento.forEach((m, i) => m.userData.balanca(0, t + i * 2)); WORLD.vento[1].position.set(...(st.pe ? [AX - .35, 0, AZ + .5] : [-5.2, 0, -.6])); WORLD.coberta.scale.z = 1.45 + .06 * Math.sin(t * 2.2); WORLD.coberta.scale.x = 1.36 + .06 * Math.sin(t * 2.2); };
