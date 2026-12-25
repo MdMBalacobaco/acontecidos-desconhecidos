@@ -1,4 +1,4 @@
-# Esteira de produção (núcleo 1.13.0)
+# Esteira de produção (núcleo 1.13.1)
 
 Leva um roteiro aprovado até o pacote pronto, com os mesmos programas que a fábrica já usava. Para sozinha quando precisa do dono, de cota ou de arquivo. **Não publica:** o envio real está desligado e não existe ligação com nenhuma plataforma.
 

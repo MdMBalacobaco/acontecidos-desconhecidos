@@ -70,6 +70,10 @@ class Saude(unittest.TestCase):
     def test_todo_problema_diz_o_que_fazer(s): s.w('nucleo/tools/verificar_nucleo.py', 'print("[FAIL] mudou"); raise SystemExit(1)'); L = H.fabrica(s.r)[1]; s.assertTrue(all(f for n, _a, _t, f in L if n != 'OK')); s.assertIn(('BLOQUEIO', 'núcleo'), s.o())
     def test_publicacao_ligada(s): s.w('esteira.json', dict(canal='fisica', publicacao=dict(ao_vivo=True), etapas=[])); s.assertIn(('BLOQUEIO', 'publicação'), s.o())
     def test_voz_e_serie(s): s.w('editorial/voz.json', dict(producao='z', perfis={})); s.w('editorial/perfil.json', dict(series=dict(contos=dict(ativa=True)))); s.assertTrue({('BLOQUEIO', 'voz'), ('BLOQUEIO', 'séries')} <= set(s.o()))
+    def test_serie_ligada_so_com_voto_do_dono(s):
+        ligar = lambda v: s.w('editorial/perfil.json', dict(series=dict(contos=dict(ativa=True, aprovacao_humana=v))))
+        ligar(dict(por='dono', em='2026-12-25', prova='mensagem do dono')); s.assertEqual([x for x in s.o() if x[1] == 'séries'], [])
+        for ruim in (None, {}, 'sim', dict(por='dono'), dict(por='dono', prova=''), dict(por='claude', prova='achei bom')): ligar(ruim); s.assertIn(('BLOQUEIO', 'séries'), s.o(), ruim)
     def test_cota_do_dia(s): s.w('logs/cota_voz.json', {H.datetime.now(H.timezone.utc).date().isoformat(): dict(m=2)}); s.assertEqual(s.o(), [('ATENCAO', 'cota de voz')])
     def test_pacote_mudou(s):
         d = '.esteira/pacotes/j/'; s.w(d + 'video.mp4', 'a'); s.w(d + 'manifesto.json', dict(arquivos={'video.mp4': H.C.sha_arquivo(s.r + '/' + d + 'video.mp4')})); s.assertEqual(s.o(), []); s.w(d + 'video.mp4', 'b'); s.assertEqual(s.o(), [('BLOQUEIO', 'vídeo aprovado')]); os.remove(s.r + '/' + d + 'video.mp4'); s.assertEqual(s.o(), [('BLOQUEIO', 'vídeo aprovado')])
