@@ -139,6 +139,11 @@
    "formato": "conto_brasileiro",
    "classificacao": "manual",
    "registrado_em": "2026-12-25"
+  },
+  "ep29-botija-da-tia": {
+   "formato": "conto_brasileiro",
+   "classificacao": "manual",
+   "registrado_em": "2026-12-25"
   }
  },
  "experimentos": {}
