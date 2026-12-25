@@ -1,0 +1,24 @@
+H1: 5 quadros com mudança
+  6: -0 [] +1 [x_f2]
+  22: -0 [] +1 [x_f3]
+  31: -1 [x_f1] +0 []
+  46: -1 [x_f2] +0 []
+  56: -1 [x_f3] +0 []
+H2: 1 quadros com mudança
+  108: -0 [] +1 [x_xale]
+C5: 2 quadros com mudança
+  475: -0 [] +1 [x_chap]
+  483: -1 [x_f1] +0 []
+C6: 3 quadros com mudança
+  526: -0 [] +1 [x_f1]
+  528: -1 [x_olhos] +1 [lobo]
+  532: -0 [] +1 [x_f2]
+A1: 1 quadros com mudança
+  593: -1 [x_xale] +0 []
+A4: 2 quadros com mudança
+  714: -0 [] +1 [x_f1]
+  744: -1 [x_f1] +0 []
+Z2: 2 quadros com mudança
+  1240: -0 [] +1 [x_f1]
+  1243: -1 [x_olhos] +1 [lobo]
+congelados: nenhum cartão parado por mais de 2.0 s
