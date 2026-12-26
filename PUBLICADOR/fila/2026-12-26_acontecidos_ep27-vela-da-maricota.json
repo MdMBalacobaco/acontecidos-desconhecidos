@@ -21,5 +21,20 @@
  "instagram": {
   "legenda": "Ela vigiava a rua inteira pela janela. Até a noite em que alguém olhou de volta. 🕯️\n\n🪟 Contam em Mariana (MG) que a Maricota sabia da vida de todo mundo\n🌙 Numa Sexta-feira Santa, passou uma procissão só de capuz\n🕯️ Um deles pediu: \"guarda pra mim\"\n🗄️ De madrugada, ela abriu a gaveta\n\n📌 É lenda: relato folclórico documentado, recontado com detalhes nossos.\n\n💬 Tem alguma fofoqueira na sua rua? Comenta aí.\n\n#acontecidosdesconhecidos #lendasbrasileiras #folclore #minasgerais #terror #reels"
  },
- "formato": "conto_brasileiro"
+ "formato": "conto_brasileiro",
+ "publicado": {
+  "youtube": {
+   "status": "ok",
+   "id": "Dsbzd0nolOI",
+   "link": "https://youtube.com/shorts/Dsbzd0nolOI",
+   "privacidade": "public",
+   "em": "2026-12-26T22:39:03+00:00"
+  },
+  "instagram": {
+   "status": "erro",
+   "tentativas": 1,
+   "ultimo_erro": "GET https://graph.facebook.com/v24.0/me -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 26-Dec-26 06:00:00 PST. The current time is Saturday, 26-Dec-26 14:39:03 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"AauRxg1blP2ZRU5v9cTBUCO\"}}",
+   "em": "2026-12-26T22:39:03+00:00"
+  }
+ }
 }
