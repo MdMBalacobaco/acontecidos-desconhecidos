@@ -1,13 +1,12 @@
 # Publicador Acontecidos Desconhecidos
 
-2026-12-25 20:35 (Brasília) · evento: schedule · execução: 51865106415
+2026-12-26 09:47 (Brasília) · evento: workflow_dispatch · execução: 51949850343
 
 ```
-acontecidos/instagram: segredo AD_IG_TOKEN não existe; usando AD_IG_ACCESS_TOKEN
-Publicador · hoje 2026-12-25 (Brasília) · 29 item(ns) na fila
-acontecidos/instagram: publicando 2026-12-02_acontecidos_ep04-guerra-emus.json…
+Publicador · hoje 2026-12-26 (Brasília) · 29 item(ns) na fila · SIMULAÇÃO
+::add-mask::***
 
 Resumo:
-  acontecidos/youtube: já publicou hoje (limite de 1 por dia)
-  acontecidos/instagram: ERRO em 2026-12-02_acontecidos_ep04-guerra-emus.json: GET https://graph.facebook.com/v24.0/me -> HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (instagram_business_account)","type":"OAuthException","code":100,"fbtrace_id":"Az4rZZmvg2uuwV6-yk8IuRh"}}
+  acontecidos/youtube: credenciais OK (refresh token válido, canal "Acontecidos Desconhecidos" · segredos: client_id=YT_CLIENT_ID, client_secret=YT_CLIENT_SECRET, refresh_token=AD_YT_REFRESH_TOKEN) · publicaria 2026-12-26_acontecidos_ep27-vela-da-maricota.json (2026-12-26_acontecidos_ep27-vela-da-maricota.mp4)
+  acontecidos/instagram: credenciais OK (@acontecidosdesconhecidos, conta BUSINESS) · publicaria 2026-12-26_acontecidos_ep27-vela-da-maricota.json (2026-12-26_acontecidos_ep27-vela-da-maricota.mp4)
 ```
