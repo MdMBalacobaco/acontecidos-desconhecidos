@@ -6,7 +6,7 @@ Gerado em 2026-12-26. Só dados do YouTube. Leia junto com `nucleo/DADOS_E_CONFI
 
 > ⚠️ **Coleta ainda não conferida com o YouTube Studio** (`nucleo/VALIDAR_COLETA.md`): todos os números são provisórios e nenhum candidato a aprendizado é listado até a conferência.
 
-Coleta: 2026-12-26T12:53:35+00:00 · leitura: sim · analytics: NÃO
+Coleta: 2026-12-26T16:51:07+00:00 · leitura: sim · analytics: NÃO
 - ⚠️ 3 vídeo(s) publicado(s) sem correspondência no YouTube: ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma (preencha metricas/youtube_ids.json: {"id interno": "id do YouTube"})
 - ⚠️ comentários INDISPONÍVEIS em 12 vídeo(s): HTTP 403 (insufficientPermissions). O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md).
 
@@ -15,7 +15,7 @@ Coleta: 2026-12-26T12:53:35+00:00 · leitura: sim · analytics: NÃO
 Limiares conferidos em 2026-12-21; confirme no Studio.
 
 - Inscritos: **48**
-- Views de Shorts em 90 dias: **31.186** (APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período))
+- Views de Shorts em 90 dias: **31.189** (APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período))
 - Horas de vídeos longos em 12 meses: **—**
 - Uploads públicos em 90 dias: 26
 

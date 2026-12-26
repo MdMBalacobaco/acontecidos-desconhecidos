@@ -1,6 +1,6 @@
 {
  "status": {
-  "coletado_em": "2026-12-26T12:53:35+00:00",
+  "coletado_em": "2026-12-26T16:51:07+00:00",
   "escopos": [
    "https://www.googleapis.com/auth/youtube.readonly",
    "https://www.googleapis.com/auth/youtube.upload",
@@ -27,7 +27,7 @@
   "id": "UCVaNS9_L2DAqjjgSJR67hMw",
   "titulo": "Acontecidos Desconhecidos",
   "inscritos": 48,
-  "views_total": 30361,
+  "views_total": 30382,
   "videos": 26,
   "analytics": {
    "disponivel": false,

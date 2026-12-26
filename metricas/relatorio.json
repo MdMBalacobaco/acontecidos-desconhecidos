@@ -2,7 +2,7 @@
  "gerado_em": "2026-12-26",
  "canal": "Acontecidos Desconhecidos",
  "status_coleta": {
-  "coletado_em": "2026-12-26T12:53:35+00:00",
+  "coletado_em": "2026-12-26T16:51:07+00:00",
   "escopos": [
    "https://www.googleapis.com/auth/youtube.readonly",
    "https://www.googleapis.com/auth/youtube.upload",
@@ -120,7 +120,7 @@
  "ypp": {
   "dados": {
    "inscritos": 48,
-   "shorts_views_90d_aprox": 31186,
+   "shorts_views_90d_aprox": 31189,
    "fonte_shorts_views": "APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período)",
    "horas_longos_12m": null,
    "uploads_publicos_90d": 26
@@ -128,13 +128,13 @@
   "niveis": {
    "inicial": {
     "inscritos_pct": 0.096,
-    "rota_shorts_pct": 0.010395333333333333,
+    "rota_shorts_pct": 0.010396333333333334,
     "rota_longos_pct": null,
     "uploads_ok": true
    },
    "completo": {
     "inscritos_pct": 0.048,
-    "rota_shorts_pct": 0.0031186,
+    "rota_shorts_pct": 0.0031189,
     "rota_longos_pct": null,
     "uploads_ok": true
    }
