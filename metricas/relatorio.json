@@ -1,0 +1,152 @@
+{
+ "gerado_em": "2026-12-26",
+ "canal": "Acontecidos Desconhecidos",
+ "status_coleta": {
+  "coletado_em": "2026-12-26T12:53:35+00:00",
+  "escopos": [
+   "https://www.googleapis.com/auth/youtube.readonly",
+   "https://www.googleapis.com/auth/youtube.upload",
+   "https://www.googleapis.com/auth/yt-analytics.readonly"
+  ],
+  "leitura": true,
+  "analytics": false,
+  "avisos": [
+   "3 vídeo(s) publicado(s) sem correspondência no YouTube: ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma (preencha metricas/youtube_ids.json: {\"id interno\": \"id do YouTube\"})",
+   "comentários INDISPONÍVEIS em 12 vídeo(s): HTTP 403 (insufficientPermissions). O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md)."
+  ],
+  "analytics_omitido_publico": true,
+  "sem_par": [
+   "ep08-chuva-carne",
+   "ep10-guerra-38-minutos",
+   "ep12-exercito-fantasma"
+  ],
+  "comentarios_indisponiveis": {
+   "videos": 12,
+   "motivo": "HTTP 403 (insufficientPermissions)"
+  }
+ },
+ "completude": {
+  "estado": "parcial",
+  "faltando": [
+   "YouTube Analytics (retenção, inscritos por vídeo, views de Shorts em 90 dias): não coletado em repositório público",
+   "3 vídeo(s) publicado(s) sem par no YouTube (ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma): preencher metricas/youtube_ids.json"
+  ],
+  "conferido_com_studio": null
+ },
+ "canal_geral": {
+  "n": 24,
+  "confianca": "razoavel",
+  "mediana_views": 1289.0,
+  "curtidas_por_mil": 22.10117036063911,
+  "comentarios_por_mil": 0.0,
+  "inscritos_por_mil": null,
+  "pct_assistida": null,
+  "sinal": "sem base"
+ },
+ "faixa_views_canal": [
+  1067.5,
+  1473.25
+ ],
+ "formatos": {
+  "caso_real": {
+   "n": 0,
+   "confianca": "anedotica",
+   "mediana_views": null,
+   "curtidas_por_mil": null,
+   "comentarios_por_mil": null,
+   "inscritos_por_mil": null,
+   "pct_assistida": null,
+   "sinal": "sem base",
+   "papel": "principal"
+  },
+  "serie_tematica": {
+   "n": 0,
+   "confianca": "anedotica",
+   "mediana_views": null,
+   "curtidas_por_mil": null,
+   "comentarios_por_mil": null,
+   "inscritos_por_mil": null,
+   "pct_assistida": null,
+   "sinal": "sem base",
+   "papel": "experimental"
+  },
+  "caso_seguidor_ficcao": {
+   "n": 0,
+   "confianca": "anedotica",
+   "mediana_views": null,
+   "curtidas_por_mil": null,
+   "comentarios_por_mil": null,
+   "inscritos_por_mil": null,
+   "pct_assistida": null,
+   "sinal": "sem base",
+   "papel": "experimental"
+  },
+  "conto_brasileiro": {
+   "n": 0,
+   "confianca": "anedotica",
+   "mediana_views": null,
+   "curtidas_por_mil": null,
+   "comentarios_por_mil": null,
+   "inscritos_por_mil": null,
+   "pct_assistida": null,
+   "sinal": "sem base",
+   "papel": "experimental"
+  },
+  "legado": {
+   "n": 21,
+   "confianca": "razoavel",
+   "mediana_views": 1291,
+   "curtidas_por_mil": 22.265880812049772,
+   "comentarios_por_mil": 0.0,
+   "inscritos_por_mil": null,
+   "pct_assistida": null,
+   "sinal": "dentro do ruído",
+   "papel": "legado"
+  },
+  "nao_registrado": {
+   "n": 3,
+   "confianca": "muito_baixa",
+   "mediana_views": 421,
+   "curtidas_por_mil": 16.209476309226932,
+   "comentarios_por_mil": 0.0,
+   "inscritos_por_mil": null,
+   "pct_assistida": null,
+   "sinal": "abaixo da faixa do canal",
+   "papel": "-"
+  }
+ },
+ "experimentos": {},
+ "videos_em_maturacao": 2,
+ "ypp": {
+  "dados": {
+   "inscritos": 48,
+   "shorts_views_90d_aprox": 31186,
+   "fonte_shorts_views": "APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período)",
+   "horas_longos_12m": null,
+   "uploads_publicos_90d": 26
+  },
+  "niveis": {
+   "inicial": {
+    "inscritos_pct": 0.096,
+    "rota_shorts_pct": 0.010395333333333333,
+    "rota_longos_pct": null,
+    "uploads_ok": true
+   },
+   "completo": {
+    "inscritos_pct": 0.048,
+    "rota_shorts_pct": 0.0031186,
+    "rota_longos_pct": null,
+    "uploads_ok": true
+   }
+  },
+  "conferido_em": "2026-12-21"
+ },
+ "comentarios": {
+  "total_por_categoria": {},
+  "por_video": {},
+  "sugestoes": [],
+  "comentaristas_recorrentes": 0,
+  "comentaristas_unicos": 0
+ },
+ "candidatos_a_aprendizado": []
+}
