@@ -144,6 +144,11 @@
    "formato": "conto_brasileiro",
    "classificacao": "manual",
    "registrado_em": "2026-12-25"
+  },
+  "ep30-passageira-do-retrato": {
+   "formato": "conto_brasileiro",
+   "classificacao": "manual",
+   "registrado_em": "2026-12-26"
   }
  },
  "experimentos": {}
