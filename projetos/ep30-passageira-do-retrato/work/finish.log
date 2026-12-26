@@ -1,0 +1,11 @@
+loudness da mix: -16.7 LUFS → ganho linear 2.7 dB + limitador −1 dBFS
+work/legendas.ass: 47 blocos, 125 eventos, 28 palavras em destaque
+== QA ==
+stream|codec_name=h264|width=1080|height=1920|r_frame_rate=30/1|duration=46.100000
+stream|codec_name=aac|r_frame_rate=0/0|duration=46.080000
+    I:         -14.2 LUFS
+    LRA:         4.3 LU
+    Peak:       -0.1 dBFS
+QA quadro a quadro: nenhum quadro preto
+out/qa_sheet.jpg 47 quadros (1 por segundo)
+PRONTO: out/ela-mandou-cobrar-do-pai.mp4 (1383 quadros)
