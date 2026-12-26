@@ -1,1 +1,182 @@
-{"phrases": [{"text": "A moça pegou um táxi na porta do cemitério.", "start": 0, "end": 2.98, "f0": 0, "f1": 89, "stop": "."}, {"text": "E mandou cobrar do pai dela.", "start": 2.98, "end": 5.06, "f0": 89, "f1": 152, "stop": "."}, {"text": "É lenda de Belém do Pará.", "start": 5.06, "end": 6.99, "f0": 152, "f1": 210, "stop": "."}, {"text": "O motorista foi cobrar bem na hora do almoço, e a família estranhou.", "start": 6.99, "end": 11.59, "f0": 210, "f1": 348, "stop": "."}, {"text": "Só podia ser arte de uma das filhas.", "start": 11.59, "end": 14.16, "f0": 348, "f1": 425, "stop": "."}, {"text": "Até ele apontar para um quadro na parede:", "start": 14.16, "end": 16.82, "f0": 425, "f1": 505, "stop": ":"}, {"text": "foi aquela ali.", "start": 16.82, "end": 18.11, "f0": 505, "f1": 543, "stop": "."}, {"text": "Silêncio na mesa. A moça do quadro tinha morrido fazia cinco anos.", "start": 18.11, "end": 22.75, "f0": 543, "f1": 682, "stop": "."}, {"text": "Quando era viva, todo aniversário ela ganhava o mesmo presente: um passeio de táxi.", "start": 22.75, "end": 28.33, "f0": 682, "f1": 850, "stop": "."}, {"text": "E tem o retrato do túmulo. O pai mandou gravar no mármore, lá na Itália.", "start": 28.33, "end": 33.56, "f0": 850, "f1": 1007, "stop": "."}, {"text": "Contam que voltou com um broche na blusa.", "start": 33.56, "end": 36.4, "f0": 1007, "f1": 1092, "stop": "."}, {"text": "Na foto, não tinha broche nenhum.", "start": 36.4, "end": 38.91, "f0": 1092, "f1": 1167, "stop": "."}, {"text": "O broche era um carro.", "start": 38.91, "end": 40.65, "f0": 1167, "f1": 1219, "stop": "."}, {"text": "Essa corrida você aceita ou cancela? Responde aqui embaixo.", "start": 40.65, "end": 44.8, "f0": 1219, "f1": 1344, "stop": "."}], "frames": 1350, "provisorio": true}
+{
+ "phrases": [
+  {
+   "text": "A moça pegou um táxi na porta do cemitério.",
+   "start": 0.0,
+   "end": 3.28,
+   "f0": 0,
+   "f1": 98,
+   "stop": "."
+  },
+  {
+   "text": "E mandou cobrar do pai dela.",
+   "start": 3.28,
+   "end": 5.2,
+   "f0": 98,
+   "f1": 156,
+   "stop": "."
+  },
+  {
+   "text": "É lenda de Belém do Pará.",
+   "start": 5.2,
+   "end": 7.12,
+   "f0": 156,
+   "f1": 214,
+   "stop": "."
+  },
+  {
+   "text": "O motorista foi cobrar bem na hora do almoço,",
+   "start": 7.12,
+   "end": 9.68,
+   "f0": 214,
+   "f1": 290,
+   "stop": ","
+  },
+  {
+   "text": "e a família estranhou.",
+   "start": 9.68,
+   "end": 11.04,
+   "f0": 290,
+   "f1": 331,
+   "stop": "."
+  },
+  {
+   "text": "Só podia ser arte de uma das filhas.",
+   "start": 11.04,
+   "end": 13.6,
+   "f0": 331,
+   "f1": 408,
+   "stop": "."
+  },
+  {
+   "text": "Até ele apontar para um quadro na parede:",
+   "start": 13.6,
+   "end": 16.56,
+   "f0": 408,
+   "f1": 497,
+   "stop": ":"
+  },
+  {
+   "text": "foi aquela ali.",
+   "start": 16.56,
+   "end": 18.24,
+   "f0": 497,
+   "f1": 547,
+   "stop": "."
+  },
+  {
+   "text": "Silêncio na mesa.",
+   "start": 18.24,
+   "end": 19.84,
+   "f0": 547,
+   "f1": 595,
+   "stop": "."
+  },
+  {
+   "text": "A moça do quadro tinha morrido fazia cinco anos.",
+   "start": 19.84,
+   "end": 23.8,
+   "f0": 595,
+   "f1": 714,
+   "stop": "."
+  },
+  {
+   "text": "Quando era viva,",
+   "start": 23.8,
+   "end": 24.84,
+   "f0": 714,
+   "f1": 745,
+   "stop": ","
+  },
+  {
+   "text": "todo aniversário ela ganhava o mesmo presente:",
+   "start": 24.84,
+   "end": 27.8,
+   "f0": 745,
+   "f1": 834,
+   "stop": ":"
+  },
+  {
+   "text": "um passeio de táxi.",
+   "start": 27.8,
+   "end": 29.48,
+   "f0": 834,
+   "f1": 884,
+   "stop": "."
+  },
+  {
+   "text": "E tem o retrato do túmulo.",
+   "start": 29.48,
+   "end": 31.4,
+   "f0": 884,
+   "f1": 942,
+   "stop": "."
+  },
+  {
+   "text": "O pai mandou gravar no mármore,",
+   "start": 31.4,
+   "end": 33.4,
+   "f0": 942,
+   "f1": 1002,
+   "stop": ","
+  },
+  {
+   "text": "lá na Itália.",
+   "start": 33.4,
+   "end": 34.36,
+   "f0": 1002,
+   "f1": 1031,
+   "stop": "."
+  },
+  {
+   "text": "Contam que voltou com um broche na blusa.",
+   "start": 34.36,
+   "end": 37.24,
+   "f0": 1031,
+   "f1": 1117,
+   "stop": "."
+  },
+  {
+   "text": "Na foto,",
+   "start": 37.24,
+   "end": 38.04,
+   "f0": 1117,
+   "f1": 1141,
+   "stop": ","
+  },
+  {
+   "text": "não tinha broche nenhum.",
+   "start": 38.04,
+   "end": 39.96,
+   "f0": 1141,
+   "f1": 1199,
+   "stop": "."
+  },
+  {
+   "text": "O broche era um carro.",
+   "start": 39.96,
+   "end": 42.12,
+   "f0": 1199,
+   "f1": 1264,
+   "stop": "."
+  },
+  {
+   "text": "Essa corrida você aceita ou cancela?",
+   "start": 42.12,
+   "end": 44.28,
+   "f0": 1264,
+   "f1": 1328,
+   "stop": "?"
+  },
+  {
+   "text": "Responde aqui embaixo.",
+   "start": 44.28,
+   "end": 45.2,
+   "f0": 1328,
+   "f1": 1356,
+   "stop": "."
+  }
+ ],
+ "frames": 1383,
+ "duration": 46.1
+}
