@@ -1,0 +1,61 @@
+{
+ "canal": "acontecidos",
+ "video": "petroleo-que-ninguem-perguntou",
+ "formato": "caso_real",
+ "lint": "sem FAIL; avisos lidos",
+ "checklist": {
+  "ideia_interessante": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "gancho_imediato": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compreensivel": {
+   "estado": "fraco",
+   "comentario": "Quatro lugares e várias pessoas: a mesma luz tem de ligar as cenas."
+  },
+  "pergunta_mantem": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "narrativa_evolui": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "recompensas": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "momento_memoravel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "humor_ou_informacao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "final_entrega": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compartilhamento": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "discussao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "identidade": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "motivo_para_seguir": {
+   "estado": "ok",
+   "comentario": ""
+  }
+ },
+ "diagnostico": "Abre com susto e fecha com ironia verdadeira. O risco é trocar de lugar depressa demais."
+}

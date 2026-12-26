@@ -1,0 +1,61 @@
+{
+ "canal": "acontecidos",
+ "video": "ratos-de-papelao",
+ "formato": "caso_real",
+ "lint": "sem FAIL; avisos lidos",
+ "checklist": {
+  "ideia_interessante": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "gancho_imediato": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compreensivel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "pergunta_mantem": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "narrativa_evolui": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "recompensas": {
+   "estado": "fraco",
+   "comentario": "L4 é só número: depende do contador em cena."
+  },
+  "momento_memoravel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "humor_ou_informacao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "final_entrega": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compartilhamento": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "discussao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "identidade": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "motivo_para_seguir": {
+   "estado": "ok",
+   "comentario": ""
+  }
+ },
+ "diagnostico": "Escalada de golpes com um final que contraria a expectativa. O risco é L4 virar relatório."
+}

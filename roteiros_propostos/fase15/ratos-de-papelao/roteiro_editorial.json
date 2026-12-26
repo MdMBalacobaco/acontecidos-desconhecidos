@@ -1,0 +1,752 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "formato": "caso_real",
+ "content_type": "factual_documentary",
+ "dur_alvo": 45,
+ "id": "ratos-de-papelao",
+ "ideia": "ratos-de-papelao",
+ "titulo": "O Rio pagava por rato morto",
+ "tema": "A compra de ratos contra a peste bubônica no Rio de Janeiro, a partir de 1903",
+ "objetivo": "comentario",
+ "promessa": "Você vai saber por que comprar rato morto quase saiu do controle.",
+ "conceito": {
+  "situacao": "governo compra rato morto",
+  "elemento": "rato",
+  "mecanismo": "premio-fabrica-o-problema",
+  "consequencia": "criacao e falsificacao de rato",
+  "payoff": "peste cai mesmo com rato falso",
+  "estrutura": "incentivo-ao-contrario"
+ },
+ "gancho": {
+  "mecanismo": "contradicao",
+  "imagem": "Um homem toca corneta na rua com uma lata; ratos pendurados pelo rabo aparecem em todas as janelas.",
+  "pergunta": "O que deu errado?",
+  "respondida_em": 7,
+  "entrega": "de papelão",
+  "alternativas": [
+   {
+    "texto": "Já venderam rato de papelão para o governo.",
+    "mecanismo": "fato_direto",
+    "por_que_nao": "É a melhor frase, por isso fica para o meio."
+   },
+   {
+    "texto": "Você venderia um rato para o governo?",
+    "mecanismo": "pergunta",
+    "por_que_nao": "Pergunta de sim ou não."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "O governo pagava por rato morto. O carioca viu ali uma oportunidade.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "humor",
+    "informacao"
+   ],
+   "emocao": "malicioso na última palavra",
+   "visual": "Corneta na rua; de cada janela desce um rato pendurado pelo rabo",
+   "producao": {
+    "assets": [
+     "rato",
+     "pessoa",
+     "janela"
+    ],
+    "complexidade": "media",
+    "essencial": "ratos descendo das janelas",
+    "plano_b": "uma janela só, com a fila atrás"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "Rio, mil novecentos e três. A peste vinha na pulga do rato.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "sério, sem piada",
+   "visual": "Mapa do Rio antigo com manchas; um fiscal prega o cartaz de compra",
+   "producao": {
+    "assets": [
+     "mapa",
+     "cartaz",
+     "rato"
+    ],
+    "complexidade": "baixa",
+    "essencial": "o cartaz com o preço"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "A solução? Homens na rua, tocando corneta e comprando rato.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    2
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "humor"
+   ],
+   "emocao": "pregão de rua",
+   "visual": "O comprador sopra a corneta; as portas abrem uma a uma, no ritmo",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "corneta",
+     "lata"
+    ],
+    "complexidade": "baixa",
+    "essencial": "portas abrindo no ritmo"
+   },
+   "recompensa": "surpresa",
+   "rehook": true
+  },
+  {
+   "fala": "Em três meses e pouco, vinte e quatro mil ratos foram para o forno.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "orgulho de relatório",
+   "visual": "Contador dispara; a pilha de latas passa da altura do fiscal",
+   "producao": {
+    "assets": [
+     "forno",
+     "lata",
+     "rato"
+    ],
+    "complexidade": "baixa",
+    "essencial": "contador subindo"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "Parecia sucesso. Até o povo fazer a conta: rato dá dinheiro. E começar a criar rato.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    1,
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "humor",
+    "progressao"
+   ],
+   "emocao": "esperto",
+   "visual": "Um homem conta moeda, olha o rato, olha a moeda; corte: cercadinho cheio, ele jogando milho",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "rato",
+     "cerca",
+     "moedas"
+    ],
+    "complexidade": "baixa",
+    "essencial": "rato no cercadinho"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Outros traziam rato de Niterói.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    5
+   ],
+   "contribui": [
+    "informacao",
+    "humor",
+    "progressao"
+   ],
+   "emocao": "casual",
+   "visual": "Barca na baía: um passageiro sério com uma mala que se mexe",
+   "producao": {
+    "assets": [
+     "barca",
+     "rato",
+     "mala"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a mala se mexendo"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "E teve quem vendesse rato de papelão. E de cera.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    6
+   ],
+   "contribui": [
+    "informacao",
+    "humor",
+    "progressao"
+   ],
+   "emocao": "incrédulo",
+   "visual": "Mesa de artesão: ele cola o rabo de barbante e penteia o bigode do rato",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "papelão",
+     "rato"
+    ],
+    "complexidade": "baixa",
+    "essencial": "o rabo sendo colado"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "Foram para o forno como se fossem de verdade.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    4,
+    7
+   ],
+   "contribui": [
+    "informacao",
+    "humor"
+   ],
+   "emocao": "seco",
+   "visual": "O fiscal carimba sem olhar; no forno, o rato de cera derrete sorrindo",
+   "producao": {
+    "assets": [
+     "forno",
+     "rato",
+     "carimbo"
+    ],
+    "complexidade": "baixa",
+    "essencial": "rato de cera derretendo"
+   },
+   "recompensa": "piada",
+   "silencio": 0.4
+  },
+  {
+   "fala": "O mais famoso do ramo, um tal de Amaral, acabou preso.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    7
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "notícia de polícia",
+   "visual": "Ele sai entre dois guardas; o guarda leva a mala, e a mala se mexe",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "policial",
+     "mala"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a mala ainda se mexendo"
+   },
+   "recompensa": "callback"
+  },
+  {
+   "fala": "E a peste? Em seis anos, quase sumiu do Rio. Com rato de papelão e tudo.",
+   "funcao": "payoff",
+   "liga": "mas",
+   "depende_de": [
+    2,
+    7
+   ],
+   "contribui": [
+    "payoff",
+    "informacao",
+    "humor"
+   ],
+   "emocao": "surpreso, leve",
+   "visual": "As manchas do mapa apagam; o último rato de papelão fica na mesa",
+   "producao": {
+    "assets": [
+     "mapa",
+     "rato",
+     "papelão"
+    ],
+    "complexidade": "baixa",
+    "essencial": "mapa limpando"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "E se pagassem por barata, você caçava, criava ou fazia de papelão?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    9
+   ],
+   "contribui": [
+    "humor",
+    "expectativa"
+   ],
+   "emocao": "conversa",
+   "visual": "A corneta toca de novo; numa janela de hoje, alguém esconde uma caixa",
+   "producao": {
+    "assets": [
+     "janela",
+     "caixa"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a caixa se mexendo"
+   },
+   "recompensa": "pergunta"
+  }
+ ],
+ "payoff": "A peste caiu mesmo com gente vendendo rato falso.",
+ "payoff_tipo": "ironia_do_fato",
+ "cta": {
+  "tipo": "comentario",
+  "forma": "pergunta",
+  "por_que": "Repete as três saídas do carioca: caçar, criar ou fabricar."
+ },
+ "humor": [
+  {
+   "linha": 5,
+   "mecanismo": "reversao",
+   "esperava": "menos ratos",
+   "recebeu": "criação de ratos"
+  },
+  {
+   "linha": 7,
+   "mecanismo": "incongruencia",
+   "esperava": "rato de verdade",
+   "recebeu": "artesanato"
+  },
+  {
+   "linha": 9,
+   "mecanismo": "callback",
+   "esperava": "o golpe acabar",
+   "recebeu": "a mala ainda se mexe"
+  }
+ ],
+ "visual_novo": [
+  "corneta",
+  "rato de papelão",
+  "barca",
+  "forno"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Já venderam rato de papelão para o governo.",
+   "problema": "Gastava a melhor imagem no começo.",
+   "mudou": "Ficou em L7."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "trezentos réis por animal acima da cota",
+   "problema": "Conta que ninguém entende hoje.",
+   "mudou": "O governo pagava."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "A compra acabou com a peste.",
+   "problema": "Causa única demais: houve vacina, soro e isolamento.",
+   "mudou": "L10 diz que caiu, sem dizer que foi por isso."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "Piada perto de quem morreu.",
+   "mudou": "L2 é séria; a graça fica no golpe."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "Desinfectório Central",
+   "problema": "Nome comprido.",
+   "mudou": "O forno."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "Moral: cuidado com o prêmio.",
+   "problema": "Moral.",
+   "mudou": "Com rato de papelão e tudo."
+  }
+ ],
+ "ponto_mais_fraco": "L4 é número logo depois da corneta: o contador precisa de ação na tela.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L7 e L8 são o detalhe que quase ninguém conta."
+  },
+  "clareza": {
+   "nota": 4,
+   "por_que": "L5 explica o golpe em uma conta."
+  },
+  "hook": {
+   "nota": 4,
+   "por_que": "L1 mostra os ratos descendo das janelas."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L5, L6 e L7 aumentam o golpe a cada frase."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L8 é ironia do fato, sem enfeite."
+  },
+  "naturalidade": {
+   "nota": 4,
+   "por_que": "L6 parece comentário de bar."
+  },
+  "visual": {
+   "nota": 4,
+   "por_que": "L6 só tem graça com a mala que se mexe."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L10 vira a expectativa de fracasso."
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L7 é o detalhe que se conta na mesa do bar."
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L11 abre outras histórias do jeitinho."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L3 a L9 vêm de artigo com autora da Fiocruz; L10, da página da Fiocruz."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L5 a L8 cumprem L1."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L10 não atribui a queda à compra."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 dá ano, cidade e motivo."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L10 conta o resultado real."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L8 tem silêncio marcado."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L9 é humor de cara séria."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "O Rio pagava por rato morto",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "Quem vendeu rato de papelão?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "Queriam acabar com os ratos. Criaram mais.",
+    "enfoque": "contraste"
+   }
+  ],
+  "escolhido": "O Rio pagava por rato morto",
+  "por_que": "Estranho, verdadeiro, e não conta o golpe.",
+  "primeiro_quadro": {
+   "quem": "comprador de ratos",
+   "acao": "toca corneta na rua",
+   "foco": "ratos descendo das janelas"
+  },
+  "legenda": "Rio de Janeiro, 1903. Fontes: revista Territórios & Fronteiras e Fiocruz.",
+  "tags": [
+   "historia",
+   "riodejaneiro",
+   "oswaldocruz",
+   "brasil"
+  ]
+ },
+ "fatos": [
+  {
+   "afirmacao": "A saúde pública passou a comprar ratos, e surgiram os compradores de rua",
+   "linhas": [
+    1,
+    3
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Nascimento e Silva, A peste bubônica no Rio de Janeiro (Territórios & Fronteiras, 2013)",
+     "url": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/download/236/pdf/534",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "portando uma pequena trombeta anunciando a compra do inusitado produto"
+     }
+    },
+    {
+     "tipo": "museu",
+     "ref": "Fiocruz: The campaign against the bubonic plague",
+     "url": "https://oswaldocruz.fiocruz.br/index.php/en/biography/scientific-career/general-directorate-of-public-health/the-campaign-against-the-bubonic-plague",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "The General Directorate of Public Health also began buying rats"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Já se sabia que a pulga do rato transmitia a peste, e a caça aos ratos foi a estratégia em 1903",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Nascimento e Silva, A peste bubônica no Rio de Janeiro (Territórios & Fronteiras, 2013)",
+     "url": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/download/236/pdf/534",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "a transmissão da peste bubônica pela pulga do rato já estava comprovada"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "De 20 de setembro a 31 de dezembro de 1903 foram incinerados 24.441 ratos",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Nascimento e Silva, A peste bubônica no Rio de Janeiro (Territórios & Fronteiras, 2013)",
+     "url": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/download/236/pdf/534",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "foram incinerados 24.441 roedores"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Pessoas passaram a criar ratos para vender",
+   "linhas": [
+    5
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Nascimento e Silva, A peste bubônica no Rio de Janeiro (Territórios & Fronteiras, 2013)",
+     "url": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/download/236/pdf/534",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "ratos começaram a ser criados em currais e cercados pela cidade"
+     }
+    },
+    {
+     "tipo": "museu",
+     "ref": "Fiocruz: The campaign against the bubonic plague",
+     "url": "https://oswaldocruz.fiocruz.br/index.php/en/biography/scientific-career/general-directorate-of-public-health/the-campaign-against-the-bubonic-plague",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "There were even some who raised rats at home"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Ratos eram trazidos de cidades vizinhas, como Niterói",
+   "linhas": [
+    6
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Nascimento e Silva, A peste bubônica no Rio de Janeiro (Territórios & Fronteiras, 2013)",
+     "url": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/download/236/pdf/534",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "de cidades circunvizinhas, como Niterói"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Fabricaram ratos de papelão e de cera, incinerados como os verdadeiros",
+   "linhas": [
+    7,
+    8
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Nascimento e Silva, A peste bubônica no Rio de Janeiro (Territórios & Fronteiras, 2013)",
+     "url": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/download/236/pdf/534",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "fabricar ratos de papelão e de cera"
+     }
+    }
+   ],
+   "incerteza": "O artigo diz que esses golpes vêm da imprensa da época, crítica da campanha, e não dos relatórios oficiais.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Um homem conhecido como Amaral foi preso",
+   "linhas": [
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Nascimento e Silva, A peste bubônica no Rio de Janeiro (Territórios & Fronteiras, 2013)",
+     "url": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/download/236/pdf/534",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "Conhecido como Amaral, acabou preso por conta desses atos ilícitos"
+     }
+    }
+   ],
+   "incerteza": "Vem da imprensa da época.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A mortalidade por peste caiu de 48,74 por cem mil em 1903 para 1,73 em 1909",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "museu",
+     "ref": "Fiocruz: The campaign against the bubonic plague",
+     "url": "https://oswaldocruz.fiocruz.br/index.php/en/biography/scientific-career/general-directorate-of-public-health/the-campaign-against-the-bubonic-plague",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "In 1903 the death rate had reached 48.74 per 100,000"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "Nada de piada com doente ou morte: a doença só aparece no mapa.",
+  "L10 não diz que a compra acabou com a peste; houve vacina, soro e isolamento.",
+  "O milho no cercado, a mala que se mexe e o carimbo são encenação."
+ ]
+}

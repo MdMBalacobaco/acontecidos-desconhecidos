@@ -1,0 +1,61 @@
+{
+ "canal": "acontecidos",
+ "video": "perna-cabeluda",
+ "formato": "conto_brasileiro",
+ "lint": "sem FAIL; avisos lidos",
+ "checklist": {
+  "ideia_interessante": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "gancho_imediato": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compreensivel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "pergunta_mantem": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "narrativa_evolui": {
+   "estado": "fraco",
+   "comentario": "L6 e L7 explicam em sequência; a imagem precisa andar."
+  },
+  "recompensas": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "momento_memoravel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "humor_ou_informacao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "final_entrega": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compartilhamento": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "discussao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "identidade": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "motivo_para_seguir": {
+   "estado": "ok",
+   "comentario": ""
+  }
+ },
+ "diagnostico": "Imagem forte do primeiro ao último quadro. O risco é a parte do rádio e da censura virar aula."
+}

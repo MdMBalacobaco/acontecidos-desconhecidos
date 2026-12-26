@@ -1,0 +1,760 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "formato": "caso_real",
+ "content_type": "factual_documentary",
+ "dur_alvo": 48,
+ "id": "petroleo-que-ninguem-perguntou",
+ "ideia": "petroleo-que-ninguem-perguntou",
+ "titulo": "Treze pontos no radar, nada no céu",
+ "tema": "A noite de 19 de maio de 1986, quando a FAB perseguiu objetos não identificados",
+ "objetivo": "comentario",
+ "promessa": "Você vai saber o que a Força Aérea respondeu sobre os pontos no radar.",
+ "conceito": {
+  "situacao": "noite de trafego aereo",
+  "elemento": "luzes no radar",
+  "mecanismo": "perseguidor-vira-perseguido",
+  "consequencia": "cacas voltam sem resposta",
+  "payoff": "posse na petrobras sem pergunta de petroleo",
+  "estrutura": "misterio-com-testemunhas"
+ },
+ "gancho": {
+  "mecanismo": "acao_em_andamento",
+  "imagem": "Tela de radar: um caça no meio e pontos colando nos dois lados; corte para o piloto olhando para trás.",
+  "pergunta": "O que estava seguindo o caça?",
+  "respondida_em": 9,
+  "entrega": "não temos explicação",
+  "alternativas": [
+   {
+    "texto": "O homem que ia comandar a Petrobras passou a véspera perseguindo uma luz no céu.",
+    "mecanismo": "contradicao",
+    "por_que_nao": "Entrega o melhor personagem cedo demais."
+   },
+   {
+    "texto": "Em 1986, a Força Aérea perseguiu vinte e um objetos no céu do Brasil.",
+    "mecanismo": "fato_direto",
+    "por_que_nao": "É a abertura de todo vídeo sobre o caso."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "O radar mostrava treze objetos escoltando um caça brasileiro. O piloto olhou para trás: nada.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "tenso, para no Nada",
+   "visual": "Radar com pontos grudando no caça; o piloto vira a cabeça: céu vazio",
+   "producao": {
+    "assets": [
+     "radar",
+     "avião",
+     "piloto"
+    ],
+    "complexidade": "media",
+    "essencial": "treze pontos em volta do caça",
+    "plano_b": "só a tela do radar e o rosto do piloto"
+   },
+   "recompensa": "surpresa",
+   "silencio": 0.4
+  },
+  {
+   "fala": "Foi em oitenta e seis. Da torre, um controlador viu um farol parado no céu.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "calmo",
+   "visual": "Torre à noite; o controlador limpa o vidro, e a luz não sai",
+   "producao": {
+    "assets": [
+     "torre",
+     "pessoa",
+     "luz"
+    ],
+    "complexidade": "baixa",
+    "essencial": "ele limpando o vidro"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "Mas o farol reagia, ele contou: luz da pista fraca, chegava perto. Luz forte, recuava.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "brincando com o botão",
+   "visual": "Mão no botão: a pista escurece e a luz vem; acende e a luz vai",
+   "producao": {
+    "assets": [
+     "torre",
+     "luz",
+     "mão"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a luz obedecendo ao botão"
+   },
+   "recompensa": "surpresa",
+   "rehook": true
+  },
+  {
+   "fala": "A Força Aérea mandou cinco caças atrás de vinte e um objetos.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2,
+    3
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "firme",
+   "visual": "Cinco caças decolam em fila; na tela, os pontos se espalham",
+   "producao": {
+    "assets": [
+     "avião",
+     "radar"
+    ],
+    "complexidade": "media",
+    "essencial": "cinco contra vinte e um",
+    "plano_b": "placar na tela do radar"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "Um alvo fugiu, pelas contas do piloto, a quinze vezes a velocidade do som.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "rápido",
+   "visual": "O ponto risca a tela e some; o cabelo do piloto fica para trás",
+   "producao": {
+    "assets": [
+     "avião",
+     "luz",
+     "piloto"
+    ],
+    "complexidade": "baixa",
+    "essencial": "o risco de luz"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "No meio disso, um avião pequeno levava o futuro presidente da Petrobras.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    2,
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "quase fofoca",
+   "visual": "Avião pequeno no meio dos pontos; ele de gravata, com a pasta no colo",
+   "producao": {
+    "assets": [
+     "avião",
+     "pessoa"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a pasta no colo"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "Ele foi atrás da luz. O copiloto avisou: quem persegue isso desaparece.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "contribui": [
+    "informacao",
+    "humor",
+    "expectativa"
+   ],
+   "emocao": "cochicho apavorado",
+   "visual": "Ele vira o manche; o copiloto segura o cinto com as duas mãos",
+   "producao": {
+    "assets": [
+     "avião",
+     "pessoa",
+     "luz"
+    ],
+    "complexidade": "baixa",
+    "essencial": "copiloto agarrado ao cinto"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Quem desapareceu foi a luz.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    7
+   ],
+   "contribui": [
+    "humor",
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "seco",
+   "visual": "A luz apaga como lâmpada; os dois se olham",
+   "producao": {
+    "assets": [
+     "luz",
+     "pessoa"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a luz apagando"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "O ministro reuniu a imprensa e admitiu: tecnicamente, não temos explicação.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "oficial",
+   "visual": "Mesa cheia de microfones; o ministro vira a pasta: vazia",
+   "producao": {
+    "assets": [
+     "ministro",
+     "microfone",
+     "pasta"
+    ],
+    "complexidade": "baixa",
+    "essencial": "microfones esperando"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "E na posse da Petrobras, nenhum repórter perguntou de petróleo.",
+   "funcao": "payoff",
+   "liga": "mas",
+   "depende_de": [
+    6,
+    8
+   ],
+   "contribui": [
+    "payoff",
+    "humor"
+   ],
+   "emocao": "resignado",
+   "visual": "Ele aponta um gráfico de barril; todos os repórteres desenham discos no bloco",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "barril",
+     "microfone"
+    ],
+    "complexidade": "baixa",
+    "essencial": "blocos com disco voador"
+   },
+   "recompensa": "callback"
+  },
+  {
+   "fala": "E você, ia atrás da luz ou mudava de rota?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    7,
+    8
+   ],
+   "contribui": [
+    "expectativa"
+   ],
+   "emocao": "conversa",
+   "visual": "A luz acende de novo atrás dele, pela janela",
+   "producao": {
+    "assets": [
+     "luz",
+     "janela"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a luz voltando"
+   },
+   "recompensa": "pergunta"
+  }
+ ],
+ "payoff": "Na posse da Petrobras, ninguém perguntou de petróleo.",
+ "payoff_tipo": "ironia_do_fato",
+ "cta": {
+  "tipo": "comentario",
+  "forma": "pergunta",
+  "por_que": "Escolha rápida que retoma a cena do copiloto."
+ },
+ "humor": [
+  {
+   "linha": 7,
+   "mecanismo": "contraste",
+   "esperava": "frieza de piloto",
+   "recebeu": "pânico do copiloto"
+  },
+  {
+   "linha": 8,
+   "mecanismo": "reversao",
+   "esperava": "eles sumirem",
+   "recebeu": "sumiu a luz"
+  },
+  {
+   "linha": 10,
+   "mecanismo": "incongruencia",
+   "esperava": "perguntas de petróleo",
+   "recebeu": "só disco voador"
+  }
+ ],
+ "visual_novo": [
+  "radar",
+  "caça",
+  "torre de controle",
+  "barril"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Na noite de 19 de maio de 1986...",
+   "problema": "Abria com data.",
+   "mudou": "Abre no radar."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "Mirage, F-5, CINDACTA",
+   "problema": "Siglas demais.",
+   "mudou": "Cinco caças."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "O avião pequeno aparecia sem motivo.",
+   "mudou": "L10 volta nele: é o fim da história."
+  },
+  {
+   "passada": "humor",
+   "trecho": "Todo mundo que tenta perseguir um negócio desses acaba desaparecendo, sabia?",
+   "problema": "Comprida para a voz.",
+   "mudou": "Fala indireta, sem aspas."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "Mach quinze",
+   "problema": "Medida técnica.",
+   "mudou": "Quinze vezes a velocidade do som."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "Até hoje ninguém sabe.",
+   "problema": "Fecho de todo vídeo de mistério.",
+   "mudou": "Nenhum repórter perguntou de petróleo."
+  }
+ ],
+ "ponto_mais_fraco": "São quatro lugares em quarenta e oito segundos: a mesma luz tem de costurar as cenas.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L6 e L10 contam o lado que quase ninguém conta."
+  },
+  "clareza": {
+   "nota": 3,
+   "por_que": "L4 a L6 trocam de lugar rápido."
+  },
+  "hook": {
+   "nota": 4,
+   "por_que": "L1 põe o susto no radar e no olhar vazio."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L3, L5, L7 e L9 mudam o que se sabe."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L10 é a cara séria do canal."
+  },
+  "naturalidade": {
+   "nota": 4,
+   "por_que": "L7 parece história contada por quem estava lá."
+  },
+  "visual": {
+   "nota": 4,
+   "por_que": "L3 só existe com a luz obedecendo ao botão."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L10 fecha com fato, não com mistério vago."
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L7 é a frase que se repete na mesa."
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L11 pede escolha simples."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L1 a L10 vêm de reportagem que entrevistou o controlador e leu o relatório."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L9 responde L1 sem inventar resposta."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L10 não liga causas que a fonte não liga."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 dá o ano; o lugar entra na tela."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L10 é o dia seguinte de verdade."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L1 tem silêncio marcado."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L8 é seco como o canal."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Ninguém perguntou do petróleo",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "O que seguia esse caça?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "Treze pontos no radar, nada no céu",
+    "enfoque": "situacao"
+   }
+  ],
+  "escolhido": "Treze pontos no radar, nada no céu",
+  "por_que": "Explica o susto sozinho; o do petróleo só tem graça depois.",
+  "primeiro_quadro": {
+   "quem": "piloto do caça",
+   "acao": "vira a cabeça para trás",
+   "foco": "radar com treze pontos"
+  },
+  "legenda": "Brasil, 19 de maio de 1986. Fonte principal: BBC Brasil, com relatório da FAB.",
+  "tags": [
+   "historia",
+   "fab",
+   "1986",
+   "ovni"
+  ]
+ },
+ "fatos": [
+  {
+   "afirmacao": "No radar, treze objetos escoltavam o caça; o piloto fez a volta e não viu nada",
+   "linhas": [
+    1
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC Brasil / Correio Braziliense, 2022: A noite em que 21 óvnis invadiram o espaço aéreo brasileiro",
+     "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2022/01/amp/4977539-a-noite-em-que-21-ovnis-invadiram-o-espaco-aereo-brasileiro-e-foram-perseguidos-por-cacas-da-fab.html",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "13 UFOs, sete de um lado e seis do outro"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O controlador de São José dos Campos viu uma luz parecida com um farol, parada no céu",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC Brasil / Correio Braziliense, 2022: A noite em que 21 óvnis invadiram o espaço aéreo brasileiro",
+     "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2022/01/amp/4977539-a-noite-em-que-21-ovnis-invadiram-o-espaco-aereo-brasileiro-e-foram-perseguidos-por-cacas-da-fab.html",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "semelhante a um farol, parada no céu"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Ele relata que os objetos se aproximavam com a luz da pista baixa e se afastavam com ela alta",
+   "linhas": [
+    3
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC Brasil / Correio Braziliense, 2022: A noite em que 21 óvnis invadiram o espaço aéreo brasileiro",
+     "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2022/01/amp/4977539-a-noite-em-que-21-ovnis-invadiram-o-espaco-aereo-brasileiro-e-foram-perseguidos-por-cacas-da-fab.html",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "Quando ele aumentou o brilho, se afastaram"
+     }
+    }
+   ],
+   "incerteza": "É relato do próprio controlador; por isso a fala diz que ele contou.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Cinco caças foram acionados, e o ministro falou em vinte e um objetos",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC Brasil / Correio Braziliense, 2022: A noite em que 21 óvnis invadiram o espaço aéreo brasileiro",
+     "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2022/01/amp/4977539-a-noite-em-que-21-ovnis-invadiram-o-espaco-aereo-brasileiro-e-foram-perseguidos-por-cacas-da-fab.html",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "cinco caças da FAB perseguiram 21 UFOs"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Olhar Digital, 19/05/2026: Noite dos Óvnis completa 40 anos",
+     "url": "https://olhardigital.com.br/2026/05/19/ciencia-e-espaco/noite-dos-ovnis-misterio-que-intriga-o-brasil-completa-40-anos/",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "21"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Um piloto calculou que o alvo acelerou a Mach 15",
+   "linhas": [
+    5
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC Brasil / Correio Braziliense, 2022: A noite em que 21 óvnis invadiram o espaço aéreo brasileiro",
+     "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2022/01/amp/4977539-a-noite-em-que-21-ovnis-invadiram-o-espaco-aereo-brasileiro-e-foram-perseguidos-por-cacas-da-fab.html",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "Pelos cálculos do piloto, chegou a inacreditáveis Mach 15"
+     }
+    }
+   ],
+   "incerteza": "É cálculo do piloto, não medição confirmada; a fala diz isso.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Um avião pequeno levava o homem que tomou posse na Petrobras no dia seguinte, e o copiloto o avisou",
+   "linhas": [
+    6,
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC Brasil / Correio Braziliense, 2022: A noite em que 21 óvnis invadiram o espaço aéreo brasileiro",
+     "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2022/01/amp/4977539-a-noite-em-que-21-ovnis-invadiram-o-espaco-aereo-brasileiro-e-foram-perseguidos-por-cacas-da-fab.html",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "Todo mundo que tenta perseguir um negócio desses acaba desaparecendo"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A luz sumiu quando ele começou a manobrar",
+   "linhas": [
+    8
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC Brasil / Correio Braziliense, 2022: A noite em que 21 óvnis invadiram o espaço aéreo brasileiro",
+     "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2022/01/amp/4977539-a-noite-em-que-21-ovnis-invadiram-o-espaco-aereo-brasileiro-e-foram-perseguidos-por-cacas-da-fab.html",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "Sumiu, assim que o piloto começou a manobrar a aeronave"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Em 23 de maio o ministro disse à imprensa que não havia explicação técnica",
+   "linhas": [
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC Brasil / Correio Braziliense, 2022: A noite em que 21 óvnis invadiram o espaço aéreo brasileiro",
+     "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2022/01/amp/4977539-a-noite-em-que-21-ovnis-invadiram-o-espaco-aereo-brasileiro-e-foram-perseguidos-por-cacas-da-fab.html",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "Tecnicamente, diria aos senhores que não temos explicação"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Na coletiva da posse, nenhum jornalista perguntou sobre petróleo",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "BBC Brasil / Correio Braziliense, 2022: A noite em que 21 óvnis invadiram o espaço aéreo brasileiro",
+     "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2022/01/amp/4977539-a-noite-em-que-21-ovnis-invadiram-o-espaco-aereo-brasileiro-e-foram-perseguidos-por-cacas-da-fab.html",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "nenhum jornalista lembrou de perguntar algo sobre petróleo"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "Nunca dizer nave, extraterrestre ou invasão: só objeto, luz e alvo.",
+  "Nenhum nome próprio na fala; sem caricatura reconhecível do ministro nem do executivo.",
+  "A pasta vazia, os desenhos no bloco e a luz que volta no fim são encenação."
+ ]
+}

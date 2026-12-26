@@ -1,0 +1,703 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "formato": "conto_brasileiro",
+ "content_type": "folklore_or_urban_legend",
+ "editorial_series": "historias_dos_antigos",
+ "origem": "relato_tradicional",
+ "dur_alvo": 45,
+ "id": "perna-cabeluda",
+ "ideia": "perna-cabeluda",
+ "titulo": "Recife teve medo de uma perna",
+ "tema": "A Perna Cabeluda, lenda urbana do Recife nos anos setenta",
+ "objetivo": "comentario",
+ "promessa": "Você vai saber de onde saiu a perna que assustou o Recife.",
+ "conceito": {
+  "situacao": "cidade com medo de uma assombracao",
+  "elemento": "perna sem dono",
+  "mecanismo": "noticia-inventada-escapa-da-censura",
+  "consequencia": "boato foge do controle",
+  "payoff": "o medo vira musica de carnaval",
+  "estrutura": "boato-que-cresce"
+ },
+ "gancho": {
+  "mecanismo": "afirmacao_surpreendente",
+  "imagem": "Rua escura do Recife: uma perna peluda, sozinha, vem pulando na direção da câmera.",
+  "pergunta": "De onde saiu essa perna?",
+  "respondida_em": 6,
+  "entrega": "faltou notícia",
+  "alternativas": [
+   {
+    "texto": "A polícia do Recife já teve que procurar uma perna.",
+    "mecanismo": "fato_direto",
+    "por_que_nao": "A fonte diz que o jornal chamou de problema policial, não que houve busca."
+   },
+   {
+    "texto": "Um dia faltou notícia, e um radialista inventou uma perna.",
+    "mecanismo": "contradicao",
+    "por_que_nao": "Entrega a origem antes do medo."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "O Recife já teve medo de uma perna. Só a perna. Cabeluda.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "humor",
+    "informacao"
+   ],
+   "emocao": "sério demais",
+   "visual": "A perna pula na rua escura e para embaixo do poste; os pelos arrepiam",
+   "producao": {
+    "assets": [
+     "perna",
+     "rua",
+     "poste"
+    ],
+    "complexidade": "media",
+    "essencial": "perna sozinha pulando",
+    "plano_b": "só a sombra da perna"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "Anos setenta. Numa casa, contaram, ela andava pela parede e se pendurava no telhado.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "de testemunha",
+   "visual": "Família jantando; a perna atravessa a parede de lado, atrás deles",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "perna",
+     "casa"
+    ],
+    "complexidade": "media",
+    "essencial": "perna andando na parede",
+    "plano_b": "marcas de pé subindo a parede"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "Mas piorou quando saiu no jornal: perna fantasma já é problema policial.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "contribui": [
+    "informacao",
+    "humor",
+    "progressao"
+   ],
+   "emocao": "locutor solene",
+   "visual": "Jornal gira e para; um delegado mede uma pegada só, procurando a outra",
+   "producao": {
+    "assets": [
+     "jornal",
+     "policial"
+    ],
+    "complexidade": "baixa",
+    "essencial": "delegado procurando o outro pé"
+   },
+   "recompensa": "virada",
+   "rehook": true
+  },
+  {
+   "fala": "Ouviram até um padre. Ele garantiu que a perna não existia.",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "informacao",
+    "expectativa"
+   ],
+   "emocao": "calmo de padre",
+   "visual": "O padre balança o dedo que não; atrás dele, a perna balança junto",
+   "producao": {
+    "assets": [
+     "padre",
+     "perna"
+    ],
+    "complexidade": "baixa",
+    "essencial": "perna imitando o padre"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Não adiantou. Logo ela dava rasteira em quem voltava tarde.",
+   "funcao": "escalada",
+   "liga": "mas",
+   "depende_de": [
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "acelerando",
+   "visual": "Um homem na ponta do pé; a perna sai da moita e ele voa",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "perna",
+     "moita"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a rasteira"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "Uma parte da história nasceu no rádio. Um radialista contou, anos depois: faltou notícia, e ele inventou.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    1,
+    5
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "confidência",
+   "visual": "Relógio do estúdio, papel em branco; o radialista olha para a própria perna",
+   "producao": {
+    "assets": [
+     "radialista",
+     "microfone",
+     "papel"
+    ],
+    "complexidade": "baixa",
+    "essencial": "ele olhando a própria perna"
+   },
+   "recompensa": "revelação",
+   "silencio": 0.4
+  },
+  {
+   "fala": "Era ditadura. A notícia de verdade, a censura cortava. A perna, passava.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "contexto"
+   ],
+   "emocao": "seco, sem piada",
+   "visual": "Carimbo derruba um jornal atrás do outro; a perna passa pulando por baixo do carimbo",
+   "producao": {
+    "assets": [
+     "carimbo",
+     "jornal",
+     "perna"
+    ],
+    "complexidade": "baixa",
+    "essencial": "perna passando pelo carimbo"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "E sabe como o Recife resolveu o medo?",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    7
+   ],
+   "contribui": [
+    "expectativa"
+   ],
+   "emocao": "sorriso na voz",
+   "visual": "Rua vazia, janelas fechadas; uma sombrinha de frevo abre sozinha",
+   "producao": {
+    "assets": [
+     "rua",
+     "sombrinha"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a sombrinha abrindo"
+   },
+   "recompensa": "pergunta"
+  },
+  {
+   "fala": "No carnaval, a perna virou frevo. Dava para dançar com ela.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    8
+   ],
+   "contribui": [
+    "payoff",
+    "humor"
+   ],
+   "emocao": "festa",
+   "visual": "A perna no meio da ladeira, dançando frevo; todos pulam numa perna só",
+   "producao": {
+    "assets": [
+     "perna",
+     "sombrinha",
+     "pessoa"
+    ],
+    "complexidade": "media",
+    "essencial": "todos dançando numa perna só",
+    "plano_b": "a perna sozinha com a sombrinha"
+   },
+   "recompensa": "callback"
+  },
+  {
+   "fala": "E você, ia dançar com ela ou voltar cedo para casa?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    9
+   ],
+   "contribui": [
+    "expectativa"
+   ],
+   "emocao": "conversa",
+   "visual": "A festa some na esquina; a perna fica e olha para a câmera",
+   "producao": {
+    "assets": [
+     "perna",
+     "rua"
+    ],
+    "complexidade": "baixa",
+    "essencial": "perna parada no poste do começo"
+   },
+   "recompensa": "pergunta"
+  }
+ ],
+ "payoff": "O medo virou música de carnaval.",
+ "payoff_tipo": "medo_vira_festa",
+ "cta": {
+  "tipo": "comentario",
+  "forma": "pergunta",
+  "por_que": "Junta o frevo do final com a rasteira do meio e pede uma escolha."
+ },
+ "humor": [
+  {
+   "linha": 3,
+   "mecanismo": "incongruencia",
+   "esperava": "caso de polícia sério",
+   "recebeu": "uma perna"
+  },
+  {
+   "linha": 4,
+   "mecanismo": "contraste",
+   "esperava": "o padre encerrar o assunto",
+   "recebeu": "a perna continua"
+  },
+  {
+   "linha": 9,
+   "mecanismo": "callback",
+   "esperava": "a cidade desmentir",
+   "recebeu": "a cidade dança"
+  }
+ ],
+ "visual_novo": [
+  "perna cabeluda",
+  "sombrinha de frevo",
+  "carimbo da censura"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Um radialista inventou uma perna.",
+   "problema": "Começava pela explicação.",
+   "mudou": "O medo vem primeiro; o rádio, na metade."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "Romance Policial, coluna do Diario",
+   "problema": "Nome de coluna não ajuda.",
+   "mudou": "Saiu."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "A história nasceu no rádio.",
+   "problema": "Há mais de um pai, e a perna do jornal veio antes.",
+   "mudou": "Uma parte dessa história."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "O texto de 1976 tem mulher agredida.",
+   "mudou": "Só rasteira em quem voltava tarde."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "Um metro e meio de perna",
+   "problema": "Medida solta.",
+   "mudou": "Saiu."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "E assim nasceu uma lenda.",
+   "problema": "Frase de verbete.",
+   "mudou": "A perna vira frevo."
+  }
+ ],
+ "ponto_mais_fraco": "L6 e L7 explicam em sequência: a imagem do carimbo tem de carregar a segunda.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L6 e L7 contam o lado do rádio e da censura."
+  },
+  "clareza": {
+   "nota": 4,
+   "por_que": "L1 a L5 são um passo por frase."
+  },
+  "hook": {
+   "nota": 4,
+   "por_que": "L1 faz a perna pular na direção de quem vê."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L4 tenta encerrar e L5 desmente."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L3 lê o absurdo com voz de jornal."
+  },
+  "naturalidade": {
+   "nota": 4,
+   "por_que": "Em L8 ele parece conversar."
+  },
+  "visual": {
+   "nota": 4,
+   "por_que": "L9 só funciona com todos numa perna só."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L9 responde ao medo de L1."
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L1 já faz alguém marcar um pernambucano."
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L10 pede escolha rápida, sem prometer série."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L2 a L4 e L9 têm reportagem; L6 tem a fala do radialista."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L6 e L7 explicam o que L1 promete."
+  },
+  "causalidade": {
+   "nota": 3,
+   "por_que": "L7 liga censura e lenda como as fontes ligam, mas outros motivos existem."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 dá a década e a cidade está em L1."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L9 fecha com um fato alegre."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L6 tem silêncio marcado."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L4 é o humor sério do canal."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Recife teve medo de uma perna",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "De quem era essa perna?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "A perna que driblou a censura",
+    "enfoque": "contraste"
+   }
+  ],
+  "escolhido": "Recife teve medo de uma perna",
+  "por_que": "Curto e absurdo ao pé da letra.",
+  "primeiro_quadro": {
+   "quem": "a perna",
+   "acao": "pula na direção da câmera",
+   "foco": "perna sob o poste",
+   "texto": "lenda urbana"
+  },
+  "legenda": "Lenda urbana do Recife, recontada por nós a partir de reportagens.",
+  "tags": [
+   "recife",
+   "pernacabeluda",
+   "lendaurbana",
+   "pernambuco"
+  ]
+ },
+ "rotulo": {
+  "no_video": "Lenda urbana documentada",
+  "na_descricao": "Lenda urbana do Recife, recontada a partir de reportagens. A perna é lenda; as notícias sobre ela existiram."
+ },
+ "mecanica": {
+  "cenario_e_rotina": "Família em casa, noite comum",
+  "regra": "A perna aparece para quem volta tarde",
+  "primeira_pista": "O jornal trata como caso de polícia",
+  "contradicao": "O padre diz que não existe e o medo aumenta",
+  "decisao": "O radialista inventa para cobrir a falta de notícia",
+  "revelacao": "A censura deixava a perna passar",
+  "desfecho": "O medo vira frevo"
+ },
+ "fatos": [
+  {
+   "afirmacao": "Em dezembro de 1975 o jornal contou que a perna andava pela casa e se pendurava no telhado",
+   "linhas": [
+    2
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CNN Brasil: O Agente Secreto, entenda a lenda urbana da perna cabeluda",
+     "url": "https://www.cnnbrasil.com.br/pop/o-agente-secreto-entenda-a-lenda-urbana-da-perna-cabeluda/",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "anda a casa todinha, pendura-se no telhado"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: The Hairy Leg",
+     "url": "https://en.wikipedia.org/wiki/The_Hairy_Leg",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "The Leg walked on the walls, hung from the roof"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O jornal publicou que a perna fantasma já era problema policial",
+   "linhas": [
+    3
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CNN Brasil: O Agente Secreto, entenda a lenda urbana da perna cabeluda",
+     "url": "https://www.cnnbrasil.com.br/pop/o-agente-secreto-entenda-a-lenda-urbana-da-perna-cabeluda/",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "Perna Fantasma já é problema policial"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O jornal publicou a palavra de um padre dizendo que a perna não tinha base na realidade",
+   "linhas": [
+    4
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: The Hairy Leg",
+     "url": "https://en.wikipedia.org/wiki/The_Hairy_Leg",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "The article features a priest saying that the ghost leg has no ground in reality"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Nas histórias, a perna dava rasteira e chute em gente na rua",
+   "linhas": [
+    5
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Diario de Pernambuco, 31/10/2023: A perna cabeluda e mais (com o texto de 1976)",
+     "url": "https://www.diariodepernambuco.com.br/noticia/viver/2023/10/a-perna-cabeluda-e-mais-conheca-lendas-urbanas-do-recife.html",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "não apenas deu-lhe uma rasteira"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O radialista contou em 2017 que criou a notícia para preencher o horário sem notícias",
+   "linhas": [
+    6
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CNN Brasil: O Agente Secreto, entenda a lenda urbana da perna cabeluda",
+     "url": "https://www.cnnbrasil.com.br/pop/o-agente-secreto-entenda-a-lenda-urbana-da-perna-cabeluda/",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "para preencher o horário"
+     }
+    }
+   ],
+   "incerteza": "Há mais de uma versão sobre a origem, e o jornal já falava da perna antes; por isso a fala diz uma parte.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A imprensa vivia sob censura prévia, e a lenda serviu para ocupar o espaço de notícia cortada",
+   "linhas": [
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: The Hairy Leg",
+     "url": "https://en.wikipedia.org/wiki/The_Hairy_Leg",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "used fictional narratives about the Leg to replace and signal material that had been censored"
+     }
+    }
+   ],
+   "incerteza": "É a leitura de pesquisadores e jornalistas; outros veem só brincadeira de redação.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A perna virou frevo no carnaval de 1976",
+   "linhas": [
+    9
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "CNN Brasil: O Agente Secreto, entenda a lenda urbana da perna cabeluda",
+     "url": "https://www.cnnbrasil.com.br/pop/o-agente-secreto-entenda-a-lenda-urbana-da-perna-cabeluda/",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "música tema de um frevo para o Carnaval"
+     }
+    },
+    {
+     "tipo": "enciclopedia",
+     "ref": "Wikipedia: The Hairy Leg",
+     "url": "https://en.wikipedia.org/wiki/The_Hairy_Leg",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "released the frevo song The Hairy Leg at the 1976 Recife Carnival"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "Nenhum jornalista ou radialista é chamado pelo nome.",
+  "Os textos de época citam agressão a mulheres: fica fora da fala e da tela.",
+  "O filme de 2025 pode ser citado na legenda, sem imagem dele."
+ ]
+}

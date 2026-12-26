@@ -1,0 +1,473 @@
+{
+ "canal": "acontecidos",
+ "data": "2026-12-26",
+ "aprendizados_consultados": [
+  "APRENDIZADOS.md"
+ ],
+ "ideias": [
+  {
+   "id": "ratos-de-papelao",
+   "titulo": "O Rio pagava por rato morto",
+   "formato": "caso_real",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "homem de corneta comprando rato na rua"
+    },
+    "curiosidade": {
+     "nota": 9,
+     "justificativa": "como uma compra de rato pode dar errado"
+    },
+    "identificacao": {
+     "nota": 8,
+     "justificativa": "todo mundo conhece um esperto desses"
+    },
+    "originalidade": {
+     "nota": 8,
+     "justificativa": "a história é contada em aula, quase nunca em vídeo curto"
+    },
+    "clareza": {
+     "nota": 9,
+     "justificativa": "preço, criação, falsificação e prisão"
+    },
+    "retencao": {
+     "nota": 9,
+     "justificativa": "cada golpe é maior que o anterior"
+    },
+    "recompensa": {
+     "nota": 10,
+     "justificativa": "o forno queima o rato de papelão"
+    },
+    "surpresa": {
+     "nota": 9,
+     "justificativa": "ninguém espera um rato de cera"
+    },
+    "compartilhamento": {
+     "nota": 9,
+     "justificativa": "a gente manda para o amigo esperto"
+    },
+    "discussao": {
+     "nota": 8,
+     "justificativa": "cada um tem ideia do que criaria hoje"
+    },
+    "conversao": {
+     "nota": 7,
+     "justificativa": "abre outras histórias da saúde pública do Rio"
+    },
+    "identidade": {
+     "nota": 9,
+     "justificativa": "ironia que já vem pronta dos fatos"
+    },
+    "transmissao_social": {
+     "nota": 9,
+     "justificativa": "elogio e bronca ao jeitinho ao mesmo tempo"
+    },
+    "verificabilidade": {
+     "nota": 9,
+     "justificativa": "artigo de pesquisadores da Fiocruz e página da Fiocruz"
+    },
+    "pouco_conhecido": {
+     "nota": 7,
+     "justificativa": "quem estudou a Revolta da Vacina pode conhecer"
+    },
+    "revelacao_progressiva": {
+     "nota": 9,
+     "justificativa": "criar, importar, falsificar, prender"
+    },
+    "vontade_de_contar": {
+     "nota": 10,
+     "justificativa": "cabe inteira em duas frases"
+    }
+   },
+   "riscos": "houve mortes por peste: a graça fica no golpe, nunca na doença",
+   "diagnostico": "A mais forte do lote: escalada natural e prova dentro de artigo acadêmico."
+  },
+  {
+   "id": "petroleo-que-ninguem-perguntou",
+   "titulo": "Ninguém perguntou do petróleo",
+   "formato": "caso_real",
+   "notas": {
+    "interrupcao": {
+     "nota": 9,
+     "justificativa": "treze pontos no radar grudados num caça"
+    },
+    "curiosidade": {
+     "nota": 9,
+     "justificativa": "o piloto olha e não vê nada"
+    },
+    "identificacao": {
+     "nota": 6,
+     "justificativa": "poucos voam, todos já viram luz estranha"
+    },
+    "originalidade": {
+     "nota": 7,
+     "justificativa": "caso famoso, mas quase ninguém conta o lado da Petrobras"
+    },
+    "clareza": {
+     "nota": 8,
+     "justificativa": "muita gente em cena, um acontecimento de cada vez"
+    },
+    "retencao": {
+     "nota": 9,
+     "justificativa": "luz, caça, fuga, avião pequeno, coletiva"
+    },
+    "recompensa": {
+     "nota": 9,
+     "justificativa": "a coletiva de petróleo sem petróleo"
+    },
+    "surpresa": {
+     "nota": 9,
+     "justificativa": "o presidente da estatal estava no meio"
+    },
+    "compartilhamento": {
+     "nota": 8,
+     "justificativa": "assunto que todo grupo discute"
+    },
+    "discussao": {
+     "nota": 9,
+     "justificativa": "cada um tem a sua explicação"
+    },
+    "conversao": {
+     "nota": 8,
+     "justificativa": "outros casos com documento oficial podem vir"
+    },
+    "identidade": {
+     "nota": 8,
+     "justificativa": "cara séria para uma situação absurda"
+    },
+    "transmissao_social": {
+     "nota": 8,
+     "justificativa": "manda-se para quem acredita e para quem duvida"
+    },
+    "verificabilidade": {
+     "nota": 8,
+     "justificativa": "reportagem da BBC Brasil com o relatório da FAB"
+    },
+    "pouco_conhecido": {
+     "nota": 6,
+     "justificativa": "a data fez quarenta anos em 2026 e circulou bastante"
+    },
+    "revelacao_progressiva": {
+     "nota": 8,
+     "justificativa": "cada testemunha acrescenta uma peça"
+    },
+    "vontade_de_contar": {
+     "nota": 9,
+     "justificativa": "a frase do copiloto é ótima de repetir"
+    }
+   },
+   "riscos": "não afirmar que eram naves: só o que foi relatado e o que o ministro disse",
+   "diagnostico": "O radar abre forte e o petróleo fecha com graça. O risco é ter gente demais em quarenta e cinco segundos."
+  },
+  {
+   "id": "perna-cabeluda",
+   "titulo": "Recife teve medo de uma perna",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 9,
+     "justificativa": "uma perna sozinha andando pela parede"
+    },
+    "curiosidade": {
+     "nota": 9,
+     "justificativa": "de quem é essa perna, afinal"
+    },
+    "identificacao": {
+     "nota": 7,
+     "justificativa": "quem já teve medo de lenda de infância"
+    },
+    "originalidade": {
+     "nota": 8,
+     "justificativa": "voltou à conversa com o filme, mas a história do jornal é pouco contada"
+    },
+    "clareza": {
+     "nota": 8,
+     "justificativa": "perna, jornal, rádio e carnaval"
+    },
+    "retencao": {
+     "nota": 8,
+     "justificativa": "casa, polícia, rua, redação, frevo"
+    },
+    "recompensa": {
+     "nota": 8,
+     "justificativa": "o medo da cidade termina em música"
+    },
+    "surpresa": {
+     "nota": 8,
+     "justificativa": "o motivo de a notícia existir"
+    },
+    "compartilhamento": {
+     "nota": 9,
+     "justificativa": "a imagem se explica sozinha"
+    },
+    "discussao": {
+     "nota": 9,
+     "justificativa": "cada cidade tem a sua assombração"
+    },
+    "conversao": {
+     "nota": 7,
+     "justificativa": "outras lendas de cidade podem vir depois"
+    },
+    "identidade": {
+     "nota": 9,
+     "justificativa": "absurdo contado com cara séria"
+    },
+    "transmissao_social": {
+     "nota": 9,
+     "justificativa": "pernambucano marca pernambucano"
+    },
+    "verificabilidade": {
+     "nota": 8,
+     "justificativa": "quatro reportagens lidas e o texto original de 1976"
+    },
+    "pouco_conhecido": {
+     "nota": 7,
+     "justificativa": "muito conhecida em Pernambuco, menos fora de lá"
+    },
+    "revelacao_progressiva": {
+     "nota": 8,
+     "justificativa": "primeiro o medo, depois quem escreveu"
+    },
+    "vontade_de_contar": {
+     "nota": 9,
+     "justificativa": "só o nome já faz a pessoa querer ouvir"
+    }
+   },
+   "riscos": "há várias versões sobre quem criou; o texto da época inclui agressão a mulher e isso fica fora",
+   "diagnostico": "A imagem mais engraçada do lote. O risco é virar aula sobre censura: uma frase basta."
+  },
+  {
+   "id": "cafe-da-matinta",
+   "titulo": "Ela veio buscar o café",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "um assobio passa em cima da casa e diz um nome"
+    },
+    "curiosidade": {
+     "nota": 9,
+     "justificativa": "quem vai bater na porta de manhã"
+    },
+    "identificacao": {
+     "nota": 8,
+     "justificativa": "todo mundo tem uma vizinha misteriosa"
+    },
+    "originalidade": {
+     "nota": 7,
+     "justificativa": "conhecida no Norte, esta versão é pouco contada"
+    },
+    "clareza": {
+     "nota": 8,
+     "justificativa": "promessa à noite, visita de manhã"
+    },
+    "retencao": {
+     "nota": 8,
+     "justificativa": "assobio, promessa, batida, segredo, febre"
+    },
+    "recompensa": {
+     "nota": 9,
+     "justificativa": "a resposta da velha encerra tudo"
+    },
+    "surpresa": {
+     "nota": 8,
+     "justificativa": "quem cura é quem assombra"
+    },
+    "compartilhamento": {
+     "nota": 8,
+     "justificativa": "a frase final é fácil de repetir"
+    },
+    "discussao": {
+     "nota": 8,
+     "justificativa": "cada um pensa na própria rua"
+    },
+    "conversao": {
+     "nota": 7,
+     "justificativa": "outras histórias do Pará podem vir"
+    },
+    "identidade": {
+     "nota": 9,
+     "justificativa": "susto calmo e fala do próprio relato"
+    },
+    "transmissao_social": {
+     "nota": 8,
+     "justificativa": "manda-se para quem não guarda segredo"
+    },
+    "verificabilidade": {
+     "nota": 9,
+     "justificativa": "entrevistas gravadas e publicadas em revista da UFPA"
+    },
+    "pouco_conhecido": {
+     "nota": 7,
+     "justificativa": "muito conhecida no Pará, menos no resto do país"
+    },
+    "revelacao_progressiva": {
+     "nota": 9,
+     "justificativa": "a febre só faz sentido por causa do segredo"
+    },
+    "vontade_de_contar": {
+     "nota": 9,
+     "justificativa": "dá para contar imitando a voz da velha"
+    }
+   },
+   "riscos": "benzedeira é figura respeitada: ela é esperta, não é vilã",
+   "diagnostico": "O melhor final de susto. O ponto fraco é tratar de segredo espalhado, assunto próximo do vídeo da Maricota."
+  },
+  {
+   "id": "bebe-diabo",
+   "titulo": "O jornal que vendeu um diabo",
+   "formato": "caso_real",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "manchete absurda chama atenção"
+    },
+    "curiosidade": {
+     "nota": 8,
+     "justificativa": "como um jornal sustentou isso por um mês"
+    },
+    "identificacao": {
+     "nota": 5,
+     "justificativa": "pouca gente se vê na história"
+    },
+    "originalidade": {
+     "nota": 6,
+     "justificativa": "já rendeu documentário e muitos vídeos"
+    },
+    "clareza": {
+     "nota": 8,
+     "justificativa": "nascimento, manchetes e desmentido"
+    },
+    "retencao": {
+     "nota": 7,
+     "justificativa": "as manchetes se repetem sem crescer"
+    },
+    "recompensa": {
+     "nota": 7,
+     "justificativa": "o fim é só dizer que era invenção"
+    },
+    "surpresa": {
+     "nota": 6,
+     "justificativa": "desde o começo se desconfia"
+    },
+    "compartilhamento": {
+     "nota": 7,
+     "justificativa": "a manchete é curiosa, o resto não"
+    },
+    "discussao": {
+     "nota": 7,
+     "justificativa": "só rende conversa sobre notícia falsa"
+    },
+    "conversao": {
+     "nota": 6,
+     "justificativa": "não abre uma continuação clara"
+    },
+    "identidade": {
+     "nota": 5,
+     "justificativa": "bebê recém-nascido como monstro não combina com o canal"
+    },
+    "transmissao_social": {
+     "nota": 6,
+     "justificativa": "assunto pesado para mandar à família"
+    },
+    "verificabilidade": {
+     "nota": 8,
+     "justificativa": "artigo e página do acervo da Folha"
+    },
+    "pouco_conhecido": {
+     "nota": 5,
+     "justificativa": "já foi bastante contada por aí"
+    },
+    "revelacao_progressiva": {
+     "nota": 6,
+     "justificativa": "quase tudo está na primeira manchete"
+    },
+    "vontade_de_contar": {
+     "nota": 7,
+     "justificativa": "boa, mas parecida com a Perna Cabeluda"
+    }
+   },
+   "riscos": "um recém-nascido no centro da piada",
+   "diagnostico": "Descartada: mesmo mecanismo da Perna Cabeluda, com imagem pior."
+  },
+  {
+   "id": "guerra-da-lagosta",
+   "titulo": "A lagosta anda ou nada?",
+   "formato": "caso_real",
+   "notas": {
+    "interrupcao": {
+     "nota": 7,
+     "justificativa": "navio de guerra por causa de lagosta"
+    },
+    "curiosidade": {
+     "nota": 8,
+     "justificativa": "quem estava com a razão na briga"
+    },
+    "identificacao": {
+     "nota": 6,
+     "justificativa": "quase ninguém pesca lagosta"
+    },
+    "originalidade": {
+     "nota": 6,
+     "justificativa": "já foi muito contada em vídeo"
+    },
+    "clareza": {
+     "nota": 8,
+     "justificativa": "é uma pergunta só, fácil de seguir"
+    },
+    "retencao": {
+     "nota": 7,
+     "justificativa": "navios vão e voltam sem batalha"
+    },
+    "recompensa": {
+     "nota": 8,
+     "justificativa": "a resposta do canguru vale a espera"
+    },
+    "surpresa": {
+     "nota": 7,
+     "justificativa": "a virada é uma frase de reunião"
+    },
+    "compartilhamento": {
+     "nota": 7,
+     "justificativa": "boa para dividir com amigo do mar"
+    },
+    "discussao": {
+     "nota": 7,
+     "justificativa": "anda ou nada divide pouco"
+    },
+    "conversao": {
+     "nota": 6,
+     "justificativa": "não abre uma continuação clara"
+    },
+    "identidade": {
+     "nota": 6,
+     "justificativa": "guerra por motivo bobo já foi feita aqui"
+    },
+    "transmissao_social": {
+     "nota": 7,
+     "justificativa": "curiosidade leve, sem urgência"
+    },
+    "verificabilidade": {
+     "nota": 8,
+     "justificativa": "artigos da Marinha e imprensa"
+    },
+    "pouco_conhecido": {
+     "nota": 5,
+     "justificativa": "aparece em toda lista de curiosidades"
+    },
+    "revelacao_progressiva": {
+     "nota": 7,
+     "justificativa": "tudo já está na pergunta inicial"
+    },
+    "vontade_de_contar": {
+     "nota": 8,
+     "justificativa": "a frase do canguru é boa de repetir"
+    }
+   },
+   "riscos": "repete o motor da guerra do balde, publicada em 25 de dezembro",
+   "diagnostico": "Guardada: boa história, mas parecida demais com o vídeo de ontem."
+  }
+ ],
+ "escolhida": "ratos-de-papelao",
+ "motivo": "O dono pediu quatro roteiros: duas lendas (Matinta e Perna Cabeluda) e dois casos reais (ratos e radar), todos brasileiros. O bebê-diabo repete a Perna Cabeluda, e a lagosta repete a guerra do balde."
+}

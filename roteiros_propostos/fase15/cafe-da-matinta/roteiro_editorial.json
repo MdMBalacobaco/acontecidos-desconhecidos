@@ -1,0 +1,657 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "formato": "conto_brasileiro",
+ "content_type": "folklore_or_urban_legend",
+ "editorial_series": "historias_dos_antigos",
+ "origem": "relato_tradicional",
+ "dur_alvo": 45,
+ "id": "cafe-da-matinta",
+ "ideia": "cafe-da-matinta",
+ "titulo": "Ela veio buscar o café",
+ "tema": "Relatos da Matinta Perera recolhidos em Bragança, no Pará",
+ "objetivo": "comentario",
+ "promessa": "Você vai saber quem assobiava em cima da casa, e quanto custa contar.",
+ "conceito": {
+  "situacao": "assobio na madrugada",
+  "elemento": "cafe prometido",
+  "mecanismo": "promessa-revela-identidade",
+  "consequencia": "a benzedeira nega a reza",
+  "payoff": "a frase de quem foi descoberta",
+  "estrutura": "segredo-contado-e-cobrado"
+ },
+ "gancho": {
+  "mecanismo": "curiosidade",
+  "imagem": "A rede balança, o telhado treme, e uma sombra com asas passa pela fresta de luz da lua.",
+  "pergunta": "Quem assobiou em cima da casa?",
+  "respondida_em": 6,
+  "entrega": "benzedeira",
+  "alternativas": [
+   {
+    "texto": "Se assobiarem no seu telhado de madrugada, ofereça café.",
+    "mecanismo": "problema_urgente",
+    "por_que_nao": "Boa, mas entrega a regra antes do susto."
+   },
+   {
+    "texto": "A mulher que curava a rua inteira assombrava a rua inteira.",
+    "mecanismo": "contradicao",
+    "por_que_nao": "Conta quem é antes da porta abrir."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "De madrugada, um assobio passou por cima da casa. E disse um nome: Matinta Perera.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "baixo, imitando o assobio",
+   "visual": "Telhado de palha treme; sombra de asas cruza a fresta; a mulher abre um olho na rede",
+   "producao": {
+    "assets": [
+     "casa de roça",
+     "rede",
+     "pássaro",
+     "pessoa"
+    ],
+    "complexidade": "media",
+    "essencial": "sombra passando pela fresta",
+    "plano_b": "só a rede e o som"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "No Pará, contam: de noite ela voa. De dia, é gente como você.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "de quem conta na varanda",
+   "visual": "A sombra do pássaro pousa atrás de uma cerca; do outro lado, sai um pé descalço",
+   "producao": {
+    "assets": [
+     "pássaro",
+     "cerca",
+     "pé"
+    ],
+    "complexidade": "media",
+    "essencial": "pássaro entra, pé sai",
+    "plano_b": "a sombra muda de forma na parede"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "Mas dá para descobrir quem é. É só gritar: amanhã, vem buscar um café!",
+   "funcao": "complicacao",
+   "liga": "mas",
+   "depende_de": [
+    1,
+    2
+   ],
+   "contribui": [
+    "informacao",
+    "expectativa",
+    "progressao"
+   ],
+   "emocao": "gritando baixinho",
+   "visual": "Ela grita para o telhado com a mão em concha; a caneca balança no prego",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "caneca"
+    ],
+    "complexidade": "baixa",
+    "essencial": "o grito para cima"
+   },
+   "recompensa": "dado",
+   "rehook": true
+  },
+  {
+   "fala": "Ela gritou. O assobio parou na hora.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "quase sem voz",
+   "visual": "Tudo congela: a caneca para de balançar, só o olho dela mexe",
+   "producao": {
+    "assets": [
+     "pessoa",
+     "caneca"
+    ],
+    "complexidade": "baixa",
+    "essencial": "caneca parando"
+   },
+   "recompensa": "surpresa",
+   "silencio": 0.5
+  },
+  {
+   "fala": "Quem bater primeiro na porta, de manhã, é ela.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    3,
+    4
+   ],
+   "contribui": [
+    "informacao",
+    "expectativa"
+   ],
+   "emocao": "contando a regra",
+   "visual": "Luz da manhã por baixo da porta; duas sombras de pé param ali",
+   "producao": {
+    "assets": [
+     "porta",
+     "sol"
+    ],
+    "complexidade": "baixa",
+    "essencial": "sombra dos pés sob a porta"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "Bateram cedo. Era a benzedeira, a velha que curava a rua inteira.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    2,
+    5
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "espanto contido",
+   "visual": "A porta abre: a velha sorri com raminho na mão; atrás dela, uma pena cai",
+   "producao": {
+    "assets": [
+     "senhora",
+     "porta",
+     "pena"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a pena caindo"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "Ela deu o café e ficou quieta. Até a velha virar a esquina.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    6
+   ],
+   "contribui": [
+    "humor",
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "seco",
+   "visual": "A velha some na esquina; a mulher já está na janela falando com três vizinhas",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pessoa",
+     "janela"
+    ],
+    "complexidade": "baixa",
+    "essencial": "três vizinhas de boca aberta"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Dias depois, a filha dela ardia em febre. E quem é que benzia?",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    6,
+    7
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "apertando",
+   "visual": "Menina na rede com pano na testa; a mulher corre pela rua de terra",
+   "producao": {
+    "assets": [
+     "criança",
+     "rede",
+     "pessoa"
+    ],
+    "complexidade": "media",
+    "essencial": "ela correndo até a casa da velha",
+    "plano_b": "só a mulher batendo na porta"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "Comadre, benze a minha filha! A velha tomou um gole de café.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    6,
+    8
+   ],
+   "contribui": [
+    "informacao",
+    "expectativa",
+    "progressao"
+   ],
+   "emocao": "aflita, depois calmo",
+   "visual": "A velha bebe da mesma caneca, sem pressa, olhando por cima da borda",
+   "producao": {
+    "assets": [
+     "senhora",
+     "caneca"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a mesma caneca"
+   },
+   "recompensa": "callback",
+   "silencio": 0.4
+  },
+  {
+   "fala": "É, comadre... Matinta Perera não benze.",
+   "funcao": "payoff",
+   "liga": "mas",
+   "depende_de": [
+    1,
+    6,
+    7,
+    9
+   ],
+   "contribui": [
+    "payoff",
+    "humor"
+   ],
+   "emocao": "voz de velha, mansa",
+   "visual": "Ela sorri; a sombra dela na parede abre as asas",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pássaro"
+    ],
+    "complexidade": "baixa",
+    "essencial": "sombra com asas na parede"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "E na sua rua, quem ia aparecer pedindo café?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    10
+   ],
+   "contribui": [
+    "humor",
+    "expectativa"
+   ],
+   "emocao": "conversa",
+   "visual": "Porta fechada vista de dentro; alguém bate; o assobio recomeça",
+   "producao": {
+    "assets": [
+     "porta"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a batida na porta"
+   },
+   "recompensa": "pergunta"
+  }
+ ],
+ "payoff": "A benzedeira, descoberta e espalhada, nega a reza.",
+ "payoff_tipo": "segredo_cobrado",
+ "cta": {
+  "tipo": "comentario",
+  "forma": "pergunta",
+  "por_que": "A regra da porta vira brincadeira com a rua de quem assiste."
+ },
+ "humor": [
+  {
+   "linha": 7,
+   "mecanismo": "subestimacao",
+   "esperava": "ela guardar o segredo",
+   "recebeu": "o segredo durou uma esquina"
+  },
+  {
+   "linha": 10,
+   "mecanismo": "callback",
+   "esperava": "a velha negar ou ficar brava",
+   "recebeu": "ela concorda, e por isso não benze"
+  }
+ ],
+ "visual_novo": [
+  "pássaro na fresta",
+  "caneca que para",
+  "sombra com asas"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Ela benzia a rua inteira.",
+   "problema": "Abria pela identidade.",
+   "mudou": "O assobio abre e a porta entrega."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "na dobração do assobio",
+   "problema": "Expressão local que ninguém de fora entende.",
+   "mudou": "E disse um nome."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "",
+   "problema": "A febre parecia castigo da velha.",
+   "mudou": "L8 só diz que a menina adoeceu; ninguém afirma feitiço."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "A velha virava bruxa malvada.",
+   "mudou": "Ela só responde com calma."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "tabaco, café ou peixe",
+   "problema": "Lista.",
+   "mudou": "Só o café, que volta em L9."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "Moral: não espalhe segredo.",
+   "problema": "Moral.",
+   "mudou": "A frase dela encerra."
+  }
+ ],
+ "ponto_mais_fraco": "A mulher que espalha segredo lembra a Maricota do dia 26: a cena da janela precisa ser curta e diferente.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L10 traz uma resposta que as versões comuns não têm."
+  },
+  "clareza": {
+   "nota": 4,
+   "por_que": "L3 e L5 dizem a regra antes de L6 cumprir."
+  },
+  "hook": {
+   "nota": 4,
+   "por_que": "L1 é som, sombra e nome no mesmo instante."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L4, L6, L7 e L8 mudam a situação."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L7 tem a graça seca do canal."
+  },
+  "naturalidade": {
+   "nota": 4,
+   "por_que": "L10 é quase igual à fala gravada do morador."
+  },
+  "visual": {
+   "nota": 4,
+   "por_que": "L10 só fecha com a sombra de asas na parede."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "A fala de L10 cobra o que L7 fez."
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L10 é frase pronta para repetir."
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L11 puxa outras histórias de rua."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L1 a L10 seguem entrevistas gravadas em 2012 e 2013."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L6 responde L1."
+  },
+  "causalidade": {
+   "nota": 3,
+   "por_que": "L10 liga o segredo e a recusa como o artigo resume, sem falar em feitiço."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 diz onde e avisa que é conto."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L10 fecha com a fala do relato."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L4 e L9 têm silêncio marcado."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L7 é o humor do canal."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Ela veio buscar o café",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "Quem assobia em cima da casa?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "A benzedeira que não quis benzer",
+    "enfoque": "contraste"
+   }
+  ],
+  "escolhido": "Ela veio buscar o café",
+  "por_que": "Frase inocente que só assusta depois.",
+  "primeiro_quadro": {
+   "quem": "mulher na rede",
+   "acao": "abre um olho enquanto a sombra passa",
+   "foco": "fresta do telhado",
+   "texto": "lenda popular"
+  },
+  "legenda": "Relato folclórico documentado em Bragança (PA), recontado por nós.",
+  "tags": [
+   "folclore",
+   "matintaperera",
+   "para",
+   "lenda"
+  ]
+ },
+ "rotulo": {
+  "no_video": "Relato folclórico documentado",
+  "na_descricao": "Relato folclórico documentado em Bragança (PA), recontado com detalhes nossos. É lenda, não é fato."
+ },
+ "mecanica": {
+  "cenario_e_rotina": "Casa do interior, noite comum, um assobio no telhado",
+  "regra": "Quem ouve promete café; quem aparecer de manhã é a Matinta",
+  "primeira_pista": "O assobio para assim que ela promete",
+  "contradicao": "Quem bate é a benzedeira",
+  "decisao": "A mulher conta para a rua",
+  "revelacao": "A velha confirma quem é",
+  "desfecho": "E por isso não benze"
+ },
+ "fatos": [
+  {
+   "afirmacao": "O assobio da Matinta termina com o próprio nome",
+   "linhas": [
+    1
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Silva Júnior, O mito da Matinta Perera de Taperaçu Campo e o conceito de dádiva (Amazônica, UFPA, 2014)",
+     "url": "https://periodicos.ufpa.br/index.php/amazonica/article/download/1878/2275",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "fiiite, fiiite, fiiite, Matiiinta Perera"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "De noite ela é ave; de dia, a pessoa aparece para pedir o prometido",
+   "linhas": [
+    2,
+    5
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Silva Júnior, O mito da Matinta Perera de Taperaçu Campo e o conceito de dádiva (Amazônica, UFPA, 2014)",
+     "url": "https://periodicos.ufpa.br/index.php/amazonica/article/download/1878/2275",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "a pessoa que se transforma em ave surge para requerer o prometido da véspera"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Quem ouve oferece café ou tabaco, o assobio cessa, e o primeiro que chegar de manhã é a Matinta",
+   "linhas": [
+    3,
+    4,
+    5
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Narrativa mítica da Matintaperera, Acarpará, Bragança/PA (revista Boitatá)",
+     "url": "https://ojs.uel.br/revistas/uel/index.php/boitata/article/download/31555/22115/144532",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "o primeiro que chegar pedindo a oferta pela manhã, certamente será a matintaperera"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Uma moça prometeu café, descobriu quem era a velha curandeira e contou aos vizinhos",
+   "linhas": [
+    6,
+    7
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Silva Júnior, O mito da Matinta Perera de Taperaçu Campo e o conceito de dádiva (Amazônica, UFPA, 2014)",
+     "url": "https://periodicos.ufpa.br/index.php/amazonica/article/download/1878/2275",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "Ao divulgar para seus vizinhos a descoberta, irrita a velha Matinta que também é a curandeira da comunidade"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Pediram à velha que benzesse a filha com febre, e ela respondeu que Matinta Perera não benze",
+   "linhas": [
+    8,
+    9,
+    10
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "Silva Júnior, O mito da Matinta Perera de Taperaçu Campo e o conceito de dádiva (Amazônica, UFPA, 2014)",
+     "url": "https://periodicos.ufpa.br/index.php/amazonica/article/download/1878/2275",
+     "consulta": {
+      "em": "2026-12-26",
+      "situacao": "lida",
+      "trecho": "matintaperera não benze"
+     }
+    }
+   ],
+   "incerteza": "O relato não deixa claro se quem pediu a reza foi a mesma mulher do café; juntamos as duas para contar.",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-26",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "Nenhum nome de morador entra na fala, na tela ou na descrição.",
+  "Benzedeira é figura respeitada: ela não é vilã, e ninguém diz que causou a febre.",
+  "O gole de café em L9, a pena e a sombra com asas são encenação nossa."
+ ]
+}
