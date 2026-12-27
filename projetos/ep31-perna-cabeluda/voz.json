@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "channel_id": "acontecidos",
+ "script_id": "perna-cabeluda",
+ "voice_profile_id": "dirigida",
+ "beats": [
+  {
+   "id": "b01",
+   "purpose": "hook",
+   "spoken_text": "O Recife já teve medo de uma perna.",
+   "style": "hushed, eerie storyteller",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a perna pula sozinha na rua escura"
+   }
+  },
+  {
+   "id": "b02",
+   "purpose": "hook",
+   "spoken_text": "Só a perna. Cabeluda.",
+   "style": "menacing whisper, slow",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "para embaixo do poste; os pelos arrepiam"
+   }
+  },
+  {
+   "id": "b03",
+   "purpose": "setup",
+   "spoken_text": "Anos setenta. Numa casa, contaram, ela andava pela parede e se pendurava no telhado.",
+   "style": "low, witness telling a ghost story",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a perna sobe a parede atrás da família"
+   }
+  },
+  {
+   "id": "b04",
+   "purpose": "reaction",
+   "spoken_text": "Mas piorou quando saiu no jornal: perna fantasma já é problema policial.",
+   "style": "grave radio announcer",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "delegado mede uma pegada só"
+   }
+  },
+  {
+   "id": "b05",
+   "purpose": "reaction",
+   "spoken_text": "Ouviram até um padre. Ele garantiu que a perna não existia.",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "atrás do padre, a perna balança junto"
+   }
+  },
+  {
+   "id": "b06",
+   "purpose": "reaction",
+   "spoken_text": "Não adiantou. Logo ela dava rasteira em quem voltava tarde.",
+   "style": "tense, rising",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a perna sai do escuro"
+   }
+  },
+  {
+   "id": "b07",
+   "purpose": "revelation",
+   "spoken_text": "Uma parte da história nasceu no rádio.",
+   "style": "confiding, low",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "estúdio vazio de madrugada"
+   }
+  },
+  {
+   "id": "b08",
+   "purpose": "revelation",
+   "spoken_text": "Um radialista contou, anos depois: faltou notícia, e ele inventou.",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "papel em branco"
+   }
+  },
+  {
+   "id": "b09",
+   "purpose": "explanation",
+   "spoken_text": "Era ditadura. A notícia de verdade, a censura cortava. A perna, passava.",
+   "style": "cold, dry",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "carimbo derruba jornais; a perna passa por baixo"
+   }
+  },
+  {
+   "id": "b10",
+   "purpose": "setup",
+   "spoken_text": "E sabe como o Recife resolveu o medo?",
+   "style": "hushed, sly",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "rua vazia, janelas fechadas"
+   }
+  },
+  {
+   "id": "b11",
+   "purpose": "punchline",
+   "spoken_text": "No carnaval, a perna virou frevo. Dava para dançar com ela.",
+   "style": "lively, with a dark smile",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "todos pulam numa perna só"
+   }
+  },
+  {
+   "id": "b12",
+   "purpose": "cta",
+   "spoken_text": "E você, ia dançar com ela ou voltar cedo para casa?",
+   "style": "sly, ominous, inviting",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a festa some; a perna fica"
+   }
+  }
+ ]
+}

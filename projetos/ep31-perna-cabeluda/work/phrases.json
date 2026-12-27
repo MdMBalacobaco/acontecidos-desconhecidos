@@ -1,0 +1,238 @@
+{
+ "phrases": [
+  {
+   "text": "O Recife já teve medo de uma perna.",
+   "start": 0.0,
+   "end": 3.6,
+   "f0": 0,
+   "f1": 108,
+   "stop": "."
+  },
+  {
+   "text": "Só a perna.",
+   "start": 3.6,
+   "end": 4.96,
+   "f0": 108,
+   "f1": 149,
+   "stop": "."
+  },
+  {
+   "text": "Cabeluda.",
+   "start": 4.96,
+   "end": 6.48,
+   "f0": 149,
+   "f1": 194,
+   "stop": "."
+  },
+  {
+   "text": "Anos setenta.",
+   "start": 6.48,
+   "end": 7.76,
+   "f0": 194,
+   "f1": 233,
+   "stop": "."
+  },
+  {
+   "text": "Numa casa,",
+   "start": 7.76,
+   "end": 8.64,
+   "f0": 233,
+   "f1": 259,
+   "stop": ","
+  },
+  {
+   "text": "contaram,",
+   "start": 8.64,
+   "end": 9.36,
+   "f0": 259,
+   "f1": 281,
+   "stop": ","
+  },
+  {
+   "text": "ela andava pela parede e se pendurava no telhado.",
+   "start": 9.36,
+   "end": 12.8,
+   "f0": 281,
+   "f1": 384,
+   "stop": "."
+  },
+  {
+   "text": "Mas piorou quando saiu no jornal:",
+   "start": 12.8,
+   "end": 15.04,
+   "f0": 384,
+   "f1": 451,
+   "stop": ":"
+  },
+  {
+   "text": "perna fantasma já é problema policial.",
+   "start": 15.04,
+   "end": 18.24,
+   "f0": 451,
+   "f1": 547,
+   "stop": "."
+  },
+  {
+   "text": "Ouviram até um padre.",
+   "start": 18.24,
+   "end": 19.84,
+   "f0": 547,
+   "f1": 595,
+   "stop": "."
+  },
+  {
+   "text": "Ele garantiu que a perna não existia.",
+   "start": 19.84,
+   "end": 22.64,
+   "f0": 595,
+   "f1": 679,
+   "stop": "."
+  },
+  {
+   "text": "Não adiantou.",
+   "start": 22.64,
+   "end": 23.6,
+   "f0": 679,
+   "f1": 708,
+   "stop": "."
+  },
+  {
+   "text": "Logo ela dava rasteira em quem voltava tarde.",
+   "start": 23.6,
+   "end": 26.56,
+   "f0": 708,
+   "f1": 797,
+   "stop": "."
+  },
+  {
+   "text": "Uma parte da história nasceu no rádio.",
+   "start": 26.56,
+   "end": 28.96,
+   "f0": 797,
+   "f1": 869,
+   "stop": "."
+  },
+  {
+   "text": "Um radialista contou,",
+   "start": 28.96,
+   "end": 30.24,
+   "f0": 869,
+   "f1": 907,
+   "stop": ","
+  },
+  {
+   "text": "anos depois:",
+   "start": 30.24,
+   "end": 31.12,
+   "f0": 907,
+   "f1": 934,
+   "stop": ":"
+  },
+  {
+   "text": "faltou notícia,",
+   "start": 31.12,
+   "end": 32.32,
+   "f0": 934,
+   "f1": 970,
+   "stop": ","
+  },
+  {
+   "text": "e ele inventou.",
+   "start": 32.32,
+   "end": 33.6,
+   "f0": 970,
+   "f1": 1008,
+   "stop": "."
+  },
+  {
+   "text": "Era ditadura.",
+   "start": 33.6,
+   "end": 34.72,
+   "f0": 1008,
+   "f1": 1042,
+   "stop": "."
+  },
+  {
+   "text": "A notícia de verdade,",
+   "start": 34.72,
+   "end": 35.92,
+   "f0": 1042,
+   "f1": 1078,
+   "stop": ","
+  },
+  {
+   "text": "a censura cortava.",
+   "start": 35.92,
+   "end": 37.28,
+   "f0": 1078,
+   "f1": 1118,
+   "stop": "."
+  },
+  {
+   "text": "A perna,",
+   "start": 37.28,
+   "end": 37.92,
+   "f0": 1118,
+   "f1": 1138,
+   "stop": ","
+  },
+  {
+   "text": "passava.",
+   "start": 37.92,
+   "end": 38.72,
+   "f0": 1138,
+   "f1": 1162,
+   "stop": "."
+  },
+  {
+   "text": "E sabe como o Recife resolveu o medo?",
+   "start": 38.72,
+   "end": 41.2,
+   "f0": 1162,
+   "f1": 1236,
+   "stop": "?"
+  },
+  {
+   "text": "No carnaval,",
+   "start": 41.2,
+   "end": 42.16,
+   "f0": 1236,
+   "f1": 1265,
+   "stop": ","
+  },
+  {
+   "text": "a perna virou frevo.",
+   "start": 42.16,
+   "end": 43.52,
+   "f0": 1265,
+   "f1": 1306,
+   "stop": "."
+  },
+  {
+   "text": "Dava para dançar com ela.",
+   "start": 43.52,
+   "end": 44.88,
+   "f0": 1306,
+   "f1": 1346,
+   "stop": "."
+  },
+  {
+   "text": "E você,",
+   "start": 44.88,
+   "end": 45.76,
+   "f0": 1346,
+   "f1": 1373,
+   "stop": ","
+  },
+  {
+   "text": "ia dançar com ela ou voltar cedo para casa?",
+   "start": 45.76,
+   "end": 48.327,
+   "f0": 1373,
+   "f1": 1450,
+   "stop": "?"
+  }
+ ],
+ "frames": 1477,
+ "duration": 49.233333333333334
+}

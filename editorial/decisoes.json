@@ -250,6 +250,46 @@
    "prova": "voto do dono em 25/12/2026: 'Roteiros aprovados, desenvolva os vídeos.' (CTA do vídeo 2 sem a palavra motorista, a pedido dele)",
    "sha256": "c274dcc1964eca82057bb3737d9e42b1af84edecd96d85c417d1a247ce5bec14",
    "texto_sha256": "a73685a73b30c76f7e579909d16ad2efbcfd36287e8e47db2ad29aa6da475737"
+  },
+  {
+   "em": "2026-12-27",
+   "tipo": "roteiro",
+   "alvo": "perna-cabeluda",
+   "decisao": "aprovar",
+   "por": "dono",
+   "prova": "voto do dono em 27/12/2026: 'Aprovo somente o 3 e 4.' (com direção mais macabra e sombria)",
+   "sha256": "fa7192f60477a6f83897581ff4b5cbe7a8c6a2d8c93a5d5b78aea7815201d978",
+   "texto_sha256": "ace282bd6e950b01d8d1c1ca618e214a069943d1e4e87978d8b41d4aae1aa446"
+  },
+  {
+   "em": "2026-12-27",
+   "tipo": "roteiro",
+   "alvo": "cafe-da-matinta",
+   "decisao": "aprovar",
+   "por": "dono",
+   "prova": "voto do dono em 27/12/2026: 'Aprovo somente o 3 e 4.' (com direção mais macabra e sombria)",
+   "sha256": "aa2c84a15a45ba7cf751c993b9ccdbeafcf44dce3688b9ab74fc29e942988ae3",
+   "texto_sha256": "d963acc3116517052c260f459aec087b7e4bd116b7b4a4d50b2116ecdbaa25fd"
+  },
+  {
+   "em": "2026-12-27",
+   "tipo": "roteiro",
+   "alvo": "ratos-de-papelao",
+   "decisao": "rejeitar",
+   "por": "dono",
+   "prova": "voto do dono em 27/12/2026: 'Aprovo somente o 3 e 4. Devemos focar em lendas urbanas, contos sobrenaturais.'",
+   "sha256": "f5d008c3a6806cdd5d236eca7b7f04c2425feb6db46e23d10a4fe4b5c3b2183e",
+   "texto_sha256": "586db09a9916daa5f2e7e888e51425db06a60675a9be86bb65dcc4441884afcb"
+  },
+  {
+   "em": "2026-12-27",
+   "tipo": "roteiro",
+   "alvo": "petroleo-que-ninguem-perguntou",
+   "decisao": "rejeitar",
+   "por": "dono",
+   "prova": "voto do dono em 27/12/2026: 'Aprovo somente o 3 e 4. Devemos focar em lendas urbanas, contos sobrenaturais.'",
+   "sha256": "f3d0926f19b3717f4c2789379223d34005f7add16eba58667f06a40b6df3042d",
+   "texto_sha256": "7e08d71c8a7ad0371989a975b015950c51bbe8ffe095ec05207fae82186ba35b"
   }
  ]
 }

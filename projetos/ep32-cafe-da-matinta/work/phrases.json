@@ -1,0 +1,278 @@
+{
+ "phrases": [
+  {
+   "text": "De madrugada,",
+   "start": 0.08,
+   "end": 1.04,
+   "f0": 2,
+   "f1": 31,
+   "stop": ","
+  },
+  {
+   "text": "um assobio passou por cima da casa.",
+   "start": 1.04,
+   "end": 3.6,
+   "f0": 31,
+   "f1": 108,
+   "stop": "."
+  },
+  {
+   "text": "E disse um nome:",
+   "start": 3.6,
+   "end": 5.28,
+   "f0": 108,
+   "f1": 158,
+   "stop": ":"
+  },
+  {
+   "text": "Matinta Perera.",
+   "start": 5.28,
+   "end": 6.64,
+   "f0": 158,
+   "f1": 199,
+   "stop": "."
+  },
+  {
+   "text": "No Pará,",
+   "start": 6.64,
+   "end": 7.44,
+   "f0": 199,
+   "f1": 223,
+   "stop": ","
+  },
+  {
+   "text": "contam:",
+   "start": 7.44,
+   "end": 8.08,
+   "f0": 223,
+   "f1": 242,
+   "stop": ":"
+  },
+  {
+   "text": "de noite ela voa.",
+   "start": 8.08,
+   "end": 9.44,
+   "f0": 242,
+   "f1": 283,
+   "stop": "."
+  },
+  {
+   "text": "De dia,",
+   "start": 9.44,
+   "end": 10.16,
+   "f0": 283,
+   "f1": 305,
+   "stop": ","
+  },
+  {
+   "text": "é gente como você.",
+   "start": 10.16,
+   "end": 11.52,
+   "f0": 305,
+   "f1": 346,
+   "stop": "."
+  },
+  {
+   "text": "Mas dá para descobrir quem é.",
+   "start": 11.52,
+   "end": 13.12,
+   "f0": 346,
+   "f1": 394,
+   "stop": "."
+  },
+  {
+   "text": "É só gritar:",
+   "start": 13.12,
+   "end": 14.08,
+   "f0": 394,
+   "f1": 422,
+   "stop": ":"
+  },
+  {
+   "text": "amanhã,",
+   "start": 14.08,
+   "end": 14.72,
+   "f0": 422,
+   "f1": 442,
+   "stop": ","
+  },
+  {
+   "text": "vem buscar um café!",
+   "start": 14.72,
+   "end": 16.0,
+   "f0": 442,
+   "f1": 480,
+   "stop": "!"
+  },
+  {
+   "text": "Ela gritou.",
+   "start": 16.0,
+   "end": 16.72,
+   "f0": 480,
+   "f1": 502,
+   "stop": "."
+  },
+  {
+   "text": "O assobio parou na hora.",
+   "start": 16.72,
+   "end": 18.72,
+   "f0": 502,
+   "f1": 562,
+   "stop": "."
+  },
+  {
+   "text": "Quem bater primeiro na porta,",
+   "start": 18.72,
+   "end": 20.48,
+   "f0": 562,
+   "f1": 614,
+   "stop": ","
+  },
+  {
+   "text": "de manhã,",
+   "start": 20.48,
+   "end": 21.2,
+   "f0": 614,
+   "f1": 636,
+   "stop": ","
+  },
+  {
+   "text": "é ela.",
+   "start": 21.2,
+   "end": 22.04,
+   "f0": 636,
+   "f1": 661,
+   "stop": "."
+  },
+  {
+   "text": "Bateram cedo.",
+   "start": 22.04,
+   "end": 23.16,
+   "f0": 661,
+   "f1": 695,
+   "stop": "."
+  },
+  {
+   "text": "Era a benzedeira,",
+   "start": 23.16,
+   "end": 24.2,
+   "f0": 695,
+   "f1": 726,
+   "stop": ","
+  },
+  {
+   "text": "a velha que curava a rua inteira.",
+   "start": 24.2,
+   "end": 26.36,
+   "f0": 726,
+   "f1": 791,
+   "stop": "."
+  },
+  {
+   "text": "Ela deu o café e ficou quieta.",
+   "start": 26.36,
+   "end": 28.36,
+   "f0": 791,
+   "f1": 851,
+   "stop": "."
+  },
+  {
+   "text": "Até a velha virar a esquina.",
+   "start": 28.36,
+   "end": 30.12,
+   "f0": 851,
+   "f1": 904,
+   "stop": "."
+  },
+  {
+   "text": "Dias depois,",
+   "start": 30.12,
+   "end": 31.0,
+   "f0": 904,
+   "f1": 930,
+   "stop": ","
+  },
+  {
+   "text": "a filha dela ardia em febre.",
+   "start": 31.0,
+   "end": 32.92,
+   "f0": 930,
+   "f1": 988,
+   "stop": "."
+  },
+  {
+   "text": "E quem é que benzia?",
+   "start": 32.92,
+   "end": 34.28,
+   "f0": 988,
+   "f1": 1028,
+   "stop": "?"
+  },
+  {
+   "text": "Comadre,",
+   "start": 34.28,
+   "end": 35.0,
+   "f0": 1028,
+   "f1": 1050,
+   "stop": ","
+  },
+  {
+   "text": "benze a minha filha!",
+   "start": 35.0,
+   "end": 36.2,
+   "f0": 1050,
+   "f1": 1086,
+   "stop": "!"
+  },
+  {
+   "text": "A velha tomou um gole de café.",
+   "start": 36.2,
+   "end": 38.44,
+   "f0": 1086,
+   "f1": 1153,
+   "stop": "."
+  },
+  {
+   "text": "É,",
+   "start": 38.44,
+   "end": 38.92,
+   "f0": 1153,
+   "f1": 1168,
+   "stop": ","
+  },
+  {
+   "text": "comadre...",
+   "start": 38.92,
+   "end": 40.2,
+   "f0": 1168,
+   "f1": 1206,
+   "stop": "."
+  },
+  {
+   "text": "Matinta Perera não benze.",
+   "start": 40.2,
+   "end": 42.44,
+   "f0": 1206,
+   "f1": 1273,
+   "stop": "."
+  },
+  {
+   "text": "E na sua rua,",
+   "start": 42.44,
+   "end": 43.56,
+   "f0": 1273,
+   "f1": 1307,
+   "stop": ","
+  },
+  {
+   "text": "quem ia aparecer pedindo café?",
+   "start": 43.56,
+   "end": 45.24,
+   "f0": 1307,
+   "f1": 1357,
+   "stop": "?"
+  }
+ ],
+ "frames": 1384,
+ "duration": 46.13333333333333
+}

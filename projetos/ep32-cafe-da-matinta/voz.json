@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "channel_id": "acontecidos",
+ "script_id": "cafe-da-matinta",
+ "voice_profile_id": "dirigida",
+ "beats": [
+  {
+   "id": "b01",
+   "purpose": "hook",
+   "spoken_text": "De madrugada, um assobio passou por cima da casa.",
+   "style": "hushed, eerie storyteller",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "sombra de asas cruza a fresta"
+   }
+  },
+  {
+   "id": "b02",
+   "purpose": "hook",
+   "spoken_text": "E disse um nome: Matinta Perera.",
+   "style": "menacing whisper, slow",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a mulher abre um olho na rede"
+   }
+  },
+  {
+   "id": "b03",
+   "purpose": "setup",
+   "spoken_text": "No Pará, contam: de noite ela voa. De dia, é gente como você.",
+   "style": "low, old countrywoman telling a ghost story",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o pássaro pousa atrás da cerca; sai um pé"
+   }
+  },
+  {
+   "id": "b04",
+   "purpose": "setup",
+   "spoken_text": "Mas dá para descobrir quem é. É só gritar:",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a mão em concha"
+   }
+  },
+  {
+   "id": "b05",
+   "purpose": "reaction",
+   "spoken_text": "amanhã, vem buscar um café!",
+   "style": "trembling, calling out loud",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o grito para o telhado"
+   }
+  },
+  {
+   "id": "b06",
+   "purpose": "reaction",
+   "spoken_text": "Ela gritou. O assobio parou na hora.",
+   "style": "barely breathing, tense",
+   "pause_after": "longa",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a caneca para de balançar"
+   }
+  },
+  {
+   "id": "b07",
+   "purpose": "setup",
+   "spoken_text": "Quem bater primeiro na porta, de manhã, é ela.",
+   "style": "hushed, ominous",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "sombra de dois pés por baixo da porta"
+   }
+  },
+  {
+   "id": "b08",
+   "purpose": "revelation",
+   "spoken_text": "Bateram cedo. Era a benzedeira, a velha que curava a rua inteira.",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a velha sorri; uma pena cai"
+   }
+  },
+  {
+   "id": "b09",
+   "purpose": "punchline",
+   "spoken_text": "Ela deu o café e ficou quieta. Até a velha virar a esquina.",
+   "style": "dry",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "três vizinhas de boca aberta"
+   }
+  },
+  {
+   "id": "b10",
+   "purpose": "reaction",
+   "spoken_text": "Dias depois, a filha dela ardia em febre. E quem é que benzia?",
+   "style": "anxious, tightening",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a mulher corre pela rua de terra"
+   }
+  },
+  {
+   "id": "b11",
+   "purpose": "reaction",
+   "spoken_text": "Comadre, benze a minha filha!",
+   "style": "desperate plea",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ela na porta da velha"
+   }
+  },
+  {
+   "id": "b12",
+   "purpose": "reaction",
+   "spoken_text": "A velha tomou um gole de café.",
+   "style": "slow, cold",
+   "pause_after": "longa",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a velha olha por cima da borda"
+   }
+  },
+  {
+   "id": "b13",
+   "purpose": "punchline",
+   "spoken_text": "É, comadre... Matinta Perera não benze.",
+   "style": "soft old woman, sweet and chilling",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a sombra dela abre as asas"
+   }
+  },
+  {
+   "id": "b14",
+   "purpose": "cta",
+   "spoken_text": "E na sua rua, quem ia aparecer pedindo café?",
+   "style": "hushed, sly, inviting",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "alguém bate; o assobio recomeça"
+   }
+  }
+ ]
+}
