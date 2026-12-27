@@ -290,6 +290,26 @@
    "prova": "voto do dono em 27/12/2026: 'Aprovo somente o 3 e 4. Devemos focar em lendas urbanas, contos sobrenaturais.'",
    "sha256": "f3d0926f19b3717f4c2789379223d34005f7add16eba58667f06a40b6df3042d",
    "texto_sha256": "7e08d71c8a7ad0371989a975b015950c51bbe8ffe095ec05207fae82186ba35b"
+  },
+  {
+   "em": "2026-12-27",
+   "tipo": "roteiro",
+   "alvo": "loira-da-urna",
+   "decisao": "aprovar",
+   "por": "dono",
+   "prova": "voto do dono em 27/12/2026: 'Aprovo roteiro e vozes.'",
+   "sha256": "8e4b032a2ab7711bda0d496f0d995aeac88b6a80203e905e080491e00981c4df",
+   "texto_sha256": "280729cf765c95b0cfe94aaa294653ec7d7958703b3faba879fce31b78a08fee"
+  },
+  {
+   "em": "2026-12-27",
+   "tipo": "roteiro",
+   "alvo": "pisadeira",
+   "decisao": "aprovar",
+   "por": "dono",
+   "prova": "voto do dono em 27/12/2026: 'Aprovo roteiro e vozes.'",
+   "sha256": "6621917209c495459b40d856365b1518e10f1f6afaa5f39ee6de095fd78c48fc",
+   "texto_sha256": "c15af6cfc0f57a3ef228300c10ae4c9f26ad5dce033c1e6f56d1fe14f657f9ae"
   }
  ]
 }
