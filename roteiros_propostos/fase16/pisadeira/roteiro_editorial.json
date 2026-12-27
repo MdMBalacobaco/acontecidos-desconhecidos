@@ -1,0 +1,725 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "formato": "conto_brasileiro",
+ "content_type": "folklore_or_urban_legend",
+ "editorial_series": "historias_dos_antigos",
+ "origem": "relato_tradicional",
+ "dur_alvo": 44,
+ "id": "pisadeira",
+ "ideia": "pisadeira",
+ "titulo": "Tinha alguém no seu peito",
+ "tema": "A Pisadeira e a paralisia do sono",
+ "objetivo": "comentario",
+ "promessa": "Você vai saber quem dizem que senta em você quando o corpo trava de madrugada.",
+ "conceito": {
+  "situacao": "acordar sem se mexer",
+  "elemento": "velha no telhado",
+  "mecanismo": "explicacao-que-nao-tranquiliza",
+  "consequencia": "povos distantes contam a mesma visita",
+  "payoff": "virar de lado",
+  "estrutura": "medo-explicado-e-devolvido"
+ },
+ "gancho": {
+  "mecanismo": "identificacao",
+  "imagem": "Visto do travesseiro: quarto escuro, dois joelhos finos e dez unhas compridas já em cima do lençol.",
+  "pergunta": "Quem estava no meu peito, e isso existe?",
+  "respondida_em": 6,
+  "entrega": "Paralisia do sono",
+  "alternativas": [
+   {
+    "texto": "Não durma de barriga para cima hoje.",
+    "mecanismo": "problema_urgente",
+    "por_que_nao": "Boa, mas parece conselho de saúde."
+   },
+   {
+    "texto": "Tem uma velha no seu telhado esperando você jantar.",
+    "mecanismo": "curiosidade",
+    "por_que_nao": "Vira piada antes do medo."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "Já acordou sem conseguir se mexer? Contam que tinha alguém no seu peito.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "bem perto, quase sussurro",
+   "visual": "Visto do travesseiro: dois joelhos finos e unhas compridas já em cima do lençol; só o olho da pessoa mexe",
+   "producao": {
+    "assets": [
+     "cama",
+     "velha",
+     "pessoa"
+    ],
+    "complexidade": "media",
+    "essencial": "as unhas no lençol"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "No interior de São Paulo, ela se chama Pisadeira.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao"
+   ],
+   "emocao": "dizendo o nome devagar",
+   "visual": "Casinhas de noite; em cima de um telhado, um vulto agachado vira a cabeça",
+   "producao": {
+    "assets": [
+     "telhado",
+     "velha",
+     "casa de roça"
+    ],
+    "complexidade": "media",
+    "essencial": "o vulto virando a cabeça"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "Uma velha magra, de unha comprida, que passa a noite no telhado.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "desenhando com a voz",
+   "visual": "As unhas arrastam na telha; a poeira cai dentro do quarto, na colcha",
+   "producao": {
+    "assets": [
+     "telhado",
+     "velha",
+     "cama"
+    ],
+    "complexidade": "media",
+    "essencial": "as unhas na telha"
+   },
+   "recompensa": "escalada",
+   "rehook": true
+  },
+  {
+   "fala": "Ela espera quem jantou demais e dormiu de barriga para cima.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "informacao",
+    "expectativa",
+    "progressao"
+   ],
+   "emocao": "listando, seco",
+   "visual": "Pela telha afastada, um olho espia: mesa com panela vazia, homem roncando de barriga para cima",
+   "producao": {
+    "assets": [
+     "mesa",
+     "pessoa",
+     "olho"
+    ],
+    "complexidade": "baixa",
+    "essencial": "o olho na telha"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "Então desce, e senta. A pessoa quer gritar, e a voz não sai.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    3,
+    4
+   ],
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "apertado, sem ar",
+   "visual": "Ela desce pela parede de costas; o colchão afunda; a boca dele abre sem som",
+   "producao": {
+    "assets": [
+     "velha",
+     "cama",
+     "pessoa"
+    ],
+    "complexidade": "media",
+    "essencial": "a boca aberta sem som"
+   },
+   "recompensa": "surpresa",
+   "silencio": 0.5
+  },
+  {
+   "fala": "Paralisia do sono, diz a ciência. A cabeça acorda, e o corpo não.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    1,
+    5
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "claro, luz acesa",
+   "visual": "A luz do abajur acende: o quarto está vazio, ele respira",
+   "producao": {
+    "assets": [
+     "cama",
+     "pessoa",
+     "abajur"
+    ],
+    "complexidade": "baixa",
+    "essencial": "o quarto vazio com luz"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "Pronto: não tem velha nenhuma.",
+   "funcao": "complicacao",
+   "liga": "entao",
+   "depende_de": [
+    6
+   ],
+   "contribui": [
+    "humor",
+    "expectativa"
+   ],
+   "emocao": "aliviado demais",
+   "visual": "Ele ri e apaga a luz; no escuro, o colchão afunda de novo",
+   "producao": {
+    "assets": [
+     "cama",
+     "pessoa",
+     "abajur"
+    ],
+    "complexidade": "baixa",
+    "essencial": "o colchão afundando"
+   },
+   "recompensa": "piada"
+  },
+  {
+   "fala": "Mas no Canadá também contam de uma bruxa velha que senta em quem dorme.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    7
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "baixando de novo",
+   "visual": "Janela com neve; outra cama, outro homem travado, a mesma sombra",
+   "producao": {
+    "assets": [
+     "cama",
+     "neve",
+     "velha"
+    ],
+    "complexidade": "media",
+    "essencial": "a mesma sombra em outra cama"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "No Japão, um espírito que sufoca. Na Nigéria, um demônio do sonho.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    8
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "um por um",
+   "visual": "Mais duas camas, uma de cada lado, vistas de cima; a sombra passa de uma para a outra",
+   "producao": {
+    "assets": [
+     "cama",
+     "velha"
+    ],
+    "complexidade": "media",
+    "essencial": "a sombra pulando de cama em cama",
+    "plano_b": "só as três camas de cima"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "Um em cada canto do mundo. O mesmo peso no peito.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    8,
+    9
+   ],
+   "contribui": [
+    "payoff"
+   ],
+   "emocao": "lento",
+   "visual": "As camas vistas de cima formam uma fila sem fim; em todas, o colchão afunda junto",
+   "producao": {
+    "assets": [
+     "cama"
+    ],
+    "complexidade": "media",
+    "essencial": "todos os colchões afundando"
+   },
+   "recompensa": "revelação",
+   "silencio": 0.3
+  },
+  {
+   "fala": "Cora Coralina contou o remédio das antigas: virar de lado.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    4,
+    10
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "de avó",
+   "visual": "Lamparina e santo na parede; a velhinha aponta o dedo; a menina na esteira vira de lado",
+   "producao": {
+    "assets": [
+     "senhora",
+     "lamparina",
+     "criança"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a menina virando de lado"
+   },
+   "recompensa": "dado"
+  },
+  {
+   "fala": "E você, hoje, vai dormir de que lado?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    11
+   ],
+   "contribui": [
+    "expectativa"
+   ],
+   "emocao": "no escuro, já indo embora",
+   "visual": "Volta à cama do começo: ele vira de lado e dá de cara com ela, deitada no outro travesseiro",
+   "producao": {
+    "assets": [
+     "cama",
+     "pessoa",
+     "velha"
+    ],
+    "complexidade": "media",
+    "essencial": "ela no travesseiro ao lado"
+   },
+   "recompensa": "pergunta"
+  }
+ ],
+ "payoff": "A explicação acalma, até a mesma visita aparecer no resto do mundo.",
+ "payoff_tipo": "medo_devolvido",
+ "cta": {
+  "tipo": "comentario",
+  "forma": "pergunta",
+  "por_que": "Todo mundo tem um lado de dormir, e a resposta sai sem pensar."
+ },
+ "humor": [
+  {
+   "linha": 7,
+   "mecanismo": "subestimacao",
+   "esperava": "o caso encerrado",
+   "recebeu": "o colchão afunda de novo"
+  }
+ ],
+ "visual_novo": [
+  "vista do travesseiro",
+  "olho na telha",
+  "camas em fila vistas de cima"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "A Pisadeira é uma lenda do Sudeste.",
+   "problema": "Abria como verbete.",
+   "mudou": "A pergunta é sobre o corpo de quem assiste."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "atonia muscular do sono REM",
+   "problema": "Termo de aula.",
+   "mudou": "A cabeça acorda, e o corpo não."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "Por isso nasceu a lenda.",
+   "problema": "O estudo só aponta semelhança.",
+   "mudou": "A fala não diz que uma causou a outra."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "Uma variante descreve a velha por cor e peso.",
+   "mudou": "Só magra e de unha comprida, como em Cascudo."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "povos que nunca se falaram",
+   "problema": "Ninguém provou isso.",
+   "mudou": "Um em cada canto do mundo."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "Durma bem.",
+   "problema": "Fecho de almanaque.",
+   "mudou": "A pergunta do lado, com ela no travesseiro."
+  }
+ ],
+ "ponto_mais_fraco": "L8 e L9 citam três países seguidos: a mesma sombra tem de pular de cama em cama, sem mapa nem letreiro.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 3,
+   "por_que": "A lenda é conhecida; L8 a L10 é que são novas."
+  },
+  "clareza": {
+   "nota": 4,
+   "por_que": "L6 explica em duas frases curtas."
+  },
+  "hook": {
+   "nota": 4,
+   "por_que": "L1 pergunta sobre algo que já aconteceu com a pessoa."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L5, L6, L8 e L12 viram a situação."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L7 tem a graça seca do canal no meio do medo."
+  },
+  "naturalidade": {
+   "nota": 4,
+   "por_que": "L5 é frase de quem já passou por isso."
+  },
+  "visual": {
+   "nota": 4,
+   "por_que": "L12 só assusta pela imagem do outro travesseiro."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L10 junta todas as camas num gesto só."
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L1 é mensagem pronta para quem já travou dormindo."
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L12 pede resposta fácil e chama outras noites."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L2 a L11 estão num artigo revisado por pares."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L2 responde L1."
+  },
+  "causalidade": {
+   "nota": 4,
+   "por_que": "L6 e L10 não dizem que a doença criou a lenda."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 diz onde; L11 diz de quem é o conto."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L12 fecha com a primeira cama."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L5 e L10 têm silêncio marcado."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L7 é o humor do canal."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "Tinha alguém no seu peito",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "Por que você acorda sem se mexer?",
+    "enfoque": "pergunta"
+   },
+   {
+    "texto": "Não durma de barriga para cima",
+    "enfoque": "consequencia"
+   }
+  ],
+  "escolhido": "Tinha alguém no seu peito",
+  "por_que": "Fala com a pessoa e não explica nada.",
+  "primeiro_quadro": {
+   "quem": "mãos de unha comprida no lençol",
+   "acao": "apertam o lençol",
+   "foco": "as unhas",
+   "texto": "lenda popular"
+  },
+  "legenda": "Lenda do interior de São Paulo e de Minas, e o que se sabe sobre paralisia do sono.",
+  "tags": [
+   "pisadeira",
+   "lendaurbana",
+   "paralisiadosono",
+   "terror"
+  ]
+ },
+ "rotulo": {
+  "no_video": "Lenda popular documentada",
+  "na_descricao": "Lenda popular documentada, recontada com detalhes nossos. A paralisia do sono é real; se acontece muito com você, procure um médico."
+ },
+ "mecanica": {
+  "cenario_e_rotina": "Quarto escuro, alguém acorda travado",
+  "regra": "Ela senta em quem dorme de barriga cheia e para cima",
+  "primeira_pista": "As unhas na telha",
+  "contradicao": "A ciência explica, e o colchão afunda de novo",
+  "decisao": "Ele apaga a luz",
+  "revelacao": "Outros povos contam a mesma visita",
+  "desfecho": "Virar de lado é o remédio, e ela está do outro lado"
+ },
+ "fatos": [
+  {
+   "afirmacao": "A Pisadeira é uma velha magra, de unhas compridas, que fica nos telhados e pisa no peito de quem dorme de barriga cheia e para cima",
+   "linhas": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "de Sá e Mota-Rolim, Sleep Paralysis in Brazilian Folklore and Other Cultures (Frontiers in Psychology, 2016)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01294/full",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "a crone with long fingernails who lurks on roofs at night and tramples on the chest of those who sleep on a full stomach with the belly up"
+     }
+    }
+   ],
+   "incerteza": "Em Minas e São Paulo há outra descrição física, que não usamos.",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Num relato de fogueira, ela desce do telhado e senta no peito",
+   "linhas": [
+    5
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "de Sá e Mota-Rolim, Sleep Paralysis in Brazilian Folklore and Other Cultures (Frontiers in Psychology, 2016)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01294/full",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "she’ll come down from the roof an’ sit right on ya’chest"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Na paralisia do sono a pessoa se sente acordada, mas os músculos seguem parados como no sonho",
+   "linhas": [
+    1,
+    6
+   ],
+   "classe": "fato",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "de Sá e Mota-Rolim, Sleep Paralysis in Brazilian Folklore and Other Cultures (Frontiers in Psychology, 2016)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01294/full",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "subjects feel as though they have awakened, and yet are unable to move"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Em Terra Nova, no Canadá, a Old Hag é uma bruxa que senta em quem dorme",
+   "linhas": [
+    8
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "de Sá e Mota-Rolim, Sleep Paralysis in Brazilian Folklore and Other Cultures (Frontiers in Psychology, 2016)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01294/full",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "in Newfoundland (a province of Canada) the Old Hag is a witch who sits on the sleeper"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "No Japão é um espírito que sufoca; na Nigéria, um demônio feminino que ataca no sonho",
+   "linhas": [
+    9
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "de Sá e Mota-Rolim, Sleep Paralysis in Brazilian Folklore and Other Cultures (Frontiers in Psychology, 2016)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01294/full",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "SP is due to a vengeful spirit who suffocates his enemies while sleeping. In Nigerian culture, a female demon attacks during dreaming and provokes paralysis"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O artigo mostra pressão no peito em relatos de culturas diferentes",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "de Sá e Mota-Rolim, Sleep Paralysis in Brazilian Folklore and Other Cultures (Frontiers in Psychology, 2016)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01294/full",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "malevolent supernatural presence, feelings of chest pressure, difficulty to breath and to scream"
+     }
+    }
+   ],
+   "incerteza": "\"Um em cada canto do mundo\" é geografia; não dizemos que os povos não tiveram contato.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Em texto de Cora Coralina, uma senhora manda a menina virar de lado por causa da Pisadeira",
+   "linhas": [
+    11
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "academica",
+     "ref": "de Sá e Mota-Rolim, Sleep Paralysis in Brazilian Folklore and Other Cultures (Frontiers in Psychology, 2016)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01294/full",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "turn to the darn side, girl, that’s the Pisadeira"
+     }
+    }
+   ],
+   "incerteza": "Lido na tradução em inglês do artigo: a fala conta o conselho sem pôr aspas.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "Nenhum conselho médico na fala; a descrição sugere procurar médico se for frequente.",
+  "A variante que descreve a Pisadeira pela cor da pele fica fora.",
+  "Não dizer que a paralisia do sono criou a lenda: o estudo aponta semelhança.",
+  "O olho na telha, a fila de camas e o travesseiro do fim são encenação nossa."
+ ]
+}

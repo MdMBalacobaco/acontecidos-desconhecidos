@@ -1,0 +1,876 @@
+{
+ "canal": "acontecidos",
+ "biblia": "17ffee5301",
+ "ciclos": 2,
+ "revisao_humana": "pendente",
+ "versao": "1",
+ "tem_vitima": false,
+ "formato": "conto_brasileiro",
+ "content_type": "folklore_or_urban_legend",
+ "editorial_series": "historias_dos_antigos",
+ "origem": "relato_tradicional",
+ "dur_alvo": 46,
+ "id": "loira-da-urna",
+ "ideia": "loira-da-urna",
+ "titulo": "A escola era a casa dela",
+ "tema": "A origem mais aceita da lenda da Loira do Banheiro, em Guaratinguetá (SP)",
+ "objetivo": "comentario",
+ "promessa": "Você vai saber quem pode ter sido a Loira do Banheiro, e por que a torneira abre sozinha.",
+ "conceito": {
+  "situacao": "escola assombrada",
+  "elemento": "urna de vidro",
+  "mecanismo": "luto-que-nao-enterra",
+  "consequencia": "a casa do velorio vira escola",
+  "payoff": "a sede que nao passou",
+  "estrutura": "lenda-com-pessoa-por-tras"
+ },
+ "gancho": {
+  "mecanismo": "identificacao",
+  "imagem": "Banheiro de escola no escuro: uma torneira gira sozinha, e no espelho uma moça de branco já está de pé atrás da porta.",
+  "pergunta": "Quem era ela, e por que a torneira?",
+  "respondida_em": 9,
+  "entrega": "Dá sede",
+  "alternativas": [
+   {
+    "texto": "A mãe guardou a filha morta numa urna de vidro, dentro de casa.",
+    "mecanismo": "fato_direto",
+    "por_que_nao": "Muito forte, mas quem assiste ainda não sabe que é a Loira."
+   },
+   {
+    "texto": "A Loira do Banheiro nunca foi loira.",
+    "mecanismo": "contradicao",
+    "por_que_nao": "Boa, só que gasta a última surpresa na primeira frase."
+   }
+  ]
+ },
+ "linhas": [
+  {
+   "fala": "A Loira do Banheiro pode ter existido. E a escola era a casa dela.",
+   "funcao": "gancho",
+   "liga": "inicio",
+   "depende_de": [],
+   "contribui": [
+    "expectativa",
+    "informacao"
+   ],
+   "emocao": "baixo, perto do ouvido",
+   "visual": "Banheiro de escola escuro; a torneira gira sozinha; no espelho, uma moça de branco atrás da porta",
+   "producao": {
+    "assets": [
+     "banheiro",
+     "espelho",
+     "torneira",
+     "moça"
+    ],
+    "complexidade": "media",
+    "essencial": "a moça só no espelho",
+    "plano_b": "só a torneira e a sombra"
+   },
+   "recompensa": "surpresa"
+  },
+  {
+   "fala": "Maria Augusta, de Guaratinguetá, fugiu para Paris. Voltou num caixão.",
+   "funcao": "contexto",
+   "liga": "entao",
+   "depende_de": [
+    1
+   ],
+   "contribui": [
+    "contexto",
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "seco; pausa curta antes de voltou",
+   "visual": "Retrato na parede do casarão: a moça sai do quadro com uma mala e a moldura fica vazia; corta para a estação com névoa, e do vagão desce uma caixa comprida",
+   "producao": {
+    "assets": [
+     "quadro",
+     "moça",
+     "mala",
+     "trem",
+     "caixão",
+     "névoa"
+    ],
+    "complexidade": "media",
+    "essencial": "a moldura vazia e depois a caixa",
+    "plano_b": "só a moldura vazia e a caixa"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "A mãe colocou a filha numa urna de vidro, dentro de casa.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    2
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "devagar",
+   "visual": "Sala do casarão com velas; o vulto de véu dentro do vidro; a mãe senta ao lado",
+   "producao": {
+    "assets": [
+     "urna de vidro",
+     "velas",
+     "senhora"
+    ],
+    "complexidade": "media",
+    "essencial": "o vulto coberto dentro do vidro"
+   },
+   "recompensa": "virada",
+   "rehook": true
+  },
+  {
+   "fala": "Era só até o túmulo ficar pronto. Ficou. E ela não deixou enterrar.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    3
+   ],
+   "contribui": [
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "quase sussurro",
+   "visual": "Dois homens de chapéu na porta; a mãe abre os braços na frente do vidro",
+   "producao": {
+    "assets": [
+     "senhora",
+     "pessoa",
+     "urna de vidro"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a mãe na frente da urna"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "De noite, contam, a moça tentava sair do vidro. E pedia água.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    3,
+    4
+   ],
+   "contribui": [
+    "expectativa",
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "sussurro, medo de acordar alguém",
+   "visual": "Escuro; o vidro embaça por dentro; uma mão encosta e escorrega",
+   "producao": {
+    "assets": [
+     "urna de vidro",
+     "mão"
+    ],
+    "complexidade": "media",
+    "essencial": "a marca da mão por dentro"
+   },
+   "recompensa": "surpresa",
+   "silencio": 0.4
+  },
+  {
+   "fala": "A mãe só enterrou quando vieram os pesadelos.",
+   "funcao": "virada",
+   "liga": "entao",
+   "depende_de": [
+    4,
+    5
+   ],
+   "contribui": [
+    "informacao",
+    "progressao"
+   ],
+   "emocao": "cansado",
+   "visual": "A mãe acorda sentada na cama; ao lado, a urna está vazia",
+   "producao": {
+    "assets": [
+     "senhora",
+     "cama",
+     "urna de vidro"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a urna vazia"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "O casarão virou escola. A escola pegou fogo. Ninguém descobriu como.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    3,
+    6
+   ],
+   "contribui": [
+    "informacao",
+    "progressao",
+    "expectativa"
+   ],
+   "emocao": "voltando a apertar",
+   "visual": "A sala da urna ganha carteiras e lousa; o clarão de fogo sobe na janela",
+   "producao": {
+    "assets": [
+     "escola",
+     "carteira",
+     "fogo"
+    ],
+    "complexidade": "media",
+    "essencial": "a mesma sala vira classe"
+   },
+   "recompensa": "escalada"
+  },
+  {
+   "fala": "Depois, os alunos juravam: a torneira do banheiro abria sozinha.",
+   "funcao": "escalada",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    7
+   ],
+   "contribui": [
+    "informacao",
+    "expectativa",
+    "progressao"
+   ],
+   "emocao": "de aluno contando segredo",
+   "visual": "Fila de crianças na porta do banheiro; lá dentro, a torneira pinga e abre",
+   "producao": {
+    "assets": [
+     "criança",
+     "torneira",
+     "banheiro"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a torneira abrindo"
+   },
+   "recompensa": "callback"
+  },
+  {
+   "fala": "Dizem que ela morreu de raiva, a doença. Dá sede, e não deixa beber.",
+   "funcao": "payoff",
+   "liga": "entao",
+   "depende_de": [
+    5,
+    8
+   ],
+   "contribui": [
+    "payoff",
+    "informacao"
+   ],
+   "emocao": "grave, sem pressa",
+   "visual": "A pia transborda; mãos de moça tentam juntar água e ela escorre entre os dedos",
+   "producao": {
+    "assets": [
+     "torneira",
+     "mão",
+     "moça"
+    ],
+    "complexidade": "media",
+    "essencial": "a água escorrendo das mãos"
+   },
+   "recompensa": "revelação"
+  },
+  {
+   "fala": "E um pesquisador garante: loira, ela nunca foi.",
+   "funcao": "virada",
+   "liga": "mas",
+   "depende_de": [
+    1,
+    9
+   ],
+   "contribui": [
+    "progressao",
+    "informacao"
+   ],
+   "emocao": "baixinho, olhando para o lado",
+   "visual": "No espelho embaçado, a água limpa uma faixa e aparece uma mecha ruiva",
+   "producao": {
+    "assets": [
+     "espelho",
+     "moça"
+    ],
+    "complexidade": "baixa",
+    "essencial": "a mecha ruiva no espelho"
+   },
+   "recompensa": "virada"
+  },
+  {
+   "fala": "Na sua escola, o que fazia ela aparecer?",
+   "funcao": "cta",
+   "liga": "entao",
+   "depende_de": [
+    1,
+    8
+   ],
+   "contribui": [
+    "expectativa"
+   ],
+   "emocao": "conversa, no escuro",
+   "visual": "A porta do banheiro fecha; três batidas vêm de dentro",
+   "producao": {
+    "assets": [
+     "porta",
+     "banheiro"
+    ],
+    "complexidade": "baixa",
+    "essencial": "as três batidas"
+   },
+   "recompensa": "pergunta"
+  }
+ ],
+ "payoff": "A torneira aberta é a sede que não passou.",
+ "payoff_tipo": "explicacao_que_arrepia",
+ "cta": {
+  "tipo": "comentario",
+  "forma": "pergunta",
+  "por_que": "Cada escola tinha um ritual, e quem viveu lembra na hora."
+ },
+ "humor": [],
+ "visual_novo": [
+  "urna de vidro embaçando por dentro",
+  "moldura que esvazia",
+  "água que escorre das mãos"
+ ],
+ "critica": [
+  {
+   "passada": "estrutura",
+   "trecho": "Em 1891, Maria Augusta morreu.",
+   "problema": "Começava pela biografia.",
+   "mudou": "A escola vem primeiro; a data ficou na descrição."
+  },
+  {
+   "passada": "clareza",
+   "trecho": "Visconde, conselheiro, mausoléu",
+   "problema": "Título demais para quarenta segundos.",
+   "mudou": "Ficaram a mãe, a moça e a casa."
+  },
+  {
+   "passada": "causalidade",
+   "trecho": "O espírito botou fogo na escola.",
+   "problema": "Nenhuma fonte sabe a causa.",
+   "mudou": "Ninguém descobriu como."
+  },
+  {
+   "passada": "humor",
+   "trecho": "",
+   "problema": "Piada com morta de verdade não cabe.",
+   "mudou": "Nenhuma linha brinca com ela."
+  },
+  {
+   "passada": "naturalidade",
+   "trecho": "hidrofobia",
+   "problema": "Palavra de bula.",
+   "mudou": "Dá sede, e não deixa beber."
+  },
+  {
+   "passada": "fecho",
+   "trecho": "E assim nasceu a lenda.",
+   "problema": "Frase de verbete.",
+   "mudou": "Loira, ela nunca foi."
+  }
+ ],
+ "ponto_mais_fraco": "L2 vai do retrato ao caixão em quatro segundos; a moldura vazia precisa ficar um instante na tela.",
+ "rubrica": {
+  "originalidade": {
+   "nota": 4,
+   "por_que": "L3 a L6 trazem a urna, que quase ninguém conta."
+  },
+  "clareza": {
+   "nota": 4,
+   "por_que": "L7 volta à mesma sala: uma casa só do começo ao fim."
+  },
+  "hook": {
+   "nota": 4,
+   "por_que": "L1 usa um medo que todo mundo já teve."
+  },
+  "progressao": {
+   "nota": 4,
+   "por_que": "L2, L4, L6 e L7 mudam a situação."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "L5 e L9 têm o tom sombrio pedido."
+  },
+  "naturalidade": {
+   "nota": 4,
+   "por_que": "L9 explica a doença sem palavra difícil."
+  },
+  "visual": {
+   "nota": 4,
+   "por_que": "L5 só existe na imagem: a mão por dentro do vidro."
+  },
+  "payoff": {
+   "nota": 4,
+   "por_que": "L9 amarra o pedido de água de L5 e a torneira de L8."
+  },
+  "compartilhamento": {
+   "nota": 4,
+   "por_que": "L1 é frase para mandar a quem estudou junto."
+  },
+  "conversao": {
+   "nota": 3,
+   "por_que": "L11 chama para outras lendas de escola."
+  }
+ },
+ "rubrica_especial": {
+  "fontes": {
+   "nota": 4,
+   "por_que": "L2 a L9 estão em reportagens lidas, quase todas em duas ou mais."
+  },
+  "veracidade_da_promessa": {
+   "nota": 4,
+   "por_que": "L1 diz \"pode ter existido\", que é o que as fontes sustentam."
+  },
+  "causalidade": {
+   "nota": 3,
+   "por_que": "L7 não liga o fogo ao fantasma."
+  },
+  "contexto": {
+   "nota": 4,
+   "por_que": "L2 diz quem e onde em uma frase."
+  },
+  "desfecho": {
+   "nota": 4,
+   "por_que": "L10 devolve a primeira palavra da lenda."
+  },
+  "ritmo_documental": {
+   "nota": 4,
+   "por_que": "L5 tem silêncio marcado."
+  },
+  "identidade": {
+   "nota": 4,
+   "por_que": "Todas as linhas ficam no tom sério do canal."
+  }
+ },
+ "embalagem": {
+  "titulos": [
+   {
+    "texto": "A escola era a casa dela",
+    "enfoque": "situacao"
+   },
+   {
+    "texto": "A Loira do Banheiro nunca foi loira",
+    "enfoque": "contraste"
+   },
+   {
+    "texto": "Quem era a Loira do Banheiro?",
+    "enfoque": "pergunta"
+   }
+  ],
+  "escolhido": "A escola era a casa dela",
+  "por_que": "Dá medo sem entregar a urna.",
+  "primeiro_quadro": {
+   "quem": "moça de branco no espelho",
+   "acao": "já está lá quando a torneira gira",
+   "foco": "o espelho",
+   "texto": "lenda urbana"
+  },
+  "legenda": "Lenda urbana e a pessoa que pode estar por trás dela, em Guaratinguetá (SP).",
+  "tags": [
+   "loiradobanheiro",
+   "lendaurbana",
+   "terror",
+   "guaratingueta"
+  ]
+ },
+ "rotulo": {
+  "no_video": "Lenda urbana documentada",
+  "na_descricao": "Lenda urbana recontada a partir de reportagens. Maria Augusta de Oliveira Borges existiu (1864-1891); que ela seja a origem da lenda é a versão mais aceita, não um fato provado. As datas do incêndio variam entre 1914 e 1916."
+ },
+ "mecanica": {
+  "cenario_e_rotina": "Banheiro de escola, onde todo aluno já teve medo",
+  "regra": "Ela aparece onde há água",
+  "primeira_pista": "Ela pede água de dentro do vidro",
+  "contradicao": "O túmulo fica pronto e a mãe não enterra",
+  "decisao": "A mãe guarda a filha em casa",
+  "revelacao": "A doença dá sede e não deixa beber",
+  "desfecho": "A torneira continua abrindo, e ela nem era loira"
+ },
+ "fatos": [
+  {
+   "afirmacao": "A versão mais aceita liga a lenda a Maria Augusta, de Guaratinguetá, e a casa da família deu lugar à escola",
+   "linhas": [
+    1,
+    2,
+    7
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Correio do Estado: Noiva do banheiro assustava alunos de Campo Grande",
+     "url": "https://www.correiodoestado.com.br/memorias/noiva-do-banheiro-assustava-alunos-de-campo-grande/340017/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "A versão mais aceita da lenda é de que ela teria se inspirado na história da jovem Maria Augusta de Oliveira"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal Opção: Conheça a verdadeira história por trás da famosa Loira do Banheiro",
+     "url": "https://www.jornalopcao.com.br/ultimas-noticias/conheca-a-verdadeira-historia-por-tras-da-famosa-loira-do-banheiro-652896/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "o casarão, mais tarde transformado na Escola Estadual Conselheiro Rodrigues Alves"
+     }
+    }
+   ],
+   "incerteza": "A origem da lenda segue em disputa.",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Ela foi obrigada a se casar, vendeu joias e fugiu para Paris",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Correio do Estado: Noiva do banheiro assustava alunos de Campo Grande",
+     "url": "https://www.correiodoestado.com.br/memorias/noiva-do-banheiro-assustava-alunos-de-campo-grande/340017/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "Maria Augusta vendeu suas joias, mostrou que tinha muita atitude e fugiu para Paris"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Metrópoles: Quem era a loira do banheiro",
+     "url": "https://www.metropoles.com/sao-paulo/quem-era-a-loira-do-banheiro",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "foi obrigada a casar"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Diário do Nordeste, Xico Sá: Quem se lembra da Loira do Banheiro?",
+     "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/xico-sa/quem-se-lembra-da-loira-do-banheiro-ela-esta-de-volta-1.3508116",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "teria vendido suas joias e se mudado para Paris"
+     }
+    }
+   ],
+   "incerteza": "O casamento forçado foi aos catorze anos: fica só na descrição, sem a cena.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Morreu em 1891, aos vinte e seis anos, e o corpo veio para o Brasil",
+   "linhas": [
+    2
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal Opção: Conheça a verdadeira história por trás da famosa Loira do Banheiro",
+     "url": "https://www.jornalopcao.com.br/ultimas-noticias/conheca-a-verdadeira-historia-por-tras-da-famosa-loira-do-banheiro-652896/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "aos 26 anos, faleceu de maneira misteriosa"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Diário do Nordeste, Xico Sá: Quem se lembra da Loira do Banheiro?",
+     "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/xico-sa/quem-se-lembra-da-loira-do-banheiro-ela-esta-de-volta-1.3508116",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "ela morreu jovem, no dia 22 de abril de 1891"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "O corpo ficou numa urna de vidro na casa da família até o túmulo ficar pronto, e a mãe não quis enterrar",
+   "linhas": [
+    3,
+    4
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Correio do Estado: Noiva do banheiro assustava alunos de Campo Grande",
+     "url": "https://www.correiodoestado.com.br/memorias/noiva-do-banheiro-assustava-alunos-de-campo-grande/340017/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "fosse colocado em uma urna de vidro na casa da família até que o túmulo ficasse pronto"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal Opção: Conheça a verdadeira história por trás da famosa Loira do Banheiro",
+     "url": "https://www.jornalopcao.com.br/ultimas-noticias/conheca-a-verdadeira-historia-por-tras-da-famosa-loira-do-banheiro-652896/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "relutava em enterrá-la"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Diário do Nordeste, Xico Sá: Quem se lembra da Loira do Banheiro?",
+     "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/xico-sa/quem-se-lembra-da-loira-do-banheiro-ela-esta-de-volta-1.3508116",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "teria sido exposto numa redoma de vidro"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Dizem que ela tentava sair do vidro e pedia água",
+   "linhas": [
+    5
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Metrópoles: Quem era a loira do banheiro",
+     "url": "https://www.metropoles.com/sao-paulo/quem-era-a-loira-do-banheiro",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "Dizem que ela tentava sair dessa redoma de vidro e pedir água"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A mãe só enterrou depois dos pesadelos",
+   "linhas": [
+    6
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Correio do Estado: Noiva do banheiro assustava alunos de Campo Grande",
+     "url": "https://www.correiodoestado.com.br/memorias/noiva-do-banheiro-assustava-alunos-de-campo-grande/340017/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "Foi só após ser acometida por diversos pesadelos enquanto o corpo estava na casa que ela consentiu em enterrar"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal Opção: Conheça a verdadeira história por trás da famosa Loira do Banheiro",
+     "url": "https://www.jornalopcao.com.br/ultimas-noticias/conheca-a-verdadeira-historia-por-tras-da-famosa-loira-do-banheiro-652896/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "Amélia começou a ter visões de Maria Augusta, que suplicava para ser sepultada"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "A escola sofreu um incêndio de causa desconhecida",
+   "linhas": [
+    7
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal Opção: Conheça a verdadeira história por trás da famosa Loira do Banheiro",
+     "url": "https://www.jornalopcao.com.br/ultimas-noticias/conheca-a-verdadeira-historia-por-tras-da-famosa-loira-do-banheiro-652896/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "a escola sofreu um incêndio de origem desconhecida"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Correio do Estado: Noiva do banheiro assustava alunos de Campo Grande",
+     "url": "https://www.correiodoestado.com.br/memorias/noiva-do-banheiro-assustava-alunos-de-campo-grande/340017/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "após um incêndio misterioso acometer a escola, em 1916"
+     }
+    }
+   ],
+   "incerteza": "Uma fonte diz 1914 e as outras 1916: a data não entra na fala.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Depois do incêndio os alunos passaram a contar que ela abria as torneiras",
+   "linhas": [
+    8
+   ],
+   "classe": "lenda",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal Opção: Conheça a verdadeira história por trás da famosa Loira do Banheiro",
+     "url": "https://www.jornalopcao.com.br/ultimas-noticias/conheca-a-verdadeira-historia-por-tras-da-famosa-loira-do-banheiro-652896/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "aparecendo em espelhos e abrindo torneiras, numa busca eterna para saciar sua sede"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "enredo tradicional",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Uma das versões da morte é a raiva, que dá sede sem deixar beber",
+   "linhas": [
+    9
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Metrópoles: Quem era a loira do banheiro",
+     "url": "https://www.metropoles.com/sao-paulo/quem-era-a-loira-do-banheiro",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "situação em que a pessoa sente sede, mas não consegue beber água"
+     }
+    },
+    {
+     "tipo": "imprensa",
+     "ref": "Jornal Opção: Conheça a verdadeira história por trás da famosa Loira do Banheiro",
+     "url": "https://www.jornalopcao.com.br/ultimas-noticias/conheca-a-verdadeira-historia-por-tras-da-famosa-loira-do-banheiro-652896/",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "supostamente devido à raiva humana, ou hidrofobia"
+     }
+    }
+   ],
+   "incerteza": "A causa da morte é desconhecida; outra versão fala em tuberculose.",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  },
+  {
+   "afirmacao": "Um pesquisador diz que ela tinha cabelo ruivo",
+   "linhas": [
+    10
+   ],
+   "classe": "fato",
+   "confianca": "media",
+   "fontes": [
+    {
+     "tipo": "imprensa",
+     "ref": "Metrópoles: Quem era a loira do banheiro",
+     "url": "https://www.metropoles.com/sao-paulo/quem-era-a-loira-do-banheiro",
+     "consulta": {
+      "em": "2026-12-27",
+      "situacao": "lida",
+      "trecho": "Maria Augusta nem loira era, e sim tinha cabelo ruivo"
+     }
+    }
+   ],
+   "incerteza": "",
+   "uso": "",
+   "validacao": {
+    "por": "claude",
+    "em": "2026-12-27",
+    "resultado": "confere",
+    "como": "trecho lido na página e comparado com a fala"
+   }
+  }
+ ],
+ "limites": [
+  "Maria Augusta existiu: nenhuma piada com ela, nenhum rosto de retrato real, só véu, mãos e silhueta.",
+  "O casamento aos catorze anos não é mostrado nem dito.",
+  "Ninguém afirma que ela é mesmo a origem, nem que o fogo foi coisa de fantasma.",
+  "A escola existe e funciona: a fachada é inventada e o nome da escola não aparece na tela.",
+  "A mão no vidro, a pia transbordando e a mecha no espelho são encenação nossa."
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "canal": "acontecidos",
+ "data": "2026-12-27",
+ "aprendizados_consultados": [
+  "APRENDIZADOS.md"
+ ],
+ "ideias": [
+  {
+   "id": "loira-da-urna",
+   "titulo": "A Loira do Banheiro tinha uma casa",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 9,
+     "justificativa": "a lenda que todo mundo teve medo na escola, com uma pessoa por trás"
+    },
+    "curiosidade": {
+     "nota": 9,
+     "justificativa": "quem era ela e por que a escola"
+    },
+    "identificacao": {
+     "nota": 10,
+     "justificativa": "quase todo brasileiro ouviu isso no recreio"
+    },
+    "originalidade": {
+     "nota": 8,
+     "justificativa": "a lenda é famosa; a urna de vidro, pouco contada"
+    },
+    "clareza": {
+     "nota": 8,
+     "justificativa": "uma moça, uma casa, uma escola"
+    },
+    "retencao": {
+     "nota": 9,
+     "justificativa": "fuga, urna, pesadelo, escola, incêndio, torneira"
+    },
+    "recompensa": {
+     "nota": 9,
+     "justificativa": "a sede explica a torneira"
+    },
+    "surpresa": {
+     "nota": 9,
+     "justificativa": "a moça da lenda nem era loira"
+    },
+    "compartilhamento": {
+     "nota": 9,
+     "justificativa": "manda-se para quem estudou junto"
+    },
+    "discussao": {
+     "nota": 10,
+     "justificativa": "cada escola tinha o seu ritual"
+    },
+    "conversao": {
+     "nota": 8,
+     "justificativa": "outras lendas de escola podem vir depois"
+    },
+    "identidade": {
+     "nota": 9,
+     "justificativa": "macabro com pessoa e lugar"
+    },
+    "transmissao_social": {
+     "nota": 9,
+     "justificativa": "memória de infância em comum"
+    },
+    "verificabilidade": {
+     "nota": 7,
+     "justificativa": "seis reportagens lidas, com versões divergentes anotadas"
+    },
+    "pouco_conhecido": {
+     "nota": 7,
+     "justificativa": "o nome da lenda todos sabem, o resto não"
+    },
+    "revelacao_progressiva": {
+     "nota": 9,
+     "justificativa": "cada fala muda onde ela está"
+    },
+    "vontade_de_contar": {
+     "nota": 10,
+     "justificativa": "é a história que se conta no banheiro da escola"
+    }
+   },
+   "riscos": "pessoa real, morta em 1891: respeito, nenhuma piada com ela; a origem é a versão mais aceita, não prova",
+   "diagnostico": "A mais forte: todo mundo já teve medo dela, e quase ninguém sabe da urna."
+  },
+  {
+   "id": "pisadeira",
+   "titulo": "Ela senta em quem dorme de barriga para cima",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 10,
+     "justificativa": "pergunta sobre algo que já aconteceu com a pessoa"
+    },
+    "curiosidade": {
+     "nota": 9,
+     "justificativa": "quem estava em cima de mim"
+    },
+    "identificacao": {
+     "nota": 10,
+     "justificativa": "muita gente já acordou travada"
+    },
+    "originalidade": {
+     "nota": 7,
+     "justificativa": "a lenda é conhecida, a volta ao mundo não"
+    },
+    "clareza": {
+     "nota": 9,
+     "justificativa": "uma velha, um telhado, um peito"
+    },
+    "retencao": {
+     "nota": 9,
+     "justificativa": "telhado, peito, ciência, mundo, remédio"
+    },
+    "recompensa": {
+     "nota": 8,
+     "justificativa": "o remédio é fácil e dá medo"
+    },
+    "surpresa": {
+     "nota": 8,
+     "justificativa": "a explicação chega e o medo volta"
+    },
+    "compartilhamento": {
+     "nota": 9,
+     "justificativa": "manda-se para quem já passou por isso"
+    },
+    "discussao": {
+     "nota": 9,
+     "justificativa": "todo mundo diz como dorme"
+    },
+    "conversao": {
+     "nota": 8,
+     "justificativa": "outras visitas da noite podem vir"
+    },
+    "identidade": {
+     "nota": 9,
+     "justificativa": "susto calmo com base em estudo"
+    },
+    "transmissao_social": {
+     "nota": 8,
+     "justificativa": "quem já sentiu quer contar"
+    },
+    "verificabilidade": {
+     "nota": 9,
+     "justificativa": "artigo revisado por pares de pesquisadores brasileiros"
+    },
+    "pouco_conhecido": {
+     "nota": 7,
+     "justificativa": "no interior é famosa; na cidade, pouco"
+    },
+    "revelacao_progressiva": {
+     "nota": 8,
+     "justificativa": "primeiro o susto, depois a ciência, depois o susto de novo"
+    },
+    "vontade_de_contar": {
+     "nota": 9,
+     "justificativa": "dá para contar antes de dormir"
+    }
+   },
+   "riscos": "não dar conselho médico; a descrição racista de uma variante fica fora",
+   "diagnostico": "A mais direta: fala do corpo de quem assiste. O ponto fraco é que a lenda já é conhecida no interior."
+  },
+  {
+   "id": "missa-dos-mortos",
+   "titulo": "A missa era para os mortos",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "canto numa igreja fechada"
+    },
+    "curiosidade": {
+     "nota": 8,
+     "justificativa": "quem está rezando lá dentro"
+    },
+    "identificacao": {
+     "nota": 6,
+     "justificativa": "pouca gente dorme em sacristia"
+    },
+    "originalidade": {
+     "nota": 5,
+     "justificativa": "repete capuz, igreja e fila de mortos da Maricota"
+    },
+    "clareza": {
+     "nota": 8,
+     "justificativa": "um homem, uma porta, uma igreja"
+    },
+    "retencao": {
+     "nota": 8,
+     "justificativa": "som, luz, nuca, caveira, porta"
+    },
+    "recompensa": {
+     "nota": 8,
+     "justificativa": "a porta do cemitério responde"
+    },
+    "surpresa": {
+     "nota": 7,
+     "justificativa": "a caveira já é esperada por todos"
+    },
+    "compartilhamento": {
+     "nota": 8,
+     "justificativa": "bom susto para mandar no grupo"
+    },
+    "discussao": {
+     "nota": 6,
+     "justificativa": "pouca coisa para discutir depois"
+    },
+    "conversao": {
+     "nota": 7,
+     "justificativa": "abre outras de Ouro Preto"
+    },
+    "identidade": {
+     "nota": 6,
+     "justificativa": "parecida demais com o vídeo do dia 26"
+    },
+    "transmissao_social": {
+     "nota": 7,
+     "justificativa": "susto clássico de contar em roda"
+    },
+    "verificabilidade": {
+     "nota": 6,
+     "justificativa": "duas versões na mesma página, sem estudo lido"
+    },
+    "pouco_conhecido": {
+     "nota": 7,
+     "justificativa": "bem conhecida em Ouro Preto"
+    },
+    "revelacao_progressiva": {
+     "nota": 8,
+     "justificativa": "cada passo mostra um pouco mais"
+    },
+    "vontade_de_contar": {
+     "nota": 8,
+     "justificativa": "boa de contar baixinho, à noite"
+    }
+   },
+   "riscos": "repete a Maricota, publicada em 26 de dezembro",
+   "diagnostico": "Guardada: ótima história, mas cedo demais depois da Maricota, com o mesmo capuz e a mesma igreja."
+  },
+  {
+   "id": "corpo-seco",
+   "titulo": "Nem a terra quis",
+   "formato": "conto_brasileiro",
+   "notas": {
+    "interrupcao": {
+     "nota": 8,
+     "justificativa": "a terra devolve um morto enterrado"
+    },
+    "curiosidade": {
+     "nota": 7,
+     "justificativa": "o que ele fez para merecer isso"
+    },
+    "identificacao": {
+     "nota": 5,
+     "justificativa": "pouca gente se vê na história"
+    },
+    "originalidade": {
+     "nota": 6,
+     "justificativa": "já rendeu muitos vídeos parecidos"
+    },
+    "clareza": {
+     "nota": 8,
+     "justificativa": "castigo simples de entender"
+    },
+    "retencao": {
+     "nota": 6,
+     "justificativa": "depois da terra, a história para"
+    },
+    "recompensa": {
+     "nota": 6,
+     "justificativa": "o fim é só vagar pela estrada"
+    },
+    "surpresa": {
+     "nota": 6,
+     "justificativa": "a surpresa está toda no começo"
+    },
+    "compartilhamento": {
+     "nota": 6,
+     "justificativa": "assusta, mas não puxa conversa"
+    },
+    "discussao": {
+     "nota": 6,
+     "justificativa": "a moral fecha a discussão"
+    },
+    "conversao": {
+     "nota": 6,
+     "justificativa": "não abre uma continuação clara"
+    },
+    "identidade": {
+     "nota": 6,
+     "justificativa": "agressão à mãe é pesada para o tom do canal"
+    },
+    "transmissao_social": {
+     "nota": 6,
+     "justificativa": "causa incômodo, não vontade de mandar"
+    },
+    "verificabilidade": {
+     "nota": 5,
+     "justificativa": "só páginas gerais, sem relato recolhido"
+    },
+    "pouco_conhecido": {
+     "nota": 5,
+     "justificativa": "muito conhecida no país inteiro"
+    },
+    "revelacao_progressiva": {
+     "nota": 5,
+     "justificativa": "quase tudo está na primeira frase"
+    },
+    "vontade_de_contar": {
+     "nota": 7,
+     "justificativa": "a frase da terra é ótima de repetir"
+    }
+   },
+   "riscos": "violência contra a mãe no centro; fontes fracas",
+   "diagnostico": "Descartada: precisa de um relato recolhido e de outro centro."
+  }
+ ],
+ "escolhida": "loira-da-urna",
+ "motivo": "O dono pediu lendas urbanas e contos sobrenaturais, mais macabros. Loira e Pisadeira falam da vida de quem assiste e têm fonte melhor; a Missa repete a Maricota, e o Corpo-Seco tem fonte fraca."
+}

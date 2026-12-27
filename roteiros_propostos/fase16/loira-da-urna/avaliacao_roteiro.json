@@ -1,0 +1,61 @@
+{
+ "canal": "acontecidos",
+ "video": "loira-da-urna",
+ "formato": "conto_brasileiro",
+ "lint": "sem FAIL; avisos lidos",
+ "checklist": {
+  "ideia_interessante": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "gancho_imediato": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compreensivel": {
+   "estado": "fraco",
+   "comentario": "L2 anda depressa: quadro, fuga e caixão em uma fala."
+  },
+  "pergunta_mantem": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "narrativa_evolui": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "recompensas": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "momento_memoravel": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "humor_ou_informacao": {
+   "estado": "fraco",
+   "comentario": "Sem humor de propósito: a pessoa existiu."
+  },
+  "final_entrega": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "compartilhamento": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "discussao": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "identidade": {
+   "estado": "ok",
+   "comentario": ""
+  },
+  "motivo_para_seguir": {
+   "estado": "ok",
+   "comentario": ""
+  }
+ },
+ "diagnostico": "Medo de infância com pessoa, casa e urna de vidro por trás. O pedido de água paga a torneira no fim. O risco é L2 correr demais."
+}
