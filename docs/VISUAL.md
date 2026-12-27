@@ -20,9 +20,11 @@ Quem decide: `kit/visual.json`. O que está em `legado` sai no visual antigo; o 
 | `roca.js` | casa colonial, igreja, `moitaViva` (balança), `arvoreTorta`, `estradaDeTerra`, `renque` (mata que fecha o horizonte), cômoda com gaveta, osso |
 | `sertao.js` | sertão: `arvoreSeca` (galhos que se torcem e apontam), `casaDeTaipa`, `mandacaru`, `terraBatida`, `cova` (panela com bolsa de dinheiro), `corteDeTerra`, `rede`, `folheto` de cordel, `moedaDita`, `chapeuDePalha`, enxada na mão e solta; olho `fundo` e pose `tapa` (mão na boca) no personagem |
 | `belem.js` | cidade antiga e assombração urbana: `taxi` (porta que abre, faróis, passageiros à janela), `facho`, `portaoDeCemiterio`, `tumulo`, `mangueira`, `paredeAzulejo`, `mesaPosta`, `relogio`, `quadro` (retrato que muda o olhar), `foto`, `marmore`, `brocheCarro` e `raio`, `celularCorrida`, `envelope`, `cartaDeRota`, `cinzel`, `flor`, `ruaDeDia`; cabelo curto `bob` no personagem |
+| `recife.js` | lenda urbana e imprensa antiga: `perna` (a perna cabeluda; joelho, balanço e tamanho), `poste`, `varalDeFitas`, `pegada`, `papel`, `televisao`, `painelAcustico`, `letreiro`, `jornal`, `folhaVazia`, `carimbo`, `microfone`, `sombrinha` de frevo |
+| `matinta.js` | vila amazônica: `casaDePalha`, `telhadoDePalha`, `tetoComFresta` (visto de baixo), `acaizeiro`, `cercaDeVara`, `portaDeTabua`; `ave` (asas, vulto ou de perto), `olhoNaFresta`, `fita` (assobio visível que se quebra), `caneca`, `pena`, `raminho`, `erva`, `sombraDePes` (pés ou garras na fresta da porta) |
 | `medieval.js` | Itália medieval: `muralha` (portão com grade que cai), `casaPortico`, `torre` (com mirante), `poco`, `salaDePedra`, `pergaminho` (mapa), `ameias`, `paredeComArcos`, `aro` |
 
-Som de noite e de susto: `tools/som_terror.py` (grilo, vento, sino, coro, rangido, uivo, rosnado, `leito` com silêncio). Tomadas para o som: `node ../../kit/tools/tomadas.mjs`.
+Som de noite e de susto: `tools/som_terror.py` (grilo, vento, sino, coro, rangido, uivo, rosnado, `leito` com silêncio, `assobio_longo`). Tomadas para o som: `node ../../kit/tools/tomadas.mjs`.
 
 ## Como usar numa cena nova
 - No `build` da história: `montarAmbiente({ pai: scene, tipo: 'vila', x: 0, livre: (x, z) => Math.abs(x) > 3 })`; por quadro, `andar(f / 30)`.

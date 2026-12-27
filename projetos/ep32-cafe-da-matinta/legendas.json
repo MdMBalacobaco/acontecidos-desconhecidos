@@ -1,0 +1,10 @@
+{
+ "fonte": "Luckiest Guy", "tamanho": 94, "altura": 1500, "max_letras": 17, "max_palavras": 4,
+ "assinatura": { "linhas": [["ACONTECIDOS", "branco"], ["DESCONHECIDOS", "amarelo"]], "tamanho": 70, "y": 200, "duracao": 1.8, "cauda": 0.2 },
+ "destaques": ["um assobio", "matinta perera", "ela voa", "como você", "descobrir", "um café", "parou", "é ela", "benzedeira", "quieta", "febre", "benzia", "a minha filha", "um gole", "não benze", "na sua rua", "pedindo café"],
+ "juntar": ["de madrugada", "um assobio", "passou por cima", "da casa", "e disse", "um nome", "matinta perera", "no pará", "contam", "de noite", "ela voa", "de dia", "é gente", "como você", "mas dá para", "descobrir", "quem é", "é só gritar", "amanhã", "vem buscar", "um café", "ela gritou", "o assobio", "parou", "na hora", "quem bater primeiro", "na porta", "de manhã", "é ela", "bateram cedo", "era a", "benzedeira", "a velha", "que curava", "a rua inteira", "ela deu", "o café", "e ficou", "quieta", "até a velha", "virar a esquina", "dias depois", "a filha dela", "ardia em", "febre", "e quem é", "que benzia", "a minha filha", "tomou", "um gole", "de café", "é comadre", "não benze", "e na sua rua", "quem ia", "aparecer", "pedindo café"],
+ "selos": [
+  { "texto": "PARÁ", "cor": "amarelo", "palavra": "pará", "antes": 0.05, "ate": "gente", "y": 300, "tam": 104 },
+  { "texto": "RELATO FOLCLÓRICO DOCUMENTADO", "cor": "branco", "palavra": "pará", "antes": 0.0, "ate": "gente", "y": 405, "tam": 48 }
+ ]
+}

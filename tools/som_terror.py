@@ -124,3 +124,7 @@ def toque_app(vel=1.):                            # chamada de corrida: três no
     for i, nt in enumerate(('E5', 'B5', 'G#5')): t = t_(.32); L.append((sum(a * np.sin(2 * np.pi * hz(nt) * r * t) for r, a in [(1, 1.), (2, .35), (3, .12)]) * np.exp(-t * 9) * np.minimum(1, t / .004), i * .13))
     return somar(L) * vel * .24
 def vibra(dur=.4, vel=1.): t = t_(dur); return borda(np.sign(np.sin(2 * np.pi * 155 * t)) * .3 + np.sin(2 * np.pi * 78 * t) * .6, .01, .03) * vel * .35
+def assobio_longo(vel=1., dur=1.5, f0=1050, f1=1980):   # assobio de gente (ou de bicho) no escuro: sobe num fio, treme no agudo e despenca
+    t = t_(dur); u = t / dur; f = np.interp(u, [0, .16, .42, .62, .80, 1.], [f0, f0 * 1.04, f1, f1 * 1.03, f1 * .86, f0 * .74]) * (1 + .011 * np.sin(2 * np.pi * 6.1 * t) * np.clip(u * 3 - .8, 0, 1))
+    x = fm(f) * .62 + fm(f * 2.004) * .07; a = np.minimum(1, t / .07) * np.interp(u, [0, .2, .3, .45, .8, 1.], [.75, .6, .8, 1., .8, 0.])
+    return borda((x + bandpass(ruido(len(t)), 1400, 5200) * .16) * a, .02, .12) * vel * .6

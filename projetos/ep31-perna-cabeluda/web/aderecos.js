@@ -1,0 +1,20 @@
+// aderecos.js (opt-in, Fase 2) — objetos de destaque desenhados com material. Mesmo contorno, tamanho e cor do desenho antigo (caixa 300×500).
+const M = (h, k) => { const n = parseInt(h.slice(1), 16), f = (v) => Math.max(0, Math.min(255, Math.round(v * k))); return `rgb(${f(n >> 16)},${f(n >> 8 & 255)},${f(n & 255)})`; };
+const r1 = (i, s) => { const x = Math.sin(i * 127.1 + s * 311.7) * 43758.5453; return x - Math.floor(x); };
+/** balde de madeira: aduelas com veio, luz lateral, aros de ferro com rebite, boca com espessura, alça com volume */
+export const balde = (p, { cor = '#9a6434', ferro = '#4a4a54' } = {}) => { const g = p.g, corpo = [[80, 200], [220, 200], [200, 380], [100, 380]], X = (u, y) => { const k = (y - 200) / 180; return 80 + 20 * k + u * (140 - 40 * k); };
+  // alça por trás
+  const alca = () => { g.beginPath(); g.moveTo(82, 207); g.bezierCurveTo(84, 150, 112, 118, 150, 117); g.bezierCurveTo(188, 118, 216, 150, 218, 207); }; g.lineCap = 'round'; alca(); g.lineWidth = 13; g.strokeStyle = '#17131c'; g.stroke(); alca(); g.lineWidth = 7; g.strokeStyle = ferro; g.stroke(); g.save(); g.translate(-1.5, -1.5); alca(); g.lineWidth = 2; g.strokeStyle = '#a9acba'; g.stroke(); g.restore();
+  p.poly(corpo, cor, 0); g.save(); p.path(corpo, true); g.clip();
+  const N = 7; for (let i = 0; i < N; i++) { const a = i / N, b = (i + 1) / N; g.beginPath(); g.moveTo(X(a, 200), 200); g.lineTo(X(b, 200), 200); g.lineTo(X(b, 380), 380); g.lineTo(X(a, 380), 380); g.closePath(); g.fillStyle = M(cor, .88 + .26 * r1(i, 2)); g.fill();
+    for (let j = 0; j < 4; j++) { const u = a + (b - a) * (.18 + .22 * j), y0 = 200 + 90 * r1(i * 5 + j, 4), y1 = y0 + 50 + 90 * r1(i + j, 6), d = 3 * (r1(i + j, 8) - .5); g.beginPath(); g.moveTo(X(u, y0), y0); g.quadraticCurveTo(X(u, (y0 + y1) / 2) + d, (y0 + y1) / 2, X(u, y1), y1); g.lineWidth = 1.6; g.strokeStyle = 'rgba(70,36,14,.55)'; g.stroke(); }
+    if (i) { g.beginPath(); g.moveTo(X(a, 200), 200); g.lineTo(X(a, 380), 380); g.lineWidth = 3.4; g.strokeStyle = '#5a3818'; g.stroke(); g.beginPath(); g.moveTo(X(a, 200) + 2.6, 200); g.lineTo(X(a, 380) + 2.4, 380); g.lineWidth = 1.2; g.strokeStyle = 'rgba(255,214,160,.45)'; g.stroke(); } }
+  const lz = g.createLinearGradient(80, 0, 220, 0); lz.addColorStop(0, 'rgba(255,226,170,.30)'); lz.addColorStop(.28, 'rgba(255,226,170,.12)'); lz.addColorStop(.5, 'rgba(60,24,60,0)'); lz.addColorStop(1, 'rgba(48,18,56,.50)'); g.fillStyle = lz; g.fillRect(70, 190, 160, 200);
+  const bx = g.createLinearGradient(0, 200, 0, 380); bx.addColorStop(0, 'rgba(40,16,40,.42)'); bx.addColorStop(.12, 'rgba(40,16,40,0)'); bx.addColorStop(.8, 'rgba(40,16,40,0)'); bx.addColorStop(1, 'rgba(40,16,40,.34)'); g.fillStyle = bx; g.fillRect(70, 190, 160, 200); g.restore();
+  p.poly(corpo, null, 7);
+  // aros: acompanham a curva do balde
+  for (const y of [246, 346]) { const x0 = X(0, y) - 2, x1 = X(1, y) + 2, arco = (dy) => { g.beginPath(); g.moveTo(x0, y + dy); g.quadraticCurveTo(150, y + 9 + dy, x1, y + dy); }; g.lineCap = 'butt'; arco(0); g.lineWidth = 17; g.strokeStyle = '#17131c'; g.stroke(); const gr = g.createLinearGradient(x0, 0, x1, 0); gr.addColorStop(0, '#6d6f7c'); gr.addColorStop(.25, '#8d90a0'); gr.addColorStop(.6, ferro); gr.addColorStop(1, '#2a2832'); arco(0); g.lineWidth = 10.5; g.strokeStyle = gr; g.stroke();
+    for (const u of [.2, .8]) { g.beginPath(); g.arc(X(u, y), y + 3.4, 2.7, 0, 7); g.fillStyle = '#1c1922'; g.fill(); } }
+  // boca com espessura
+  p.ell(150, 200, 70, 16, M(cor, 1.18), 6); p.ell(150, 201, 60, 11.5, '#3a2212', 0); g.save(); g.beginPath(); g.ellipse(150, 201, 60, 11.5, 0, 0, 7); g.clip(); const dn = g.createLinearGradient(90, 0, 210, 0); dn.addColorStop(0, 'rgba(0,0,0,.4)'); dn.addColorStop(1, 'rgba(190,120,60,.55)'); g.fillStyle = dn; g.fillRect(88, 188, 124, 26); g.restore();
+  for (const x of [82, 218]) { g.beginPath(); g.arc(x, 207, 6.5, 0, 7); g.fillStyle = '#17131c'; g.fill(); g.beginPath(); g.arc(x - 1, 206, 3.6, 0, 7); g.fillStyle = '#8d90a0'; g.fill(); } };

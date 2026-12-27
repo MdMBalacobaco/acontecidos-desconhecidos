@@ -25,6 +25,7 @@ Memória menor que 16 GB: `export ESTEIRA_TRABALHADORES=1`.
 ## Este canal
 - **Repositório público:** nunca grave números de público, notas do dono, comentários ou e-mails. Sem sons Mixkit e sem vozes de teste.
 - Voz Orus, até 2 pedidos por dia. Lendas liberadas pelo dono em 25/12/2026 (série "Histórias que os antigos contam"); cada uma ainda precisa dos três votos.
+- **Direção do dono (27/12/2026):** foco em lendas urbanas e contos sobrenaturais, tom macabro e sombrio ("Devemos focar em lendas urbanas, contos sobrenaturais. Trazer um tema mais macabro e sombrio pros vídeos."). Vale para pauta, voz, luz, som e cena. Continuam: fonte por trás da lenda, tradição dita como tradição, respeito à fé e a pessoas reais, sem violência explícita.
 - Roteiro aprovado esperando voz e cena: `vendedora-de-hora`. Faltam pelo menos 2 roteiros.
 - Cacareco (`rinoceronte-vereador`): texto e final por montagem aprovados. **Voz bloqueada** até uma pessoa conferir o arquivo do Estadão (26/10/1958 e outubro de 1959).
 - Teste de público aprovado: abrir pelo fato × abrir por uma consequência estranha e verdadeira (6 de cada lado).

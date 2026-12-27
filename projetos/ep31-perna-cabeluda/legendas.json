@@ -1,0 +1,10 @@
+{
+ "fonte": "Luckiest Guy", "tamanho": 94, "altura": 1500, "max_letras": 17, "max_palavras": 4,
+ "assinatura": { "linhas": [["ACONTECIDOS", "branco"], ["DESCONHECIDOS", "amarelo"]], "tamanho": 70, "y": 200, "duracao": 1.8, "cauda": 0.2 },
+ "destaques": ["uma perna", "cabeluda", "pela parede", "no telhado", "no jornal", "perna fantasma", "problema policial", "não existia", "não adiantou", "rasteira", "no rádio", "ele inventou", "ditadura", "censura", "passava", "o medo#1", "virou frevo", "cedo"],
+ "juntar": ["o recife", "já teve", "medo de", "uma perna", "só a perna", "anos setenta", "numa casa", "ela andava", "pela parede", "e se pendurava", "no telhado", "mas piorou", "quando saiu", "no jornal", "perna fantasma", "problema policial", "ouviram até", "um padre", "ele garantiu", "que a perna", "não existia", "não adiantou", "ela dava", "em quem", "voltava tarde", "uma parte", "da história", "nasceu", "no rádio", "um radialista", "anos depois", "faltou notícia", "e ele", "ele inventou", "era ditadura", "a notícia", "de verdade", "a censura", "cortava", "a perna", "e sabe", "como o", "o medo", "no carnaval", "virou frevo", "dava para", "dançar com ela", "e você", "ia dançar", "com ela", "ou voltar", "cedo", "para casa"],
+ "selos": [
+  { "texto": "RECIFE, ANOS 70", "cor": "amarelo", "palavra": "anos", "antes": 0.05, "ate": "numa", "y": 300, "tam": 84 },
+  { "texto": "LENDA URBANA DOCUMENTADA", "cor": "branco", "palavra": "anos", "antes": 0.0, "ate": "contaram", "y": 400, "tam": 52 }
+ ]
+}

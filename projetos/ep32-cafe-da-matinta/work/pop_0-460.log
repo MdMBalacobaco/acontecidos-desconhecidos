@@ -1,0 +1,12 @@
+A2: 3 quadros com mudança
+  80: -0 [] +1 [x_pl3]
+  93: -0 [] +1 [x_pl7]
+  105: -1 [x_pl3] +0 []
+A4: 2 quadros com mudança
+  159: -0 [] +1 [x_pl11]
+  184: -1 [x_pl11] +0 []
+B3: 3 quadros com mudança
+  295: -0 [] +4 [x_pe0,x_pe1,x_pe2,x_pe3]
+  296: -1 [v_m] +1 [enc]
+  338: -1 [x_pe0] +0 []
+congelados: nenhum cartão parado por mais de 2.0 s
