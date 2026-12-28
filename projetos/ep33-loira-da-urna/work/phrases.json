@@ -1,0 +1,111 @@
+{
+"provisorio": true,
+"phrases": [
+{
+"text": "A Loira do Banheiro pode ter existido.",
+"start": 0.06,
+"end": 2.647,
+"f0": 2,
+"f1": 79,
+"stop": 2.907
+},
+{
+"text": "E a escola era a casa dela.",
+"start": 2.907,
+"end": 5.156,
+"f0": 87,
+"f1": 155,
+"stop": 5.636
+},
+{
+"text": "Maria Augusta, de Guaratinguetá, fugiu para Paris. Voltou num caixão.",
+"start": 5.636,
+"end": 10.158,
+"f0": 169,
+"f1": 305,
+"stop": 10.638
+},
+{
+"text": "A mãe colocou a filha numa urna de vidro, dentro de casa.",
+"start": 10.638,
+"end": 14.528,
+"f0": 319,
+"f1": 436,
+"stop": 14.788
+},
+{
+"text": "Era só até o túmulo ficar pronto. Ficou.",
+"start": 14.788,
+"end": 17.841,
+"f0": 444,
+"f1": 535,
+"stop": 18.101
+},
+{
+"text": "E ela não deixou enterrar.",
+"start": 18.101,
+"end": 19.799,
+"f0": 543,
+"f1": 594,
+"stop": 20.059
+},
+{
+"text": "De noite, contam, a moça tentava sair do vidro. E pedia água.",
+"start": 20.059,
+"end": 24.323,
+"f0": 602,
+"f1": 730,
+"stop": 25.083
+},
+{
+"text": "A mãe só enterrou quando vieram os pesadelos.",
+"start": 25.083,
+"end": 27.897,
+"f0": 752,
+"f1": 837,
+"stop": 28.157
+},
+{
+"text": "O casarão virou escola. A escola pegou fogo. Ninguém descobriu como.",
+"start": 28.157,
+"end": 33.074,
+"f0": 845,
+"f1": 992,
+"stop": 33.554
+},
+{
+"text": "Depois, os alunos juravam: a torneira do banheiro abria sozinha.",
+"start": 33.554,
+"end": 37.91,
+"f0": 1007,
+"f1": 1137,
+"stop": 38.17
+},
+{
+"text": "Dizem que ela morreu de raiva, a doença. Dá sede, e não deixa beber.",
+"start": 38.17,
+"end": 42.856,
+"f0": 1145,
+"f1": 1286,
+"stop": 43.116
+},
+{
+"text": "E um pesquisador garante: loira, ela nunca foi.",
+"start": 43.116,
+"end": 46.413,
+"f0": 1293,
+"f1": 1392,
+"stop": 46.673
+},
+{
+"text": "Na sua escola, o que fazia ela aparecer?",
+"start": 46.673,
+"end": 49.564,
+"f0": 1400,
+"f1": 1487,
+"stop": 49.864
+}
+],
+"frames": 1502,
+"duration": 50.067
+}

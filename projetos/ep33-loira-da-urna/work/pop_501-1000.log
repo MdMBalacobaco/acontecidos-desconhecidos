@@ -1,0 +1,13 @@
+G2: 11 quadros com mudança
+  910: -0 [] +1 [x_fg1]
+  915: -0 [] +1 [x_fg5]
+  919: -0 [] +1 [x_fg0]
+  923: -0 [] +1 [x_fg2]
+  925: -0 [] +1 [x_te0]
+  926: -0 [] +1 [x_te1]
+  927: -0 [] +1 [x_fg4]
+  928: -0 [] +1 [x_te2]
+  929: -0 [] +1 [x_te3]
+  931: -0 [] +2 [x_fg3,x_te4]
+  936: -0 [] +1 [x_fg8]
+congelados: nenhum cartão parado por mais de 2.0 s

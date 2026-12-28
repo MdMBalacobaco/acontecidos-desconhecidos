@@ -1,0 +1,154 @@
+{
+ "schema_version": 1,
+ "channel_id": "acontecidos",
+ "script_id": "pisadeira",
+ "voice_profile_id": "dirigida",
+ "beats": [
+  {
+   "id": "b01",
+   "purpose": "hook",
+   "spoken_text": "Já acordou sem conseguir se mexer?",
+   "style": "hushed, eerie storyteller",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "joelhos magros e unhas sobre o lençol"
+   }
+  },
+  {
+   "id": "b02",
+   "purpose": "hook",
+   "spoken_text": "Contam que tinha alguém no seu peito.",
+   "style": "menacing whisper, slow",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "só o olho da pessoa se mexe"
+   }
+  },
+  {
+   "id": "b03",
+   "purpose": "setup",
+   "spoken_text": "No interior de São Paulo, ela se chama Pisadeira.",
+   "style": "low, old storyteller",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "uma figura no telhado vira a cabeça"
+   }
+  },
+  {
+   "id": "b04",
+   "purpose": "setup",
+   "spoken_text": "Uma velha magra, de unha comprida, que passa a noite no telhado.",
+   "style": "slow, disturbed",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a unha arrasta na telha; cai pó na colcha"
+   }
+  },
+  {
+   "id": "b05",
+   "purpose": "setup",
+   "spoken_text": "Ela espera quem jantou demais e dormiu de barriga para cima.",
+   "style": "low, sly",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "um olho espia pela telha fora do lugar"
+   }
+  },
+  {
+   "id": "b06",
+   "purpose": "reaction",
+   "spoken_text": "Então desce, e senta. A pessoa quer gritar, e a voz não sai.",
+   "style": "frightened whisper, slow",
+   "pause_after": "longa",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a boca abre sem som"
+   }
+  },
+  {
+   "id": "b07",
+   "purpose": "setup",
+   "spoken_text": "Paralisia do sono, diz a ciência. A cabeça acorda, e o corpo não.",
+   "style": "calm, clear",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o abajur acende: quarto vazio"
+   }
+  },
+  {
+   "id": "b08",
+   "purpose": "punchline",
+   "spoken_text": "Pronto: não tem velha nenhuma.",
+   "style": "relieved, dry",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ele apaga a luz e o colchão afunda de novo"
+   }
+  },
+  {
+   "id": "b09",
+   "purpose": "revelation",
+   "spoken_text": "Mas no Canadá também contam de uma bruxa velha que senta em quem dorme.",
+   "style": "low, uneasy",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "outra cama, neve na janela, a mesma sombra"
+   }
+  },
+  {
+   "id": "b10",
+   "purpose": "revelation",
+   "spoken_text": "No Japão, um espírito que sufoca. Na Nigéria, um demônio do sonho.",
+   "style": "grave, building",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a sombra pula de cama em cama"
+   }
+  },
+  {
+   "id": "b11",
+   "purpose": "revelation",
+   "spoken_text": "Um em cada canto do mundo. O mesmo peso no peito.",
+   "style": "slow, ominous",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "todos os colchões afundam juntos"
+   }
+  },
+  {
+   "id": "b12",
+   "purpose": "setup",
+   "spoken_text": "Cora Coralina contou o remédio das antigas: virar de lado.",
+   "style": "warm, low",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a avó aponta; a menina vira de lado"
+   }
+  },
+  {
+   "id": "b13",
+   "purpose": "cta",
+   "spoken_text": "E você, hoje, vai dormir de que lado?",
+   "style": "close, menacing whisper",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "ele vira de lado e dá de cara com ela"
+   }
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "channel_id": "acontecidos",
+ "script_id": "loira-da-urna",
+ "voice_profile_id": "dirigida",
+ "beats": [
+  {
+   "id": "b01",
+   "purpose": "hook",
+   "spoken_text": "A Loira do Banheiro pode ter existido.",
+   "style": "hushed, eerie storyteller",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a torneira gira sozinha; no espelho, um vulto branco"
+   }
+  },
+  {
+   "id": "b02",
+   "purpose": "hook",
+   "spoken_text": "E a escola era a casa dela.",
+   "style": "menacing whisper, slow",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o vulto só existe no espelho"
+   }
+  },
+  {
+   "id": "b03",
+   "purpose": "setup",
+   "spoken_text": "Maria Augusta, de Guaratinguetá, fugiu para Paris. Voltou num caixão.",
+   "style": "low, grave",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a moça sai do retrato; a moldura fica vazia"
+   }
+  },
+  {
+   "id": "b04",
+   "purpose": "setup",
+   "spoken_text": "A mãe colocou a filha numa urna de vidro, dentro de casa.",
+   "style": "hushed, disturbed",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "sala de velas, a figura velada no vidro"
+   }
+  },
+  {
+   "id": "b05",
+   "purpose": "setup",
+   "spoken_text": "Era só até o túmulo ficar pronto. Ficou.",
+   "style": "dry, matter-of-fact",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "dois homens na porta, de chapéu na mão"
+   }
+  },
+  {
+   "id": "b06",
+   "purpose": "reaction",
+   "spoken_text": "E ela não deixou enterrar.",
+   "style": "low, tense",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a mãe abre os braços na frente do vidro"
+   }
+  },
+  {
+   "id": "b07",
+   "purpose": "revelation",
+   "spoken_text": "De noite, contam, a moça tentava sair do vidro. E pedia água.",
+   "style": "frightened whisper, slow",
+   "pause_after": "longa",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o vidro embaça por dentro e uma mão escorrega"
+   }
+  },
+  {
+   "id": "b08",
+   "purpose": "setup",
+   "spoken_text": "A mãe só enterrou quando vieram os pesadelos.",
+   "style": "low, weary",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a urna ao lado da cama está vazia"
+   }
+  },
+  {
+   "id": "b09",
+   "purpose": "setup",
+   "spoken_text": "O casarão virou escola. A escola pegou fogo. Ninguém descobriu como.",
+   "style": "grave, building",
+   "pause_after": "curta",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "o clarão cresce na janela"
+   }
+  },
+  {
+   "id": "b10",
+   "purpose": "setup",
+   "spoken_text": "Depois, os alunos juravam: a torneira do banheiro abria sozinha.",
+   "style": "hushed, confidential",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "fila de crianças na porta do banheiro"
+   }
+  },
+  {
+   "id": "b11",
+   "purpose": "revelation",
+   "spoken_text": "Dizem que ela morreu de raiva, a doença. Dá sede, e não deixa beber.",
+   "style": "grave, slow",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "a água escorre entre os dedos"
+   }
+  },
+  {
+   "id": "b12",
+   "purpose": "revelation",
+   "spoken_text": "E um pesquisador garante: loira, ela nunca foi.",
+   "style": "dry, ironic",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "no espelho embaçado surge uma mecha ruiva"
+   }
+  },
+  {
+   "id": "b13",
+   "purpose": "cta",
+   "spoken_text": "Na sua escola, o que fazia ela aparecer?",
+   "style": "close, menacing whisper",
+   "av": {
+    "relation": "complementar",
+    "said": "relato",
+    "seen": "três batidas de dentro da cabine"
+   }
+  }
+ ]
+}

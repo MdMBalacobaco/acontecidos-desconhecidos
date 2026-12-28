@@ -1,0 +1,111 @@
+{
+"provisorio": true,
+"phrases": [
+{
+"text": "Já acordou sem conseguir se mexer?",
+"start": 0.06,
+"end": 2.13,
+"f0": 2,
+"f1": 64,
+"stop": 2.43
+},
+{
+"text": "Contam que tinha alguém no seu peito.",
+"start": 2.43,
+"end": 4.549,
+"f0": 73,
+"f1": 136,
+"stop": 5.029
+},
+{
+"text": "No interior de São Paulo, ela se chama Pisadeira.",
+"start": 5.029,
+"end": 8.304,
+"f0": 151,
+"f1": 249,
+"stop": 8.564
+},
+{
+"text": "Uma velha magra, de unha comprida, que passa a noite no telhado.",
+"start": 8.564,
+"end": 12.89,
+"f0": 257,
+"f1": 387,
+"stop": 13.15
+},
+{
+"text": "Ela espera quem jantou demais e dormiu de barriga para cima.",
+"start": 13.15,
+"end": 17.054,
+"f0": 394,
+"f1": 512,
+"stop": 17.314
+},
+{
+"text": "Então desce, e senta. A pessoa quer gritar, e a voz não sai.",
+"start": 17.314,
+"end": 21.317,
+"f0": 519,
+"f1": 640,
+"stop": 22.077
+},
+{
+"text": "Paralisia do sono, diz a ciência. A cabeça acorda, e o corpo não.",
+"start": 22.077,
+"end": 26.863,
+"f0": 662,
+"f1": 806,
+"stop": 27.123
+},
+{
+"text": "Pronto: não tem velha nenhuma.",
+"start": 27.123,
+"end": 29.045,
+"f0": 814,
+"f1": 871,
+"stop": 29.305
+},
+{
+"text": "Mas no Canadá também contam de uma bruxa velha que senta em quem dorme.",
+"start": 29.305,
+"end": 33.681,
+"f0": 879,
+"f1": 1010,
+"stop": 33.941
+},
+{
+"text": "No Japão, um espírito que sufoca. Na Nigéria, um demônio do sonho.",
+"start": 33.941,
+"end": 38.675,
+"f0": 1018,
+"f1": 1160,
+"stop": 38.935
+},
+{
+"text": "Um em cada canto do mundo. O mesmo peso no peito.",
+"start": 38.935,
+"end": 42.453,
+"f0": 1168,
+"f1": 1274,
+"stop": 42.933
+},
+{
+"text": "Cora Coralina contou o remédio das antigas: virar de lado.",
+"start": 42.933,
+"end": 47.005,
+"f0": 1288,
+"f1": 1410,
+"stop": 47.265
+},
+{
+"text": "E você, hoje, vai dormir de que lado?",
+"start": 47.265,
+"end": 49.784,
+"f0": 1418,
+"f1": 1494,
+"stop": 50.084
+}
+],
+"frames": 1509,
+"duration": 50.3
+}

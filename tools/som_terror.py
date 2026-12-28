@@ -128,3 +128,14 @@ def assobio_longo(vel=1., dur=1.5, f0=1050, f1=1980):   # assobio de gente (ou d
     t = t_(dur); u = t / dur; f = np.interp(u, [0, .16, .42, .62, .80, 1.], [f0, f0 * 1.04, f1, f1 * 1.03, f1 * .86, f0 * .74]) * (1 + .011 * np.sin(2 * np.pi * 6.1 * t) * np.clip(u * 3 - .8, 0, 1))
     x = fm(f) * .62 + fm(f * 2.004) * .07; a = np.minimum(1, t / .07) * np.interp(u, [0, .2, .3, .45, .8, 1.], [.75, .6, .8, 1., .8, 0.])
     return borda((x + bandpass(ruido(len(t)), 1400, 5200) * .16) * a, .02, .12) * vel * .6
+
+# ---------- Loira do Banheiro (EP33) e Pisadeira (EP34) ----------
+def pingo(vel=1., f=900): t = t_(.28); return (np.sin(2 * np.pi * np.cumsum(f * (1 + 1.1 * np.minimum(1, t / .035))) / SR) * np.exp(-t * 26) * np.minimum(1, t / .002) + bandpass(ruido(len(t)), 2000, 6000) * np.exp(-t * 160) * .35) * vel * .8
+def agua(dur, vel=1., forca=1., sem=6): n = int(dur * SR); m = lento(n, 7, sem); x = bandpass(ruido(n), 700, 6500) * .45 + lowpass(ruido(n), 520) * .8 * forca; return borda(x * (.72 + .28 * m), .06, .10) * vel * .6   # torneira aberta caindo na louça
+def torneira(vel=1., dur=.35): t = t_(dur); f = 760 + 420 * t / dur + 60 * np.sin(2 * np.pi * 17 * t); return borda((np.sin(2 * np.pi * np.cumsum(f) / SR) * .5 + np.sin(2 * np.pi * np.cumsum(f * 2.76) / SR) * .25) * (.4 + .6 * np.abs(np.sin(2 * np.pi * 13 * t))), .01, .06) * vel * .5   # registro velho girando
+def unha(vel=1., dur=.7, f0=1500): t = t_(dur); f = f0 * (1 + .25 * t / dur) + 90 * lento(len(t), 24, 8); return borda(np.sin(2 * np.pi * np.cumsum(f) / SR) * (.35 + .65 * lento(len(t), 38, 9)) + bandpass(ruido(len(t)), 2200, 6000) * .3, .02, .1) * vel * .45   # unha arrastando no vidro ou na telha
+def fogo(dur, vel=1., sem=7):
+    n = int(dur * SR); x = lowpass(ruido(n), 300) * (.7 + .5 * lento(n, 3, sem)); r = np.random.default_rng(sem)
+    for i in r.integers(0, max(1, n - 900), int(dur * 22)): x[i:i + 900] += np.exp(-np.arange(900) / 90) * r.uniform(-1, 1, 900) * r.uniform(.4, 1.4)
+    return borda(x, .1, .12) * vel * .8
+def molas(vel=1.): return somar([(rangido(.42, .9, 96), 0), (talher(.35, 1250), .05), (talher(.25, 1610), .13), (baque(.8, 66), .03), (rangido(.3, .5, 140), .3)]) * vel   # colchão afundando
