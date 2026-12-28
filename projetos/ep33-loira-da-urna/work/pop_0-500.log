@@ -1,1 +1,2 @@
-congelados: nenhum cartão parado por mais de 2.0 s
+CONGELADOS (> 2.0 s sem mexer):
+  D1: x_ch0 parado desde o quadro 439 · x_ch1 parado desde o quadro 439

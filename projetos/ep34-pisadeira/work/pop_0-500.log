@@ -1,12 +1,11 @@
 A2: 1 quadros com mudança
-  101: -0 [] +1 [d_so]
-C2: 8 quadros com mudança
-  331: -0 [] +1 [x_po0]
-  336: -0 [] +1 [x_po1]
-  341: -0 [] +1 [x_po2]
-  346: -0 [] +1 [x_po3]
-  366: -1 [x_po0] +0 []
-  371: -1 [x_po1] +0 []
-  376: -1 [x_po2] +0 []
-  381: -1 [x_po3] +0 []
+  102: -0 [] +1 [d_so]
+C2: 7 quadros com mudança
+  333: -0 [] +1 [x_po0]
+  338: -0 [] +1 [x_po1]
+  343: -0 [] +1 [x_po2]
+  348: -0 [] +1 [x_po3]
+  368: -1 [x_po0] +0 []
+  373: -1 [x_po1] +0 []
+  378: -1 [x_po2] +0 []
 congelados: nenhum cartão parado por mais de 2.0 s

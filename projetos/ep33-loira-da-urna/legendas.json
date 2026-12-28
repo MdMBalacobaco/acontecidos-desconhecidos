@@ -2,6 +2,7 @@
  "fonte": "Luckiest Guy", "tamanho": 94, "altura": 1500, "max_letras": 17, "max_palavras": 4,
  "assinatura": { "linhas": [["ACONTECIDOS", "branco"], ["DESCONHECIDOS", "amarelo"]], "tamanho": 70, "y": 200, "duracao": 1.8, "cauda": 0.2 },
  "destaques": ["loira do banheiro", "a casa dela", "maria augusta", "num caixão", "urna de vidro", "não deixou", "tentava sair", "água", "pesadelos", "pegou fogo", "ninguém", "sozinha", "raiva", "dá sede", "nunca foi", "na sua escola", "aparecer"],
+ "sozinhas": ["garante"],
  "juntar": ["loira do banheiro", "pode ter existido", "e a escola", "era a casa", "a casa dela", "maria augusta", "de guaratinguetá", "fugiu para paris", "voltou", "num caixão", "a mãe colocou", "a filha", "numa", "urna de vidro", "dentro de casa", "era só até", "o túmulo", "ficar pronto", "ficou", "e ela", "não deixou", "enterrar", "de noite", "contam", "a moça", "tentava sair", "do vidro", "e pedia", "a mãe só", "enterrou quando", "vieram os", "o casarão", "virou escola", "a escola", "pegou fogo", "descobriu como", "os alunos", "juravam", "a torneira", "do banheiro", "abria", "dizem que", "ela morreu", "de raiva", "a doença", "dá sede", "e não", "deixa beber", "e um", "pesquisador", "garante", "nunca foi", "na sua escola", "o que fazia", "ela aparecer"],
  "selos": [
   { "texto": "GUARATINGUETÁ (SP)", "cor": "amarelo", "palavra": "guaratinguetá", "antes": 0.05, "ate": "voltou", "y": 300, "tam": 88 },
