@@ -20,6 +20,7 @@ export const build = async () => {
   const seq = {}; for (const x of WD) { const n = norm(x.w); seq[n] = (seq[n] || 0) + 1; F[n + (seq[n] > 1 ? seq[n] : '')] = x.f; }   // F.palavra = 1ª vez; F.palavra2 = 2ª vez
   const L = [['A1', 0], ['A2', F.pode - 2], ['A3', F.e - 2], ['B1', F.maria - 2], ['B2', F.fugiu - 3], ['B3', F.voltou - 2], ['C1', F.a4 - 2], ['C2', F.numa - 2], ['C3', F.dentro - 2], ['D1', F.era2 - 2], ['D2', F.ficou - 2], ['D3', F.e2 - 2], ['E1', F.de4 - 2], ['E2', F.tentava - 3], ['E3', F.e3 - 2],
     ['F1', F.a7 - 1], ['F2', F.vieram - 2], ['G1', F.o2 - 2], ['G2', F.a8 - 2], ['G3', F.ninguém - 2], ['H1', F.depois - 2], ['H2', F.a9 - 2], ['H3', F.abria - 3], ['I1', F.dizem - 2], ['I2', F.dá - 2], ['I3', F.e4 - 2], ['J1', F.e5 - 2], ['J2', F.loira2 - 2], ['K1', F.na - 2], ['K2', F.fazia - 2]];
+  for (const [k, x] of L) if (!Number.isFinite(x)) throw new Error('tomada sem palavra: ' + k);
   SHOTS = L.map(([id, a], i) => ({ id, a, b: i + 1 < L.length ? L[i + 1][1] : 99999 }));
   buildWorld(); window.F = F; window.SHOTS = SHOTS; };
 const shotAt = (f) => SHOTS.find((s) => f >= s.a && f < s.b) || SHOTS[0];
@@ -113,6 +114,6 @@ export const frame = (f) => {
 
   // ================= 11. três batidas =================
   if (id === 'K1') { banheiro(falha(.6), .4); st.cabines = [.25, 1.2 * (1 - smoother(seg(f, a, F.escola4 + 8))), .15]; st.poca = 1.4; st.agua = 0; cam([{ pos: [-.6, 1.6, -.9], look: [0, 1.25, 3.4], fov: 46, roll: -4 }, { pos: [-.1, 1.5, .2], look: [0, 1.25, 3.4], fov: 45, roll: 1 }], [[F.escola4 + 8, .9]]); foca([0, 1.2, 3.35], 2.4); luz(0, 1.6, 2.0, f, .5, .1, '#b8e0f0', 5, 6); }
-  if (id === 'K2') { const B = [F.fazia + 3, F.ela4 + 2, F.aparecer + 3], n = B.reduce((m, c) => Math.max(m, f >= c ? Math.exp(-(f - c) * .30) : 0), 0), fi = smoother(seg(f, F.aparecer + 9, FRAMES - 7)); banheiro(f > B[2] ? falha(1) : 1, .45); st.cabines = [.25, 1.75 * fi, .15]; st.batida = n; st.poca = 1.5; cam([{ pos: [.25, 1.3, -.7], look: [0, 1.12, 3.4], fov: 40, roll: 2 }, { pos: [.12, 1.35, .55], look: [0, 1.32, 3.4], fov: 40, roll: -2 }], B.map((c) => [c, 1.2])); foca([0, 1.2, 3.35], 2.6); luz(0, 1.7, 2.5, f, .5 + .3 * fi, .1, '#c8ecfa', 5, 5); moca('fim', -.12, .05, 4.0, .92, { olhos: 1, sombra: .15, inclina: -9 }); }
+  if (id === 'K2') { const B = [F.fazia + 3, F.ela4 + 2, F.aparecer + 3], n = B.reduce((m, c) => Math.max(m, f >= c ? Math.exp(-(f - c) * .30) : 0), 0), fi = smoother(seg(f, F.aparecer + 9, FRAMES - 7)); banheiro(f > B[2] ? falha(1) : 1, .45); st.cabines = [.25, 1.75 * fi, .15]; st.batida = n; st.poca = 1.5; cam([{ pos: [.25, 1.3, -.7], look: [0, 1.12, 3.4], fov: 40, roll: 2 }, { pos: [.12, 1.35, .55], look: [0, 1.32, 3.4], fov: 40, roll: -2 }], B.map((c) => [c, 1.2])); foca([0, 1.2, 3.35], 2.6); luz(0, 1.7, 2.5, f, .5 + .3 * fi, .1, '#c8ecfa', 5, 5); moca('fim', -.12, .05, 4.0, .92, { olhos: 1, sombra: .15, inclina: -9 + 14 * easeOut(seg(f, FRAMES - 14, FRAMES - 3)) }); }
 
   aplicarLuz(L, centro); worldAt(st, t); soprar(t, nev); claroes(CH); endCards(); };

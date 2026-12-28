@@ -1,0 +1,10 @@
+{
+ "fonte": "Luckiest Guy", "tamanho": 94, "altura": 1500, "max_letras": 17, "max_palavras": 4,
+ "assinatura": { "linhas": [["ACONTECIDOS", "branco"], ["DESCONHECIDOS", "amarelo"]], "tamanho": 70, "y": 200, "duracao": 1.8, "cauda": 0.2 },
+ "destaques": ["se mexer", "no seu peito", "pisadeira", "unha comprida", "no telhado", "jantou demais", "e senta", "não sai", "paralisia do sono", "o corpo não", "nenhuma", "bruxa velha", "que sufoca", "um demônio", "no peito", "virar de lado", "de que lado"],
+ "juntar": ["já acordou", "sem conseguir", "se mexer", "contam que", "tinha alguém", "no seu peito", "no interior", "de são paulo", "ela se chama", "uma velha magra", "de unha", "comprida", "que passa", "a noite", "no telhado", "ela espera", "quem jantou", "demais", "e dormiu", "de barriga", "para cima", "então desce", "e senta", "a pessoa", "quer gritar", "e a voz", "não sai", "paralisia", "do sono", "diz a ciência", "a cabeça", "acorda", "e o corpo", "não tem velha", "nenhuma", "mas no canadá", "também contam", "de uma", "bruxa velha", "que senta", "em quem dorme", "no japão", "um espírito", "que sufoca", "na nigéria", "um demônio", "do sonho", "um em cada", "canto do mundo", "o mesmo peso", "no peito", "cora coralina", "contou", "o remédio", "das antigas", "virar de lado", "e você", "hoje", "vai dormir", "de que lado"],
+ "selos": [
+  { "texto": "INTERIOR DE SP", "cor": "amarelo", "palavra": "interior", "antes": 0.05, "ate": "chama", "y": 300, "tam": 100 },
+  { "texto": "LENDA POPULAR DOCUMENTADA", "cor": "branco", "palavra": "interior", "antes": 0.0, "ate": "chama", "y": 405, "tam": 48 }
+ ]
+}
