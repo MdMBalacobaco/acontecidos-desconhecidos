@@ -1,38 +1,38 @@
 # Relatório de desempenho: Acontecidos Desconhecidos
 
-Gerado em 2026-12-27. Só dados do YouTube. Leia junto com `nucleo/DADOS_E_CONFIANCA.md`: n pequeno não é conclusão.
+Gerado em 2026-12-28. Só dados do YouTube. Leia junto com `nucleo/DADOS_E_CONFIANCA.md`: n pequeno não é conclusão.
 
 > ⚠️ **RELATÓRIO PARCIAL: não use para decidir formato nem estratégia.** Falta: YouTube Analytics (retenção, inscritos por vídeo, views de Shorts em 90 dias): não coletado em repositório público; 3 vídeo(s) publicado(s) sem par no YouTube (ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma): preencher metricas/youtube_ids.json.
 
 > ⚠️ **Coleta ainda não conferida com o YouTube Studio** (`nucleo/VALIDAR_COLETA.md`): todos os números são provisórios e nenhum candidato a aprendizado é listado até a conferência.
 
-Coleta: 2026-12-27T17:22:44+00:00 · leitura: sim · analytics: NÃO
+Coleta: 2026-12-28T21:29:04+00:00 · leitura: sim · analytics: NÃO
 - ⚠️ 3 vídeo(s) publicado(s) sem correspondência no YouTube: ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma (preencha metricas/youtube_ids.json: {"id interno": "id do YouTube"})
-- ⚠️ comentários INDISPONÍVEIS em 13 vídeo(s): HTTP 403 (insufficientPermissions). O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md).
+- ⚠️ comentários INDISPONÍVEIS em 14 vídeo(s): HTTP 403 (insufficientPermissions). O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md).
 
 ## Distância do YPP (só YouTube)
 
 Limiares conferidos em 2026-12-21; confirme no Studio.
 
-- Inscritos: **51**
-- Views de Shorts em 90 dias: **32.390** (APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período))
+- Inscritos: **54**
+- Views de Shorts em 90 dias: **35.144** (APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período))
 - Horas de vídeos longos em 12 meses: **—**
-- Uploads públicos em 90 dias: 27
+- Uploads públicos em 90 dias: 28
 
 | Nível | Inscritos | Rota Shorts | Rota longos | Uploads |
 |---|---|---|---|---|
-| inicial | 10% | 1% | — | ok |
+| inicial | 11% | 1% | — | ok |
 | completo | 5% | 0% | — | ok |
 
 ## Canal (vídeos maduros)
 
-n=25 · mediana de views 1.288 · faixa típica (Q1–Q3) 1.052 a 1.470 · 2 vídeo(s) ainda amadurecendo
+n=26 · mediana de views 1.284 · faixa típica (Q1–Q3) 1.040 a 1.468 · 2 vídeo(s) ainda amadurecendo
 
 ## Formatos
 
 | Formato | Papel | n | Confiança | Mediana views | Curtidas/mil | Coment./mil | Inscritos/mil | % assistida | Sinal |
 |---|---|---|---|---|---|---|---|---|---|
-| caso_real | principal | 1 | anedótica (não concluir) | 1.041 | 24,0 | 0,0 | — | — | abaixo da faixa do canal |
+| caso_real | principal | 2 | anedótica (não concluir) | 1.019 | 29,1 | 1,5 | — | — | abaixo da faixa do canal |
 | serie_tematica | experimental | 0 | anedótica (não concluir) | — | — | — | — | — | sem base |
 | caso_seguidor_ficcao | experimental | 0 | anedótica (não concluir) | — | — | — | — | — | sem base |
 | conto_brasileiro | experimental | 0 | anedótica (não concluir) | — | — | — | — | — | sem base |
@@ -43,7 +43,7 @@ n=25 · mediana de views 1.288 · faixa típica (Q1–Q3) 1.052 a 1.470 · 2 ví
 
 ## Comentários
 
-> ⚠️ **INDISPONÍVEIS em 13 vídeo(s)** (HTTP 403 (insufficientPermissions)). Isto é uma falha de permissão da coleta, **não** ausência de comentários: nada abaixo sobre comentários vale como resultado.
+> ⚠️ **INDISPONÍVEIS em 14 vídeo(s)** (HTTP 403 (insufficientPermissions)). Isto é uma falha de permissão da coleta, **não** ausência de comentários: nada abaixo sobre comentários vale como resultado.
 
 Por categoria: nenhum coletado
 Comentaristas recorrentes (2+ vídeos): 0 de 0
