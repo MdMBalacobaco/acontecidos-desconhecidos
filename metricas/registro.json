@@ -149,6 +149,16 @@
    "formato": "conto_brasileiro",
    "classificacao": "manual",
    "registrado_em": "2026-12-26"
+  },
+  "ep31-perna-cabeluda": {
+   "formato": "conto_brasileiro",
+   "classificacao": "manual",
+   "registrado_em": "2026-12-28"
+  },
+  "ep32-cafe-da-matinta": {
+   "formato": "conto_brasileiro",
+   "classificacao": "manual",
+   "registrado_em": "2026-12-28"
   }
  },
  "experimentos": {}
