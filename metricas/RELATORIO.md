@@ -1,12 +1,12 @@
 # Relatório de desempenho: Acontecidos Desconhecidos
 
-Gerado em 2026-12-28. Só dados do YouTube. Leia junto com `nucleo/DADOS_E_CONFIANCA.md`: n pequeno não é conclusão.
+Gerado em 2026-12-29. Só dados do YouTube. Leia junto com `nucleo/DADOS_E_CONFIANCA.md`: n pequeno não é conclusão.
 
 > ⚠️ **RELATÓRIO PARCIAL: não use para decidir formato nem estratégia.** Falta: YouTube Analytics (retenção, inscritos por vídeo, views de Shorts em 90 dias): não coletado em repositório público; 3 vídeo(s) publicado(s) sem par no YouTube (ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma): preencher metricas/youtube_ids.json.
 
 > ⚠️ **Coleta ainda não conferida com o YouTube Studio** (`nucleo/VALIDAR_COLETA.md`): todos os números são provisórios e nenhum candidato a aprendizado é listado até a conferência.
 
-Coleta: 2026-12-28T21:29:04+00:00 · leitura: sim · analytics: NÃO
+Coleta: 2026-12-29T18:48:51+00:00 · leitura: sim · analytics: NÃO
 - ⚠️ 3 vídeo(s) publicado(s) sem correspondência no YouTube: ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma (preencha metricas/youtube_ids.json: {"id interno": "id do YouTube"})
 - ⚠️ comentários INDISPONÍVEIS em 14 vídeo(s): HTTP 403 (insufficientPermissions). O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md).
 
@@ -14,28 +14,28 @@ Coleta: 2026-12-28T21:29:04+00:00 · leitura: sim · analytics: NÃO
 
 Limiares conferidos em 2026-12-21; confirme no Studio.
 
-- Inscritos: **54**
-- Views de Shorts em 90 dias: **35.144** (APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período))
+- Inscritos: **59**
+- Views de Shorts em 90 dias: **36.625** (APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período))
 - Horas de vídeos longos em 12 meses: **—**
-- Uploads públicos em 90 dias: 28
+- Uploads públicos em 90 dias: 29
 
 | Nível | Inscritos | Rota Shorts | Rota longos | Uploads |
 |---|---|---|---|---|
-| inicial | 11% | 1% | — | ok |
-| completo | 5% | 0% | — | ok |
+| inicial | 12% | 1% | — | ok |
+| completo | 6% | 0% | — | ok |
 
 ## Canal (vídeos maduros)
 
-n=26 · mediana de views 1.284 · faixa típica (Q1–Q3) 1.040 a 1.468 · 2 vídeo(s) ainda amadurecendo
+n=27 · mediana de views 1.279 · faixa típica (Q1–Q3) 1.043 a 1.466 · 2 vídeo(s) ainda amadurecendo
 
 ## Formatos
 
 | Formato | Papel | n | Confiança | Mediana views | Curtidas/mil | Coment./mil | Inscritos/mil | % assistida | Sinal |
 |---|---|---|---|---|---|---|---|---|---|
-| caso_real | principal | 2 | anedótica (não concluir) | 1.019 | 29,1 | 1,5 | — | — | abaixo da faixa do canal |
+| caso_real | principal | 2 | anedótica (não concluir) | 1.020 | 29,1 | 1,5 | — | — | abaixo da faixa do canal |
 | serie_tematica | experimental | 0 | anedótica (não concluir) | — | — | — | — | — | sem base |
 | caso_seguidor_ficcao | experimental | 0 | anedótica (não concluir) | — | — | — | — | — | sem base |
-| conto_brasileiro | experimental | 0 | anedótica (não concluir) | — | — | — | — | — | sem base |
+| conto_brasileiro | experimental | 1 | anedótica (não concluir) | 1.105 | 29,0 | 2,7 | — | — | dentro do ruído |
 | legado | legado | 21 | razoável (ainda não é prova) | 1.292 | 22,3 | 0,0 | — | — | dentro do ruído |
 | nao_registrado | - | 3 | muito baixa | 422 | 16,2 | 0,0 | — | — | abaixo da faixa do canal |
 
