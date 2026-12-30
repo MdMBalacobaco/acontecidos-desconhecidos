@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-29",
+ "gerado_em": "2026-12-30",
  "canal": "Acontecidos Desconhecidos",
  "status_coleta": {
-  "coletado_em": "2026-12-29T18:48:51+00:00",
+  "coletado_em": "2026-12-30T18:26:35+00:00",
   "escopos": [
    "https://www.googleapis.com/auth/youtube.readonly",
    "https://www.googleapis.com/auth/youtube.upload",
@@ -12,7 +12,7 @@
   "analytics": false,
   "avisos": [
    "3 vídeo(s) publicado(s) sem correspondência no YouTube: ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma (preencha metricas/youtube_ids.json: {\"id interno\": \"id do YouTube\"})",
-   "comentários INDISPONÍVEIS em 14 vídeo(s): HTTP 403 (insufficientPermissions). O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md)."
+   "comentários INDISPONÍVEIS em 15 vídeo(s): HTTP 403 (insufficientPermissions). O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md)."
   ],
   "analytics_omitido_publico": true,
   "sem_par": [
@@ -21,7 +21,7 @@
    "ep12-exercito-fantasma"
   ],
   "comentarios_indisponiveis": {
-   "videos": 14,
+   "videos": 15,
    "motivo": "HTTP 403 (insufficientPermissions)"
   }
  },
@@ -34,26 +34,26 @@
   "conferido_com_studio": null
  },
  "canal_geral": {
-  "n": 27,
+  "n": 28,
   "confianca": "razoavel",
-  "mediana_views": 1279,
-  "curtidas_por_mil": 23.969319271332694,
-  "comentarios_por_mil": 0.0,
+  "mediana_views": 1284.5,
+  "curtidas_por_mil": 23.117600041691233,
+  "comentarios_por_mil": 0.15422578655151142,
   "inscritos_por_mil": null,
   "pct_assistida": null,
   "sinal": "sem base"
  },
  "faixa_views_canal": [
-  1043.0,
-  1466.0
+  1048.0,
+  1473.5
  ],
  "formatos": {
   "caso_real": {
    "n": 2,
    "confianca": "anedotica",
-   "mediana_views": 1019.5,
-   "curtidas_por_mil": 29.052932728035824,
-   "comentarios_por_mil": 1.5060240963855422,
+   "mediana_views": 1020.0,
+   "curtidas_por_mil": 29.03581309604749,
+   "comentarios_por_mil": 1.5045135406218655,
    "inscritos_por_mil": null,
    "pct_assistida": null,
    "sinal": "abaixo da faixa do canal",
@@ -82,14 +82,14 @@
    "papel": "experimental"
   },
   "conto_brasileiro": {
-   "n": 1,
+   "n": 2,
    "confianca": "anedotica",
-   "mediana_views": 1105,
-   "curtidas_por_mil": 28.959276018099548,
-   "comentarios_por_mil": 2.7149321266968327,
+   "mediana_views": 2174.5,
+   "curtidas_por_mil": 18.3091225318998,
+   "comentarios_por_mil": 1.509239336687013,
    "inscritos_por_mil": null,
    "pct_assistida": null,
-   "sinal": "dentro do ruído",
+   "sinal": "acima da faixa do canal",
    "papel": "experimental"
   },
   "legado": {
@@ -119,22 +119,22 @@
  "videos_em_maturacao": 2,
  "ypp": {
   "dados": {
-   "inscritos": 59,
-   "shorts_views_90d_aprox": 36625,
+   "inscritos": 62,
+   "shorts_views_90d_aprox": 37921,
    "fonte_shorts_views": "APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período)",
    "horas_longos_12m": null,
-   "uploads_publicos_90d": 29
+   "uploads_publicos_90d": 30
   },
   "niveis": {
    "inicial": {
-    "inscritos_pct": 0.118,
-    "rota_shorts_pct": 0.012208333333333333,
+    "inscritos_pct": 0.124,
+    "rota_shorts_pct": 0.012640333333333333,
     "rota_longos_pct": null,
     "uploads_ok": true
    },
    "completo": {
-    "inscritos_pct": 0.059,
-    "rota_shorts_pct": 0.0036625,
+    "inscritos_pct": 0.062,
+    "rota_shorts_pct": 0.0037921,
     "rota_longos_pct": null,
     "uploads_ok": true
    }

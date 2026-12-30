@@ -1,6 +1,6 @@
 {
  "status": {
-  "coletado_em": "2026-12-29T18:48:51+00:00",
+  "coletado_em": "2026-12-30T18:26:35+00:00",
   "escopos": [
    "https://www.googleapis.com/auth/youtube.readonly",
    "https://www.googleapis.com/auth/youtube.upload",
@@ -10,7 +10,7 @@
   "analytics": false,
   "avisos": [
    "3 vídeo(s) publicado(s) sem correspondência no YouTube: ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma (preencha metricas/youtube_ids.json: {\"id interno\": \"id do YouTube\"})",
-   "comentários INDISPONÍVEIS em 14 vídeo(s): HTTP 403 (insufficientPermissions). O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md)."
+   "comentários INDISPONÍVEIS em 15 vídeo(s): HTTP 403 (insufficientPermissions). O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md)."
   ],
   "analytics_omitido_publico": true,
   "sem_par": [
@@ -19,16 +19,16 @@
    "ep12-exercito-fantasma"
   ],
   "comentarios_indisponiveis": {
-   "videos": 14,
+   "videos": 15,
    "motivo": "HTTP 403 (insufficientPermissions)"
   }
  },
  "canal": {
   "id": "UCVaNS9_L2DAqjjgSJR67hMw",
   "titulo": "Acontecidos Desconhecidos",
-  "inscritos": 59,
-  "views_total": 36590,
-  "videos": 29,
+  "inscritos": 62,
+  "views_total": 37931,
+  "videos": 30,
   "analytics": {
    "disponivel": false,
    "motivo": "repositório público"
