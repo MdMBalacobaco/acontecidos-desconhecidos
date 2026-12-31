@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-30",
+ "gerado_em": "2026-12-31",
  "canal": "Acontecidos Desconhecidos",
  "status_coleta": {
-  "coletado_em": "2026-12-30T18:26:35+00:00",
+  "coletado_em": "2026-12-31T18:41:48+00:00",
   "escopos": [
    "https://www.googleapis.com/auth/youtube.readonly",
    "https://www.googleapis.com/auth/youtube.upload",
@@ -34,18 +34,18 @@
   "conferido_com_studio": null
  },
  "canal_geral": {
-  "n": 28,
+  "n": 29,
   "confianca": "razoavel",
-  "mediana_views": 1284.5,
-  "curtidas_por_mil": 23.117600041691233,
-  "comentarios_por_mil": 0.15422578655151142,
+  "mediana_views": 1279,
+  "curtidas_por_mil": 23.969319271332694,
+  "comentarios_por_mil": 0.0,
   "inscritos_por_mil": null,
   "pct_assistida": null,
   "sinal": "sem base"
  },
  "faixa_views_canal": [
-  1048.0,
-  1473.5
+  1053.0,
+  1472.0
  ],
  "formatos": {
   "caso_real": {
@@ -82,14 +82,14 @@
    "papel": "experimental"
   },
   "conto_brasileiro": {
-   "n": 2,
-   "confianca": "anedotica",
-   "mediana_views": 2174.5,
-   "curtidas_por_mil": 18.3091225318998,
-   "comentarios_por_mil": 1.509239336687013,
+   "n": 3,
+   "confianca": "muito_baixa",
+   "mediana_views": 1107,
+   "curtidas_por_mil": 27.07749766573296,
+   "comentarios_por_mil": 0.30367446097783174,
    "inscritos_por_mil": null,
    "pct_assistida": null,
-   "sinal": "acima da faixa do canal",
+   "sinal": "dentro do ruído",
    "papel": "experimental"
   },
   "legado": {
@@ -120,21 +120,21 @@
  "ypp": {
   "dados": {
    "inscritos": 62,
-   "shorts_views_90d_aprox": 37921,
+   "shorts_views_90d_aprox": 38363,
    "fonte_shorts_views": "APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período)",
    "horas_longos_12m": null,
-   "uploads_publicos_90d": 30
+   "uploads_publicos_90d": 31
   },
   "niveis": {
    "inicial": {
     "inscritos_pct": 0.124,
-    "rota_shorts_pct": 0.012640333333333333,
+    "rota_shorts_pct": 0.012787666666666666,
     "rota_longos_pct": null,
     "uploads_ok": true
    },
    "completo": {
     "inscritos_pct": 0.062,
-    "rota_shorts_pct": 0.0037921,
+    "rota_shorts_pct": 0.0038363,
     "rota_longos_pct": null,
     "uploads_ok": true
    }

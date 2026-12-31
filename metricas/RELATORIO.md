@@ -1,12 +1,12 @@
 # Relatório de desempenho: Acontecidos Desconhecidos
 
-Gerado em 2026-12-30. Só dados do YouTube. Leia junto com `nucleo/DADOS_E_CONFIANCA.md`: n pequeno não é conclusão.
+Gerado em 2026-12-31. Só dados do YouTube. Leia junto com `nucleo/DADOS_E_CONFIANCA.md`: n pequeno não é conclusão.
 
 > ⚠️ **RELATÓRIO PARCIAL: não use para decidir formato nem estratégia.** Falta: YouTube Analytics (retenção, inscritos por vídeo, views de Shorts em 90 dias): não coletado em repositório público; 3 vídeo(s) publicado(s) sem par no YouTube (ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma): preencher metricas/youtube_ids.json.
 
 > ⚠️ **Coleta ainda não conferida com o YouTube Studio** (`nucleo/VALIDAR_COLETA.md`): todos os números são provisórios e nenhum candidato a aprendizado é listado até a conferência.
 
-Coleta: 2026-12-30T18:26:35+00:00 · leitura: sim · analytics: NÃO
+Coleta: 2026-12-31T18:41:48+00:00 · leitura: sim · analytics: NÃO
 - ⚠️ 3 vídeo(s) publicado(s) sem correspondência no YouTube: ep08-chuva-carne, ep10-guerra-38-minutos, ep12-exercito-fantasma (preencha metricas/youtube_ids.json: {"id interno": "id do YouTube"})
 - ⚠️ comentários INDISPONÍVEIS em 15 vídeo(s): HTTP 403 (insufficientPermissions). O token provavelmente não tem a permissão que o YouTube exige para listar comentários (nucleo/AUTORIZAR_GOOGLE.md).
 
@@ -15,9 +15,9 @@ Coleta: 2026-12-30T18:26:35+00:00 · leitura: sim · analytics: NÃO
 Limiares conferidos em 2026-12-21; confirme no Studio.
 
 - Inscritos: **62**
-- Views de Shorts em 90 dias: **37.921** (APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período))
+- Views de Shorts em 90 dias: **38.363** (APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período))
 - Horas de vídeos longos em 12 meses: **—**
-- Uploads públicos em 90 dias: 30
+- Uploads públicos em 90 dias: 31
 
 | Nível | Inscritos | Rota Shorts | Rota longos | Uploads |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ Limiares conferidos em 2026-12-21; confirme no Studio.
 
 ## Canal (vídeos maduros)
 
-n=28 · mediana de views 1.284 · faixa típica (Q1–Q3) 1.048 a 1.474 · 2 vídeo(s) ainda amadurecendo
+n=29 · mediana de views 1.279 · faixa típica (Q1–Q3) 1.053 a 1.472 · 2 vídeo(s) ainda amadurecendo
 
 ## Formatos
 
@@ -35,7 +35,7 @@ n=28 · mediana de views 1.284 · faixa típica (Q1–Q3) 1.048 a 1.474 · 2 ví
 | caso_real | principal | 2 | anedótica (não concluir) | 1.020 | 29,0 | 1,5 | — | — | abaixo da faixa do canal |
 | serie_tematica | experimental | 0 | anedótica (não concluir) | — | — | — | — | — | sem base |
 | caso_seguidor_ficcao | experimental | 0 | anedótica (não concluir) | — | — | — | — | — | sem base |
-| conto_brasileiro | experimental | 2 | anedótica (não concluir) | 2.174 | 18,3 | 1,5 | — | — | acima da faixa do canal |
+| conto_brasileiro | experimental | 3 | muito baixa | 1.107 | 27,1 | 0,3 | — | — | dentro do ruído |
 | legado | legado | 21 | razoável (ainda não é prova) | 1.292 | 22,3 | 0,0 | — | — | dentro do ruído |
 | nao_registrado | - | 3 | muito baixa | 422 | 16,2 | 0,0 | — | — | abaixo da faixa do canal |
 
