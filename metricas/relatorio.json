@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-31",
+ "gerado_em": "2027-01-01",
  "canal": "Acontecidos Desconhecidos",
  "status_coleta": {
-  "coletado_em": "2026-12-31T18:41:48+00:00",
+  "coletado_em": "2027-01-01T18:51:25+00:00",
   "escopos": [
    "https://www.googleapis.com/auth/youtube.readonly",
    "https://www.googleapis.com/auth/youtube.upload",
@@ -34,18 +34,18 @@
   "conferido_com_studio": null
  },
  "canal_geral": {
-  "n": 29,
+  "n": 30,
   "confianca": "razoavel",
-  "mediana_views": 1279,
-  "curtidas_por_mil": 23.969319271332694,
-  "comentarios_por_mil": 0.0,
+  "mediana_views": 1267.0,
+  "curtidas_por_mil": 23.117600041691233,
+  "comentarios_por_mil": 0.15096618357487923,
   "inscritos_por_mil": null,
   "pct_assistida": null,
   "sinal": "sem base"
  },
  "faixa_views_canal": [
-  1053.0,
-  1472.0
+  1058.0,
+  1470.0
  ],
  "formatos": {
   "caso_real": {
@@ -82,11 +82,11 @@
    "papel": "experimental"
   },
   "conto_brasileiro": {
-   "n": 3,
+   "n": 4,
    "confianca": "muito_baixa",
-   "mediana_views": 1107,
-   "curtidas_por_mil": 27.07749766573296,
-   "comentarios_por_mil": 0.30367446097783174,
+   "mediana_views": 1126.0,
+   "curtidas_por_mil": 23.070310947845584,
+   "comentarios_por_mil": 0.5876474062823028,
    "inscritos_por_mil": null,
    "pct_assistida": null,
    "sinal": "dentro do ruído",
@@ -107,7 +107,7 @@
    "n": 3,
    "confianca": "muito_baixa",
    "mediana_views": 422,
-   "curtidas_por_mil": 16.209476309226932,
+   "curtidas_por_mil": 16.179215930304917,
    "comentarios_por_mil": 0.0,
    "inscritos_por_mil": null,
    "pct_assistida": null,
@@ -119,22 +119,22 @@
  "videos_em_maturacao": 2,
  "ypp": {
   "dados": {
-   "inscritos": 62,
-   "shorts_views_90d_aprox": 38363,
+   "inscritos": 63,
+   "shorts_views_90d_aprox": 39748,
    "fonte_shorts_views": "APROXIMAÇÃO: views totais dos Shorts publicados nos últimos 90 dias (o YPP conta views ocorridas no período)",
    "horas_longos_12m": null,
-   "uploads_publicos_90d": 31
+   "uploads_publicos_90d": 32
   },
   "niveis": {
    "inicial": {
-    "inscritos_pct": 0.124,
-    "rota_shorts_pct": 0.012787666666666666,
+    "inscritos_pct": 0.126,
+    "rota_shorts_pct": 0.013249333333333333,
     "rota_longos_pct": null,
     "uploads_ok": true
    },
    "completo": {
-    "inscritos_pct": 0.062,
-    "rota_shorts_pct": 0.0038363,
+    "inscritos_pct": 0.063,
+    "rota_shorts_pct": 0.0039748,
     "rota_longos_pct": null,
     "uploads_ok": true
    }
