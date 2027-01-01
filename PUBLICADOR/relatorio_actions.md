@@ -1,11 +1,14 @@
 # Publicador Acontecidos Desconhecidos
 
-2026-12-30 23:45 (Brasília) · evento: schedule · execução: 52888673779
+2026-12-31 22:57 (Brasília) · evento: schedule · execução: 53072381670
 
 ```
-Publicador · hoje 2026-12-30 (Brasília) · 32 item(ns) na fila
+Publicador · hoje 2026-12-31 (Brasília) · 32 item(ns) na fila
+acontecidos/youtube: publicando 2026-12-31_acontecidos_ep32-cafe-da-matinta.json…
+::add-mask::***
+acontecidos/instagram: publicando 2026-12-31_acontecidos_ep32-cafe-da-matinta.json…
 
 Resumo:
-  acontecidos/youtube: já publicou hoje (limite de 1 por dia)
-  acontecidos/instagram: já publicou hoje (limite de 1 por dia)
+  acontecidos/youtube: OK 2026-12-31_acontecidos_ep32-cafe-da-matinta.json -> https://youtube.com/shorts/9QTsKOMyMa8
+  acontecidos/instagram: OK 2026-12-31_acontecidos_ep32-cafe-da-matinta.json -> https://www.instagram.com/reel/DhorFGbh4Rj/
 ```
