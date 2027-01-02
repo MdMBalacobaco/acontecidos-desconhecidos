@@ -1,11 +1,11 @@
 # Publicador Acontecidos Desconhecidos
 
-2026-12-31 23:45 (Brasília) · evento: schedule · execução: 53077793505
+2027-01-01 23:01 (Brasília) · evento: schedule · execução: 53233048483
 
 ```
-Publicador · hoje 2026-12-31 (Brasília) · 32 item(ns) na fila
+Publicador · hoje 2027-01-01 (Brasília) · 32 item(ns) na fila
 
 Resumo:
-  acontecidos/youtube: já publicou hoje (limite de 1 por dia)
-  acontecidos/instagram: já publicou hoje (limite de 1 por dia)
+  acontecidos/youtube: nada para hoje
+  acontecidos/instagram: nada para hoje
 ```
